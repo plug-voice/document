@@ -281,11 +281,11 @@
 - 話は「1章（全体の地図とコンテキストウィンドウ）→ 2章（自動で読み込まれる指示）→ 3章（使うときだけ読み込まれる手順）→ 4章（役割ごとの指示とツール）→ 5章（レビューのときだけの指示）→ 6章（指示ではない設定）→ 7章（書きたい内容からの選び方）」と進める。全章を「使われるタイミング」と「コンテキストウィンドウ」で通す
 - 例は、1つのプロジェクト `motor-control`（モーター制御のファームウェア）で通す。`tests.instructions.md`、スキル `release-notes`、カスタムエージェント `investigator`、フック `format.json`、MCP サーバー `issue-tracker`。ほかの資料の題材は使わない
 - `*.prompt.md` は、VS Code Docs が旧機能とし、Copilot ハーネスと Copilot CLI は読み込まない。Local ハーネスは2027年2月に削除される予定。3.2 に書き、ハーネスの説明は補足の枠に書く
-- `REVIEW.md` は、GitHub 上の Copilot コードレビューだけが読み込む（2026年7月から）。置き場所の仕様は公式ドキュメントに記述がないので、本文で断定しない。図と例では、プロジェクトのルートに置く
+- `REVIEW.md` は、GitHub 上の Copilot コードレビューだけが読み込む（2026年7月から）。Copilot コードレビューは、プルリクエストのレビュー担当者（Reviewers）の Copilot に依頼するか、自動レビューの設定で実行される。VS Code や Copilot CLI にプロンプトでレビューを依頼しても、`REVIEW.md` は読み込まれない（GitHub Docs の「さまざまな種類のカスタム命令のサポート」の表による）。5.1 に、依頼の方法と GitHub Docs の画面を書く（依頼者の指摘。いつ使われるかがわからなかった）。置き場所の仕様は公式ドキュメントに記述がないので、本文で断定しない。図と例では、プロジェクトのルートに置く
 - `REVIEW.md` の種類は、公式ドキュメントに合わせて「カスタム指示」と書く。5章の結論は、種類の名前ではなくファイル名で書く
 - フック、MCP の設定、カスタムエージェントの例は、公式ドキュメントの書式で書いた。Copilot にサインインしていないので、実行しての確認はしていない
 - 書かなかった内容：環境ごとの対応表、`CLAUDE.md`・`GEMINI.md`、入れ子の `AGENTS.md`、`excludeAgent`、プラグイン、指示ファイルの効果の研究。資料の目的に必要のない補足なので、依頼がない限り足さない
-- 図の元データは `copilot-customization-guide/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章はコンテキストウィンドウの比較（`context-compare`）と置き場所のフォルダツリー（`file-locations`）、2章は読み込む AI ツール（`shared-instructions`）と applyTo（`apply-to`）、3章はスキルの読み込み（`skill-loading`）と `*.prompt.md` を読み込むツール（`prompt-files`）、4章は使えるツール（`agent-tools`）とサブエージェントのコンテキストウィンドウ（`subagent-context`）、5章は実装の依頼とレビューで読み込まれるファイル（`review-context`）、6章はフックが実行されるタイミング（`hook-flow`）と MCP による接続（`mcp-connection`）。`img-src/render.js` で `docs/img/` に PNG を書き出す
+- 図の元データは `copilot-customization-guide/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章はコンテキストウィンドウの比較（`context-compare`）と置き場所のフォルダツリー（`file-locations`）、2章は読み込む AI ツール（`shared-instructions`）と applyTo（`apply-to`）、3章はスキルの読み込み（`skill-loading`）と `*.prompt.md` を読み込むツール（`prompt-files`）、4章は使えるツール（`agent-tools`）とサブエージェントのコンテキストウィンドウ（`subagent-context`）、5章は VS Code、Copilot CLI と Copilot コードレビューで読み込まれるファイル（`review-context`）、6章はフックが実行されるタイミング（`hook-flow`）と MCP による接続（`mcp-connection`）。`img-src/render.js` で `docs/img/` に PNG を書き出す
 - 2〜6章の節は、伝えたいことの1文と図で書く（依頼者の指摘。図が少なく文章が多かった）。5.1 の○×の表は、同じ内容の図に置き換えた
 - 狭い画面では、3列以上の表の列の幅をそろえ、ファイル名を折り返す（`docs/stylesheets/extra.css` の17）
 - 事前調査は `reports/Copilot カスタマイズファイル 事前調査.md` と `research_notes/Copilot カスタマイズファイル 事前調査/`
