@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="300" fill="#ffffff"/>
+  <path d="M122 152 H150.0 V240.0 H178" fill="none" stroke="#c3ccd6" stroke-width="1.5"/>
+  <path d="M282 100.0 H310.0 V148.0 H338" fill="none" stroke="#c3ccd6" stroke-width="1.5"/>
+  <path d="M310.0 100.0 H338" fill="none" stroke="#c3ccd6" stroke-width="1.5"/>
+  <path d="M282 240.0 H310.0 V216.0 H338" fill="none" stroke="#c3ccd6" stroke-width="1.5"/>
+  <path d="M310.0 240.0 V264.0 H338" fill="none" stroke="#c3ccd6" stroke-width="1.5"/>
+  <path d="M122 152 H150.0 V100.0 H174" fill="none" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M282 100.0 H310.0 V52.0 H334" fill="none" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="10" y="126" width="112" height="52" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/><text x="66.0" y="149.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">index.md</text><text x="66.0" y="169.0" text-anchor="middle" font-size="14" fill="#4a5766">目次</text>
+  <rect x="178" y="82" width="104" height="36" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/><text x="230.0" y="106.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">comm/</text>
+  <rect x="178" y="222" width="104" height="36" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/><text x="230.0" y="246.0" text-anchor="middle" font-size="16" fill="#8a96a3">control/</text>
+  <rect x="338" y="34" width="104" height="36" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/><text x="390.0" y="58.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">uart.md</text>
+  <rect x="338" y="82" width="104" height="36" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/><text x="390.0" y="106.0" text-anchor="middle" font-size="16" fill="#8a96a3">spi.md</text>
+  <rect x="338" y="130" width="104" height="36" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/><text x="390.0" y="154.0" text-anchor="middle" font-size="16" fill="#8a96a3">i2c.md</text>
+  <rect x="338" y="198" width="104" height="36" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/><text x="390.0" y="222.0" text-anchor="middle" font-size="16" fill="#8a96a3">timer.md</text>
+  <rect x="338" y="246" width="104" height="36" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/><text x="390.0" y="270.0" text-anchor="middle" font-size="16" fill="#8a96a3">pwm.md</text>
+  <rect x="500" y="44" width="212" height="212" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <rect x="500" y="44" width="212" height="38" rx="8" fill="#14304d"/><rect x="500" y="68" width="212" height="14" fill="#14304d"/>
+  <text x="606.0" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">AI のコンテキストウィンドウ</text>
+  <rect x="554" y="100" width="104" height="36" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/><text x="606" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">index.md</text>
+  <rect x="554" y="150" width="104" height="36" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/><text x="606" y="174" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">uart.md</text>
+  <text x="606.0" y="226" text-anchor="middle" font-size="14" fill="#4a5766">必要なファイルだけ</text>
+  <path d="M442 52 H470 V168 H550" fill="none" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
