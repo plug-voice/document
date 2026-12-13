@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 472" width="360" height="472" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="360" height="472" fill="#ffffff"/>
+
+  <!-- 元の会話 -->
+  <rect x="10" y="10" width="340" height="158" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="36" font-size="14" font-weight="700" fill="#0b5f5b">元の会話のコンテキストウィンドウ</text>
+  <rect x="22" y="48" width="316" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="34" y="71.0" font-size="13" font-weight="700" fill="#1c2733">プロンプト</text>
+  <text x="34" y="89.5" font-size="11.5" fill="#4a5766">「モーターが停止する不具合の原因を調べて」</text>
+  <rect x="22" y="108" width="316" height="48" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="34" y="136.68" font-size="13" font-weight="700" fill="#1c2733">調査の結果</text>
+  <line x1="100" y1="172" x2="100" y2="218" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="113" y="200" font-size="12" font-weight="700" fill="#4a5766">作業を任せる</text>
+  <line x1="250" y1="220" x2="250" y2="174" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="263" y="200" font-size="12" font-weight="700" fill="#4a5766">結果を返す</text>
+
+  <!-- サブエージェント -->
+  <rect x="10" y="224" width="340" height="238" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="250" font-size="14" font-weight="700" fill="#0b5f5b">サブエージェント investigator の</text>
+  <text x="24" y="270" font-size="14" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="22" y="284" width="316" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="34" y="307.0" font-size="13" font-weight="700" fill="#1c2733">investigator.agent.md</text>
+  <text x="34" y="326.0" font-size="12" fill="#4a5766">役割の指示</text>
+  <rect x="22" y="344" width="316" height="52" rx="6" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="34" y="367.0" font-size="13" font-weight="700" fill="#1c2733">読んだファイルの内容</text>
+  <text x="34" y="386.0" font-size="12" fill="#4a5766">motor.c、pwm.c</text>
+  <rect x="22" y="404" width="316" height="46" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="34" y="431.68" font-size="13" font-weight="700" fill="#1c2733">調査の結果</text>
+</svg>

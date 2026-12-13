@@ -50,6 +50,8 @@
 2. 書く前に、目的（読んだ人にどうなってほしいか）、読む人、各章の役割（章ごとに伝えたいことを1文）を決める。目的は依頼者の言葉から取る。書かれていなければ聞く
 3. 構成（章タイトルと各章の役割）を依頼者に出し、承認を得てから本文を書く
 4. 文章の構成、ストーリー性、文章と図の比率、日本語は、Markdown 勉強会資料（`markdown-study`）を手本にする（依頼者が優れていると評価した）
+    - 文章と図の比率は、数えて確かめる。出す前に、本文の字数（コード、表、脚注を除く）を図の枚数で割り、手本と比べる。手本は、図1枚あたり約200字（Markdown 勉強会は217字、スキル勉強会は210字）
+    - 節は、伝えたいことの1文と図で書く。図と同じことを言う文や表は置かない（Copilot カスタマイズファイル完全ガイドを、図1枚あたり1,366字で公開し、図が少なく文章が多いと指摘された）
 5. 決めたことと依頼者の指定（章タイトル、用語など）を、下の「資料ごとの前提」に節を作って書く
 6. 「資料の書き方」は、どの資料にも適用する。「資料ごとの前提」は、その資料だけに適用する。ほかの資料の題材や前提を、新しい資料に持ち込まない
 7. 資料ごとにディレクトリと `mkdocs.yml` を作る。`.github/workflows/deploy-pages.yml` の `paths` とビルドの行、`README.md` の一覧に足す。補足の枠を使うときは、CSS（`markdown-study/docs/stylesheets/extra.css` の16と、16が使う変数）を写し、`mkdocs.yml` に `md_in_html` を入れる
@@ -282,7 +284,8 @@
 - `REVIEW.md` の種類は、公式ドキュメントに合わせて「カスタム指示」と書く。5章の結論は、種類の名前ではなくファイル名で書く
 - フック、MCP の設定、カスタムエージェントの例は、公式ドキュメントの書式で書いた。Copilot にサインインしていないので、実行しての確認はしていない
 - 書かなかった内容：環境ごとの対応表、`CLAUDE.md`・`GEMINI.md`、入れ子の `AGENTS.md`、`excludeAgent`、プラグイン、指示ファイルの効果の研究。資料の目的に必要のない補足なので、依頼がない限り足さない
-- 図の元データは `copilot-customization-guide/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章のコンテキストウィンドウの比較（`context-compare`）と、置き場所のフォルダツリー（`file-locations`）。`img-src/render.js` で `docs/img/` に PNG を書き出す
+- 図の元データは `copilot-customization-guide/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章はコンテキストウィンドウの比較（`context-compare`）と置き場所のフォルダツリー（`file-locations`）、2章は読み込む AI ツール（`shared-instructions`）と applyTo（`apply-to`）、3章はスキルの読み込み（`skill-loading`）と `*.prompt.md` を読み込むツール（`prompt-files`）、4章は使えるツール（`agent-tools`）とサブエージェントのコンテキストウィンドウ（`subagent-context`）、5章は実装の依頼とレビューで読み込まれるファイル（`review-context`）、6章はフックが実行されるタイミング（`hook-flow`）と MCP による接続（`mcp-connection`）。`img-src/render.js` で `docs/img/` に PNG を書き出す
+- 2〜6章の節は、伝えたいことの1文と図で書く（依頼者の指摘。図が少なく文章が多かった）。5.1 の○×の表は、同じ内容の図に置き換えた
 - 狭い画面では、3列以上の表の列の幅をそろえ、ファイル名を折り返す（`docs/stylesheets/extra.css` の17）
 - 事前調査は `reports/Copilot カスタマイズファイル 事前調査.md` と `research_notes/Copilot カスタマイズファイル 事前調査/`
 

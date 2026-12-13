@@ -35,15 +35,18 @@
 
 ## 2.2 AGENTS.md
 
-`AGENTS.md` は、AI ツールに共通の形式で、Copilot のほか、Codex や Cursor なども読み込む[^3]。書き方は `copilot-instructions.md` と同じである。
+ほかの AI ツールとも共有する決まりは、AI ツールに共通の形式の `AGENTS.md` に書く[^2][^3]。
 
-Copilot だけに向けた決まりは `copilot-instructions.md` に、ほかの AI ツールとも共有する決まりは `AGENTS.md` に書く[^2]。
+<picture>
+  <source media="(max-width: 600px)" srcset="img/shared-instructions-narrow.png 2x">
+  <img src="img/shared-instructions.png" alt="プロジェクトのフォルダに置いた2つのファイルと、読み込む AI ツールの関係。Copilot に向けた決まりを書いた copilot-instructions.md は、GitHub Copilot が読み込む。AI ツールで共有する決まりを書いた AGENTS.md は、GitHub Copilot、Codex、Cursor が読み込む">
+</picture>
 
-両方を置くと、Copilot は両方を読み込む。優先順位は決まっていないので、矛盾する内容を書かない[^4]。
+書き方は `copilot-instructions.md` と同じである。Copilot が両方を読み込むときの優先順位は決まっていないので、矛盾する内容を書かない[^4]。
 
 ## 2.3 \*.instructions.md
 
-`*.instructions.md` は、先頭の `applyTo` に、対象のファイルをパターンで指定する[^4]。
+`*.instructions.md` は、先頭の `applyTo` のパターンに合うファイルを Copilot が扱うときだけ読み込まれる[^4]。
 
 ```markdown title=".github/instructions/tests.instructions.md"
 ---
@@ -55,7 +58,10 @@ applyTo: "tests/**/*.c"
 - ハードウェアに依存する関数は、`tests/mocks/` のモックに置き換える
 ```
 
-この決まりは、Copilot が `tests/` の下の `.c` ファイルを扱うときだけ読み込まれる[^4]。
+<picture>
+  <source media="(max-width: 600px)" srcset="img/apply-to-narrow.png 2x">
+  <img src="img/apply-to.png" alt="扱うファイルによる、コンテキストウィンドウの違い。tests/test_pwm.c を扱うときは、プロジェクト全体の決まりを書いた copilot-instructions.md と、applyTo に tests/**/*.c を指定した tests.instructions.md が読み込まれる。src/pwm.c を扱うときは、copilot-instructions.md だけが読み込まれ、tests.instructions.md は読み込まれない">
+</picture>
 
 <div class="key-message" markdown>
 

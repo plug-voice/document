@@ -6,18 +6,10 @@ Copilot コードレビューは、GitHub のプルリクエストを Copilot �
 
 `REVIEW.md` を読み込むのは、Copilot コードレビューだけである[^2]。
 
-<div class="rows-focus marks" markdown>
-
-| ファイル | Copilot コードレビュー | VS Code、Copilot CLI |
-| --- | :---: | :---: |
-| `copilot-instructions.md` | ○ | ○ |
-| `AGENTS.md` | ○ | ○ |
-| `*.instructions.md` | ○ | ○ |
-| **`REVIEW.md`** | ○ | <span class="no">×</span> |
-
-</div>
-
-`REVIEW.md` に書いた内容は、VS Code や Copilot CLI での実装の依頼では読み込まれず、コンテキストウィンドウを占めない。
+<picture>
+  <source media="(max-width: 600px)" srcset="img/review-context-narrow.png 2x">
+  <img src="img/review-context.png" alt="実装の依頼と、プルリクエストのレビューで読み込まれるファイルの違い。VS Code や Copilot CLI での実装の依頼では、copilot-instructions.md、AGENTS.md、*.instructions.md がコンテキストウィンドウに入り、REVIEW.md は読み込まれない。Copilot コードレビューによるプルリクエストのレビューでは、copilot-instructions.md、AGENTS.md、*.instructions.md に加えて、REVIEW.md がコンテキストウィンドウに入る">
+</picture>
 
 ## 5.2 REVIEW.md
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 412" width="360" height="412" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="360" height="412" fill="#ffffff"/>
+
+  <!-- カスタムエージェント -->
+  <rect x="10" y="10" width="340" height="96" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="24" y="36" font-size="14" font-weight="700" fill="#1c2733">investigator.agent.md</text>
+  <rect x="22" y="48" width="316" height="44" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="180" y="75" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">tools: ['read', 'search']</text>
+  <line x1="180" y1="110" x2="180" y2="128" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- 使えるツール -->
+  <rect x="10" y="134" width="340" height="100" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="160" font-size="14" font-weight="700" fill="#0b5f5b">使えるツール</text>
+  <rect x="22" y="172" width="154" height="50" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="99.0" y="194.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">read</text>
+  <text x="99.0" y="212.5" text-anchor="middle" font-size="11.5" fill="#4a5766">ファイルの読み取り</text>
+  <rect x="184" y="172" width="154" height="50" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="261.0" y="194.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">search</text>
+  <text x="261.0" y="212.5" text-anchor="middle" font-size="11.5" fill="#4a5766">ファイルや文字列の検索</text>
+
+  <!-- 使えないツール -->
+  <rect x="10" y="244" width="340" height="158" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1"/>
+  <text x="24" y="270" font-size="14" font-weight="700" fill="#4a5766">使えないツール</text>
+  <rect x="22" y="282" width="154" height="50" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="99.0" y="304.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a5766">edit</text>
+  <text x="99.0" y="322.5" text-anchor="middle" font-size="11.5" fill="#4a5766">ファイルの編集</text>
+  <rect x="184" y="282" width="154" height="50" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="261.0" y="304.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a5766">execute</text>
+  <text x="261.0" y="322.5" text-anchor="middle" font-size="11.5" fill="#4a5766">コマンドの実行</text>
+  <rect x="22" y="340" width="316" height="50" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="180.0" y="369.68" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">そのほかのツール</text>
+</svg>

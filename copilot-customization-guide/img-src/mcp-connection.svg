@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 120" width="720" height="120" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="120" fill="#ffffff"/>
+
+  <!-- Copilot -->
+  <rect x="10" y="26" width="170" height="84" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="95.0" y="74.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">Copilot</text>
+
+  <!-- MCP サーバー -->
+  <rect x="275" y="26" width="170" height="84" rx="8" fill="#ffffff" stroke="#1c2733" stroke-width="1.5"/>
+  <text x="360.0" y="64.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">MCP サーバー</text>
+  <text x="360.0" y="87.0" text-anchor="middle" font-size="12.5" fill="#4a5766">issue-tracker</text>
+
+  <!-- 外部のツール -->
+  <rect x="540" y="26" width="170" height="84" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="625.0" y="64.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">外部のツール</text>
+  <text x="625.0" y="87.0" text-anchor="middle" font-size="12.5" fill="#4a5766">チケット管理システム</text>
+  <line x1="186" y1="68" x2="269" y2="68" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="227" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">.mcp.json</text>
+  <line x1="451" y1="68" x2="534" y2="68" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
