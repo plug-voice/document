@@ -41,6 +41,9 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.highlight
   - pymdownx.keys
+  - pymdownx.snippets:
+      base_path: !relative $config_dir
+      check_paths: true
   - footnotes
 nav:
   - 概要: index.md
@@ -50,3 +53,4 @@ nav:
   - 4. 作成と確認: 04-create.md
   - 5. 共有: 05-share.md
   - 6. 応用編: 06-advanced.md
+  - 付録 勉強会資料を作成するスキル: 07-appendix.md

@@ -1,0 +1,31 @@
+/* 補足の枠：<div class="supplement" markdown> で囲む */
+.md-typeset .supplement {
+  padding: .7rem 1rem;
+  margin: 1.2em 0 1.6em;
+  font-size: .9em;
+  color: var(--md-default-fg-color--light);
+  background: var(--md-code-bg-color);
+  border-radius: .4rem;
+}
+.md-typeset .supplement > :first-child::before {
+  content: "💡 ";
+}
+.md-typeset .supplement > :first-child {
+  margin-top: 0;
+}
+.md-typeset .supplement > :last-child {
+  margin-bottom: 0;
+}
+
+/* 章末の結論：<div class="key-message" markdown> で囲む */
+.md-typeset .key-message {
+  padding: 1rem 1.4rem;
+  margin: 1em 0 1.6em;
+  font-size: 1.2em;
+  font-weight: 700;
+  background: var(--md-code-bg-color);
+  border-left: .3rem solid var(--md-accent-fg-color);
+}
+.md-typeset .key-message p {
+  margin: 0;
+}
