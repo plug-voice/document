@@ -27,6 +27,4 @@ compatibility: Python 3 と mkdocs-material が必要
 4. `python scripts/new_material.py <フォルダ名> "<資料の題名>"` を実行し、資料のフォルダを作成する
 5. 章ごとに、`docs/01-git.md` のように章番号を付けた Markdown のファイルを作成し、`mkdocs.yml` の `nav` と `docs/index.md` の目次に追加する。本文は[資料の書き方](references/writing-rules.md)に従って書き、図は Mermaid か SVG で作成する
 6. `mkdocs build --strict -f <フォルダ名>/mkdocs.yml` を実行し、警告がなくなるまで修正する
-7. `python scripts/check_links.py <フォルダ名>` を実行し、資料のすべてのリンクを検証する。`NG` と `REDIRECT` のリンクを修正し、`OK` のリンクも、リンクの文字がページの題名と合っているかどうかを確認する
-8. `python scripts/count_ratio.py <フォルダ名>` を実行し、図と文章の比率を確認する。図1枚あたりの字数が目安を大きく超える章は、文を図に置き換える
-9. [資料の書き方](references/writing-rules.md)の「提出前の確認」を1項目ずつ確認し、合わない箇所を修正する
+7. `study-material-review` スキルで資料をレビューする。指摘がなくなるまで、修正とレビューを繰り返す
