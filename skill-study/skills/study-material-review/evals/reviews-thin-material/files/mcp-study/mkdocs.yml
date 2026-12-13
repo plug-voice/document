@@ -1,0 +1,26 @@
+site_name: "MCP 勉強会"
+use_directory_urls: false
+theme:
+  name: material
+  language: ja
+  features:
+    - navigation.footer
+    - content.code.copy
+extra_css:
+  - stylesheets/extra.css
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - 概要: index.md
+  - 1. MCP とは: 01-overview.md
+  - 2. 仕組み: 02-mechanism.md
+  - 3. Copilot への接続: 03-copilot.md

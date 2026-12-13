@@ -250,6 +250,8 @@
 - 付録（07-appendix.md）は、勉強会資料のスキルの紹介（依頼者の指定）。作成のスキル study-material、レビューのスキル study-material-review、更新のスキル study-material-update の3つに分ける（依頼者の指定。更新のスキルは、AI の情報の鮮度がすぐに落ちるため）。本体は skill-study/skills/ に置き、付録からは GitHub のフォルダへリンクする。付録の SKILL.md のコードブロックは、pymdownx.snippets で本体のファイルを取り込む。依頼者が指定した内容：最初に依頼者と目的・ゴール・読む人を擦り合わせる、複数の調査エージェントで調査し低コストのモデルを使う、情報の鮮度を重視する、作成後にすべてのリンクを検証する、わかりやすい自然な日本語を最優先にする、図と文章の比率を確認する、図は Mermaid か SVG で作成する。スキルの手順と書き方は、この CLAUDE.md の「新しい資料を作るとき」と「資料の書き方」から、どの題材にも当てはまるものを選んだもの。図の元データは img-src/study-material-tree.svg と -narrow
 - 3つのスキルは、Claude 用に `.claude/skills/` にも置く（依頼者の指定）。正本は `skill-study/skills/`。スキルを変更したら、`evals/` を除いて `.claude/skills/` に複製し、`diff -r -x evals skill-study/skills .claude/skills` で差がないことを確かめる
 - 3つのスキルの eval のテストケースは、各スキルの `evals/` に置いた（依頼者の指示で eval を実施）。`files/` の資料は、わざと欠陥や古い記述を入れたもの。直さない
+- eval は、形式（ビルド、リンク、図の有無）だけでなく、資料の質を採点する（依頼者の指摘。形式だけの採点で、質の低い MCP の資料が合格した）。作成のケースの質の項目は、資料だけを読んだ人が `reader-questions.md` の質問に答えられるか、手本（skill-study の 1〜5章）と同じ水準か、など。レビューのケース `reviews-thin-material` は、ビルドもリンクも通るが質の低い資料を、質の面で指摘できるかを確かめる
+- eval の実行は `skill-study/evals/run_eval.py`、読む人の質問の確認は `skill-study/evals/reader_test.py` で行う。どちらも、リポジトリの外のフォルダで Claude Code を別プロセスとして起動する。サブエージェントで実行すると、この CLAUDE.md が読み込まれ、スキルなしの結果にも決まりが混ざる
 
 ### 品質ゲート勉強会資料（quality-gate-study）
 
