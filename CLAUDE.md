@@ -301,7 +301,7 @@
 - RAG は、事前にインデックスを作成し、質問に関係する断片を検索してプロンプトに加える仕組みとして定義する。インデックスを作らず、実行時にファイルを grep で探す AI エージェントの検索とは分けて書く
 - 「インデックス」「セマンティック検索」は、GitHub Docs の日本語のページの語に合わせる（「索引」と書かない）
 - Copilot の画面は入れていない（Copilot にサインインしていないため）
-- 図の元データは `rag-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章はコンテキストウィンドウの比較（`rag-context`）、2章は処理の流れ（`rag-pipeline`）。`img-src/render.js` で `docs/img/` に PNG を書き出す
+- 図の元データは `rag-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章は LLM が使える情報（`llm-info`）とコンテキストウィンドウの比較（`rag-context`）、2章は処理の流れ（`rag-pipeline`）、分割と埋め込み（`chunk-embed`）、埋め込みの近さ（`similarity`）、3章は取りこぼし（`miss`）、文脈の欠落（`context-loss`）、表の分割（`table-split`）、4章は AI エージェントの検索（`agent-search`）と MCP による文書検索（`mcp-search`）、6章は判断の順序（`decision-flow`）。図の生成に使ったスクリプトは残していないので、SVG を直接直す。`img-src/render.js` で `docs/img/` に PNG を書き出す
 - 事前調査は `reports/RAG 仕組みと使い分け 事前調査.md` と `research_notes/RAG 仕組みと使い分け 事前調査/`
 
 ## 作業の進め方
