@@ -7,7 +7,7 @@
 | ファイル | 書く内容 | 読み込む AI ツール |
 | --- | --- | --- |
 | `copilot-instructions.md` | プロジェクト全体の決まり[^1] | Copilot[^2] |
-| `AGENTS.md` | プロジェクト全体の決まり[^1] | Copilot と、ほかの AI ツール[^2] |
+| `AGENTS.md` | プロジェクト全体、またはフォルダごとの決まり[^3] | Copilot と、ほかの AI ツール[^2] |
 | `*.instructions.md` | 特定のファイルだけの決まり[^1] | Copilot[^2] |
 
 ## 2.1 copilot-instructions.md
@@ -35,18 +35,25 @@
 
 ## 2.2 AGENTS.md
 
-ほかの AI ツールとも共有する決まりは、AI ツールに共通の形式の `AGENTS.md` に書く[^2][^3]。
+ほかの AI ツールとも共有する決まりは、AI ツールに共通の形式の `AGENTS.md` に書く[^2][^4]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/shared-instructions-narrow.png 2x">
   <img src="img/shared-instructions.png" alt="プロジェクトのフォルダに置いた2つのファイルと、読み込む AI ツールの関係。Copilot に向けた決まりを書いた copilot-instructions.md は、GitHub Copilot が読み込む。AI ツールで共有する決まりを書いた AGENTS.md は、GitHub Copilot、Codex、Cursor が読み込む">
 </picture>
 
-書き方は `copilot-instructions.md` と同じである。Copilot が両方を読み込むときの優先順位は決まっていないので、矛盾する内容を書かない[^4]。
+書き方は `copilot-instructions.md` と同じである。Copilot が両方を読み込むときの優先順位は決まっていないので、矛盾する内容を書かない[^3]。
+
+`AGENTS.md` は、サブフォルダにも置ける。サブフォルダの `AGENTS.md` は、Copilot がそのフォルダのファイルを扱うときに読み込まれる[^3][^5]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/nested-agents-narrow.png 2x">
+  <img src="img/nested-agents.png" alt="扱うファイルによる、コンテキストウィンドウの違い。tests/test_pwm.c を扱うときは、プロジェクト全体の決まりを書いたルートの AGENTS.md と、tests/ の決まりを書いた tests/AGENTS.md が読み込まれる。src/pwm.c を扱うときは、ルートの AGENTS.md だけが読み込まれ、tests/AGENTS.md は読み込まれない">
+</picture>
 
 ## 2.3 \*.instructions.md
 
-`*.instructions.md` は、先頭の `applyTo` のパターンに合うファイルを Copilot が扱うときだけ読み込まれる[^4]。
+`*.instructions.md` は、先頭の `applyTo` のパターンに合うファイルを Copilot が扱うときだけ読み込まれる[^3]。
 
 ```markdown title=".github/instructions/tests.instructions.md"
 ---
@@ -71,5 +78,6 @@ applyTo: "tests/**/*.c"
 
 [^1]: [GitHub Copilotのカスタム手順（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/prompting-and-context/custom-instructions)
 [^2]: [GitHub Copilot コード レビュー（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)の「カスタム命令、AGENTS.md、スキルの選択」
-[^3]: [AGENTS.md](https://agents.md/)
-[^4]: [カスタム指示の追加 GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions)
+[^3]: [カスタム指示の追加 GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions)
+[^4]: [AGENTS.md](https://agents.md/)
+[^5]: [Custom instructions reference（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/reference/custom-instructions-reference)
