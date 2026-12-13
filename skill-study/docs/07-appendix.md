@@ -1,21 +1,29 @@
-# 付録 勉強会資料を作成するスキル
+# 付録 勉強会資料のスキル
 
-この資料を含む勉強会資料の作成手順と書き方を、スキル `study-material` にまとめた。6章と同じく、SKILL.md 以外のファイルを役割ごとのフォルダに置いている。
+この資料を含む勉強会資料の作成手順と書き方を、作成のスキル `study-material` と、レビューのスキル `study-material-review` にまとめた。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/study-material-tree-narrow.png 2x">
-  <img src="img/study-material-tree.png" alt="study-material スキルのフォルダツリー。SKILL.md は手順。scripts/ の new_material.py は資料のフォルダを作成するスクリプト。references/ の writing-rules.md は資料の書き方。assets/ の template/ は資料のひな形">
+  <img src="img/study-material-tree.png" alt="2つのスキルのフォルダツリー。study-material は、手順の SKILL.md、資料のフォルダを作成する scripts/new_material.py、調査の進め方の references/research.md、資料の書き方の references/writing-rules.md、資料のひな形の assets/template/、調査エージェントのひな形の assets/researcher.agent.md。study-material-review は、手順の SKILL.md、リンクを検証する scripts/check_links.py、図と文章の比率を数える scripts/count_ratio.py、レビューの観点の references/review-points.md">
 </picture>
 
-## SKILL.md
+## 作成のスキル
 
 ```markdown title="study-material/SKILL.md"
 --8<-- "skills/study-material/SKILL.md"
 ```
 
+## レビューのスキル
+
+作成のスキルは、手順の最後でレビューのスキルを使う。レビューのスキルは資料を修正せず、指摘だけを報告する。
+
+```markdown title="study-material-review/SKILL.md"
+--8<-- "skills/study-material-review/SKILL.md"
+```
+
 ## 使い方
 
-スキルのファイルは、[skill-study/skills/study-material](https://github.com/xclang-brain/document/tree/main/skill-study/skills/study-material) にある。フォルダごと 1.2 の置き場所にコピーし、依頼に `/study-material` を書いて指定する。
+スキルのファイルは、[skill-study/skills](https://github.com/xclang-brain/document/tree/main/skill-study/skills) にある。2つのフォルダを 1.2 の置き場所にコピーし、依頼に `/study-material` を書いて指定する。
 
 ``` { .text .no-copy title="依頼の例" }
 /study-material Git のブランチ運用の勉強会資料を作成して。
