@@ -1,10 +1,10 @@
 # 付録 勉強会資料のスキル
 
-この資料を含む勉強会資料の作成手順と書き方を、作成のスキル `study-material` と、レビューのスキル `study-material-review` にまとめた。
+この資料を含む勉強会資料の作成手順と書き方を、作成のスキル `study-material`、レビューのスキル `study-material-review`、更新のスキル `study-material-update` にまとめた。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/study-material-tree-narrow.png 2x">
-  <img src="img/study-material-tree.png" alt="2つのスキルのフォルダツリー。study-material は、手順の SKILL.md、資料のフォルダを作成する scripts/new_material.py、調査の進め方の references/research.md、資料の書き方の references/writing-rules.md、資料のひな形の assets/template/、調査エージェントのひな形の assets/researcher.agent.md。study-material-review は、手順の SKILL.md、リンクを検証する scripts/check_links.py、図と文章の比率を数える scripts/count_ratio.py、レビューの観点の references/review-points.md">
+  <img src="img/study-material-tree.png" alt="3つのスキルのフォルダツリー。study-material は、手順の SKILL.md、資料のフォルダを作成する scripts/new_material.py、調査の進め方の references/research.md、資料の書き方の references/writing-rules.md、資料のひな形の assets/template/、調査エージェントのひな形の assets/researcher.agent.md。study-material-review は、手順の SKILL.md、リンクを検証する scripts/check_links.py、図と文章の比率を数える scripts/count_ratio.py、レビューの観点の references/review-points.md。study-material-update は、手順の SKILL.md、出典と本文の行を一覧にする scripts/list_claims.py、調査の進め方の references/research.md">
 </picture>
 
 ## 作成のスキル
@@ -21,9 +21,17 @@
 --8<-- "skills/study-material-review/SKILL.md"
 ```
 
+## 更新のスキル
+
+更新のスキルは、作成済みの資料の記述が今も成り立つかどうかを調査し、古くなった記述を修正する。
+
+```markdown title="study-material-update/SKILL.md"
+--8<-- "skills/study-material-update/SKILL.md"
+```
+
 ## 使い方
 
-スキルのファイルは、[skill-study/skills](https://github.com/xclang-brain/document/tree/main/skill-study/skills) にある。2つのフォルダを 1.2 の置き場所にコピーし、依頼に `/study-material` を書いて指定する。
+スキルのファイルは、[skill-study/skills](https://github.com/xclang-brain/document/tree/main/skill-study/skills) にある。3つのフォルダを 1.2 の置き場所にコピーし、依頼に `/study-material` を書いて指定する。
 
 ``` { .text .no-copy title="依頼の例" }
 /study-material Git のブランチ運用の勉強会資料を作成して。

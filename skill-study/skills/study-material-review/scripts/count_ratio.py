@@ -11,8 +11,10 @@ if len(sys.argv) != 2:
 
 def count(path):
     text = path.read_text(encoding="utf-8")
-    figures = len(re.findall(r"```mermaid|<img |!\[", text))
+    text = re.sub(r"````.*?````", "", text, flags=re.S)     # 記法の例（図に数えない）
+    figures = len(re.findall(r"^```mermaid", text, flags=re.M))
     text = re.sub(r"```.*?```", "", text, flags=re.S)       # コード
+    figures += len(re.findall(r"<img |!\[", text))
     text = re.sub(r"^(\||#|\[\^).*$", "", text, flags=re.M)  # 表、見出し、脚注
     text = re.sub(r"<[^>]+>", "", text)                      # HTML のタグ
     text = re.sub(r"\[\^[^\]]+\]", "", text)                 # 脚注の番号

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: reviews-material-with-seeded-defects
+expected_outcome: |
+  資料に仕込んだ欠陥（開けないリンク、転送されるリンク、です・ます調と直訳調の文、出典と合わない記述、図のない章）が、ファイル名と行番号の付いた表で指摘される。資料は変更されない。
+context:
+  scaffold_script: place-files.sh
