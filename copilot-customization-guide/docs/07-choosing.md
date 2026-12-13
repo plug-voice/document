@@ -4,7 +4,7 @@
 
 | 書きたい内容 | 書くファイル | 例 |
 | --- | --- | --- |
-| 作業を問わず守る決まり | `copilot-instructions.md` または `AGENTS.md` | ビルドとテストの方法 |
+| 作業を問わず守る決まり | `AGENTS.md` または `copilot-instructions.md` | ビルドとテストの方法 |
 | 特定のファイルだけの決まり | `*.instructions.md` | テストコードの決まり |
 | 特定の作業の手順 | `SKILL.md` | リリースノートの作成 |
 | 使えるツールを決めた役割 | `*.agent.md` | 不具合の調査 |
