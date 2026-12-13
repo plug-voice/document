@@ -25,12 +25,8 @@ sequenceDiagram
 
 ```mermaid
 graph LR
-    subgraph stdio
-        A[クライアント] -- "標準入出力" --> B["サーバー<br>クライアントが起動した<br>ローカルのプロセス"]
-    end
-    subgraph Streamable HTTP
-        C[クライアント] -- "HTTP POST" --> D["サーバー<br>URL で公開"]
-    end
+    A[クライアント] -- "stdio<br>標準入出力" --> B["サーバー<br>クライアントが起動した<br>ローカルのプロセス"]
+    C[クライアント] -- "Streamable HTTP<br>HTTP POST" --> D["サーバー<br>URL で公開"]
 ```
 
 stdio は、クライアントがサーバーを起動するので、起動コマンドを設定する。Streamable HTTP は、サーバーの URL を設定する。
