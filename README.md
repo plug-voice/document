@@ -13,3 +13,4 @@
 | GitHub Copilotカスタマイズファイル完全ガイド | [📖 サイトを開く](https://xclang-brain.github.io/document/copilot-customization-guide/) | [`copilot-customization-guide/`](./copilot-customization-guide/) |
 | RAG 勉強会 | [📖 サイトを開く](https://xclang-brain.github.io/document/rag-study/) | [`rag-study/`](./rag-study/) |
 | MCP 勉強会 | [📖 サイトを開く](https://xclang-brain.github.io/document/mcp-study/) | [`mcp-study/`](./mcp-study/) |
+| AI 駆動開発時代における品質指標 | [📖 サイトを開く](https://xclang-brain.github.io/document/quality-metrics-study/) | [`quality-metrics-study/`](./quality-metrics-study/) |

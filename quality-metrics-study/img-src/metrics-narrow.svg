@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="520" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="40" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="34.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">レビュー</text>
+  <rect x="10" y="60" width="380" height="76" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="94.5" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">レビュー密度</text>
+  <text x="200.0" y="114.3" text-anchor="middle" font-size="14" fill="#4a5766">投入した量：レビュー工数 ÷ 規模</text>
+  <rect x="10" y="148" width="380" height="76" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="200.0" y="182.5" text-anchor="middle" font-size="17" font-weight="700" fill="#7a4d0f">レビュー指摘率</text>
+  <text x="200.0" y="202.3" text-anchor="middle" font-size="14" fill="#4a5766">見つかった誤り：指摘件数 ÷ 規模</text>
+  <rect x="10" y="242" width="380" height="40" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="267.9" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">試験</text>
+  <rect x="10" y="294" width="380" height="76" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="328.5" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">試験密度</text>
+  <text x="200.0" y="348.3" text-anchor="middle" font-size="14" fill="#4a5766">投入した量：試験項目数 ÷ 規模</text>
+  <rect x="10" y="382" width="380" height="76" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="200.0" y="416.5" text-anchor="middle" font-size="17" font-weight="700" fill="#7a4d0f">試験誤り検出率</text>
+  <text x="200.0" y="436.3" text-anchor="middle" font-size="14" fill="#4a5766">見つかった誤り：検出した誤りの件数 ÷ 規模</text>
+  <text x="200" y="485.4" text-anchor="middle" font-size="14" fill="#4a5766">規模：コードの行数（KLOC）、</text>
+  <text x="200" y="504.3" text-anchor="middle" font-size="14" fill="#4a5766">設計書のページ数</text>
+</svg>

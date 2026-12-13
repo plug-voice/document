@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="330" fill="#ffffff"/>
+  <text x="230" y="23.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">これまで</text>
+  <text x="342" y="23.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">AI 駆動開発</text>
+  <text x="110" y="71.6" text-anchor="end" font-size="16" font-weight="700" fill="#4a5766">作成</text>
+  <rect x="124" y="36" width="124" height="60" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="186.0" y="71.2" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">人</text>
+  <rect x="260" y="36" width="124" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="322.0" y="61.1" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI</text>
+  <text x="322.0" y="81.4" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">エージェント</text>
+  <text x="110" y="143.6" text-anchor="end" font-size="16" font-weight="700" fill="#4a5766">レビュー</text>
+  <rect x="124" y="108" width="124" height="60" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="186.0" y="143.2" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">人</text>
+  <rect x="260" y="108" width="124" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="322.0" y="133.1" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI</text>
+  <text x="322.0" y="153.4" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">エージェント</text>
+  <text x="110" y="215.6" text-anchor="end" font-size="16" font-weight="700" fill="#4a5766">試験</text>
+  <rect x="124" y="180" width="124" height="60" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="186.0" y="215.2" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">人</text>
+  <rect x="260" y="180" width="124" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="322.0" y="205.1" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI</text>
+  <text x="322.0" y="225.4" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">エージェント</text>
+  <text x="110" y="287.6" text-anchor="end" font-size="16" font-weight="700" fill="#4a5766">承認</text>
+  <rect x="124" y="252" width="124" height="60" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="186.0" y="287.2" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">人</text>
+  <rect x="260" y="252" width="124" height="60" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="322.0" y="287.2" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">人</text>
+</svg>

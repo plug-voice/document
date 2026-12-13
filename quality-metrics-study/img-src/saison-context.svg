@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="300" fill="#ffffff"/>
+  <rect x="10" y="110" width="110" height="70" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="65.0" y="150.9" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">設計</text>
+  <path d="M122 130 H150 V54 H170" fill="none" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M122 160 H150 V236 H170" fill="none" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="176" y="20" width="200" height="68" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="276.0" y="51.1" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">テストを書く AI</text>
+  <text x="276.0" y="68.2" text-anchor="middle" font-size="12" fill="#4a5766">プロダクトコードを知らない</text>
+  <rect x="176" y="202" width="200" height="68" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="276.0" y="233.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">実装する AI</text>
+  <text x="276.0" y="250.2" text-anchor="middle" font-size="12" fill="#4a5766">設計への適合を自らレビュー</text>
+  <line x1="378" y1="54" x2="410" y2="54" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="378" y1="236" x2="410" y2="236" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="416" y="30" width="120" height="48" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="476.0" y="58.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">テストコード</text>
+  <rect x="416" y="212" width="120" height="48" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="476.0" y="240.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">プロダクトコード</text>
+  <path d="M476 80 V210" fill="none" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <text x="486" y="150.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">テストがすべて通るか</text>
+  <line x1="538" y1="236" x2="570" y2="236" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="576" y="190" width="134" height="92" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="643.0" y="216.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">敵対的</text>
+  <text x="643.0" y="235.1" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">レビューの AI</text>
+  <text x="643.0" y="250.9" text-anchor="middle" font-size="11" fill="#4a5766">変更の目的と</text>
+  <text x="643.0" y="265.8" text-anchor="middle" font-size="11" fill="#4a5766">設計を知らない</text>
+</svg>

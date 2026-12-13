@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="720" height="180" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="180" fill="#ffffff"/>
+  <rect x="10" y="24" width="100" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="60.0" y="58.3" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">設計</text>
+  <line x1="112" y1="52" x2="134" y2="52" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="138" y="34" width="36" height="36" fill="#ffffff" stroke="#14304d" stroke-width="1.5"/>
+  <rect x="150.0" y="46.0" width="12.0" height="12.0" fill="#e6f3f2" stroke="none"/>
+  <line x1="150.0" y1="34" x2="150.0" y2="70" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="138" y1="46.0" x2="174" y2="46.0" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="162.0" y1="34" x2="162.0" y2="70" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="138" y1="58.0" x2="174" y2="58.0" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="156" y="107.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">移行判定</text>
+  <text x="156" y="135.8" text-anchor="middle" font-size="13" fill="#4a5766">レビュー密度 ×</text>
+  <text x="156" y="153.3" text-anchor="middle" font-size="13" fill="#4a5766">レビュー指摘率</text>
+  <line x1="176" y1="52" x2="200" y2="52" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="202" y="24" width="100" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="252.0" y="58.3" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">実装</text>
+  <line x1="304" y1="52" x2="326" y2="52" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="330" y="34" width="36" height="36" fill="#ffffff" stroke="#14304d" stroke-width="1.5"/>
+  <rect x="342.0" y="46.0" width="12.0" height="12.0" fill="#e6f3f2" stroke="none"/>
+  <line x1="342.0" y1="34" x2="342.0" y2="70" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="330" y1="46.0" x2="366" y2="46.0" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="354.0" y1="34" x2="354.0" y2="70" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="330" y1="58.0" x2="366" y2="58.0" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="348" y="107.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">移行判定</text>
+  <text x="348" y="135.8" text-anchor="middle" font-size="13" fill="#4a5766">レビュー密度 ×</text>
+  <text x="348" y="153.3" text-anchor="middle" font-size="13" fill="#4a5766">レビュー指摘率</text>
+  <line x1="368" y1="52" x2="392" y2="52" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="394" y="24" width="100" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="444.0" y="58.3" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">試験</text>
+  <line x1="496" y1="52" x2="518" y2="52" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="522" y="34" width="36" height="36" fill="#ffffff" stroke="#14304d" stroke-width="1.5"/>
+  <rect x="534.0" y="46.0" width="12.0" height="12.0" fill="#e6f3f2" stroke="none"/>
+  <line x1="534.0" y1="34" x2="534.0" y2="70" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="522" y1="46.0" x2="558" y2="46.0" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="546.0" y1="34" x2="546.0" y2="70" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="522" y1="58.0" x2="558" y2="58.0" stroke="#14304d" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="540" y="107.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">移行判定</text>
+  <text x="540" y="135.8" text-anchor="middle" font-size="13" fill="#4a5766">試験密度 ×</text>
+  <text x="540" y="153.3" text-anchor="middle" font-size="13" fill="#4a5766">試験誤り検出率</text>
+  <line x1="560" y1="52" x2="584" y2="52" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="586" y="24" width="124" height="56" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="648.0" y="58.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">出荷</text>
+</svg>

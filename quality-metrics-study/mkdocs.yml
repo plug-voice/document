@@ -1,0 +1,55 @@
+site_name: AI 駆動開発時代における品質指標
+use_directory_urls: false
+theme:
+  name: material
+  language: ja
+  font:
+    text: Noto Sans JP
+    code: Roboto Mono
+  icon:
+    logo: material/chart-box-outline
+  palette:
+    # 色は docs/stylesheets/extra.css で指定する
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+plugins: []
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.keys
+  - footnotes
+nav:
+  - 概要: index.md
+  - 1. 現行の品質指標: 01-current-metrics.md
+  - 2. AI 駆動開発の概要: 02-ai-driven-development.md
+  - 3. ゾーン分析の破綻: 03-zone-analysis.md
+  - 4. Meta: 04-meta.md
+  - 5. Uber: 05-uber.md
+  - 6. OpenAI: 06-openai.md
+  - 7. セゾンテクノロジー: 07-saison.md
+  - 8. AUMOVIO（旧 Continental の車載事業）: 08-aumovio.md
+  - 9. 事例の比較: 09-comparison.md
