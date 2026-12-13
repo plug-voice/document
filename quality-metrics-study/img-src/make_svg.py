@@ -38,13 +38,15 @@ class Svg:
         d = ' stroke-dasharray="6 4"' if dash else ""
         self.add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{d}/>')
 
-    def text(self, x, y, s, size=16, bold=False, color=INK, anchor="middle", lh=None):
+    def text(self, x, y, s, size=16, bold=False, color=INK, anchor="middle", lh=None, halo=None):
+        # halo は文字の縁取りの色。線の上に文字を置くときに使う
         lines = s if isinstance(s, list) else [s]
         lh = lh or size * 1.35
         y0 = y - (len(lines) - 1) * lh / 2
         w = ' font-weight="700"' if bold else ""
+        h = f' stroke="{halo}" stroke-width="6" stroke-linejoin="round" paint-order="stroke"' if halo else ""
         for i, line in enumerate(lines):
-            self.add(f'<text x="{x}" y="{y0 + i * lh + size * 0.35:.1f}" text-anchor="{anchor}" font-size="{size}"{w} fill="{color}">{line}</text>')
+            self.add(f'<text x="{x}" y="{y0 + i * lh + size * 0.35:.1f}" text-anchor="{anchor}" font-size="{size}"{w} fill="{color}"{h}>{line}</text>')
 
     def label(self, x, y, w, h, s, style="gray", size=16, bold=True, color=None, sub=None, subsize=13, dash=False):
         # 箱と、中央の文字。sub は下の補足の行
@@ -139,24 +141,32 @@ def zone_grid(narrow):
               [["レビュー不足"], ["品質は良好"], ["進め方・体制", "を点検"]],
               [["レビュー不足"], ["進め方・体制・", "漏れを点検"], ["レビュー効率", "が悪い"]]]
     if not narrow:
-        cw, ch, gx, gy, fs = 170, 78, 150, 16, 15
-        s = Svg(720, 336)
+        cw, ch, gx, gy, fs = 170, 78, 150, 40, 15
+        s = Svg(720, 360)
     else:
-        cw, ch, gx, gy, fs = 104, 74, 74, 16, 13
-        s = Svg(400, 330)
+        cw, ch, gx, gy, fs = 104, 74, 74, 40, 13
+        s = Svg(400, 354)
+    fills = {"ai": TEAL_BG, "amber": AMBER_BG, "plain": "#ffffff"}
+    cells = []
     for r in range(3):
         for c in range(3):
             x, y = gx + c * cw, gy + r * ch
             center = r == 1 and c == 1
             st = "ai" if center else ("amber" if (r, c) in [(0, 0), (0, 1), (0, 2)] else "plain")
-            s.add(f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" fill="{ {"ai": TEAL_BG, "amber": AMBER_BG, "plain": "#ffffff"}[st] }" stroke="{GRAY_LN}" stroke-width="1"/>')
-            s.text(x + cw / 2, y + ch / 2, labels[r][c], fs, center, TEAL_TX if center else INK)
+            s.add(f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" fill="{fills[st]}" stroke="{GRAY_LN}" stroke-width="1"/>')
+            cells.append((x, y, center, fills[st], labels[r][c]))
     gw, gh = cw * 3, ch * 3
     s.add(f'<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" fill="none" stroke="{NAVY}" stroke-width="2"/>')
     for i in (1, 2):
         s.line(gx + cw * i, gy, gx + cw * i, gy + gh, NAVY, 1.5, dash=True)
         s.line(gx, gy + ch * i, gx + gw, gy + ch * i, NAVY, 1.5, dash=True)
+    # 原点を通る斜めの線。傾きは、レビュー指摘率 ÷ レビュー密度 ＝ 指摘件数 ÷ レビュー工数
+    s.line(gx, gy + gh, gx + gw, gy, NAVY, 2.5)
+    s.text(gx + gw, gy - 16, "傾き：指摘件数 ÷ レビュー工数", 15 if not narrow else 13, True, NAVY, "end")
+    for x, y, center, fill, lab in cells:
+        s.text(x + cw / 2, y + ch / 2, lab, fs, center, TEAL_TX if center else INK, halo=fill)
     # 軸
+    s.text(gx - 8, gy + gh + 14, "0", 13, False, MUTED, "end")
     s.text(gx + cw, gy + gh + 18, "下限", 13, False, MUTED)
     s.text(gx + cw * 2, gy + gh + 18, "上限", 13, False, MUTED)
     s.text(gx + gw / 2, gy + gh + 48, "レビュー密度 →", 16 if not narrow else 15, True, NAVY)
