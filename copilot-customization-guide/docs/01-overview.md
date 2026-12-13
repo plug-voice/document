@@ -10,7 +10,7 @@ GitHub Copilot の動作は、決まった場所に置いたファイルで変�
 | `SKILL.md` | スキル（[3章](03-skills.md)） | 依頼がスキルの説明に合ったとき、または人が指定したとき[^3] |
 | `*.prompt.md` | プロンプトファイル（[3章](03-skills.md)） | 人が指定したとき[^4] |
 | `*.agent.md` | カスタムエージェント（[4章](04-agents.md)） | 人が選んだとき、または Copilot が作業を任せたとき[^3] |
-| `REVIEW.md` | カスタム指示（[5章](05-code-review.md)） | Copilot がプルリクエストをレビューするとき[^5] |
+| `REVIEW.md` | カスタム指示（[5章](05-code-review.md)） | GitHub のプルリクエストを、レビュー担当者の Copilot がレビューするとき[^5] |
 | `.github/hooks/*.json` | フック（[6章](06-hooks-mcp.md)） | 設定したイベントが起きたとき[^3] |
 | `.mcp.json` | MCP の設定（[6章](06-hooks-mcp.md)） | Copilot が外部のツールを使うとき[^3] |
 
