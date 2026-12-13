@@ -48,7 +48,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/nested-agents-narrow.png 2x">
-  <img src="img/nested-agents.png" alt="扱うファイルによる、コンテキストウィンドウの違い。tests/test_pwm.c を扱うときは、プロジェクト全体の決まりを書いたルートの AGENTS.md と、tests/ の決まりを書いた tests/AGENTS.md が読み込まれる。src/pwm.c を扱うときは、ルートの AGENTS.md だけが読み込まれ、tests/AGENTS.md は読み込まれない">
+  <img src="img/nested-agents.png" alt="プロジェクトのフォルダ motor-control/ のフォルダツリー。ルートに、プロジェクト全体の決まりを書いた AGENTS.md がある。tests/ に、tests/ の決まりを書いた AGENTS.md がある。src/pwm.c を扱うときは、ルートの AGENTS.md だけが読み込まれる。tests/test_pwm.c を扱うときは、ルートの AGENTS.md と tests/AGENTS.md が読み込まれる">
 </picture>
 
 ## 2.3 \*.instructions.md
