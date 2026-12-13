@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/study-material-tree-narrow.png 2x">
-  <img src="img/study-material-tree.png" alt="3つのスキルのフォルダツリー。study-material は、手順の SKILL.md、資料のフォルダを作成する scripts/new_material.py、調査の進め方の references/research.md、資料の書き方の references/writing-rules.md、資料のひな形の assets/template/、調査エージェントのひな形の assets/researcher.agent.md。study-material-review は、手順の SKILL.md、リンクを検証する scripts/check_links.py、図と文章の比率を数える scripts/count_ratio.py、レビューの観点の references/review-points.md。study-material-update は、手順の SKILL.md、出典と本文の行を一覧にする scripts/list_claims.py、調査の進め方の references/research.md">
+  <img src="img/study-material-tree.png" alt="3つのスキルのフォルダツリー。study-material は、手順の SKILL.md、資料のフォルダを作成する scripts/new_material.py、調査の進め方の references/research.md、資料の書き方の references/writing-rules.md、資料のひな形の assets/template/、手本の資料の assets/example/、調査エージェントのひな形の assets/researcher.agent.md。study-material-review は、手順の SKILL.md、リンクを検証する scripts/check_links.py、図と文章の比率を数える scripts/count_ratio.py、レビューの観点の references/review-points.md。study-material-update は、手順の SKILL.md、出典と本文の行を一覧にする scripts/list_claims.py、調査の進め方の references/research.md">
 </picture>
 
 ## 作成のスキル
