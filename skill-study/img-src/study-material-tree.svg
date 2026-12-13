@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 687" width="720" height="687" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
-  <rect width="720" height="687" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 939" width="720" height="939" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <rect width="720" height="939" fill="#ffffff"/>
 
   <path d="M85 42 V292.0" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M85 70.0 H109" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
@@ -18,6 +18,12 @@
   <path d="M119 519.0 V581.0 H143" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M85 618.0 H103" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M119 630.0 V655.0 H143" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M85 731 V870" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M85 759 H109" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M85 796 H103" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M119 808 V833 H143" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M85 870 H103" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M119 882 V907 H143" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
 
   <text x="75" y="36" font-size="17" font-weight="700" fill="#0b5f5b">study-material/</text>
   <rect x="109" y="54" width="536" height="32" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
@@ -56,4 +62,16 @@
   <rect x="143" y="639" width="502" height="32" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="157" y="660.0" font-size="15" font-weight="700" fill="#1c2733">review-points.md</text>
   <text x="345" y="660.0" font-size="14" fill="#4a5766">レビューの観点</text>
+  <text x="75" y="725" font-size="17" font-weight="700" fill="#0b5f5b">study-material-update/</text>
+  <rect x="109" y="743" width="536" height="32" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="123" y="764.0" font-size="15" font-weight="700" fill="#1c2733">SKILL.md</text>
+  <text x="345" y="764.0" font-size="14" fill="#4a5766">手順</text>
+  <text x="109" y="801.0" font-size="15" font-weight="700" fill="#0b5f5b">scripts/</text>
+  <rect x="143" y="817" width="502" height="32" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="157" y="838.0" font-size="15" font-weight="700" fill="#1c2733">list_claims.py</text>
+  <text x="345" y="838.0" font-size="14" fill="#4a5766">出典と本文の行を一覧にするスクリプト</text>
+  <text x="109" y="875.0" font-size="15" font-weight="700" fill="#0b5f5b">references/</text>
+  <rect x="143" y="891" width="502" height="32" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="157" y="912.0" font-size="15" font-weight="700" fill="#1c2733">research.md</text>
+  <text x="345" y="912.0" font-size="14" fill="#4a5766">調査の進め方</text>
 </svg>

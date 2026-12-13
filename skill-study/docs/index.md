@@ -21,6 +21,6 @@ hide:
 | [4. 作成と確認](04-create.md) | VS Code と Copilot CLI での作成、確認、修正 |
 | [5. 共有](05-share.md) | プラグインとマーケットプレースでの配布 |
 | [6. 応用編](06-advanced.md) | scripts/、references/、assets/ の使い方。例は tshark でのパケット解析 |
-| [付録 勉強会資料のスキル](07-appendix.md) | 作成のスキル study-material と、レビューのスキル study-material-review |
+| [付録 勉強会資料のスキル](07-appendix.md) | 作成のスキル study-material、レビューのスキル study-material-review、更新のスキル study-material-update |
 
 </div>
