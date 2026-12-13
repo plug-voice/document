@@ -16,7 +16,7 @@ Copilot にレビューを依頼するには、プルリクエストの「Review
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/review-context-narrow.png 2x">
-  <img src="img/review-context.png" alt="VS Code、Copilot CLI と、Copilot コードレビューで読み込まれるファイルの違い。VS Code や Copilot CLI にプロンプトで実装やレビューを依頼したときは、copilot-instructions.md、AGENTS.md、*.instructions.md がコンテキストウィンドウに入り、REVIEW.md は読み込まれない。Copilot コードレビューが GitHub のプルリクエストをレビューするときは、copilot-instructions.md、AGENTS.md、*.instructions.md に加えて、REVIEW.md がコンテキストウィンドウに入る">
+  <img src="img/review-context.png" alt="VS Code、Copilot CLI と、Copilot コードレビューで読み込まれるファイルの違い。VS Code や Copilot CLI にプロンプトで実装やレビューを依頼したときは、AGENTS.md、copilot-instructions.md、*.instructions.md がコンテキストウィンドウに入り、REVIEW.md は読み込まれない。Copilot コードレビューが GitHub のプルリクエストをレビューするときは、AGENTS.md、copilot-instructions.md、*.instructions.md に加えて、REVIEW.md がコンテキストウィンドウに入る">
 </picture>
 
 ## 5.3 REVIEW.md
@@ -35,7 +35,7 @@ Copilot にレビューを依頼するには、プルリクエストの「Review
 
 <div class="key-message" markdown>
 
-実装とレビューの両方で守る決まりは、`AGENTS.md` か `copilot-instructions.md` に書く。**レビューだけの観点**は、`REVIEW.md` に書く。
+実装とレビューの両方で守る決まりは、`AGENTS.md` に書く。**レビューだけの観点**は、`REVIEW.md` に書く。
 
 </div>
 
