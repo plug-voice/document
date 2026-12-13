@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 436" width="400" height="436" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="400" height="436" fill="#ffffff"/>
+  <g transform="translate(0,16)">
+
+  <rect x="8" y="-8" width="384" height="72" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="24" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">Markdown</text>
+  <text x="200" y="49" text-anchor="middle" font-size="15" fill="#4a5766">編集</text>
+
+  <line x1="200" y1="70" x2="200" y2="92" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="8" y="100" width="384" height="72" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">プルリクエスト</text>
+  <text x="200" y="157" text-anchor="middle" font-size="15" fill="#4a5766">レビュー、マージ</text>
+
+  <line x1="200" y1="178" x2="200" y2="200" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="8" y="208" width="384" height="204" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="236" font-size="17" font-weight="700" fill="#0b5f5b">自動</text>
+
+  <rect x="22" y="248" width="356" height="64" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="200" y="276" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">GitHub Actions</text>
+  <text x="200" y="300" text-anchor="middle" font-size="15" fill="#4a5766">ビルド</text>
+
+  <line x1="200" y1="316" x2="200" y2="328" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="22" y="336" width="356" height="64" rx="8" fill="#14304d"/>
+  <text x="200" y="364" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">GitHub Pages</text>
+  <text x="200" y="388" text-anchor="middle" font-size="15" fill="#d5dde6">公開</text>
+  </g>
+</svg>

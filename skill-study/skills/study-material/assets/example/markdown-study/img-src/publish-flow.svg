@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" width="720" height="170" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="170" fill="#ffffff"/>
+
+  <!-- 人の作業 -->
+  <rect x="10" y="62" width="120" height="80" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="70" y="97" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">Markdown</text>
+  <text x="70" y="122" text-anchor="middle" font-size="15" fill="#4a5766">編集</text>
+
+  <rect x="166" y="62" width="150" height="80" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241" y="97" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">プルリクエスト</text>
+  <text x="241" y="122" text-anchor="middle" font-size="15" fill="#4a5766">レビュー、マージ</text>
+
+  <!-- 自動 -->
+  <rect x="360" y="12" width="350" height="146" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="376" y="42" font-size="17" font-weight="700" fill="#0b5f5b">自動</text>
+
+  <rect x="374" y="62" width="154" height="80" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="451" y="97" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">GitHub Actions</text>
+  <text x="451" y="122" text-anchor="middle" font-size="15" fill="#4a5766">ビルド</text>
+
+  <rect x="560" y="62" width="138" height="80" rx="8" fill="#14304d"/>
+  <text x="629" y="97" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">GitHub Pages</text>
+  <text x="629" y="122" text-anchor="middle" font-size="15" fill="#d5dde6">公開</text>
+
+  <!-- 矢印 -->
+  <line x1="136" y1="102" x2="158" y2="102" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="322" y1="102" x2="366" y2="102" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="534" y1="102" x2="552" y2="102" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,57 @@
+site_name: Markdown 勉強会
+use_directory_urls: false
+theme:
+  name: material
+  language: ja
+  font:
+    text: Noto Sans JP
+    code: Roboto Mono
+  icon:
+    logo: material/language-markdown
+  palette:
+    # 色は docs/stylesheets/extra.css で指定する
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+plugins: []
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight
+  - pymdownx.keys
+  - footnotes
+nav:
+  - 概要: index.md
+  - 1. 最新の AI 動向: 01-ai-trends.md
+  - 2. Markdown とは: 02-markdown.md
+  - 3. Markdown のメリット・デメリット: 03-merits-demerits.md
+  - 4. 編集・閲覧方法: 04-editing-viewing.md
+  - 5. Markdown と画像: 05-images.md
+  - 6. Markdown と Mermaid: 06-mermaid.md
+  - 7. Markdown の HTML 化: 07-mkdocs.md

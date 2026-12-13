@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 442" width="400" height="442" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="400" height="442" fill="#ffffff"/>
+
+  <rect x="8" y="8" width="384" height="56" rx="8" fill="#14304d"/>
+  <text x="200" y="43" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">AI</text>
+
+  <line x1="200" y1="112" x2="200" y2="72" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="214" y="97" font-size="15" fill="#4a5766">そのまま渡す</text>
+
+  <rect x="8" y="118" width="384" height="76" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200" y="152" text-anchor="middle" font-size="19" font-weight="700" fill="#0b5f5b">Markdown</text>
+  <text x="200" y="177" text-anchor="middle" font-size="15" fill="#4a5766">正本</text>
+
+  <line x1="200" y1="200" x2="200" y2="240" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="214" y="225" font-size="15" fill="#4a5766">変換</text>
+
+  <rect x="8" y="248" width="384" height="76" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="282" text-anchor="middle" font-size="19" font-weight="700" fill="#1c2733">HTML</text>
+  <text x="200" y="307" text-anchor="middle" font-size="15" fill="#4a5766">CSS、JavaScript</text>
+
+  <line x1="200" y1="330" x2="200" y2="370" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="214" y="355" font-size="15" fill="#4a5766">読む</text>
+
+  <rect x="8" y="378" width="384" height="56" rx="8" fill="#14304d"/>
+  <text x="200" y="413" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">人</text>
+</svg>
