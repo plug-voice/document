@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 910" width="360" height="910" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <rect width="360" height="910" fill="#ffffff"/>
+
+  <!-- プロジェクトのフォルダ -->
+  <rect x="10" y="10" width="340" height="558" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="26" y="38" font-size="15" font-weight="700" fill="#1c2733">プロジェクトのフォルダ</text>
+  <text x="26" y="62" font-size="12" fill="#4a5766">使える人</text>
+  <text x="142" y="62" font-size="13" font-weight="700" fill="#1c2733">プロジェクトの全員</text>
+  <text x="26" y="83" font-size="12" fill="#4a5766">使えるプロジェクト</text>
+  <text x="142" y="83" font-size="13" font-weight="700" fill="#1c2733">motor-control</text>
+  <path d="M26 96 H334" stroke="#d5dde6" stroke-width="1.5" fill="none"/>
+  <path d="M33 133 V541" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 151 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 481 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 511 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 541 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M53 163 V421" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M53 181 H62" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M53 211 H62" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M53 271 H62" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M53 361 H62" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M53 421 H62" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M73 223 V241" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M73 241 H82" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M73 283 V301" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M73 301 H82" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M93 313 V331" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M93 331 H102" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M73 373 V391" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M73 391 H82" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M73 433 V451" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M73 451 H82" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <text x="26" y="126" font-size="15.5" font-weight="700" fill="#0b5f5b">motor-control/</text>
+  <text x="48" y="156" font-size="13.5" font-weight="700" fill="#0b5f5b">.github/</text>
+  <rect x="66" y="168" width="178" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="77" y="186" font-size="13.5" font-weight="700" fill="#1c2733">copilot-instructions.md</text>
+  <text x="68" y="216" font-size="13.5" font-weight="700" fill="#0b5f5b">instructions/</text>
+  <rect x="86" y="228" width="164" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="97" y="246" font-size="13.5" font-weight="700" fill="#1c2733">tests.instructions.md</text>
+  <text x="68" y="276" font-size="13.5" font-weight="700" fill="#0b5f5b">skills/</text>
+  <text x="88" y="306" font-size="13.5" font-weight="700" fill="#0b5f5b">release-notes/</text>
+  <rect x="106" y="318" width="86" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="117" y="336" font-size="13.5" font-weight="700" fill="#1c2733">SKILL.md</text>
+  <text x="68" y="366" font-size="13.5" font-weight="700" fill="#0b5f5b">agents/</text>
+  <rect x="86" y="378" width="168" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="97" y="396" font-size="13.5" font-weight="700" fill="#1c2733">investigator.agent.md</text>
+  <text x="68" y="426" font-size="13.5" font-weight="700" fill="#0b5f5b">hooks/</text>
+  <rect x="86" y="438" width="100" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="97" y="456" font-size="13.5" font-weight="700" fill="#1c2733">format.json</text>
+  <rect x="46" y="468" width="101" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="57" y="486" font-size="13.5" font-weight="700" fill="#1c2733">AGENTS.md</text>
+  <rect x="46" y="498" width="98" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="57" y="516" font-size="13.5" font-weight="700" fill="#1c2733">REVIEW.md</text>
+  <rect x="46" y="528" width="88" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="57" y="546" font-size="13.5" font-weight="700" fill="#1c2733">.mcp.json</text>
+
+  <!-- ホームディレクトリ -->
+  <rect x="10" y="582" width="340" height="318" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="26" y="610" font-size="15" font-weight="700" fill="#1c2733">ホームディレクトリ</text>
+  <text x="26" y="634" font-size="12" fill="#4a5766">使える人</text>
+  <text x="142" y="634" font-size="13" font-weight="700" fill="#1c2733">自分だけ</text>
+  <text x="26" y="655" font-size="12" fill="#4a5766">使えるプロジェクト</text>
+  <text x="142" y="655" font-size="13" font-weight="700" fill="#1c2733">すべて</text>
+  <path d="M26 668 H334" stroke="#d5dde6" stroke-width="1.5" fill="none"/>
+  <path d="M33 705 V873" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 723 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 753 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 783 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 813 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 843 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 873 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <text x="26" y="698" font-size="15.5" font-weight="700" fill="#0b5f5b">~/.copilot/</text>
+  <rect x="46" y="710" width="178" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="57" y="728" font-size="13.5" font-weight="700" fill="#1c2733">copilot-instructions.md</text>
+  <text x="48" y="758" font-size="13.5" font-weight="700" fill="#0b5f5b">instructions/</text>
+  <text x="48" y="788" font-size="13.5" font-weight="700" fill="#0b5f5b">skills/</text>
+  <text x="48" y="818" font-size="13.5" font-weight="700" fill="#0b5f5b">agents/</text>
+  <text x="48" y="848" font-size="13.5" font-weight="700" fill="#0b5f5b">hooks/</text>
+  <rect x="46" y="860" width="129" height="26" rx="5" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="57" y="878" font-size="13.5" font-weight="700" fill="#1c2733">mcp-config.json</text>
+</svg>

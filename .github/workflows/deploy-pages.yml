@@ -10,6 +10,7 @@ on:
       - "git-github-study/**"
       - "skill-study/**"
       - "quality-gate-study/**"
+      - "copilot-customization-guide/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -38,6 +39,7 @@ jobs:
       - run: mkdocs build --strict -f git-github-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/git-github-study"
       - run: mkdocs build --strict -f skill-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/skill-study"
       - run: mkdocs build --strict -f quality-gate-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/quality-gate-study"
+      - run: mkdocs build --strict -f copilot-customization-guide/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/copilot-customization-guide"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v5
         with:

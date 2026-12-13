@@ -1,0 +1,54 @@
+# 6. フックと MCP
+
+必ず実行したい処理はフックに、外部のツールとの接続は MCP の設定に書く。どちらも、JSON で書く。
+
+## 6.1 フック
+
+カスタム指示やスキルに書いた内容を、Copilot が必ず守るとは限らない[^1]。フックは、設定したイベントが起きたときに、指定したコマンドを実行する[^2]。
+
+```json title=".github/hooks/format.json"
+{
+  "version": 1,
+  "hooks": {
+    "postToolUse": [
+      {
+        "type": "command",
+        "command": "make format",
+        "timeoutSec": 30
+      }
+    ]
+  }
+}
+```
+
+この例では、Copilot がツールを実行するたびに、フォーマッタが実行される。ツールの実行前のイベント `preToolUse` に設定したコマンドは、ツールの実行を拒否できる[^3]。
+
+## 6.2 MCP
+
+MCP は、AI を外部のツールやデータに接続するための共通の規格である[^4]。接続先の MCP サーバーを、`.mcp.json` に書く[^5]。
+
+```json title=".mcp.json"
+{
+  "mcpServers": {
+    "issue-tracker": {
+      "type": "http",
+      "url": "https://issues.example.com/mcp"
+    }
+  }
+}
+```
+
+この例では、Copilot がチケット管理システムに接続できるようになる。MCP の設定は、ツールを使えるようにするだけなので、ツールの使い方はスキルに書く[^6]。
+
+<div class="key-message" markdown>
+
+カスタム指示、スキル、カスタムエージェントは、どれも Copilot への指示である。**指示だけではできないこと**を、フックと MCP の設定で補う。
+
+</div>
+
+[^1]: [Understand agent customization（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/concepts/customization)
+[^2]: [GitHub Copilot 用のフック（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/customizations/hooks)
+[^3]: [GitHub Copilotフックリファレンス（GitHub Docs）](https://docs.github.com/ja/copilot/reference/hooks-reference)
+[^4]: [モデル コンテキスト プロトコル (MCP)（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/customizations/mcp)
+[^5]: [MCP configuration reference（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/reference/mcp-configuration)
+[^6]: [Copilotカスタマイズ機能の比較（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/customizations/comparing-customizations)
