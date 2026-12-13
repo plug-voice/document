@@ -35,7 +35,7 @@ Copilot にレビューを依頼するには、プルリクエストの「Review
 
 <div class="key-message" markdown>
 
-実装とレビューの両方で守る決まりは、`copilot-instructions.md` か `AGENTS.md` に書く。**レビューだけの観点**は、`REVIEW.md` に書く。
+実装とレビューの両方で守る決まりは、`AGENTS.md` か `copilot-instructions.md` に書く。**レビューだけの観点**は、`REVIEW.md` に書く。
 
 </div>
 

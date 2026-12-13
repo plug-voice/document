@@ -10,34 +10,34 @@
   <rect x="10" y="10" width="340" height="348" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <line x1="26" y1="34" x2="46" y2="34" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
   <text x="54" y="39" font-size="12.5" font-weight="700" fill="#4a5766">扱うときに読み込まれる AGENTS.md</text>
-  <path d="M33 77 V231" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 77 V265" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M33 99 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M33 133 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M33 231 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M53 145 V167" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M33 265 H42" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M53 145 V201" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M53 167 H62" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M53 243 V299" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M53 265 H62" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M53 201 H62" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M53 277 V299" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M53 299 H62" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <text x="26" y="70" font-size="15.5" font-weight="700" fill="#0b5f5b">motor-control/</text>
   <rect x="46" y="86" width="101" height="26" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="57" y="104" font-size="13.5" font-weight="700" fill="#0b5f5b">AGENTS.md</text>
   <text x="157" y="104" font-size="12.5" fill="#4a5766">プロジェクト全体の決まり</text>
-  <text x="48" y="138" font-size="13.5" font-weight="700" fill="#0b5f5b">src/</text>
-  <rect x="66" y="154" width="66" height="26" rx="5" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2"/>
-  <text x="77" y="172" font-size="13.5" font-weight="700" fill="#1c2733">pwm.c</text>
-  <line x1="70" y1="198" x2="88" y2="198" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
-  <rect x="96" y="185" width="91" height="25" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="105" y="202" font-size="12.5" font-weight="700" fill="#0b5f5b">AGENTS.md</text>
-  <text x="48" y="236" font-size="13.5" font-weight="700" fill="#0b5f5b">tests/</text>
-  <rect x="66" y="252" width="101" height="26" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="77" y="270" font-size="13.5" font-weight="700" fill="#0b5f5b">AGENTS.md</text>
-  <text x="177" y="270" font-size="12.5" fill="#4a5766">tests/ の決まり</text>
-  <rect x="66" y="286" width="99" height="26" rx="5" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2"/>
-  <text x="77" y="304" font-size="13.5" font-weight="700" fill="#1c2733">test_pwm.c</text>
+  <text x="48" y="138" font-size="13.5" font-weight="700" fill="#0b5f5b">hal/</text>
+  <rect x="66" y="154" width="101" height="26" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="77" y="172" font-size="13.5" font-weight="700" fill="#0b5f5b">AGENTS.md</text>
+  <text x="177" y="172" font-size="12.5" fill="#4a5766">hal/ の決まり</text>
+  <rect x="66" y="188" width="62" height="26" rx="5" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="77" y="206" font-size="13.5" font-weight="700" fill="#1c2733">gpio.c</text>
+  <line x1="70" y1="232" x2="88" y2="232" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="96" y="219" width="91" height="25" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="105" y="236" font-size="12.5" font-weight="700" fill="#0b5f5b">AGENTS.md</text>
+  <rect x="195" y="219" width="115" height="25" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="204" y="236" font-size="12.5" font-weight="700" fill="#0b5f5b">hal/AGENTS.md</text>
+  <text x="48" y="270" font-size="13.5" font-weight="700" fill="#0b5f5b">src/</text>
+  <rect x="66" y="286" width="66" height="26" rx="5" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="77" y="304" font-size="13.5" font-weight="700" fill="#1c2733">pwm.c</text>
   <line x1="70" y1="330" x2="88" y2="330" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
   <rect x="96" y="317" width="91" height="25" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="105" y="334" font-size="12.5" font-weight="700" fill="#0b5f5b">AGENTS.md</text>
-  <rect x="195" y="317" width="125" height="25" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="204" y="334" font-size="12.5" font-weight="700" fill="#0b5f5b">tests/AGENTS.md</text>
 </svg>

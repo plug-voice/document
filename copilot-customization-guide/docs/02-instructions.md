@@ -48,7 +48,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/nested-agents-narrow.png 2x">
-  <img src="img/nested-agents.png" alt="プロジェクトのフォルダ motor-control/ のフォルダツリー。ルートに、プロジェクト全体の決まりを書いた AGENTS.md がある。tests/ に、tests/ の決まりを書いた AGENTS.md がある。src/pwm.c を扱うときは、ルートの AGENTS.md だけが読み込まれる。tests/test_pwm.c を扱うときは、ルートの AGENTS.md と tests/AGENTS.md が読み込まれる">
+  <img src="img/nested-agents.png" alt="プロジェクトのフォルダ motor-control/ のフォルダツリー。ルートに、プロジェクト全体の決まりを書いた AGENTS.md がある。hal/ に、hal/ の決まりを書いた AGENTS.md がある。hal/gpio.c を扱うときは、ルートの AGENTS.md と hal/AGENTS.md が読み込まれる。src/pwm.c を扱うときは、ルートの AGENTS.md だけが読み込まれる">
 </picture>
 
 ## 2.3 \*.instructions.md
@@ -57,7 +57,7 @@
 
 ```markdown title=".github/instructions/tests.instructions.md"
 ---
-applyTo: "tests/**/*.c"
+applyTo: "**/test_*.c"
 ---
 
 - テストは、テストフレームワークの Unity で書く
@@ -67,12 +67,12 @@ applyTo: "tests/**/*.c"
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/apply-to-narrow.png 2x">
-  <img src="img/apply-to.png" alt="扱うファイルによる、コンテキストウィンドウの違い。tests/test_pwm.c を扱うときは、プロジェクト全体の決まりを書いた copilot-instructions.md と、applyTo に tests/**/*.c を指定した tests.instructions.md が読み込まれる。src/pwm.c を扱うときは、copilot-instructions.md だけが読み込まれ、tests.instructions.md は読み込まれない">
+  <img src="img/apply-to.png" alt="扱うファイルによる、コンテキストウィンドウの違い。tests/test_pwm.c を扱うときは、プロジェクト全体の決まりを書いた AGENTS.md と、applyTo に **/test_*.c を指定した tests.instructions.md が読み込まれる。src/pwm.c を扱うときは、AGENTS.md だけが読み込まれ、tests.instructions.md は読み込まれない">
 </picture>
 
 <div class="key-message" markdown>
 
-常に読み込まれるファイルには、**ほとんどの依頼に当てはまる決まり**だけを書く。対象のファイルが決まっている決まりは、`*.instructions.md` に分ける。
+作業を問わず守る決まりは、基本的に **`AGENTS.md`** に書く。`AGENTS.md` は、ほかの AI ツールとも共有でき、フォルダごとにも置けるからである。対象が決まっている決まりは、フォルダごとならそのフォルダの `AGENTS.md` に、ファイル名のパターンごとなら `*.instructions.md` に分ける。
 
 </div>
 
