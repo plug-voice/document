@@ -18,7 +18,7 @@
   <img src="img/skill-structure.png" alt="スキルのフォルダ code-review/ の構成。SKILL.md（手順）は必須。scripts/（スクリプト）、references/（資料）、assets/（ひな形などのファイル）は任意">
 </picture>
 
-scripts/、references/、assets/ は、ツールや資料を使う作業で置く（7章）。
+scripts/、references/、assets/ は、ツールや資料を使う作業で置く（6章）。
 
 ## 1.2 置き場所
 

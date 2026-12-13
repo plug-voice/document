@@ -1,8 +1,8 @@
-# 6. 共有
+# 5. 共有
 
 1.2 の置き場所では、スキルを使えるのは自分だけか、1つのプロジェクトの全員に限られる。ほかのプロジェクトの人にも使ってもらうスキルは、プラグインにまとめ、マーケットプレースで配布する[^1]。
 
-## 6.1 プラグイン
+## 5.1 プラグイン
 
 プラグインは、スキルなどのカスタマイズを、まとめてインストールできるようにしたものである。code-review スキルは、プラグインの skills/ の下に置く[^1]。
 
@@ -25,13 +25,13 @@ plugin.json に必須の項目は、次の2つである[^2]。
 }
 ```
 
-## 6.2 マーケットプレース
+## 5.2 マーケットプレース
 
-マーケットプレースは、プラグインの一覧を置いた Git のリポジトリである。この例では、6.1 のプラグインも同じリポジトリに置く[^3]。
+マーケットプレースは、プラグインの一覧を置いた Git のリポジトリである。この例では、5.1 のプラグインも同じリポジトリに置く[^3]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/marketplace-tree-narrow.png 2x">
-  <img src="img/marketplace-tree.png" alt="dev-plugins リポジトリのフォルダツリー。.github/plugin/ の marketplace.json はプラグインの一覧。plugins/ の embedded-tools/ は 6.1 のプラグイン">
+  <img src="img/marketplace-tree.png" alt="dev-plugins リポジトリのフォルダツリー。.github/plugin/ の marketplace.json はプラグインの一覧。plugins/ の embedded-tools/ は 5.1 のプラグイン">
 </picture>
 
 marketplace.json に必須の項目は、次の3つである[^2]。
@@ -57,7 +57,7 @@ marketplace.json に必須の項目は、次の3つである[^2]。
 
 組織のプライベートリポジトリも、マーケットプレースにできる。メンバーには、リポジトリの読み取り権限が必要である[^3]。
 
-## 6.3 インストールと更新
+## 5.3 インストールと更新
 
 メンバーは、マーケットプレースを追加してから、プラグインをインストールする。
 
@@ -73,7 +73,7 @@ Copilot CLI では、`copilot plugin marketplace add` でマーケットプレ�
 
 <div class="key-message" markdown>
 
-スキルをプラグインにして、**どのプロジェクトの人にも配布でき、更新も届けられる。**
+プラグインにしたスキルは、**どのプロジェクトの人にも配布でき、更新も届けられる。**
 
 </div>
 
