@@ -1,0 +1,53 @@
+site_name: GitHub Copilotカスタマイズファイル完全ガイド
+use_directory_urls: false
+theme:
+  name: material
+  language: ja
+  font:
+    text: Noto Sans JP
+    code: Roboto Mono
+  icon:
+    logo: material/file-cog-outline
+  palette:
+    # 色は docs/stylesheets/extra.css で指定する
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+plugins: []
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.keys
+  - footnotes
+nav:
+  - 概要: index.md
+  - 1. 全体像: 01-overview.md
+  - 2. カスタム指示: 02-instructions.md
+  - 3. スキル: 03-skills.md
+  - 4. カスタムエージェント: 04-agents.md
+  - 5. コードレビュー: 05-code-review.md
+  - 6. フックと MCP: 06-hooks-mcp.md
+  - 7. 使い分け: 07-choosing.md

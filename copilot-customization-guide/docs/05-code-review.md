@@ -1,0 +1,43 @@
+# 5. コードレビュー
+
+Copilot コードレビューは、GitHub のプルリクエストを Copilot がレビューする機能である[^1]。レビューだけに使う観点は、`REVIEW.md` に書く。
+
+## 5.1 読み込まれるファイル
+
+`REVIEW.md` を読み込むのは、Copilot コードレビューだけである[^2]。
+
+<div class="rows-focus marks" markdown>
+
+| ファイル | Copilot コードレビュー | VS Code、Copilot CLI |
+| --- | :---: | :---: |
+| `copilot-instructions.md` | ○ | ○ |
+| `AGENTS.md` | ○ | ○ |
+| `*.instructions.md` | ○ | ○ |
+| **`REVIEW.md`** | ○ | <span class="no">×</span> |
+
+</div>
+
+`REVIEW.md` に書いた内容は、VS Code や Copilot CLI での実装の依頼では読み込まれず、コンテキストウィンドウを占めない。
+
+## 5.2 REVIEW.md
+
+```markdown title="REVIEW.md"
+# レビューの観点
+
+- 割り込みハンドラと共有する変数に、`volatile` が付いているか
+- 通信の待ち受けに、タイムアウトがあるか
+- 追加した関数に、単体テストがあるか
+
+## 指摘しないこと
+
+- 書式。フォーマッタで統一している
+```
+
+<div class="key-message" markdown>
+
+実装とレビューの両方で守る決まりは、`copilot-instructions.md` か `AGENTS.md` に書く。**レビューだけの観点**は、`REVIEW.md` に書く。
+
+</div>
+
+[^1]: [GitHub Copilot コード レビュー（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
+[^2]: [さまざまな種類のカスタム命令のサポート（GitHub Docs）](https://docs.github.com/ja/copilot/reference/custom-instructions-support)

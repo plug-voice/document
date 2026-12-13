@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 728" width="720" height="728" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <rect width="720" height="728" fill="#ffffff"/>
+
+  <!-- すべてを copilot-instructions.md に書いた場合 -->
+  <text x="12" y="28" font-size="16" font-weight="700" fill="#1c2733">すべてを copilot-instructions.md に書いた場合</text>
+  <rect x="10" y="40" width="700" height="256" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="28" y="70" font-size="18" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="26" y="84" width="668" height="60" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="42" y="119" font-size="15" font-weight="700" fill="#0b5f5b">プロンプト</text>
+  <rect x="170" y="94" width="338" height="40" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="339" y="119" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">tests/test_pwm.c にテストを追加して</text>
+  <rect x="26" y="152" width="668" height="130" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="42" y="222" font-size="15" font-weight="700" fill="#0b5f5b">カスタム指示</text>
+  <rect x="170" y="162" width="164" height="40" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="252.0" y="187" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">ビルドとテストの方法</text>
+  <rect x="344" y="162" width="164" height="40" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="426.0" y="187" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">テストコードの決まり</text>
+  <rect x="170" y="212" width="164" height="60" rx="6" fill="#eef1f4" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="252.0" y="236" text-anchor="middle" font-size="14" font-weight="700" fill="#8a96a3">リリースノートの手順</text>
+  <rect x="200" y="246" width="104" height="20" rx="10" fill="#4a5766"/>
+  <text x="252.0" y="260.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">依頼に関係ない</text>
+  <rect x="344" y="212" width="164" height="60" rx="6" fill="#eef1f4" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="426.0" y="236" text-anchor="middle" font-size="14" font-weight="700" fill="#8a96a3">レビューの観点</text>
+  <rect x="374" y="246" width="104" height="20" rx="10" fill="#4a5766"/>
+  <text x="426.0" y="260.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">依頼に関係ない</text>
+
+  <!-- ファイルを分けた場合 -->
+  <text x="12" y="330" font-size="16" font-weight="700" fill="#1c2733">ファイルを分けた場合</text>
+  <rect x="10" y="342" width="700" height="286" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="28" y="372" font-size="18" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="26" y="386" width="668" height="60" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="42" y="421" font-size="15" font-weight="700" fill="#0b5f5b">プロンプト</text>
+  <rect x="170" y="396" width="338" height="40" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="339" y="421" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">tests/test_pwm.c にテストを追加して</text>
+  <rect x="26" y="454" width="668" height="76" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="42" y="497" font-size="15" font-weight="700" fill="#0b5f5b">カスタム指示</text>
+  <rect x="170" y="464" width="164" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="252.0" y="488" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">ビルドとテストの方法</text>
+  <text x="252.0" y="507" text-anchor="middle" font-size="12" fill="#4a5766">copilot-instructions.md</text>
+  <rect x="344" y="464" width="164" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="426.0" y="488" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">テストコードの決まり</text>
+  <text x="426.0" y="507" text-anchor="middle" font-size="12" fill="#4a5766">tests.instructions.md</text>
+  <rect x="26" y="538" width="668" height="76" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="42" y="581" font-size="15" font-weight="700" fill="#0b5f5b">スキル</text>
+  <rect x="170" y="548" width="164" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="252.0" y="572" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">release-notes</text>
+  <text x="252.0" y="591" text-anchor="middle" font-size="12" fill="#4a5766">name と description</text>
+  <rect x="26" y="642" width="668" height="76" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1"/>
+  <text x="42" y="685" font-size="15" font-weight="700" fill="#4a5766">読み込まれない</text>
+  <rect x="170" y="652" width="164" height="56" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="252.0" y="676" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">リリースノートの手順</text>
+  <text x="252.0" y="695" text-anchor="middle" font-size="12" fill="#4a5766">SKILL.md の本文</text>
+  <rect x="344" y="652" width="164" height="56" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="426.0" y="676" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">レビューの観点</text>
+  <text x="426.0" y="695" text-anchor="middle" font-size="12" fill="#4a5766">REVIEW.md</text>
+</svg>
