@@ -12,9 +12,9 @@
   <rect x="10" y="52" width="340" height="178" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="26" y="80" font-size="16" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
   <rect x="26" y="92" width="308" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="180.0" y="115.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">copilot-instructions.md</text>
+  <text x="180.0" y="115.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">AGENTS.md</text>
   <rect x="26" y="138" width="308" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="180.0" y="161.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">AGENTS.md</text>
+  <text x="180.0" y="161.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">copilot-instructions.md</text>
   <rect x="26" y="184" width="308" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="180.0" y="207.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">*.instructions.md</text>
   <rect x="10" y="238" width="340" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1"/>
@@ -28,9 +28,9 @@
   <rect x="10" y="364" width="340" height="224" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="26" y="392" font-size="16" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
   <rect x="26" y="404" width="308" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="180.0" y="427.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">copilot-instructions.md</text>
+  <text x="180.0" y="427.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">AGENTS.md</text>
   <rect x="26" y="450" width="308" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="180.0" y="473.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">AGENTS.md</text>
+  <text x="180.0" y="473.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">copilot-instructions.md</text>
   <rect x="26" y="496" width="308" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="180.0" y="519.04" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">*.instructions.md</text>
   <rect x="26" y="542" width="308" height="36" rx="6" fill="#0b7a75" stroke="#0b7a75" stroke-width="1.2"/>

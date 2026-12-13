@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 728" width="720" height="728" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <rect width="720" height="728" fill="#ffffff"/>
 
-  <!-- すべてを copilot-instructions.md に書いた場合 -->
-  <text x="12" y="28" font-size="16" font-weight="700" fill="#1c2733">すべてを copilot-instructions.md に書いた場合</text>
+  <!-- すべてを AGENTS.md に書いた場合 -->
+  <text x="12" y="28" font-size="16" font-weight="700" fill="#1c2733">すべてを AGENTS.md に書いた場合</text>
   <rect x="10" y="40" width="700" height="256" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="28" y="70" font-size="18" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
   <rect x="26" y="84" width="668" height="60" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
@@ -36,7 +36,7 @@
   <text x="42" y="497" font-size="15" font-weight="700" fill="#0b5f5b">カスタム指示</text>
   <rect x="170" y="464" width="164" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="252.0" y="488" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">ビルドとテストの方法</text>
-  <text x="252.0" y="507" text-anchor="middle" font-size="12" fill="#4a5766">copilot-instructions.md</text>
+  <text x="252.0" y="507" text-anchor="middle" font-size="12" fill="#4a5766">AGENTS.md</text>
   <rect x="344" y="464" width="164" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="426.0" y="488" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">テストコードの決まり</text>
   <text x="426.0" y="507" text-anchor="middle" font-size="12" fill="#4a5766">tests.instructions.md</text>

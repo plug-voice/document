@@ -6,15 +6,15 @@
 
 | ファイル | 書く内容 | 読み込む AI ツール |
 | --- | --- | --- |
-| `copilot-instructions.md` | プロジェクト全体の決まり[^1] | Copilot[^2] |
 | `AGENTS.md` | プロジェクト全体、またはフォルダごとの決まり[^3] | Copilot と、ほかの AI ツール[^2] |
+| `copilot-instructions.md` | プロジェクト全体の決まり[^1] | Copilot[^2] |
 | `*.instructions.md` | 特定のファイルだけの決まり[^1] | Copilot[^2] |
 
-## 2.1 copilot-instructions.md
+## 2.1 AGENTS.md
 
-`copilot-instructions.md` には、プロジェクトの概要、使うツール、プロジェクトの決まりを書く[^1]。
+`AGENTS.md` には、プロジェクトの概要、ビルドとテストの方法、プロジェクトの決まりを書く[^4]。
 
-```markdown title=".github/copilot-instructions.md"
+```markdown title="AGENTS.md"
 # motor-control
 
 モーター制御のファームウェア。マイコン上で動作し、OS は使わない。
@@ -33,8 +33,6 @@
 
 依頼のたびに読み込まれるので、短い文で書く[^1]。
 
-## 2.2 AGENTS.md
-
 `AGENTS.md` は AI ツールに共通の形式で、Copilot のほかの AI ツールも読み込む[^2][^4]。
 
 <picture>
@@ -42,14 +40,16 @@
   <img src="img/shared-instructions.png" alt="プロジェクトのフォルダに置いた2つのファイルと、読み込む AI ツールの関係。Copilot に向けた決まりを書いた copilot-instructions.md は、GitHub Copilot が読み込む。AI ツールで共有する決まりを書いた AGENTS.md は、GitHub Copilot、Codex、Cursor が読み込む">
 </picture>
 
-書き方は `copilot-instructions.md` と同じである。Copilot が両方を読み込むときの優先順位は決まっていないので、矛盾する内容を書かない[^3]。
-
 `AGENTS.md` は、サブフォルダにも置ける。サブフォルダの `AGENTS.md` は、Copilot がそのフォルダのファイルを扱うときに読み込まれる[^3][^5]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/nested-agents-narrow.png 2x">
   <img src="img/nested-agents.png" alt="プロジェクトのフォルダ motor-control/ のフォルダツリー。ルートに、プロジェクト全体の決まりを書いた AGENTS.md がある。hal/ に、hal/ の決まりを書いた AGENTS.md がある。hal/gpio.c を扱うときは、ルートの AGENTS.md と hal/AGENTS.md が読み込まれる。src/pwm.c を扱うときは、ルートの AGENTS.md だけが読み込まれる">
 </picture>
+
+## 2.2 copilot-instructions.md
+
+`copilot-instructions.md` は、Copilot に向けたファイルである[^2]。書き方は `AGENTS.md` と同じである。`AGENTS.md` と両方を置いたときの優先順位は決まっていないので、矛盾する内容を書かない[^3]。
 
 ## 2.3 \*.instructions.md
 
@@ -78,8 +78,8 @@ applyTo: "**/test_*.c"
 
 | ファイル | ツール間<wbr>共有[^2] | フォルダ<wbr>単位[^2][^3] | パターン<wbr>単位[^3] |
 | --- | :---: | :---: | :---: |
-| `copilot-instructions.md` | × | × | × |
 | `AGENTS.md` | ○ | ○ | × |
+| `copilot-instructions.md` | × | × | × |
 | `*.instructions.md` | × | ○ | ○ |
 
 </div>

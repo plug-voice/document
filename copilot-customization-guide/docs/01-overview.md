@@ -4,8 +4,8 @@ GitHub Copilot の動作は、決まった場所に置いたファイルで変�
 
 | ファイル | 種類 | 使われるタイミング |
 | --- | --- | --- |
-| `copilot-instructions.md` | カスタム指示（[2章](02-instructions.md)） | 常に[^2] |
 | `AGENTS.md` | カスタム指示（[2章](02-instructions.md)） | 常に[^2] |
+| `copilot-instructions.md` | カスタム指示（[2章](02-instructions.md)） | 常に[^2] |
 | `*.instructions.md` | カスタム指示（[2章](02-instructions.md)） | 対象に指定したファイルを Copilot が扱うとき[^2] |
 | `SKILL.md` | スキル（[3章](03-skills.md)） | 依頼がスキルの説明に合ったとき、または人が指定したとき[^3] |
 | `*.prompt.md` | プロンプトファイル（[3章](03-skills.md)） | 人が指定したとき[^4] |
@@ -22,7 +22,7 @@ AI が1回の依頼で処理できる情報の量には上限があり、この�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/context-compare-narrow.png 2x">
-  <img src="img/context-compare.png" alt="依頼「tests/test_pwm.c にテストを追加して」に対するコンテキストウィンドウの比較。すべてを copilot-instructions.md に書いた場合は、プロンプトと、ビルドとテストの方法、テストコードの決まり、リリースノートの手順、レビューの観点がすべて入り、リリースノートの手順とレビューの観点は依頼に関係ない。ファイルを分けた場合は、プロンプトと、copilot-instructions.md のビルドとテストの方法、tests.instructions.md のテストコードの決まり、release-notes スキルの name と description が入り、SKILL.md の本文と REVIEW.md は読み込まれない">
+  <img src="img/context-compare.png" alt="依頼「tests/test_pwm.c にテストを追加して」に対するコンテキストウィンドウの比較。すべてを AGENTS.md に書いた場合は、プロンプトと、ビルドとテストの方法、テストコードの決まり、リリースノートの手順、レビューの観点がすべて入り、リリースノートの手順とレビューの観点は依頼に関係ない。ファイルを分けた場合は、プロンプトと、AGENTS.md のビルドとテストの方法、tests.instructions.md のテストコードの決まり、release-notes スキルの name と description が入り、SKILL.md の本文と REVIEW.md は読み込まれない">
 </picture>
 
 ## 1.2 置き場所
