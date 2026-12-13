@@ -104,7 +104,7 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 
 <div class="key-message" markdown>
 
-スクリプトや資料をスキルに入れると、Copilot は**ツールを使う作業も、毎回同じ方法と基準で進める。**
+スクリプトや資料は、手順で使うときだけ読み込まれる。**作業に必要なファイルをスキルにまとめても、コンテキストを圧迫しない。**
 
 </div>
 
