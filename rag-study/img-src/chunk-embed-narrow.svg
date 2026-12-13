@@ -18,7 +18,7 @@
   <text x="12" y="222" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">インデックス</text>
   <rect x="10" y="230" width="340" height="192" rx="10" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.2"/>
   <text x="22" y="252" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">チャンク</text>
-  <text x="246" y="252" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">埋め込み</text>
+  <text x="246" y="252" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">ベクトル</text>
   <rect x="20" y="262" width="196" height="44" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="118.0" y="288.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">7.2 ステータスレジスタ</text>
   <line x1="218" y1="284" x2="240" y2="284" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>

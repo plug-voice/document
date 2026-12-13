@@ -24,10 +24,10 @@
   <rect x="36" y="99" width="195" height="17" fill="#ffffff"/>
   <text x="40" y="111" text-anchor="start" font-size="11" fill="#4a5766">「書き込み完了を確認する方法は？」</text>
   <rect x="30.0" y="130" width="196" height="32" rx="6" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2"/>
-  <text x="128" y="151" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c2733">② プロンプトを埋め込みに変換</text>
+  <text x="128" y="151" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c2733">② プロンプトをベクトル化</text>
   <line x1="134" y1="200" x2="244" y2="200" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <rect x="134" y="179.5" width="182" height="17.5" fill="#ffffff"/>
-  <text x="138" y="192" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b5f5b">③ 埋め込みが近いチャンクを検索</text>
+  <text x="138" y="192" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b5f5b">③ ベクトルが近いチャンクを検索</text>
   <line x1="244" y1="254" x2="134" y2="254" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <rect x="134" y="233.5" width="101" height="17.5" fill="#ffffff"/>
   <text x="138" y="246" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b5f5b">④ 上位のチャンク</text>

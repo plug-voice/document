@@ -18,25 +18,25 @@
   <text x="256" y="22" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">インデックス</text>
   <rect x="254" y="32" width="456" height="208" rx="10" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.2"/>
   <text x="268" y="56" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">チャンク</text>
-  <text x="556" y="56" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">埋め込み</text>
+  <text x="562" y="56" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">ベクトル</text>
   <text x="232" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">分割</text>
-  <rect x="268" y="66" width="230" height="48" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="383.0" y="94.375" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">7.2 ステータスレジスタ…</text>
+  <rect x="268" y="66" width="206" height="48" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="371.0" y="94.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">7.2 ステータスレジスタ…</text>
   <line x1="214" y1="90" x2="264" y2="90" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
-  <rect x="556" y="66" width="142" height="48" rx="8" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2"/>
-  <text x="627" y="94" text-anchor="middle" font-size="10.5" fill="#1c2733" font-family="'Noto Sans Mono', 'Consolas', monospace">[0.12, -0.48, 0.33, …]</text>
-  <line x1="502" y1="90" x2="552" y2="90" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
-  <rect x="268" y="124" width="230" height="48" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="383.0" y="152.375" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">BUSY ビットは、書き込み中は 1…</text>
+  <rect x="562" y="66" width="136" height="48" rx="8" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="630" y="94" text-anchor="middle" font-size="10" fill="#1c2733" font-family="'Noto Sans Mono', 'Consolas', monospace">[0.12, -0.48, 0.33, …]</text>
+  <line x1="478" y1="90" x2="558" y2="90" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="268" y="124" width="206" height="48" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="371.0" y="152.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">BUSY ビットは、書き込み中は 1…</text>
   <line x1="214" y1="148" x2="264" y2="148" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
-  <rect x="556" y="124" width="142" height="48" rx="8" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2"/>
-  <text x="627" y="152" text-anchor="middle" font-size="10.5" fill="#1c2733" font-family="'Noto Sans Mono', 'Consolas', monospace">[0.07, -0.51, 0.29, …]</text>
-  <line x1="502" y1="148" x2="552" y2="148" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
-  <rect x="268" y="182" width="230" height="48" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="383.0" y="210.375" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">WEL ビットは、書き込み許可で 1…</text>
+  <rect x="562" y="124" width="136" height="48" rx="8" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="630" y="152" text-anchor="middle" font-size="10" fill="#1c2733" font-family="'Noto Sans Mono', 'Consolas', monospace">[0.07, -0.51, 0.29, …]</text>
+  <line x1="478" y1="148" x2="558" y2="148" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="268" y="182" width="206" height="48" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="371.0" y="210.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">WEL ビットは、書き込み許可で 1…</text>
   <line x1="214" y1="206" x2="264" y2="206" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
-  <rect x="556" y="182" width="142" height="48" rx="8" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2"/>
-  <text x="627" y="210" text-anchor="middle" font-size="10.5" fill="#1c2733" font-family="'Noto Sans Mono', 'Consolas', monospace">[-0.36, 0.22, 0.10, …]</text>
-  <line x1="502" y1="206" x2="552" y2="206" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
-  <text x="527" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">変換</text>
+  <rect x="562" y="182" width="136" height="48" rx="8" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="630" y="210" text-anchor="middle" font-size="10" fill="#1c2733" font-family="'Noto Sans Mono', 'Consolas', monospace">[-0.36, 0.22, 0.10, …]</text>
+  <line x1="478" y1="206" x2="558" y2="206" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="518" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">ベクトル化</text>
 </svg>
