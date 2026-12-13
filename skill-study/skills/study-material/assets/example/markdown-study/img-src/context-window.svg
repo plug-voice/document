@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="330" fill="#ffffff"/>
+
+  <!-- AI に渡す情報 -->
+  <rect x="10" y="76" width="142" height="96" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="81" y="130" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">AI に渡す情報</text>
+
+  <!-- LLM -->
+  <rect x="190" y="14" width="384" height="302" rx="10" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="208" y="46" font-size="19" font-weight="700" fill="#14304d">LLM（大規模言語モデル）</text>
+
+  <!-- コンテキストウィンドウ -->
+  <rect x="208" y="62" width="348" height="124" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="222" y="94" font-size="19" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="442" y="72" width="104" height="30" rx="15" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="494" y="93" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">上限がある</text>
+  <rect x="222" y="110" width="320" height="62" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="382" y="137" text-anchor="middle" font-size="20" font-weight="700" fill="#1c2733">コンテキスト</text>
+  <text x="382" y="160" text-anchor="middle" font-size="15" fill="#4a5766">AI に渡された情報</text>
+
+  <text x="382" y="211" text-anchor="middle" font-size="22" font-weight="700" fill="#4a5766">＋</text>
+
+  <!-- 学習した知識 -->
+  <rect x="208" y="220" width="348" height="80" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="222" y="252" font-size="19" font-weight="700" fill="#1c2733">学習した知識（パラメータ）</text>
+  <text x="222" y="280" font-size="16" fill="#4a5766">開発中の製品の仕様や設計は含まれない</text>
+
+  <!-- 成果物 -->
+  <rect x="612" y="129" width="98" height="72" rx="8" fill="#14304d"/>
+  <text x="661" y="172" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">成果物</text>
+
+  <!-- 矢印 -->
+  <line x1="158" y1="124" x2="202" y2="124" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="580" y1="165" x2="605" y2="165" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
