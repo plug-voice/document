@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/>
+    </marker>
+  </defs>
+  <rect width="720" height="250" fill="#ffffff"/>
+  <rect x="10" y="14" width="170" height="92" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="95.0" y="56.0" text-anchor="middle" font-size="19" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <text x="95.0" y="82.0" text-anchor="middle" font-size="15" fill="#4a5766">実装者</text>
+  <rect x="268" y="14" width="184" height="92" rx="10" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="360.0" y="56.0" text-anchor="middle" font-size="19" font-weight="700" fill="#14304d">プルリクエスト</text>
+  <text x="360.0" y="82.0" text-anchor="middle" font-size="15" fill="#4a5766">変更の提案</text>
+  <rect x="540" y="14" width="170" height="92" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="625.0" y="56.0" text-anchor="middle" font-size="19" font-weight="700" fill="#1c2733">main ブランチ</text>
+  <text x="625.0" y="82.0" text-anchor="middle" font-size="15" fill="#4a5766">マージ先</text>
+  <rect x="306" y="150" width="108" height="92" rx="8" fill="#14304d"/>
+  <text x="360.0" y="192.0" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">人</text>
+  <text x="360.0" y="218.0" text-anchor="middle" font-size="15" fill="#ffffff">承認者</text>
+  <line x1="186" y1="60" x2="260" y2="60" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="223" y="46" text-anchor="middle" font-size="15" fill="#4a5766">作成</text>
+  <line x1="458" y1="60" x2="532" y2="60" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="495" y="46" text-anchor="middle" font-size="15" fill="#4a5766">マージ</text>
+  <line x1="360" y1="150" x2="360" y2="114" stroke="#4a5766" stroke-width="2.5" marker-end="url(#arrow-gray)"/>
+  <text x="374" y="138" font-size="15" fill="#4a5766">確認と承認</text>
+</svg>
