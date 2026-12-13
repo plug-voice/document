@@ -138,3 +138,26 @@
 | Intercom, AI is approving our pull requests | 2026-04-21 | 組織の自社報告 |
 | Rewind, Review is the bottleneck now | 2026-06-01 | 組織の自社報告 |
 | Vercel, 58% of PRs ... | 2026-04-06 | 二次情報のみ |
+
+## 追記（依頼者の目的の補足を受けた再整理）: 後工程の担当者に、引き継げることを定量的に示す観点
+
+補足: ゾーン分析の目的は、前工程の成果物が問題なく後工程に引き継げることを、後工程の担当者に定量的に示すこと。以下は、既存の事例を「引き継ぎ先に何を示すか」で読み直したもの。新たな検索は行っていない。
+
+### Takeaway
+受け手（後工程の担当者）に定量の根拠を示す事例は、今回の範囲では、マージ先（メインライン）の受け手に向けたものが中心。QA、リリース、次の工程への引き継ぎの事例は見つかっていない。
+
+### Cited Findings（受け手に示す根拠の観点）
+- Dash0: 受け手はマージ先（人のレビュアーと本番）。プルリクエストごとに、4基準の点数、合計、基準ごとの下限、判定の理由（プルリクエストに書く）を示す。方針自体の信頼性は、ドライランでの人との一致（誤承認1%未満）で受け手側（人）に示した。— [Dash0](https://www.dash0.com/blog/moving-fast-with-ai-without-losing-control)
+- Rewind: 受け手はマージ。判定（APPROVE、REQUEST_CHANGES、NEEDS_HUMAN）をプルリクエストに記録する（"Every PR the bot touches is recorded."）。bot の信頼性は、人との一致約99%、bot 承認によるリバート・インシデント0件で示す。— [Rewind](https://rewind.com/blog/ai-approve-pull-requests-safely/)
+- Anthropic: 受け手は、人の承認者とメインライン。変更のリスク階層と「自動レビューとセキュリティ検査が通った」ことが引き継ぎの根拠。事後の結果（リバート率、インシデント率）で、引き継ぎが妥当だったかを確認する。— [Anthropic](https://claude.dev/blog/solving-code-review-at-anthropic/)
+- Intercom: 受け手は本番。承認の後の結果（リバート率、ダウンタイム）で、AI 承認の妥当性を示し、監査人（Schellman）が SOC 2 などの要件を満たすか確認した。— [Intercom Blog](https://www.intercom.com/blog/ai-is-approving-our-pull-requests-heres-how-we-made-it-safe)
+- Uber: 受け手は示されていない。品質の信号（リバート率、F1、MTTR）は、運用側が管理対象エージェントを評価する指標。— [Uber Blog](https://www.uber.com/blog/efficient-software-factory/)
+- Netflix: 受け手は本番（Tier 0 サービス）。決定的な CI とカナリアで示し、自動マージはしない。— [InfoQ](https://infoq.com/news/2026/11/netflix-sdlc-ai-coding-agents)
+
+### Inferences
+- ゾーン分析との対比: 従来は、過去の実績の基準値との比較を、後工程の担当者への根拠にしていた。AI 時代の事例では、根拠が「変更ごとの判定の記録（点数、理由）」と「判定の方針の信頼性（人との一致率、事後のリバート率）」の2層になっている（調査者の解釈）。
+- 後工程が人のレビュアーや QA の部門ではなく、同じパイプラインの次の関門になっている事例が多い。
+
+### Gaps
+- QA、リリース、フェーズ移行の引き継ぎで、定量の根拠を受け手に示す企業の事例は、今回見つからなかった。
+- 受け手が人のチームで、AI 生成物の根拠をどう受け取るか（受け手の側の評価）の記述は見つからなかった。
