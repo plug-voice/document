@@ -248,6 +248,7 @@
 - 5章の画面は、ブラウザ版の VS Code と Copilot CLI で撮影したもの。マーケットプレースは、手元の Git のリポジトリを `your-org/dev-plugins` に見立てた
 - 図の元データは `skill-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章はスキルの有無、フォルダの構成、置き場所。2章は読み込みの3段階と、カスタム指示とスキルのコンテキストウィンドウの比較。5章はプラグインとマーケットプレースのフォルダツリー。6章はスキルのフォルダツリー（依頼者の指定。フォルダの説明はフォルダツリーの図にする）。`img-src/render.js` で `docs/img/` に PNG を書き出す。図と同じことを言う表や文は置かない
 - 付録（07-appendix.md）は、勉強会資料のスキルの紹介（依頼者の指定）。作成のスキル study-material、レビューのスキル study-material-review、更新のスキル study-material-update の3つに分ける（依頼者の指定。更新のスキルは、AI の情報の鮮度がすぐに落ちるため）。本体は skill-study/skills/ に置き、付録からは GitHub のフォルダへリンクする。付録の SKILL.md のコードブロックは、pymdownx.snippets で本体のファイルを取り込む。依頼者が指定した内容：最初に依頼者と目的・ゴール・読む人を擦り合わせる、複数の調査エージェントで調査し低コストのモデルを使う、情報の鮮度を重視する、作成後にすべてのリンクを検証する、わかりやすい自然な日本語を最優先にする、図と文章の比率を確認する、図は Mermaid か SVG で作成する。スキルの手順と書き方は、この CLAUDE.md の「新しい資料を作るとき」と「資料の書き方」から、どの題材にも当てはまるものを選んだもの。図の元データは img-src/study-material-tree.svg と -narrow
+- 3つのスキルは、Claude 用に `.claude/skills/` にも置く（依頼者の指定）。正本は `skill-study/skills/`。スキルを変更したら、`evals/` を除いて `.claude/skills/` に複製し、`diff -r -x evals skill-study/skills .claude/skills` で差がないことを確かめる
 - 3つのスキルの eval のテストケースは、各スキルの `evals/` に置いた（依頼者の指示で eval を実施）。`files/` の資料は、わざと欠陥や古い記述を入れたもの。直さない
 
 ### 品質ゲート勉強会資料（quality-gate-study）
