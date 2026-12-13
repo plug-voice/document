@@ -19,9 +19,9 @@ sequenceDiagram
     C->>AI: ページの内容
 ```
 
-## 2.2 接続の方式
+## 2.2 トランスポート
 
-仕様が定める接続の方式は、stdio と Streamable HTTP の2つである[^2]。
+仕様が定めるトランスポートは、stdio と Streamable HTTP の2つである[^2]。
 
 ```mermaid
 graph LR

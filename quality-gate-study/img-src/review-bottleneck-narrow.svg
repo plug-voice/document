@@ -16,7 +16,7 @@
   <line x1="200" y1="212" x2="200" y2="240" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
   <rect x="90" y="248" width="220" height="64" rx="8" fill="#14304d"/>
   <text x="200" y="276" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">人</text>
-  <text x="200" y="298" text-anchor="middle" font-size="15" fill="#ffffff">レビュー担当者</text>
+  <text x="200" y="298" text-anchor="middle" font-size="15" fill="#ffffff">レビュアー</text>
   <line x1="10" y1="326" x2="390" y2="326" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="14" y="354" font-size="17" font-weight="700" fill="#14304d">AI 駆動開発</text>
   <rect x="90" y="366" width="220" height="64" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
@@ -36,5 +36,5 @@
   <line x1="200" y1="542" x2="200" y2="570" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
   <rect x="90" y="578" width="220" height="64" rx="8" fill="#14304d"/>
   <text x="200" y="606" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">人</text>
-  <text x="200" y="628" text-anchor="middle" font-size="15" fill="#ffffff">レビュー担当者</text>
+  <text x="200" y="628" text-anchor="middle" font-size="15" fill="#ffffff">レビュアー</text>
 </svg>
