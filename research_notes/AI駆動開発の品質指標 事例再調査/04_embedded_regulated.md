@@ -110,3 +110,28 @@ ASPICE、ISO 26262、ISO/PAS 8800 で、AI 生成コード向けの新しい指�
 ### Gaps
 - 「同じ指標・同じゲートを適用している」と明言した組織の一次情報は、規制当局・OEM・サプライヤーの範囲では見つからなかった。
 - 直近3か月（2026-09〜12）の一次情報は、AUMOVIO 論文（2026-10）のみ。ほかは GM（2026-08-14）以前で、半年以内。Woven（2025-11）は半年より古く、その後の更新は未確認。
+
+## 6. 追加: 後工程への引き継ぎ（ゾーン分析の目的）から見た整理
+
+依頼者の補足: ゾーン分析の目的は、前工程の成果物が問題なく後工程に引き継げることを、後工程の担当者に定量的に示すこと。この観点で上の事例を見直し、追加検索（2回）を行った。
+
+### Takeaway
+後工程・統合チーム・リリースの受け手に対して、AI が作った成果物が引き継げることを「定量的に」示した組織の一次情報は、見つからなかった。AUMOVIO の論文は、受け手（レビューする開発者）が数値を信頼しなかったという形で、「数値で示しても受け手に伝わらない」ことを示す一次情報になる。AUMOVIO の ASPICE ウェビナーは、受け手（アセッサー）に示す証拠として、追跡性と再生成できる記録を挙げる（検索要約のみ）。
+
+### Cited Findings
+- 受け手に数値を示しても信頼されなかった例（原文確認）: AUMOVIO のパイロットで、自動の数値（違反数）が人手コード以上でも、"Developers do not internalize the favorable automated numbers as trust." 受け手が重視したのは「自分でコードを確認できること」「自動判定がどこまで当てになるかを知ること」。 — [Generation and Verification](https://aclanthology.org/2026.realm-1.38.pdf)（5.3, 6）
+- 受け手が受け入れる前の条件（原文確認）: 後工程に渡る前に "reviewed, traced to a requirement, and checked against coding standards" を満たす。数値の閾値ではなく、3つの確認が済んでいることが引き継ぎの条件。 — 同上（Introduction）
+- 受け手への証拠の形（検索要約のみ・二次）: AUMOVIO のウェビナー（2025年12月）は、AI の入力に基づいて何を決めたかを記録で示せること、AI のシステム・設定・入力を成果物の定義に含め、出力を再生成できるようにすること、AI の出力を正式な証拠とみなせるかは客観性と追跡性の基準を満たすかによる、としているとされる。PDF 本文は未取得 — [AI_ASPICE_WEBINAR.pdf](https://engineering-solutions.aumovio.com/wp-content/uploads/2025/12/AI_ASPICE_WEBINAR.pdf)
+- 研究（デンソー系の著者かどうかは未確認）: Cheng ほか、arXiv:2602.19614（2026-02-23）。要求の差分から SysML v2 のアーキテクチャ更新、再試験までを生成し、"validate updates via compilation and static analysis"、仕様の変数とアーキテクチャのポート・状態の対応から試験を生成して追跡性を保つ。抄録に数値の結果はない。引き継ぎの判定基準の記述もない — [arXiv abs](https://arxiv.org/abs/2602.19614)
+- 研究（検索要約のみ。全文未確認）: MBSE と生成 AI の統合の論文が、レビューのゲートと来歴の記録（プロンプト、モデルのバージョン、受け入れた人）を成果物に付ける統治層を提案し、生成コードが安全重視の構造基準を満たす率は52.4%、コンパイル成功は91.2%、と報告するとされる。数値は未確認 — [ResearchGate](https://www.researchgate.net/publication/415195276_Integrating_Generative_Artificial_Intelligence_With_Model-Based_Systems_Engineering_for_Automotive_Safety-Critical_Software)
+- Intellias（ベンダーブログ、二次）: 人のレビュー、通常のビルド・試験、静的解析、プロジェクトごとの受け入れ基準が、生成コードが使えるかを決める。ASPICE はプロセス能力を評価するもので、個々のコードを認証するものではない — [Intellias](https://intellias.com/ai-in-automotive-software-development/)
+- 受け手が人である例（原文確認）: Woven は修正案をプルリクエストにして、経験のあるエンジニアが受け入れを判断する。GM は "AI accelerates the path to a candidate; engineers decide what clears the bar." — [Woven](https://woven.toyota/en/news/agentic-ai-for-a-zero-accident-future)、[SD Times](https://sdtimes.com/augmented-software-development/how-ai-is-helping-gm-build-better-vehicle-software-faster/)
+
+### Inferences
+- 引き継ぎの観点では、AUMOVIO が最も使える。「受け手に示す数値」の候補（違反数）が、受け手に信頼されず、しかも品質を表さなかった、という一連の事実が一次情報で言える。
+- 受け手に示す証拠が「規模あたりの量」から「追跡性・来歴・再生成可能性・独立した確認」に移る可能性が、AUMOVIO のウェビナーと研究から読み取れる。ただしウェビナーは二次、研究は提案で、組織が実際に基準を移したという事実ではない。
+- 引き継ぎの数値基準（閾値）を示した組織は見つからなかった。
+
+### Gaps
+- 後工程の担当者・統合チーム・リリース判定者に AI 成果物の品質を定量的に示している組織の事例（指標、提示する証拠、基準値）。
+- AUMOVIO ウェビナー PDF の本文、MBSE 論文の全文、VDA ASPICE ガイドライン（PAM 4.1 版）の AI 成果物の記述。
