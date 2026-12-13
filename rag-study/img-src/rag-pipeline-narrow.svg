@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a5766"/>
+    </marker>
+  </defs>
+  <rect width="360" height="640" fill="#ffffff"/>
+
+  <!-- 事前の処理 -->
+  <text x="12" y="22" font-size="14" font-weight="700" fill="#1c2733">事前の処理</text>
+  <rect x="6" y="32" width="168" height="370" rx="10" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.5"/>
+  <rect x="18" y="48" width="144" height="62" rx="6" fill="#ffffff" stroke="#4a5766" stroke-width="1.2"/>
+  <text x="90" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">文書</text>
+  <text x="90" y="96" text-anchor="middle" font-size="11" fill="#4a5766">仕様書、データシートなど</text>
+  <line x1="90" y1="110" x2="90" y2="150" stroke="#4a5766" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="100" y="135" font-size="12" font-weight="700" fill="#4a5766">分割</text>
+  <rect x="18" y="152" width="144" height="62" rx="6" fill="#ffffff" stroke="#4a5766" stroke-width="1.2"/>
+  <text x="90" y="178" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">チャンク</text>
+  <text x="90" y="200" text-anchor="middle" font-size="11" fill="#4a5766">数百トークンの断片</text>
+  <line x1="90" y1="214" x2="90" y2="254" stroke="#4a5766" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="100" y="239" font-size="12" font-weight="700" fill="#4a5766">変換</text>
+  <rect x="18" y="256" width="144" height="62" rx="6" fill="#ffffff" stroke="#4a5766" stroke-width="1.2"/>
+  <text x="90" y="282" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">埋め込み</text>
+  <text x="90" y="304" text-anchor="middle" font-size="11" fill="#4a5766">数値の並び（ベクトル）</text>
+  <line x1="90" y1="318" x2="90" y2="414" stroke="#4a5766" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="100" y="370" font-size="12" font-weight="700" fill="#4a5766">登録</text>
+
+  <!-- 質問ごとの処理 -->
+  <text x="190" y="22" font-size="14" font-weight="700" fill="#1c2733">質問ごとの処理</text>
+  <rect x="184" y="32" width="170" height="600" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <rect x="196" y="48" width="146" height="72" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="269" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">質問</text>
+  <text x="269" y="94" text-anchor="middle" font-size="11" fill="#4a5766">書き込み完了の</text>
+  <text x="269" y="110" text-anchor="middle" font-size="11" fill="#4a5766">確認方法は？</text>
+  <line x1="230" y1="120" x2="230" y2="414" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="242" y="260" font-size="12" font-weight="700" fill="#0b5f5b">埋め込みに</text>
+  <text x="242" y="278" font-size="12" font-weight="700" fill="#0b5f5b">変換して検索</text>
+  <line x1="269" y1="482" x2="269" y2="518" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="279" y="505" font-size="12" font-weight="700" fill="#0b5f5b">上位だけ</text>
+  <rect x="196" y="520" width="146" height="98" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="269" y="546" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">プロンプト</text>
+  <rect x="206" y="560" width="54" height="44" rx="4" fill="#e6f3f2" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="233" y="587" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">質問</text>
+  <rect x="266" y="560" width="66" height="44" rx="4" fill="#e6f3f2" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="299" y="587" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">チャンク</text>
+
+  <!-- インデックス（両方の処理で使う） -->
+  <path d="M30,426 L30,470 A150,12 0 0 0 330,470 L330,426" fill="#ffffff" stroke="#1c2733" stroke-width="1.5"/>
+  <ellipse cx="180" cy="426" rx="150" ry="12" fill="#ffffff" stroke="#1c2733" stroke-width="1.5"/>
+  <text x="180" y="462" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">インデックス</text>
+</svg>

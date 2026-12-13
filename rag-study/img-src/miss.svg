@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 298" width="720" height="298" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker>
+    <marker id="arrowW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker>
+    <marker id="arrowG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9aa6b2"/></marker>
+  </defs>
+  <rect width="720" height="298" fill="#ffffff"/>
+  <text x="10" y="22" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">検索の結果（近い順）</text>
+  <rect x="10" y="32" width="480" height="38" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="30" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">1</text>
+  <text x="50" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">書き込みの後は BUSY ビットを確認する</text>
+  <rect x="10" y="78" width="480" height="38" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="30" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">2</text>
+  <text x="50" y="102" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">書き込みコマンドは 0x02</text>
+  <rect x="10" y="124" width="480" height="38" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="30" y="148" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">3</text>
+  <text x="50" y="148" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">ページは 256 バイト単位で書き込む</text>
+  <line x1="4" y1="192" x2="716" y2="192" stroke="#0b7a75" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="710" y="186" text-anchor="end" font-size="12.5" font-weight="700" fill="#0b5f5b">ここまでを LLM に渡す</text>
+  <rect x="10" y="204" width="480" height="38" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="30" y="228" text-anchor="middle" font-size="14" font-weight="700" fill="#b7791f">4</text>
+  <text x="50" y="228" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">BUSY ビットは、書き込み中は 1</text>
+  <text x="504" y="228" text-anchor="start" font-size="12.5" font-weight="700" fill="#b7791f">必要なチャンクが渡らない</text>
+  <rect x="10" y="250" width="480" height="38" rx="8" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="30" y="274" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">5</text>
+  <text x="50" y="274" text-anchor="start" font-size="13" fill="#4a5766">消去コマンドは 0x20</text>
+</svg>

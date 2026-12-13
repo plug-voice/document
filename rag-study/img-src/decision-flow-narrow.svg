@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 438" width="360" height="438" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker>
+    <marker id="arrowW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker>
+    <marker id="arrowG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9aa6b2"/></marker>
+  </defs>
+  <rect width="360" height="438" fill="#ffffff"/>
+  <rect x="10" y="12" width="214" height="58" rx="8" fill="#ffffff" stroke="#1c2733" stroke-width="1.5"/>
+  <text x="117.0" y="35.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">常に守る決まりや、</text>
+  <text x="117.0" y="54.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">決まった作業の手順か</text>
+  <rect x="254" y="12" width="96" height="58" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="302.0" y="29.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">カスタム指示</text>
+  <text x="302.0" y="45.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">とスキル</text>
+  <text x="302.0" y="61.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">（4.3）</text>
+  <line x1="227" y1="41.0" x2="251" y2="41.0" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="239.0" y="33.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">はい</text>
+  <line x1="117.0" y1="72" x2="117.0" y2="98" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="125.0" y="89" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b5f5b">いいえ</text>
+  <rect x="10" y="100" width="214" height="58" rx="8" fill="#ffffff" stroke="#1c2733" stroke-width="1.5"/>
+  <text x="117.0" y="123.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">AI に渡すことを、</text>
+  <text x="117.0" y="142.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">ライセンスが禁止しているか</text>
+  <rect x="254" y="100" width="96" height="58" rx="8" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="302.0" y="133.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c2733">渡さない</text>
+  <line x1="227" y1="129.0" x2="251" y2="129.0" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="239.0" y="121.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">はい</text>
+  <line x1="117.0" y1="160" x2="117.0" y2="186" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="125.0" y="177" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b5f5b">いいえ</text>
+  <rect x="10" y="188" width="214" height="58" rx="8" fill="#ffffff" stroke="#1c2733" stroke-width="1.5"/>
+  <text x="117.0" y="211.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">リポジトリにあり、</text>
+  <text x="117.0" y="230.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">探す語がわかるか</text>
+  <rect x="254" y="188" width="96" height="58" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="302.0" y="205.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <text x="302.0" y="221.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">の検索</text>
+  <text x="302.0" y="237.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">（4.2）</text>
+  <line x1="227" y1="217.0" x2="251" y2="217.0" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="239.0" y="209.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">はい</text>
+  <line x1="117.0" y1="248" x2="117.0" y2="274" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="125.0" y="265" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b5f5b">いいえ</text>
+  <rect x="10" y="276" width="214" height="58" rx="8" fill="#ffffff" stroke="#1c2733" stroke-width="1.5"/>
+  <text x="117.0" y="299.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">文書の全体が、</text>
+  <text x="117.0" y="318.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">コンテキストウィンドウに収まるか</text>
+  <rect x="254" y="276" width="96" height="58" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="302.0" y="300.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">全文を渡す</text>
+  <text x="302.0" y="318.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">（4.1）</text>
+  <line x1="227" y1="305.0" x2="251" y2="305.0" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="239.0" y="297.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">はい</text>
+  <line x1="117.0" y1="336" x2="117.0" y2="362" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="125.0" y="353" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b5f5b">いいえ</text>
+  <rect x="10" y="364" width="340" height="64" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="180.0" y="393.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">RAG（2章）</text>
+  <text x="180.0" y="412.0" text-anchor="middle" font-size="12" fill="#4a5766">リポジトリの外の文書は、MCP でつなぐ（4.4）</text>
+</svg>

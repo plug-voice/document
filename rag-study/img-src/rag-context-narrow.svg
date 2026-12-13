@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <rect width="360" height="640" fill="#ffffff"/>
+
+  <!-- RAG なし -->
+  <text x="12" y="26" font-size="15" font-weight="700" fill="#1c2733">RAG なし</text>
+  <rect x="8" y="36" width="344" height="126" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="22" y="62" font-size="15" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="20" y="74" width="320" height="76" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="32" y="96" font-size="13" font-weight="700" fill="#0b5f5b">プロンプト</text>
+  <rect x="32" y="104" width="296" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="180" y="127" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">書き込み完了を確認する方法は？</text>
+  <rect x="8" y="172" width="344" height="58" rx="8" fill="#eef1f4" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="22" y="195" font-size="13" font-weight="700" fill="#4a5766">LLM の回答</text>
+  <text x="22" y="218" font-size="13" fill="#4a5766">学習した知識から、一般的な方法を答える</text>
+
+  <!-- RAG あり -->
+  <text x="12" y="270" font-size="15" font-weight="700" fill="#1c2733">RAG あり</text>
+  <rect x="8" y="280" width="344" height="274" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="22" y="306" font-size="15" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="20" y="318" width="320" height="76" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="32" y="340" font-size="13" font-weight="700" fill="#0b5f5b">プロンプト</text>
+  <rect x="32" y="348" width="296" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="180" y="371" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">書き込み完了を確認する方法は？</text>
+  <rect x="20" y="402" width="320" height="140" rx="6" fill="#f7fbfb" stroke="#b9dcd9" stroke-width="1"/>
+  <text x="32" y="424" font-size="13" font-weight="700" fill="#0b5f5b">検索した断片</text>
+  <rect x="32" y="432" width="296" height="46" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="180" y="451" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">BUSY ビットは、書き込み中は 1</text>
+  <text x="180" y="469" text-anchor="middle" font-size="11" fill="#4a5766">データシート 7.2</text>
+  <rect x="32" y="486" width="296" height="46" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="180" y="505" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">書き込みの後は BUSY ビットを確認する</text>
+  <text x="180" y="523" text-anchor="middle" font-size="11" fill="#4a5766">仕様書 4.3</text>
+  <rect x="8" y="564" width="344" height="58" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="22" y="587" font-size="13" font-weight="700" fill="#0b5f5b">LLM の回答</text>
+  <text x="22" y="610" font-size="13" fill="#1c2733">データシートと仕様書に基づいて答える</text>
+</svg>

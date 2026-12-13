@@ -11,3 +11,4 @@
 | スキル勉強会 | [📖 サイトを開く](https://xclang-brain.github.io/document/skill-study/) | [`skill-study/`](./skill-study/) |
 | AI 駆動開発における品質ゲート | [📖 サイトを開く](https://xclang-brain.github.io/document/quality-gate-study/) | [`quality-gate-study/`](./quality-gate-study/) |
 | GitHub Copilotカスタマイズファイル完全ガイド | [📖 サイトを開く](https://xclang-brain.github.io/document/copilot-customization-guide/) | [`copilot-customization-guide/`](./copilot-customization-guide/) |
+| RAG 勉強会 | [📖 サイトを開く](https://xclang-brain.github.io/document/rag-study/) | [`rag-study/`](./rag-study/) |
