@@ -15,22 +15,37 @@
 
 GitHub では、判定に合格していないプルリクエストを、マージできないように設定できる[^3]。
 
-## 3.2 テストと AI レビュー
+## 3.2 効果
+
+品質ゲートでは、誤りの多くが、人のレビューの前に見つかって修正されるので、デバッグも短くなる。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/time-bars-gate-narrow.png 2x">
+  <img src="img/time-bars-gate.png" alt="これまでの開発の時間は、実装とデバッグからなる。AI の導入後は、実装が大幅に短くなるが、デバッグの長さは変わらない。品質ゲートの導入後は、デバッグも短くなり、全体が大幅に短くなる">
+</picture>
+
+<div class="supplement" markdown>
+
+AI エージェント Claude Code の開発チームは、AI レビューを工程の一部に使っている。2026年6月から9月に、マージされたプルリクエストは2倍以上に増え、マージ後に取り消された割合は 40% 以上減った[^4]。
+
+</div>
+
+## 3.3 テストと AI レビュー
 
 テストで判定できることはテストで判定し、判定できない点を AI レビューで補う。
 
 | | テスト | AI レビュー |
 | --- | --- | --- |
 | 判定の方法 | プログラムを実行し、結果を期待値と比べる | AI エージェントが生成物を読んで判断する |
-| 結果 | 毎回同じ | 問題を見逃すことや、誤った指摘をすることがある[^4] |
-| 費用 | 繰り返し実行しても、トークンをほとんど使わない[^5] | レビューのたびに、トークンを使う[^6] |
+| 結果 | 毎回同じ | 問題を見逃すことや、誤った指摘をすることがある[^5] |
+| 費用 | 繰り返し実行しても、トークンをほとんど使わない[^6] | レビューのたびに、トークンを使う[^4] |
 | 判定できること | 動作が期待どおりであること | 設計や可読性など、実行しても合否が出ないこと |
 
 ビルドの成否と静的解析の結果も、テストと同じく、実行すれば合否が出る判定として品質ゲートに使う[^7]。
 
-## 3.3 人の役割
+## 3.4 人の役割
 
-人の作業は、すべての変更を読むことから、判定の基準を決めることと、判定の結果を確認することに変わる[^5]。
+人の作業は、すべての変更を読むことから、判定の基準を決めることと、判定の結果を確認することに変わる[^6]。
 
 | 人の作業 | 内容 |
 | --- | --- |
@@ -52,8 +67,8 @@ Claude Code と GitHub Copilot には、承認を AI レビューに任せる設
 [^1]: 「品質ゲート」は、決めておいた条件を満たすかどうかで、コードの合否を判定する仕組みを指す語である：[Understanding quality gates（SonarQube Server Docs）](https://docs.sonarsource.com/sonarqube-server/quality-standards-administration/managing-quality-gates/introduction-to-quality-gates)
 [^2]: [Best practices for Claude Code（Claude Code Docs）](https://code.claude.com/docs/en/best-practices)
 [^3]: [保護されたブランチについて（GitHub Docs）](https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)の「マージ前にステータスチェック必須」
-[^4]: [Code Review（Claude Code Docs）](https://code.claude.com/docs/en/code-review) ／ [GitHub Copilot コード レビュー（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
-[^5]: [How the Claude Code team thinks about verification（claude.dev Blog、2026年11月16日）](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
-[^6]: [Introducing Claude Ship（Anthropic、2026年11月23日）](https://claude.com/ja/resources/articles/introducing-claude-ship)
+[^4]: [Introducing Claude Ship（Anthropic、2026年11月23日）](https://claude.com/ja/resources/articles/introducing-claude-ship)
+[^5]: [Code Review（Claude Code Docs）](https://code.claude.com/docs/en/code-review) ／ [GitHub Copilot コード レビュー（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
+[^6]: [How the Claude Code team thinks about verification（claude.dev Blog、2026年11月16日）](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
 [^7]: 脚注2の Claude Code Docs は、合否を返す判定の例に、テスト、ビルドの終了コード、リンターを挙げている
-[^8]: Claude Code の Claude Approvals は、2026年11月にベータ版として公開された（脚注6の記事、[Claude Approvals（Claude Code Docs）](https://code.claude.com/docs/en/approvals)）。GitHub Copilot は、脚注4の GitHub Docs の「Copilot 承認」
+[^8]: Claude Code の Claude Approvals は、2026年11月にベータ版として公開された（脚注4の記事、[Claude Approvals（Claude Code Docs）](https://code.claude.com/docs/en/approvals)）。GitHub Copilot は、脚注5の GitHub Docs の「Copilot 承認」
