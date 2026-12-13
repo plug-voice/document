@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 634" width="360" height="634" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="360" height="634" fill="#ffffff"/>
+
+  <!-- 依頼：リリースノートを作成して または /release-notes -->
+  <rect x="10" y="10" width="340" height="80" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="24" y="35" font-size="14" font-weight="700" fill="#1c2733">依頼</text>
+  <text x="24" y="57" font-size="13" fill="#4a5766">リリースノートを作成して</text>
+  <text x="24" y="77" font-size="12" fill="#4a5766">または /release-notes</text>
+  <line x1="180" y1="94" x2="180" y2="110" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="10" y="116" width="340" height="164" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="143" font-size="16" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="22" y="156" width="316" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="34" y="179.0" font-size="13" font-weight="700" fill="#1c2733">release-notes</text>
+  <text x="34" y="198.0" font-size="12" fill="#4a5766">name と description</text>
+  <rect x="22" y="216" width="316" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="34" y="239.0" font-size="13" font-weight="700" fill="#1c2733">release-notes</text>
+  <text x="34" y="258.0" font-size="12" fill="#4a5766">SKILL.md の本文</text>
+
+  <!-- 依頼：tests/test_pwm.c に テストを追加して -->
+  <rect x="10" y="302" width="340" height="80" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="24" y="327" font-size="14" font-weight="700" fill="#1c2733">依頼</text>
+  <text x="24" y="349" font-size="13" fill="#4a5766">tests/test_pwm.c に</text>
+  <text x="24" y="369" font-size="12" fill="#4a5766">テストを追加して</text>
+  <line x1="180" y1="386" x2="180" y2="402" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="10" y="408" width="340" height="104" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="435" font-size="16" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="22" y="448" width="316" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="34" y="471.0" font-size="13" font-weight="700" fill="#1c2733">release-notes</text>
+  <text x="34" y="490.0" font-size="12" fill="#4a5766">name と description</text>
+  <rect x="10" y="520" width="340" height="104" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1"/>
+  <text x="24" y="547" font-size="14" font-weight="700" fill="#4a5766">読み込まれない</text>
+  <rect x="22" y="560" width="316" height="52" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="34" y="583.0" font-size="13" font-weight="700" fill="#4a5766">release-notes</text>
+  <text x="34" y="602.0" font-size="12" fill="#4a5766">SKILL.md の本文</text>
+</svg>

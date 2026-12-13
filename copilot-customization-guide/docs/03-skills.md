@@ -19,17 +19,21 @@ description: リリースノートを作成する。リリースの準備を依�
 3. `assets/template.md` の形式で、リリースノートを作成する
 ```
 
-Copilot は、すべてのスキルの name と description を先に読み込み、依頼が description に合ったスキルだけ、本文を読み込む[^3]。人が `/release-notes` のように、name で指定することもできる[^4]。
+`SKILL.md` の本文は、依頼が description に合ったときと、人が `/release-notes` のように name で指定したときだけ読み込まれる[^3][^4]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/skill-loading-narrow.png 2x">
+  <img src="img/skill-loading.png" alt="依頼による、コンテキストウィンドウの違い。依頼が「リリースノートを作成して」または /release-notes のときは、release-notes スキルの name と description に加えて、SKILL.md の本文が読み込まれる。依頼が「tests/test_pwm.c にテストを追加して」のときは、name と description だけが読み込まれ、SKILL.md の本文は読み込まれない">
+</picture>
 
 ## 3.2 \*.prompt.md
 
-`*.prompt.md` は、よく使うプロンプトを保存しておき、人が `/名前` で呼び出すファイルである[^5]。VS Code は `*.prompt.md` を旧機能とし、新規の作成にはスキルを使うよう案内している[^6]。Copilot CLI は、`*.prompt.md` を読み込まない[^7]。
+`*.prompt.md` は、よく使うプロンプトを保存しておき、人が `/名前` で呼び出すファイルである[^5]。VS Code は `*.prompt.md` を旧機能とし、新規の作成にはスキルを使うよう案内している[^6]。`*.prompt.md` を読み込むのは、VS Code でエージェントを動かす仕組みのうち、削除が予定されている Local ハーネスだけである[^5][^7][^8]。
 
-<div class="supplement" markdown>
-
-VS Code には、エージェントを動かす仕組みとして、新しいセッションで既定の Copilot ハーネスと、以前からの Local ハーネスがある。`*.prompt.md` を読み込むのは Local ハーネスだけで、Local ハーネスは2027年2月に削除される予定である[^8]。
-
-</div>
+<picture>
+  <source media="(max-width: 600px)" srcset="img/prompt-files-narrow.png 2x">
+  <img src="img/prompt-files.png" alt="SKILL.md と *.prompt.md を読み込むツール。SKILL.md は、新しいセッションの既定である VS Code の Copilot ハーネス、Copilot CLI、2027年2月に削除予定の VS Code の Local ハーネスのすべてが読み込む。*.prompt.md は、VS Code の Local ハーネスだけが読み込む">
+</picture>
 
 既存の `*.prompt.md` は、VS Code でスキルに変換できる[^9]。
 

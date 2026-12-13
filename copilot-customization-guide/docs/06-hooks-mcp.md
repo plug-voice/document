@@ -4,7 +4,12 @@
 
 ## 6.1 フック
 
-カスタム指示やスキルに書いた内容を、Copilot が必ず守るとは限らない[^1]。フックは、設定したイベントが起きたときに、指定したコマンドを実行する[^2]。
+カスタム指示やスキルに書いた内容を、Copilot が必ず守るとは限らない[^1]。フックは、ツールの実行の前後などのイベントで、指定したコマンドを実行する[^2][^3]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/hook-flow-narrow.png 2x">
+  <img src="img/hook-flow.png" alt="フックが実行されるタイミング。Copilot がツールを実行する前に、preToolUse のフックが実行される。例は、危険なコマンドの拒否。Copilot がツールを実行した後に、postToolUse のフックが実行される。例は、フォーマッタの実行">
+</picture>
 
 ```json title=".github/hooks/format.json"
 {
@@ -21,11 +26,14 @@
 }
 ```
 
-この例では、Copilot がツールを実行するたびに、フォーマッタが実行される。ツールの実行前のイベント `preToolUse` に設定したコマンドは、ツールの実行を拒否できる[^3]。
-
 ## 6.2 MCP
 
 MCP は、AI を外部のツールやデータに接続するための共通の規格である[^4]。接続先の MCP サーバーを、`.mcp.json` に書く[^5]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/mcp-connection-narrow.png 2x">
+  <img src="img/mcp-connection.png" alt="MCP による接続。Copilot は、.mcp.json に書いた MCP サーバー issue-tracker を介して、外部のツールであるチケット管理システムに接続する">
+</picture>
 
 ```json title=".mcp.json"
 {
@@ -38,7 +46,7 @@ MCP は、AI を外部のツールやデータに接続するための共通の�
 }
 ```
 
-この例では、Copilot がチケット管理システムに接続できるようになる。MCP の設定は、ツールを使えるようにするだけなので、ツールの使い方はスキルに書く[^6]。
+MCP の設定は、ツールを使えるようにするだけなので、ツールの使い方はスキルに書く[^6]。
 
 <div class="key-message" markdown>
 
