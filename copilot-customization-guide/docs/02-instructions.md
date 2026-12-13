@@ -72,7 +72,7 @@ applyTo: "**/test_*.c"
 
 <div class="key-message" markdown>
 
-作業を問わず守る決まりは、基本的に **`AGENTS.md`** に書く。`AGENTS.md` は、ほかの AI ツールとも共有でき、フォルダごとにも置けるからである。対象が決まっている決まりは、フォルダごとならそのフォルダの `AGENTS.md` に、ファイル名のパターンごとなら `*.instructions.md` に分ける。
+作業を問わず守る決まりは、基本的に **`AGENTS.md`** に書く。ほかの AI ツールとも共有でき、フォルダごとにも置ける。
 
 </div>
 
