@@ -285,8 +285,9 @@
 - `REVIEW.md` は、GitHub 上の Copilot コードレビューだけが読み込む（2026年7月から）。Copilot コードレビューは、プルリクエストのレビュー担当者（Reviewers）の Copilot に依頼するか、自動レビューの設定で実行される。VS Code や Copilot CLI にプロンプトでレビューを依頼しても、`REVIEW.md` は読み込まれない（GitHub Docs の「さまざまな種類のカスタム命令のサポート」の表による）。5.1 に、依頼の方法と GitHub Docs の画面を書く（依頼者の指摘。いつ使われるかがわからなかった）。置き場所の仕様は公式ドキュメントに記述がないので、本文で断定しない。図と例では、プロジェクトのルートに置く
 - `REVIEW.md` の種類は、公式ドキュメントに合わせて「カスタム指示」と書く。5章の結論は、種類の名前ではなくファイル名で書く
 - フック、MCP の設定、カスタムエージェントの例は、公式ドキュメントの書式で書いた。Copilot にサインインしていないので、実行しての確認はしていない
-- 書かなかった内容：環境ごとの対応表、`CLAUDE.md`・`GEMINI.md`、入れ子の `AGENTS.md`、`excludeAgent`、プラグイン、指示ファイルの効果の研究。資料の目的に必要のない補足なので、依頼がない限り足さない
-- 図の元データは `copilot-customization-guide/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章はコンテキストウィンドウの比較（`context-compare`）と置き場所のフォルダツリー（`file-locations`）、2章は読み込む AI ツール（`shared-instructions`）と applyTo（`apply-to`）、3章はスキルの読み込み（`skill-loading`）と `*.prompt.md` を読み込むツール（`prompt-files`）、4章は使えるツール（`agent-tools`）とサブエージェントのコンテキストウィンドウ（`subagent-context`）、5章は VS Code、Copilot CLI と Copilot コードレビューで読み込まれるファイル（`review-context`）、6章はフックが実行されるタイミング（`hook-flow`）と MCP による接続（`mcp-connection`）。`img-src/render.js` で `docs/img/` に PNG を書き出す
+- `AGENTS.md` は、サブフォルダにも置ける。Copilot CLI と VS Code の Copilot ハーネスは、ルート、作業ディレクトリ、その間のフォルダ、扱うファイルまでの経路にある `AGENTS.md` を読み込み、内容を合わせて使う。2.2 に書く（依頼者の指示）
+- 書かなかった内容：環境ごとの対応表、`CLAUDE.md`・`GEMINI.md`、`excludeAgent`、プラグイン、指示ファイルの効果の研究。資料の目的に必要のない補足なので、依頼がない限り足さない
+- 図の元データは `copilot-customization-guide/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章はコンテキストウィンドウの比較（`context-compare`）と置き場所のフォルダツリー（`file-locations`）、2章は読み込む AI ツール（`shared-instructions`）、サブフォルダの `AGENTS.md`（`nested-agents`）、applyTo（`apply-to`）、3章はスキルの読み込み（`skill-loading`）と `*.prompt.md` を読み込むツール（`prompt-files`）、4章は使えるツール（`agent-tools`）とサブエージェントのコンテキストウィンドウ（`subagent-context`）、5章は VS Code、Copilot CLI と Copilot コードレビューで読み込まれるファイル（`review-context`）、6章はフックが実行されるタイミング（`hook-flow`）と MCP による接続（`mcp-connection`）。`img-src/render.js` で `docs/img/` に PNG を書き出す
 - 2〜6章の節は、伝えたいことの1文と図で書く（依頼者の指摘。図が少なく文章が多かった）。5.1 の○×の表は、同じ内容の図に置き換えた
 - 狭い画面では、3列以上の表の列の幅をそろえ、ファイル名を折り返す（`docs/stylesheets/extra.css` の17）
 - 事前調査は `reports/Copilot カスタマイズファイル 事前調査.md` と `research_notes/Copilot カスタマイズファイル 事前調査/`
