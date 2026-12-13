@@ -909,3 +909,26 @@ body {
     overflow-wrap: anywhere;
   }
 }
+
+/* ------------------------------------------------------------------
+ * 19. ○×の比較表：狭い画面でも、ファイル名を折り返さずに収める
+ * ------------------------------------------------------------------ */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .compare-table table:not([class]):has(th:nth-child(3)) {
+    table-layout: auto;
+  }
+  /* 列名は、<wbr> の位置だけで折り返す */
+  .md-typeset .compare-table table:not([class]) th {
+    word-break: keep-all;
+  }
+  .md-typeset .compare-table table:not([class]) :is(th, td) {
+    padding-inline: .25em;
+    font-size: .8em;
+  }
+  .md-typeset .compare-table table:not([class]) :is(th, td):first-child {
+    padding-inline-start: .6em;
+  }
+  .md-typeset .compare-table table:not([class]) td:first-child code {
+    white-space: nowrap;
+  }
+}

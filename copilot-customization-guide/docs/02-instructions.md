@@ -2,7 +2,7 @@
 
 作業を問わず守る決まりは、カスタム指示に書く。カスタム指示は、人が指定しなくても、自動で読み込まれる[^1]。
 
-カスタム指示を書くファイルは、決まりの対象と、読み込む AI ツールで選ぶ。
+カスタム指示を書くファイルは3つあり、決まりの対象と、読み込む AI ツールが違う。
 
 | ファイル | 書く内容 | 読み込む AI ツール |
 | --- | --- | --- |
@@ -69,6 +69,22 @@ applyTo: "**/test_*.c"
   <source media="(max-width: 600px)" srcset="img/apply-to-narrow.png 2x">
   <img src="img/apply-to.png" alt="扱うファイルによる、コンテキストウィンドウの違い。tests/test_pwm.c を扱うときは、プロジェクト全体の決まりを書いた AGENTS.md と、applyTo に **/test_*.c を指定した tests.instructions.md が読み込まれる。src/pwm.c を扱うときは、AGENTS.md だけが読み込まれ、tests.instructions.md は読み込まれない">
 </picture>
+
+## 2.4 選び方
+
+できることは、`copilot-instructions.md` より `AGENTS.md` のほうが多い。
+
+<div class="compare-table" markdown>
+
+| ファイル | ツール間<wbr>共有[^2] | フォルダ<wbr>単位[^2][^3] | パターン<wbr>単位[^3] |
+| --- | :---: | :---: | :---: |
+| `copilot-instructions.md` | × | × | × |
+| `AGENTS.md` | ○ | ○ | × |
+| `*.instructions.md` | × | ○ | ○ |
+
+</div>
+
+`*.instructions.md` は、決まりの対象をファイル名のパターンで絞るときにだけ使う。
 
 <div class="key-message" markdown>
 
