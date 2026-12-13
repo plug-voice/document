@@ -46,7 +46,7 @@ nav:
   - 概要: index.md
   - 1. 現行の品質指標: 01-current-metrics.md
   - 2. AI 駆動開発の概要: 02-ai-driven-development.md
-  - 3. ゾーン分析の破綻: 03-zone-analysis.md
+  - 3. ゾーン分析の課題: 03-zone-analysis.md
   - 4. Meta: 04-meta.md
   - 5. Uber: 05-uber.md
   - 6. OpenAI: 06-openai.md
