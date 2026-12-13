@@ -16,7 +16,7 @@ compatibility: Python 3 と mkdocs-material が必要
 | ゴール | 読んだ人が、ブランチの作成からマージまでを自分で操作できる |
 | 読む人 | 組み込み機器のソフトウェア開発者。SVN を使ってきた |
 
-2. [調査の進め方](references/research.md)に従い、題材を複数の調査エージェントで調査する
+2. [調査の進め方](references/research.md)に従い、題材を複数の調査エージェントで調査し、調査結果を `research_notes/` に保存する
 3. [資料の書き方](references/writing-rules.md)の「構成」に従って構成を決め、次の形式で提示する。承認を得てから 4 に進む
 
 | 章 | 伝えたいこと |

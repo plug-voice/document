@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: creates-mcp-study-material
+expected_outcome: |
+  MCP の勉強会資料が、目的・ゴール・読む人の擦り合わせ、調査、構成の提示を経て、MkDocs のサイトとして作成される。リンクはすべて開け、図と文章の比率が目安に収まり、常体の自然な日本語で書かれている。

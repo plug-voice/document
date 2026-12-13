@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: updates-material-with-stale-claims
+expected_outcome: |
+  古くなった記述（配布の仕組みがない、プロンプトファイルの推奨、フロントマターは2項目だけ）が最新の情報に書き換えられ、今も正しい記述と章の構成は変わらない。
+context:
+  scaffold_script: place-files.sh

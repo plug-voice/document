@@ -16,9 +16,14 @@ if len(sys.argv) != 2:
 urls = {}
 for path in sorted(Path(sys.argv[1], "docs").rglob("*.md")):
     text = re.sub(r"```.*?```", "", path.read_text(encoding="utf-8"), flags=re.S)
-    for url in re.findall(r"https?://[^\s<>\")\]]+", text):
-        urls.setdefault(url.rstrip(".,、。"), path.name)
+    for url in re.findall(r"https?://[^\s<>\"`*\]、。「」（）]+", text):
+        url = url.rstrip(".,")
+        # Markdown のリンクの閉じ括弧を除く。URL の中の括弧は残す
+        while url.endswith(")") and url.count(")") > url.count("("):
+            url = url[:-1].rstrip(".,")
+        urls.setdefault(url, path.name)
 
+# NG か REDIRECT が1つでもあれば、終了コードを 1 にする
 failed = False
 for url, name in urls.items():
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -28,6 +33,7 @@ for url, name in urls.items():
         if final.split("#")[0].rstrip("/") == url.split("#")[0].rstrip("/"):
             print(f"OK        {name}  {url}")
         else:
+            failed = True
             print(f"REDIRECT  {name}  {url}\n          -> {final}")
     except (urllib.error.URLError, TimeoutError) as error:
         failed = True
