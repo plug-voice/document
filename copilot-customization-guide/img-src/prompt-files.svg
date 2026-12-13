@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="720" height="240" fill="#ffffff"/>
+  <text x="10" y="22" font-size="12" fill="#4a5766">ファイル</text>
+  <text x="430" y="22" font-size="12" fill="#4a5766">読み込むツール</text>
+
+  <!-- ファイル -->
+  <rect x="10" y="60" width="220" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="120.0" y="93.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">SKILL.md</text>
+  <rect x="10" y="164" width="220" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="120.0" y="197.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">*.prompt.md</text>
+
+  <!-- 読み込むツール -->
+  <rect x="430" y="34" width="280" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="570.0" y="58.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">VS Code の Copilot ハーネス</text>
+  <text x="570.0" y="76.0" text-anchor="middle" font-size="12" fill="#4a5766">新しいセッションの既定</text>
+  <rect x="430" y="104" width="280" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="570.0" y="137.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">Copilot CLI</text>
+  <rect x="430" y="174" width="280" height="56" rx="6" fill="#f4f7fa" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="570.0" y="198.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a5766">VS Code の Local ハーネス</text>
+  <text x="570.0" y="216.0" text-anchor="middle" font-size="12" fill="#4a5766">2027年2月に削除予定</text>
+  <line x1="234" y1="88" x2="424" y2="62" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="234" y1="88" x2="424" y2="132" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="234" y1="88" x2="424" y2="194" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="234" y1="192" x2="424" y2="212" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
