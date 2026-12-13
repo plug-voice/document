@@ -248,6 +248,7 @@
 - 5章の画面は、ブラウザ版の VS Code と Copilot CLI で撮影したもの。マーケットプレースは、手元の Git のリポジトリを `your-org/dev-plugins` に見立てた
 - 図の元データは `skill-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章はスキルの有無、フォルダの構成、置き場所。2章は読み込みの3段階と、カスタム指示とスキルのコンテキストウィンドウの比較。5章はプラグインとマーケットプレースのフォルダツリー。6章はスキルのフォルダツリー（依頼者の指定。フォルダの説明はフォルダツリーの図にする）。`img-src/render.js` で `docs/img/` に PNG を書き出す。図と同じことを言う表や文は置かない
 - 付録（07-appendix.md）は、勉強会資料のスキルの紹介（依頼者の指定）。作成のスキル study-material、レビューのスキル study-material-review、更新のスキル study-material-update の3つに分ける（依頼者の指定。更新のスキルは、AI の情報の鮮度がすぐに落ちるため）。本体は skill-study/skills/ に置き、付録からは GitHub のフォルダへリンクする。付録の SKILL.md のコードブロックは、pymdownx.snippets で本体のファイルを取り込む。依頼者が指定した内容：最初に依頼者と目的・ゴール・読む人を擦り合わせる、複数の調査エージェントで調査し低コストのモデルを使う、情報の鮮度を重視する、作成後にすべてのリンクを検証する、わかりやすい自然な日本語を最優先にする、図と文章の比率を確認する、図は Mermaid か SVG で作成する。スキルの手順と書き方は、この CLAUDE.md の「新しい資料を作るとき」と「資料の書き方」から、どの題材にも当てはまるものを選んだもの。図の元データは img-src/study-material-tree.svg と -narrow
+- 3つのスキルは、Claude 用に `.claude/skills/` にも置く（依頼者の指定）。正本は `skill-study/skills/`。スキルを変更したら、`evals/` を除いて `.claude/skills/` に複製し、`diff -r -x evals skill-study/skills .claude/skills` で差がないことを確かめる
 - 3つのスキルの eval のテストケースは、各スキルの `evals/` に置いた（依頼者の指示で eval を実施）。`files/` の資料は、わざと欠陥や古い記述を入れたもの。直さない
 
 ### 品質ゲート勉強会資料（quality-gate-study）
@@ -307,6 +308,20 @@
 - Copilot の画面は入れていない（Copilot にサインインしていないため）
 - 図の元データは `rag-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。1章は LLM が使える情報（`llm-info`）とコンテキストウィンドウの比較（`rag-context`）、2章は処理の流れ（`rag-pipeline`）、分割と埋め込み（`chunk-embed`）、埋め込みの近さ（`similarity`）、3章は取りこぼし（`miss`）、文脈の欠落（`context-loss`）、表の分割（`table-split`）、4章は AI エージェントの検索（`agent-search`）と MCP による文書検索（`mcp-search`）、6章は判断の順序（`decision-flow`）。図の生成に使ったスクリプトは残していないので、SVG を直接直す。`img-src/render.js` で `docs/img/` に PNG を書き出す
 - 事前調査は `reports/RAG 仕組みと使い分け 事前調査.md` と `research_notes/RAG 仕組みと使い分け 事前調査/`
+
+### MCP 勉強会資料（mcp-study）
+
+- 作成のスキル study-material の eval で作成した資料を、依頼者の指示でリポジトリに入れた。入れる前に、出典を原文で確認し、画面を撮影して本文を直した
+- 目的は、開発者が MCP の仕組みを理解し、GitHub Copilot に MCP サーバーを接続できるようになること
+- 読む人は、組み込み機器のソフトウェア開発者。MCP を使ったことがない
+- 章の構成：1章＝MCP とは、2章＝仕組み、3章＝Copilot への接続
+- 各章の役割：1章＝MCP は、AI アプリケーションが外部のシステムのツールを呼び出すための共通規格。2章＝AI は、クライアントを介してツールを呼び出す。ツールを使えるようにするには、サーバーの起動コマンドか URL をクライアントに設定する。3章＝起動コマンドか URL を設定するだけで接続でき、設定ファイルは VS Code と Copilot CLI で共有できる
+- 例は、Web ページを取得する fetch サーバー（`uvx mcp-server-fetch`）で通す。見本のプロジェクトは `spi-flash-driver`
+- 設定ファイルは、VS Code Docs の MCP configuration reference に合わせて、プロジェクトのルートの `.mcp.json`（キーは `mcpServers`）で書く。GitHub Docs の VS Code 向けのページは `.vscode/mcp.json`（キーは `servers`）のままだが、VS Code Docs は新しく作成しないよう述べ、Copilot CLI は読み込まない
+- MCP の仕様は 2026-07-28 版。脚注の URL も、この版のページにする
+- 3章の画面は、ブラウザ版の VS Code 1.150 と Copilot CLI 1.0.124 で撮影したもの。Copilot にサインインしていないので、サーバーを起動してツールを呼び出す画面はない（VS Code は、サインインしないと MCP サーバーを起動できない）。`uvx mcp-server-fetch` が単体で起動することは確認した
+- 図は Mermaid で書いた（スキルの手順による）。ほかの資料のような SVG の元データはない
+- 調査の記録は `research_notes/MCP 勉強会 事前調査/`
 
 ## 作業の進め方
 
