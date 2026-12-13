@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <rect width="720" height="420" fill="#ffffff"/>
+
+  <!-- カスタム指示に書いた場合 -->
+  <text x="12" y="28" font-size="16" font-weight="700" fill="#1c2733">カスタム指示に書いた場合</text>
+  <rect x="10" y="40" width="700" height="118" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="28" y="70" font-size="18" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="26" y="86" width="180" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="116" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">カスタム指示</text>
+  <text x="116" y="129" text-anchor="middle" font-size="12" fill="#4a5766">回答の言語</text>
+  <rect x="220" y="86" width="200" height="56" rx="6" fill="#eef1f4" stroke="#9aa6b2" stroke-width="1.2"/>
+  <text x="320" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#8a96a3">レビューの手順</text>
+  <rect x="300" y="116" width="40" height="20" rx="10" fill="#4a5766"/>
+  <text x="320" y="130.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">不要</text>
+  <rect x="434" y="86" width="260" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="564" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">依頼</text>
+  <text x="564" y="129" text-anchor="middle" font-size="12" fill="#4a5766">uart.c に受信タイムアウトを追加して</text>
+
+  <!-- スキルに書いた場合 -->
+  <text x="12" y="192" font-size="16" font-weight="700" fill="#1c2733">スキルに書いた場合</text>
+  <rect x="10" y="204" width="700" height="118" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="28" y="234" font-size="18" font-weight="700" fill="#0b5f5b">コンテキストウィンドウ</text>
+  <rect x="26" y="250" width="180" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="116" y="274" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">カスタム指示</text>
+  <text x="116" y="293" text-anchor="middle" font-size="12" fill="#4a5766">回答の言語</text>
+  <rect x="220" y="250" width="200" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="320" y="274" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">code-review</text>
+  <text x="320" y="293" text-anchor="middle" font-size="12" fill="#4a5766">name と description</text>
+  <rect x="434" y="250" width="260" height="56" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="564" y="274" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">依頼</text>
+  <text x="564" y="293" text-anchor="middle" font-size="12" fill="#4a5766">uart.c に受信タイムアウトを追加して</text>
+  <rect x="26" y="336" width="668" height="76" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1"/>
+  <text x="42" y="379" font-size="15" font-weight="700" fill="#4a5766">読み込まれない</text>
+  <rect x="220" y="346" width="200" height="56" rx="6" fill="#ffffff" stroke="#9aa6b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="320" y="370" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">code-review</text>
+  <text x="320" y="389" text-anchor="middle" font-size="12" fill="#4a5766">SKILL.md の本文</text>
+</svg>

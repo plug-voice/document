@@ -1,4 +1,4 @@
-# 7. 応用編
+# 6. 応用編
 
 パケット解析のようにツールや資料を使う作業では、SKILL.md 以外のファイルを役割ごとのフォルダに置く[^1]。
 
@@ -7,7 +7,7 @@
   <img src="img/folder-tree.png" alt="packet-analysis スキルのフォルダツリー。SKILL.md は手順。scripts/ の summarize.py は tshark を実行するスクリプト。references/ の protocol.md は通信仕様。assets/ の report-template.md は報告のひな形">
 </picture>
 
-## 7.1 SKILL.md
+## 6.1 SKILL.md
 
 SKILL.md の手順では、各ファイルをスキルのフォルダからの相対パスで参照する[^1]。
 
@@ -24,7 +24,7 @@ description: キャプチャファイル（.pcap、.pcapng）に記録された�
 3. 結果を、[報告のひな形](assets/report-template.md)の形式で出力する
 ```
 
-## 7.2 scripts/
+## 6.2 scripts/
 
 tshark[^2] でコマンドと応答の組を取り出すには、オプションの指定と出力の加工が必要になる。これを動作確認済みのスクリプトにしておくと、Copilot は毎回同じ方法で取り出せる[^3]。
 
@@ -67,7 +67,7 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 16     GET_STATUS  STATUS READY  20
 ```
 
-## 7.3 references/
+## 6.3 references/
 
 通信仕様のように、判断の基準になる資料は references/ に置く。references/ の資料は、手順でその資料を使うときだけ読み込まれる[^5]。
 
@@ -83,9 +83,9 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 | RESET | OK | 500 ms |
 ```
 
-7.2 の出力で強調した GET_TEMP は、応答時間 250 ms が仕様の上限 100 ms を超えている。
+6.2 の出力で強調した GET_TEMP は、応答時間 250 ms が仕様の上限 100 ms を超えている。
 
-## 7.4 assets/
+## 6.4 assets/
 
 報告のひな形のように、出力に使うファイルは assets/ に置く[^1]。ひな形を SKILL.md から分けると、報告を作成するときだけ読み込まれる[^3]。
 
@@ -104,7 +104,7 @@ FRAME  COMMAND     RESPONSE      TIME_MS
 
 <div class="key-message" markdown>
 
-ファイルを分けると、SKILL.md には**手順だけが残る。**
+スクリプトや資料をスキルに入れると、Copilot は**ツールを使う作業も、毎回同じ方法と基準で進める。**
 
 </div>
 

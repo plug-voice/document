@@ -1,4 +1,4 @@
-# 4. SKILL.md の書き方
+# 3. SKILL.md の書き方
 
 SKILL.md には、スキルを選ぶための name と description を書き、その下に作業の手順を書く[^1]。
 
@@ -26,7 +26,7 @@ description: C のソースコードの変更を、プロジェクトのレビ�
 指摘は、変更した行だけを対象にする。
 ```
 
-## 4.1 name と description
+## 3.1 name と description
 
 先頭の `---` で囲んだ部分に、name と description を書く[^1]。
 
@@ -35,7 +35,7 @@ description: C のソースコードの変更を、プロジェクトのレビ�
 | name | スキルの名前。`/code-review` のように、人がスキルを指定するときに使う[^2] | 小文字の英数字とハイフン、64文字まで。フォルダ名と同じにする |
 | description | 何をするかと、どんな依頼のときに使うか | 1,024文字まで |
 
-Copilot は description でスキルを選ぶ（3章）。そのため、使う場面を、依頼で使われる語で description に書く[^3]。
+Copilot は description でスキルを選ぶ（2章）。そのため、使う場面を、依頼で使われる語で description に書く[^3]。
 
 <div class="compare" markdown>
 
@@ -45,7 +45,7 @@ Copilot は description でスキルを選ぶ（3章）。そのため、使う�
 
 </div>
 
-## 4.2 本文
+## 3.2 本文
 
 本文には、プロジェクトで決めた作業の手順を短く書く[^4]。
 
