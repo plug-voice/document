@@ -35,7 +35,7 @@
 
 ## 2.2 AGENTS.md
 
-ほかの AI ツールとも共有する決まりは、AI ツールに共通の形式の `AGENTS.md` に書く[^2][^4]。
+`AGENTS.md` は AI ツールに共通の形式で、Copilot のほかの AI ツールも読み込む[^2][^4]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/shared-instructions-narrow.png 2x">
@@ -72,7 +72,7 @@ applyTo: "**/test_*.c"
 
 <div class="key-message" markdown>
 
-作業を問わず守る決まりは、基本的に **`AGENTS.md`** に書く。ほかの AI ツールとも共有でき、フォルダごとにも置ける。
+作業を問わず守る決まりは、基本的に **`AGENTS.md`** に書く。
 
 </div>
 
