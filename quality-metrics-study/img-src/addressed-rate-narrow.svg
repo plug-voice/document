@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" width="400" height="170" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="170" fill="#ffffff"/>
+  <text x="200" y="20.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">同じ変更の中で修正された指摘の割合</text>
+  <text x="96" y="64.9" text-anchor="end" font-size="14" font-weight="700" fill="#1c2733">AI の指摘</text>
+  <rect x="106" y="40" width="230" height="40" rx="3" fill="#f4f7fa"/>
+  <rect x="106" y="40" width="149.5" height="40" rx="3" fill="#0b7a75"/>
+  <text x="261.5" y="65.6" text-anchor="start" font-size="16" font-weight="700" fill="#0b5f5b">65%</text>
+  <text x="96" y="122.9" text-anchor="end" font-size="14" font-weight="700" fill="#1c2733">人の指摘</text>
+  <rect x="106" y="98" width="230" height="40" rx="3" fill="#f4f7fa"/>
+  <rect x="106" y="98" width="117.3" height="40" rx="3" fill="#a3b1bf"/>
+  <text x="229.3" y="123.6" text-anchor="start" font-size="16" font-weight="700" fill="#4a5766">51%</text>
+</svg>

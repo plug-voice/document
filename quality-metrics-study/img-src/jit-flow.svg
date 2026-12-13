@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 130" width="720" height="130" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="130" fill="#ffffff"/>
+  <rect x="10" y="20" width="124" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="72.0" y="51.1" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">リスクが高い</text>
+  <text x="72.0" y="71.4" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">変更を選ぶ</text>
+  <line x1="136" y1="56" x2="152" y2="56" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="154" y="20" width="124" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="216.0" y="51.1" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">意図とリスク</text>
+  <text x="216.0" y="71.4" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">を推定</text>
+  <line x1="280" y1="56" x2="296" y2="56" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="298" y="20" width="124" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360.0" y="51.1" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">失敗する</text>
+  <text x="360.0" y="71.4" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">テストを生成</text>
+  <line x1="424" y1="56" x2="440" y2="56" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="442" y="20" width="124" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="504.0" y="51.1" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">誤検出を</text>
+  <text x="504.0" y="71.4" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">除く</text>
+  <line x1="568" y1="56" x2="584" y2="56" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <rect x="586" y="20" width="124" height="72" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="648.0" y="51.1" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">開発者が</text>
+  <text x="648.0" y="71.4" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">確認する</text>
+  <text x="522" y="120.5" text-anchor="middle" font-size="13" fill="#4a5766">意図した変更かどうかだけを確認</text>
+</svg>
