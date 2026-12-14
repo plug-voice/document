@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="200" fill="#ffffff"/>
+  <rect x="200" y="12" width="16" height="16" rx="3" fill="#fdf6e3"/>
+  <rect x="200" y="12" width="16" height="16" rx="3" fill="none" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="224" y="24.9" text-anchor="start" font-size="14" font-weight="700" fill="#7a4d0f">基準値未満</text>
+  <rect x="330" y="12" width="16" height="16" rx="3" fill="#0b7a75"/>
+  <text x="354" y="24.9" text-anchor="start" font-size="14" font-weight="700" fill="#0b5f5b">基準値以上</text>
+  <text x="186" y="75.2" text-anchor="end" font-size="15" font-weight="700" fill="#1c2733">正常なケース</text>
+  <rect x="200" y="46" width="125.0" height="48" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <rect x="325.0" y="46" width="375.0" height="48" fill="#0b7a75" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="262.5" y="75.2" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4d0f">25% 未満</text>
+  <text x="512.5" y="75.2" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">75% 以上</text>
+  <text x="186" y="141.2" text-anchor="end" font-size="15" font-weight="700" fill="#1c2733">品質を下げたケース</text>
+  <rect x="200" y="112" width="430.0" height="48" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <rect x="630.0" y="112" width="70.0" height="48" fill="#0b7a75" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="415.0" y="141.2" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4d0f">86% 以上</text>
+  <text x="665.0" y="140.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">14% 未満</text>
+  <text x="450.0" y="188.6" text-anchor="middle" font-size="13" fill="#4a5766">基準値：正常なケースのスコアの下側 25% 点</text>
+</svg>

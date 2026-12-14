@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="340" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="64" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="36.8" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">レビュー指摘率</text>
+  <text x="200.0" y="55.3" text-anchor="middle" font-size="13" fill="#dbe4ee">ゾーン分析</text>
+  <text x="24" y="121.0" text-anchor="middle" font-size="20" font-weight="700" fill="#14304d">＝</text>
+  <rect x="46" y="86" width="150" height="56" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="121.0" y="111.2" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4d0f">指摘件数</text>
+  <text x="121.0" y="128.2" text-anchor="middle" font-size="12" fill="#4a5766">見つかった件数</text>
+  <text x="210" y="121.0" text-anchor="middle" font-size="20" font-weight="700" fill="#14304d">÷</text>
+  <rect x="226" y="86" width="164" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="308.0" y="119.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">規模</text>
+  <rect x="10" y="174" width="380" height="64" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="202.8" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">関数あたりの規則違反数</text>
+  <text x="200.0" y="221.3" text-anchor="middle" font-size="13" fill="#4a5766">AUMOVIO</text>
+  <text x="24" y="287.0" text-anchor="middle" font-size="20" font-weight="700" fill="#14304d">＝</text>
+  <rect x="46" y="252" width="150" height="56" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="121.0" y="277.1" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4d0f">規則違反数</text>
+  <text x="121.0" y="294.2" text-anchor="middle" font-size="12" fill="#4a5766">見つかった件数</text>
+  <text x="210" y="287.0" text-anchor="middle" font-size="20" font-weight="700" fill="#14304d">÷</text>
+  <rect x="226" y="252" width="164" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="308.0" y="277.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">関数の数</text>
+  <text x="308.0" y="294.2" text-anchor="middle" font-size="12" fill="#4a5766">規模</text>
+</svg>

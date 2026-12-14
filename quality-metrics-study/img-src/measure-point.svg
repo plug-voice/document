@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="300" fill="#ffffff"/>
+  <rect x="10" y="10" width="160" height="66" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="90.0" y="40.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">入力</text>
+  <text x="90.0" y="57.2" text-anchor="middle" font-size="12" fill="#4a5766">要件、ガイドライン</text>
+  <line x1="172" y1="43" x2="187" y2="43" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="10" y="92" width="160" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="90.0" y="116.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">NTT データ</text>
+  <rect x="190" y="10" width="160" height="66" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="270.0" y="40.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">AI の処理</text>
+  <text x="270.0" y="57.2" text-anchor="middle" font-size="12" fill="#4a5766">要件理解、推論</text>
+  <line x1="352" y1="43" x2="367" y2="43" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="190" y="92" width="160" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="270.0" y="116.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">NTT データ</text>
+  <rect x="370" y="10" width="160" height="66" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="450.0" y="40.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">成果物の検査</text>
+  <text x="450.0" y="57.2" text-anchor="middle" font-size="12" fill="#4a5766">レビュー、試験、静的解析</text>
+  <line x1="532" y1="43" x2="547" y2="43" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="370" y="92" width="160" height="40" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="450.0" y="116.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">ゾーン分析</text>
+  <rect x="370" y="142" width="160" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="450.0" y="166.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">AUMOVIO</text>
+  <rect x="370" y="192" width="160" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="450.0" y="216.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">セゾンテクノロジー</text>
+  <rect x="370" y="242" width="160" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="450.0" y="266.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">NTT データ</text>
+  <rect x="550" y="10" width="160" height="66" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="630.0" y="40.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">取り込んだ後</text>
+  <text x="630.0" y="57.2" text-anchor="middle" font-size="12" fill="#4a5766">取り消し、障害</text>
+  <rect x="550" y="92" width="160" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="630.0" y="116.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">Microsoft</text>
+  <rect x="550" y="142" width="160" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="630.0" y="166.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">Anthropic</text>
+</svg>
