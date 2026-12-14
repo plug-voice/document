@@ -24,6 +24,6 @@ hide:
 | [7. フロー](07-flows.md) | フロー、ステップの種類、作成と公開、バリデーション、ルーチン |
 | [8. 拡張機能](08-extensions.md) | 拡張機能、Office、ブラウザ、追加方法 |
 | [9. 使い分け](09-choosing.md) | 選び方、スキルとフロー、組み合わせ |
-| [10. GitHub Copilot との使い分け](10-copilot.md) | 扱う情報、作業の例、スキルとエージェント |
+| [10. GitHub Copilot との使い分け](10-copilot.md) | 業務の流れ、AWS Quick、GitHub Copilot、迷う場面 |
 
 </div>

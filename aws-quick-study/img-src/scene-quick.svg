@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 328" width="720" height="328" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="328" fill="#ffffff"/>
+  <rect x="10" y="8" width="196" height="56" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="108.0" y="31.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">会議の後</text>
+  <text x="108.0" y="51.3" text-anchor="middle" font-size="12" fill="#4a5766">Teams のコネクタ</text>
+  <rect x="216" y="8" width="494" height="56" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="230" y="28.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="230" y="46.9" text-anchor="start" font-size="14" fill="#1c2733">今日の定例の文字起こしから、決定事項と宿題をまとめて</text>
+  <rect x="10" y="72" width="196" height="56" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="108.0" y="95.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">休み明け</text>
+  <text x="108.0" y="115.3" text-anchor="middle" font-size="12" fill="#4a5766">Outlook、Teams のコネクタ</text>
+  <rect x="216" y="72" width="494" height="56" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="230" y="92.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="230" y="110.9" text-anchor="start" font-size="14" fill="#1c2733">先週のメールと Teams の投稿から、対応が必要なものをまとめて</text>
+  <rect x="10" y="136" width="196" height="56" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="108.0" y="159.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">週次の報告</text>
+  <text x="108.0" y="179.3" text-anchor="middle" font-size="12" fill="#4a5766">スキル、スペース</text>
+  <rect x="216" y="136" width="494" height="56" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="230" y="156.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="230" y="174.9" text-anchor="start" font-size="14" fill="#1c2733">今週の週報を作成して</text>
+  <rect x="10" y="200" width="196" height="56" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="108.0" y="223.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">報告資料の作成</text>
+  <text x="108.0" y="243.3" text-anchor="middle" font-size="12" fill="#4a5766">PowerPoint の拡張機能</text>
+  <rect x="216" y="200" width="494" height="56" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="230" y="220.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="230" y="238.9" text-anchor="start" font-size="14" fill="#1c2733">この週報を、報告会用の 5 枚のスライドにして</text>
+  <rect x="10" y="264" width="196" height="56" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="108.0" y="287.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">技術の調査</text>
+  <text x="108.0" y="307.3" text-anchor="middle" font-size="12" fill="#4a5766">リサーチ</text>
+  <rect x="216" y="264" width="494" height="56" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="230" y="284.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="230" y="302.9" text-anchor="start" font-size="14" fill="#1c2733">通信規格の改訂の内容を調べて、レポートにして</text>
+</svg>
