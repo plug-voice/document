@@ -209,6 +209,58 @@ def phase_gate(narrow):
         s.write("phase-gate-narrow.svg")
 
 
+def process_quality(narrow):
+    hyp = "仮説：正しいプロセスで開発すれば、正しい成果物ができる"
+    if not narrow:
+        s = Svg(720, 190)
+        mini_grid(s, 14, 8, 30)
+        s.text(54, 23, "ゾーン分析が確かめること", 15, True, NAVY, "start")
+        s.label(10, 50, 300, 88, ["レビューと試験が", "適切に行われたか"], "white", 17, sub="量は十分か、誤りを検出できたか", subsize=13)
+        s.arrow(318, 94, 424, 94, NAVY, 2.5)
+        s.text(370, 76, "予測", 15, True, NAVY)
+        s.label(432, 50, 278, 88, "成果物の品質", "gray", 18)
+        s.text(360, 168, hyp, 14, False, MUTED)
+        s.write("process-quality.svg")
+    else:
+        s = Svg(400, 330)
+        mini_grid(s, 14, 8, 28)
+        s.text(52, 22, "ゾーン分析が確かめること", 14, True, NAVY, "start")
+        s.label(10, 46, 380, 84, ["レビューと試験が", "適切に行われたか"], "white", 16, sub="量は十分か、誤りを検出できたか", subsize=13)
+        s.arrow(200, 134, 200, 180, NAVY, 2.5)
+        s.text(214, 157, "予測", 14, True, NAVY, "start")
+        s.label(10, 186, 380, 64, "成果物の品質", "gray", 17)
+        s.text(200, 284, ["仮説：正しいプロセスで開発すれば、", "正しい成果物ができる"], 13, False, MUTED)
+        s.write("process-quality-narrow.svg")
+
+
+def five_m(narrow):
+    rows = [("材料・部品", "ライブラリ、フレームワーク"), ("設備・機械", "開発ツール、システム基盤"), ("作業者", "開発者、テスター"),
+            ("作業方法", "開発標準、規約"), ("検査・測定", "テスト、メトリクス")]
+    if not narrow:
+        s = Svg(720, 300)
+        s.text(95, 18, "開発の条件", 14, True, MUTED)
+        s.text(320, 18, "ソフトウェア開発での例", 14, True, MUTED)
+        for i, (name, ex) in enumerate(rows):
+            y = 34 + i * 52
+            s.label(10, y, 170, 42, name, "human", 16)
+            s.label(190, y, 260, 42, ex, "gray", 15, bold=False)
+        s.path("M462 36 H476 V282 H462", MUTED, 2, arrow=False)
+        s.arrow(476, 159, 502, 159, MUTED, 2)
+        s.label(510, 104, 200, 110, ["過去のプロジェクトと", "そろっている"], "ai", 16, sub=["基準値と比べられる"], subsize=14)
+        s.write("five-m.svg")
+    else:
+        s = Svg(400, 420)
+        y = 8
+        for name, ex in rows:
+            s.label(10, y, 150, 44, name, "human", 15)
+            s.label(168, y, 222, 44, ex, "gray", 13, bold=False)
+            y += 52
+        s.arrow(200, y, 200, y + 30, MUTED, 2)
+        s.label(10, y + 36, 380, 96, ["過去のプロジェクトとそろっている"], "ai", 16, sub=["基準値と比べられる"], subsize=14)
+        s.h = y + 140
+        s.write("five-m-narrow.svg")
+
+
 # ---------------------------------------------------------------- 2章
 def ai_driven(narrow):
     tasks = ["作成", "レビュー", "試験", "承認"]
@@ -236,31 +288,74 @@ def ai_driven(narrow):
         s.write("ai-driven-narrow.svg")
 
 
+def phase_work(narrow):
+    phases = [("設計", "設計書", "作成、レビュー"), ("実装", "コード", "作成、レビュー"), ("試験", "試験項目", "作成、試験")]
+    if not narrow:
+        s = Svg(720, 190)
+        aw, hw, gap = 146, 60, 16
+        x = 11
+        for name, art, work in phases:
+            s.text(x + aw / 2, 18, name, 16, True, MUTED)
+            s.label(x, 36, aw, 80, art, "ai", 17, sub=work, subsize=14)
+            s.arrow(x + aw + 2, 76, x + aw + gap - 3, 76, MUTED, 2)
+            hx = x + aw + gap
+            s.label(hx, 46, hw, 60, "承認", "human", 15)
+            if name != "試験":
+                s.arrow(hx + hw + 2, 76, hx + hw + gap - 3, 76, MUTED, 2)
+            x = hx + hw + gap
+        s.bar(210, 150, 16, 16, TEAL_BG)
+        s.add(f'<rect x="210" y="150" width="16" height="16" rx="3" fill="none" stroke="{TEAL}" stroke-width="1.5"/>')
+        s.text(234, 158, "AI エージェント", 14, True, TEAL_TX, "start")
+        s.bar(400, 150, 16, 16, NAVY)
+        s.text(424, 158, "人", 14, True, NAVY, "start")
+        s.write("phase-work.svg")
+    else:
+        s = Svg(400, 480)
+        y = 8
+        for name, art, work in phases:
+            s.text(60, y + 36, name, 16, True, MUTED)
+            s.label(120, y, 270, 72, art, "ai", 16, sub=work, subsize=13)
+            s.arrow(255, y + 74, 255, y + 92, MUTED, 2)
+            s.label(120, y + 96, 270, 40, "承認", "human", 15)
+            if name != "試験":
+                s.arrow(255, y + 138, 255, y + 152, MUTED, 2)
+            y += 156
+        s.bar(90, y, 14, 14, TEAL_BG)
+        s.add(f'<rect x="90" y="{y}" width="14" height="14" rx="3" fill="none" stroke="{TEAL}" stroke-width="1.5"/>')
+        s.text(110, y + 7, "AI エージェント", 13, True, TEAL_TX, "start")
+        s.bar(250, y, 14, 14, NAVY)
+        s.text(270, y + 7, "人", 13, True, NAVY, "start")
+        s.h = y + 24
+        s.write("phase-work-narrow.svg")
+
+
 # ---------------------------------------------------------------- 3章
 def premises(narrow):
-    cols = [("指摘件数", ["人のレビュー", "AI のレビュー"]), ("規模", ["人が作成したコード", "AI が作成したコード"]), ("基準値", ["人の開発の実績", "まだ実績がない"])]
+    cols = [(["レビュー・試験の", "量と誤りの件数"], ["人のレビュー・試験", "AI のレビュー・試験"]),
+            (["規模"], ["人が作成した成果物", "AI が作成した成果物"]),
+            (["基準値"], ["人の開発の実績", "まだ実績がない"])]
     if not narrow:
-        s = Svg(720, 250)
-        xs, ws = [200, 400, 620], [140, 170, 160]
+        s = Svg(720, 262)
+        xs, ws = [210, 410, 625], [180, 170, 160]
         for i, (t, _) in enumerate(cols):
-            s.label(xs[i] - ws[i] / 2, 14, ws[i], 46, t, "white", 17)
-        s.text(292, 37, "÷", 24, True, NAVY)
-        s.text(512, 37, "比べる", 14, True, NAVY)
+            s.label(xs[i] - ws[i] / 2, 10, ws[i], 58, t, "white", 16)
+        s.text(312, 39, "÷", 24, True, NAVY)
+        s.text(520, 39, "比べる", 14, True, NAVY)
         for r, (name, st) in enumerate([("これまで", "human"), ("AI 駆動開発", "ai")]):
-            y = 92 + r * 76
-            s.text(118, y + 29, name, 15, True, NAVY if r == 0 else TEAL_TX, "end")
+            y = 100 + r * 76
+            s.text(108, y + 29, name, 15, True, NAVY if r == 0 else TEAL_TX, "end")
             for i, (t, vals) in enumerate(cols):
                 style = "red" if (r == 1 and i == 2) else st
                 s.label(xs[i] - ws[i] / 2, y, ws[i], 58, vals[r], style, 15)
         s.write("premises.svg")
     else:
-        s = Svg(400, 470)
-        s.text(200, 18, "指摘件数 ÷ 規模 を、基準値と比べる", 15, True, NAVY)
+        s = Svg(400, 500)
+        s.text(200, 18, "量と件数 ÷ 規模 を、基準値と比べる", 15, True, NAVY)
         s.text(103, 52, "これまで", 13, True, NAVY)
         s.text(297, 52, "AI 駆動開発", 13, True, TEAL_TX)
         y = 68
         for i, (t, vals) in enumerate(cols):
-            s.label(10, y, 380, 36, t, "white", 16)
+            s.label(10, y, 380, 36, "".join(t), "white", 15)
             s.label(10, y + 44, 186, 66, vals[0], "human", 14)
             s.label(204, y + 44, 186, 66, vals[1], "red" if i == 2 else "ai", 14)
             y += 130
@@ -301,304 +396,179 @@ def density_example(narrow):
         s.write("density-example-narrow.svg")
 
 
-def review_findings(narrow):
-    bars = [("導入前", 16, LIGHT), ("導入後", 54, TEAL)]
+def _zone(s, gx, gy, cw, ch, xname, yname, fs):
+    # 3×3 の格子。中央が、基準値の範囲
+    gw, gh = cw * 3, ch * 3
+    s.add(f'<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" fill="#ffffff" stroke="{NAVY}" stroke-width="2"/>')
+    s.add(f'<rect x="{gx + cw}" y="{gy + ch}" width="{cw}" height="{ch}" fill="{TEAL_BG}" stroke="none"/>')
+    for i in (1, 2):
+        s.line(gx + cw * i, gy, gx + cw * i, gy + gh, NAVY, 1.5, dash=True)
+        s.line(gx, gy + ch * i, gx + gw, gy + ch * i, NAVY, 1.5, dash=True)
+    s.text(gx + cw, gy + gh + 14, "下限", 12, False, MUTED)
+    s.text(gx + cw * 2, gy + gh + 14, "上限", 12, False, MUTED)
+    s.text(gx - 6, gy + ch * 2, "下限", 12, False, MUTED, "end")
+    s.text(gx - 6, gy + ch, "上限", 12, False, MUTED, "end")
+    s.text(gx + gw, gy + gh + 38, xname + " →", fs, True, NAVY, "end")
+    s.text(gx, gy - 14, "↑ " + yname, fs, True, NAVY, "start")
+
+
+def _dot(s, x, y, color, r=8):
+    s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{color}" stroke="#ffffff" stroke-width="2"/>')
+
+
+def zone_shift_review(narrow):
+    a = ["人のレビュー工数だけを数える", "レビュー密度が下限を下回る"]
+    b = ["AI のレビューの指摘も数える", "レビュー指摘率が上限を超える"]
     if not narrow:
-        s = Svg(720, 170)
-        s.text(360, 18, "実質的な指摘が付いたプルリクエストの割合（AI のレビューの導入前後）", 15, True, NAVY)
-        for i, (name, v, col) in enumerate(bars):
-            y = 44 + i * 58
-            s.text(150, y + 20, name, 16, True, INK, "end")
-            s.bar(164, y, 460, 40, GRAY_BG)
-            s.bar(164, y, 460 * v / 100, 40, col)
-            s.text(164 + 460 * v / 100 + 8, y + 20, f"{v}%", 18, True, TEAL_TX if i == 1 else MUTED, "start")
-        s.write("review-findings.svg")
+        s = Svg(720, 290)
+        gx, gy, cw, ch = 262, 40, 72, 62
+        s.text(14, 18, "例", 15, True, MUTED, "start")
+        _zone(s, gx, gy, cw, ch, "レビュー密度", "レビュー指摘率", 15)
+        cx, cy = gx + cw * 1.5, gy + ch * 1.5
+        s.arrow(cx - 12, cy, cx - cw + 12, cy, RED, 2.5)
+        s.arrow(cx, cy - 12, cx, cy - ch + 12, RED, 2.5)
+        _dot(s, cx, cy, NAVY)
+        _dot(s, cx - cw, cy, RED)
+        _dot(s, cx, cy - ch, RED)
+        s.text(cx + 14, cy + 20, "これまで", 12, True, NAVY, "start")
+        s.text(gx - 44, cy - 10, a[0], 14, True, INK, "end")
+        s.text(gx - 44, cy + 12, a[1], 13, False, RED, "end")
+        s.text(gx + cw * 3 + 16, cy - ch - 10, b[0], 14, True, INK, "start")
+        s.text(gx + cw * 3 + 16, cy - ch + 12, b[1], 13, False, RED, "start")
+        s.write("zone-shift-review.svg")
     else:
-        s = Svg(400, 190)
-        s.text(200, 16, "実質的な指摘が付いた", 14, True, NAVY)
-        s.text(200, 36, "プルリクエストの割合", 14, True, NAVY)
-        for i, (name, v, col) in enumerate(bars):
-            y = 60 + i * 58
-            s.text(76, y + 20, name, 14, True, INK, "end")
-            s.bar(86, y, 250, 40, GRAY_BG)
-            s.bar(86, y, 250 * v / 100, 40, col)
-            s.text(86 + 250 * v / 100 + 6, y + 20, f"{v}%", 16, True, TEAL_TX if i == 1 else MUTED, "start")
-        s.write("review-findings-narrow.svg")
+        s = Svg(400, 370)
+        gx, gy, cw, ch = 100, 40, 66, 56
+        s.text(10, 16, "例", 14, True, MUTED, "start")
+        _zone(s, gx, gy, cw, ch, "レビュー密度", "レビュー指摘率", 14)
+        cx, cy = gx + cw * 1.5, gy + ch * 1.5
+        s.arrow(cx - 12, cy, cx - cw + 12, cy, RED, 2.5)
+        s.arrow(cx, cy - 12, cx, cy - ch + 12, RED, 2.5)
+        _dot(s, cx, cy, NAVY)
+        _dot(s, cx - cw, cy, RED, 10)
+        _dot(s, cx, cy - ch, RED, 10)
+        s.text(cx - cw, cy, "1", 12, True, "#ffffff")
+        s.text(cx, cy - ch, "2", 12, True, "#ffffff")
+        y = gy + ch * 3 + 66
+        for n, (t1, t2) in enumerate([a, b]):
+            _dot(s, 22, y + 8, RED, 10)
+            s.text(22, y + 8, str(n + 1), 12, True, "#ffffff")
+            s.text(40, y, t1, 14, True, INK, "start")
+            s.text(40, y + 20, t2, 13, False, RED, "start")
+            y += 54
+        s.h = y - 8
+        s.write("zone-shift-review-narrow.svg")
 
 
-def review_bottleneck(narrow):
+def zone_shift_test(narrow):
+    a = ["AI エージェントが試験項目を作成する", "試験密度が上限を超える"]
     if not narrow:
-        s = Svg(720, 200)
-        s.label(10, 50, 150, 80, "AI エージェント", "ai", 17)
-        s.arrow(166, 90, 210, 90, TEAL)
-        for i in range(12):
-            cx, cy = 222 + (i % 6) * 54, 44 + (i // 6) * 54
-            s.box(cx, cy, 44, 44, "outline", rx=6)
-            s.text(cx + 22, cy + 22, "変更", 11, False, MUTED)
-        s.text(380, 176, "レビューを待つ変更", 15, True, MUTED)
-        s.arrow(552, 90, 596, 90, MUTED)
-        s.label(604, 50, 106, 80, ["人の", "レビュー"], "human", 17)
-        s.write("review-bottleneck.svg")
+        s = Svg(720, 290)
+        gx, gy, cw, ch = 180, 40, 72, 62
+        s.text(14, 18, "例", 15, True, MUTED, "start")
+        _zone(s, gx, gy, cw, ch, "試験密度", "試験誤り検出率", 15)
+        cx, cy = gx + cw * 1.5, gy + ch * 1.5
+        s.arrow(cx + 12, cy, cx + cw - 12, cy, RED, 2.5)
+        _dot(s, cx, cy, NAVY)
+        _dot(s, cx + cw, cy, RED)
+        s.text(cx - 14, cy + 20, "これまで", 12, True, NAVY, "end")
+        s.text(gx + cw * 3 + 20, cy - 10, a[0], 14, True, INK, "start")
+        s.text(gx + cw * 3 + 20, cy + 12, a[1], 13, False, RED, "start")
+        s.write("zone-shift-test.svg")
     else:
-        s = Svg(400, 400)
-        s.label(110, 8, 180, 60, "AI エージェント", "ai", 17)
-        s.arrow(200, 72, 200, 100, TEAL)
-        for i in range(12):
-            cx, cy = 62 + (i % 6) * 48, 110 + (i // 6) * 50
-            s.box(cx, cy, 40, 40, "outline", rx=6)
-            s.text(cx + 20, cy + 20, "変更", 10, False, MUTED)
-        s.text(200, 228, "レビューを待つ変更", 15, True, MUTED)
-        s.arrow(200, 244, 200, 290, MUTED)
-        s.label(130, 298, 140, 80, ["人の", "レビュー"], "human", 17)
-        s.write("review-bottleneck-narrow.svg")
+        s = Svg(400, 320)
+        gx, gy, cw, ch = 100, 40, 66, 56
+        s.text(10, 16, "例", 14, True, MUTED, "start")
+        _zone(s, gx, gy, cw, ch, "試験密度", "試験誤り検出率", 14)
+        cx, cy = gx + cw * 1.5, gy + ch * 1.5
+        s.arrow(cx + 12, cy, cx + cw - 12, cy, RED, 2.5)
+        _dot(s, cx, cy, NAVY)
+        _dot(s, cx + cw, cy, RED)
+        y = gy + ch * 3 + 66
+        s.text(200, y, a[0], 14, True, INK)
+        s.text(200, y + 20, a[1], 13, False, RED)
+        s.h = y + 36
+        s.write("zone-shift-test-narrow.svg")
 
 
-# ---------------------------------------------------------------- 4章 AUMOVIO
-def metric_form(narrow):
-    rows = [("ゾーン分析", "レビュー指摘率", "指摘件数", "規模", "human"),
-            ("AUMOVIO", "関数あたりの規則違反数", "規則違反数", "関数の数", "ai")]
+# ---------------------------------------------------------------- 4章 NTT データ
+def viewpoint_coverage(narrow):
+    heads = [["画面", "レイアウト"], ["画面遷移"], ["入力", "チェック"], ["DB 更新"], ["ログ出力"]]
+    rows = [("検索機能", [10, 3, 0, 0, 5]), ("登録機能", [15, 5, 10, 10, 10]), ("更新機能", [15, 5, 5, 10, 10]), ("削除機能", [10, 5, 5, 5, 5])]
+    mark = {(0, 2), (2, 2)}   # 漏れの可能性がある箇所
+    note = "0 件や、ほかより少ない箇所に、試験の漏れがないかを確認する"
+
+    def table(s, x0, y0, c0, cw, hh, rh, fs):
+        s.box(x0, y0, c0 + cw * 5, hh + rh * 4, "plain", rx=4)
+        for c, h in enumerate(heads):
+            s.text(x0 + c0 + cw * c + cw / 2, y0 + hh / 2, h, fs - 2, True, MUTED, lh=(fs - 2) * 1.25)
+        for r, (name, vals) in enumerate(rows):
+            y = y0 + hh + rh * r
+            s.line(x0, y, x0 + c0 + cw * 5, y, GRAY_LN, 1)
+            s.text(x0 + c0 / 2, y + rh / 2, name, fs - 1, True, INK)
+            for c, v in enumerate(vals):
+                cx = x0 + c0 + cw * c
+                if (r, c) in mark:
+                    s.add(f'<rect x="{cx + 4}" y="{y + 4}" width="{cw - 8}" height="{rh - 8}" rx="4" fill="{AMBER_BG}" stroke="{AMBER}" stroke-width="1.5"/>')
+                s.text(cx + cw / 2, y + rh / 2, str(v), fs, (r, c) in mark, "#7a4d0f" if (r, c) in mark else INK)
+
     if not narrow:
-        s = Svg(720, 220)
-        s.text(410, 20, "見つかった件数", 15, True, MUTED)
-        s.text(620, 20, "規模", 15, True, MUTED)
-        for r, (who, metric, num, den, st) in enumerate(rows):
-            y = 42 + r * 88
-            s.label(10, y, 280, 70, metric, st, 17, sub=who, subsize=14)
-            s.text(307, y + 35, "＝", 22, True, NAVY)
-            s.label(326, y + 6, 168, 58, num, "amber", 16)
-            s.text(515, y + 35, "÷", 22, True, NAVY)
-            s.label(536, y + 6, 168, 58, den, "gray", 16)
-        s.write("metric-form.svg")
+        s = Svg(720, 280)
+        s.text(10, 16, "観点カバレッジ", 16, True, NAVY, "start")
+        s.text(140, 17, "テスト対象 × テスト観点の試験の件数", 13, False, MUTED, "start")
+        table(s, 10, 34, 86, 66, 46, 36, 15)
+        s.text(10, 250, note, 13, False, MUTED, "start")
+        s.text(462, 16, "DDP（欠陥検出率）", 16, True, NAVY, "start")
+        s.box(462, 34, 248, 120, "white")
+        s.text(586, 70, "その工程で検出したバグ", 15, True, INK)
+        s.line(478, 94, 694, 94, NAVY, 2)
+        s.text(586, 120, "その工程で検出すべきだったバグ", 14, True, INK)
+        s.text(586, 190, ["後工程で見つかるバグが", "増えると下がる"], 13, False, MUTED)
+        s.write("viewpoint-coverage.svg")
     else:
-        s = Svg(400, 340)
-        y = 8
-        for who, metric, num, den, st in rows:
-            s.label(10, y, 380, 64, metric, st, 16, sub=who, subsize=13)
-            s.text(24, y + 106, "＝", 20, True, NAVY)
-            s.label(46, y + 78, 150, 56, num, "amber", 15, sub="見つかった件数", subsize=12)
-            s.text(210, y + 106, "÷", 20, True, NAVY)
-            s.label(226, y + 78, 164, 56, den, "gray", 15, sub=None if den == "規模" else "規模", subsize=12)
-            y += 166
-        s.write("metric-form-narrow.svg")
+        s = Svg(400, 470)
+        s.text(10, 14, "観点カバレッジ", 15, True, NAVY, "start")
+        s.text(10, 36, "テスト対象 × テスト観点の試験の件数", 12, False, MUTED, "start")
+        table(s, 8, 50, 74, 62, 42, 34, 13)
+        s.text(200, 250, ["0 件や、ほかより少ない箇所に、", "試験の漏れがないかを確認する"], 12, False, MUTED)
+        s.text(10, 296, "DDP（欠陥検出率）", 15, True, NAVY, "start")
+        s.box(10, 312, 380, 104, "white")
+        s.text(200, 342, "その工程で検出したバグ", 14, True, INK)
+        s.line(40, 364, 360, 364, NAVY, 2)
+        s.text(200, 388, "その工程で検出すべきだったバグ", 14, True, INK)
+        s.text(200, 444, "後工程で見つかるバグが増えると下がる", 12, False, MUTED)
+        s.write("viewpoint-coverage-narrow.svg")
 
 
-def violations(narrow):
-    lo, hi, human, top = 1.22, 1.80, 2.45, 3.0
+def ntt_policy(narrow):
+    steps = [(["小規模な", "事前の検証"], "gray"), (["品質評価の方法と", "基準を定める"], "white"),
+             (["開発しながら", "データを蓄積する"], "gray"), (["分析して、方法と", "基準を見直す"], "gray")]
     if not narrow:
-        s = Svg(720, 170)
-        s.text(360, 18, "関数あたりの規則違反数（C、コーディング規則）", 15, True, NAVY)
-        x0, w = 214, 420
-        y = 44
-        s.text(200, y + 20, "AI が生成したコード", 15, True, INK, "end")
-        s.bar(x0, y, w, 40, GRAY_BG)
-        s.bar(x0, y, w * hi / top, 40, "#9fd0cc")
-        s.bar(x0, y, w * lo / top, 40, TEAL)
-        s.text(x0 + w * hi / top + 8, y + 20, "1.22〜1.80", 17, True, TEAL_TX, "start")
-        y = 104
-        s.text(200, y + 20, "人が書いた量産コード", 15, True, INK, "end")
-        s.bar(x0, y, w, 40, GRAY_BG)
-        s.bar(x0, y, w * human / top, 40, LIGHT)
-        s.text(x0 + w * human / top + 8, y + 20, "2.45", 17, True, MUTED, "start")
-        s.write("violations.svg")
-    else:
-        s = Svg(400, 210)
-        s.text(200, 16, "関数あたりの規則違反数", 14, True, NAVY)
-        s.text(200, 36, "（C、コーディング規則）", 13, False, NAVY)
-        x0, w = 10, 290
-        y = 56
-        s.text(10, y + 8, "AI が生成したコード", 13, True, INK, "start")
-        s.bar(x0, y + 20, w, 36, GRAY_BG)
-        s.bar(x0, y + 20, w * hi / top, 36, "#9fd0cc")
-        s.bar(x0, y + 20, w * lo / top, 36, TEAL)
-        s.text(x0 + w * hi / top + 6, y + 38, "1.22〜1.80", 15, True, TEAL_TX, "start")
-        y = 132
-        s.text(10, y + 8, "人が書いた量産コード", 13, True, INK, "start")
-        s.bar(x0, y + 20, w, 36, GRAY_BG)
-        s.bar(x0, y + 20, w * human / top, 36, LIGHT)
-        s.text(x0 + w * human / top + 6, y + 38, "2.45", 15, True, MUTED, "start")
-        s.write("violations-narrow.svg")
-
-
-def violation_count(narrow):
-    rows = [("人が書いたコード", ["NULL でないことを呼び出し元で", "保証し、関数の中では確認しない"], "違反と数える", "human", "amber"),
-            ("AI が生成したコード", ["関数ごとに", "NULL かどうかを確認する"], "違反と数えない", "ai", "plain")]
-    if not narrow:
-        s = Svg(720, 230)
-        s.text(360, 20, "コードの書き方", 15, True, MUTED)
-        s.text(618, 20, "検査の結果", 15, True, MUTED)
-        for r, (who, how, res, st, rst) in enumerate(rows):
-            y = 42 + r * 94
-            s.label(10, y, 170, 76, who.replace("コード", "") if False else who, st, 15)
-            s.label(196, y, 328, 76, how, "gray", 15, bold=False)
-            s.arrow(528, y + 38, 546, y + 38, MUTED, 2)
-            s.label(552, y, 158, 76, res, rst, 16)
-        s.write("violation-count.svg")
-    else:
-        s = Svg(400, 400)
-        y = 8
-        for who, how, res, st, rst in rows:
-            s.label(10, y, 380, 44, who, st, 16)
-            s.label(10, y + 52, 380, 68, how, "gray", 14, bold=False)
-            s.arrow(200, y + 124, 200, y + 140, MUTED, 2)
-            s.label(90, y + 144, 220, 40, "検査：" + res, rst, 15)
-            y += 200
-        s.write("violation-count-narrow.svg")
-
-
-# ---------------------------------------------------------------- 5章 Microsoft
-def revert(narrow):
-    steps = [("変更を作成", "ai"), ("レビュー", "gray"), ("マージ", "gray"), ("問題が見つかる", "amber"), ("取り消し", "red")]
-    if not narrow:
-        s = Svg(720, 190)
-        w, gap = 124, 22
+        s = Svg(720, 160)
+        w, gap = 160, 20
         for i, (t, st) in enumerate(steps):
             x = 10 + i * (w + gap)
-            s.label(x, 16, w, 58, t, st, 15)
-            if i < 4:
-                s.arrow(x + w + 2, 45, x + w + gap - 3, 45, MUTED, 2)
-        s.label(110, 112, 190, 56, "取り消しの割合", "white", 16)
-        s.text(318, 140, "＝", 22, True, NAVY)
-        s.label(338, 112, 170, 56, ["取り消した", "変更の件数"], "red", 14)
-        s.text(526, 140, "÷", 22, True, NAVY)
-        s.label(546, 112, 164, 56, ["マージした", "変更の件数"], "gray", 14)
-        s.write("revert.svg")
-    else:
-        s = Svg(400, 500)
-        y = 8
-        for i, (t, st) in enumerate(steps):
-            s.label(90, y, 220, 46, t, st, 15)
-            if i < 4:
-                s.arrow(200, y + 48, 200, y + 66, MUTED, 2)
-            y += 70
-        y += 6
-        s.label(10, y, 380, 44, "取り消しの割合", "white", 16)
-        s.text(24, y + 86, "＝", 20, True, NAVY)
-        s.label(46, y + 56, 150, 60, ["取り消した", "変更の件数"], "red", 14)
-        s.text(210, y + 86, "÷", 20, True, NAVY)
-        s.label(226, y + 56, 164, 60, ["マージした", "変更の件数"], "gray", 14)
-        s.h = y + 126
-        s.write("revert-narrow.svg")
-
-
-def revert_rate(narrow):
-    bars = [("AI エージェントが作成した変更", ["AI エージェントが", "作成した変更"], 0.6, "535件のうち3件", TEAL),
-            ("それ以外の変更", ["それ以外の変更"], 0.8, "4,251件のうち33件", LIGHT)]
-    if not narrow:
-        s = Svg(720, 170)
-        s.text(360, 18, "マージした変更のうち、取り消した変更の割合", 15, True, NAVY)
-        for i, (name, _, v, n, col) in enumerate(bars):
-            y = 44 + i * 60
-            s.text(250, y + 20, name, 15, True, INK, "end")
-            s.bar(264, y, 240, 40, GRAY_BG)
-            s.bar(264, y, 240 * v / 1.0, 40, col)
-            s.text(264 + 240 * v + 10, y + 20, f"{v}%", 18, True, TEAL_TX if i == 0 else MUTED, "start")
-            s.text(710, y + 20, n, 13, False, MUTED, "end")
-        s.write("revert-rate.svg")
-    else:
-        s = Svg(400, 220)
-        s.text(200, 16, "マージした変更のうち、", 14, True, NAVY)
-        s.text(200, 36, "取り消した変更の割合", 14, True, NAVY)
-        for i, (name, _, v, n, col) in enumerate(bars):
-            y = 58 + i * 80
-            s.text(10, y + 8, name, 13, True, INK, "start")
-            s.text(390, y + 8, n, 12, False, MUTED, "end")
-            s.bar(10, y + 22, 300, 36, GRAY_BG)
-            s.bar(10, y + 22, 300 * v / 1.0, 36, col)
-            s.text(10 + 300 * v + 8, y + 40, f"{v}%", 15, True, TEAL_TX if i == 0 else MUTED, "start")
-        s.write("revert-rate-narrow.svg")
-
-
-# ---------------------------------------------------------------- 6章 Anthropic
-def revert_trend(narrow):
-    bars = [("2026年6月", 4.9, LIGHT, MUTED), ("2026年10月", 1.6, TEAL, TEAL_TX)]
-    if not narrow:
-        s = Svg(720, 200)
-        s.text(360, 18, "マージした変更 1,000件あたりの取り消しの件数", 15, True, NAVY)
-        for i, (name, v, col, tc) in enumerate(bars):
-            y = 44 + i * 58
-            s.text(150, y + 20, name, 15, True, INK, "end")
-            s.bar(164, y, 440, 40, GRAY_BG)
-            s.bar(164, y, 440 * v / 6, 40, col)
-            s.text(164 + 440 * v / 6 + 8, y + 20, f"{v}件", 18, True, tc, "start")
-        s.text(360, 180, "この間に、マージした変更の件数は 7倍超に増えた", 14, True, NAVY)
-        s.write("revert-trend.svg")
-    else:
-        s = Svg(400, 250)
-        s.text(200, 16, "マージした変更 1,000件あたりの", 14, True, NAVY)
-        s.text(200, 36, "取り消しの件数", 14, True, NAVY)
-        for i, (name, v, col, tc) in enumerate(bars):
-            y = 58 + i * 74
-            s.text(10, y + 8, name, 13, True, INK, "start")
-            s.bar(10, y + 20, 300, 36, GRAY_BG)
-            s.bar(10, y + 20, 300 * v / 6, 36, col)
-            s.text(10 + 300 * v / 6 + 6, y + 38, f"{v}件", 15, True, tc, "start")
-        s.text(200, 214, "この間に、マージした変更の件数は", 13, True, NAVY)
-        s.text(200, 234, "7倍超に増えた", 13, True, NAVY)
-        s.write("revert-trend-narrow.svg")
-
-
-def outcome_loop(narrow):
-    steps = [(["マージした後の", "結果を測る"], "障害、不具合、取り消し", "amber"),
-             (["基準値と", "比べる"], "毎日", "white"),
-             (["原因を", "調べる"], "基準値から外れたとき", "gray"),
-             (["変更の承認の", "方法を見直す"], None, "ai")]
-    if not narrow:
-        s = Svg(720, 220)
-        w, gap = 156, 24
-        for i, (t, sub, st) in enumerate(steps):
-            x = 12 + i * (w + gap)
-            s.label(x, 20, w, 70, t, st, 15)
-            if sub:
-                s.text(x + w / 2, 108, sub, 13, False, MUTED)
+            s.label(x, 14, w, 72, t, st, 15)
             if i < 3:
-                s.arrow(x + w + 2, 55, x + w + gap - 3, 55, MUTED, 2)
-        s.path(f"M{12 + 3 * (w + gap) + w / 2} 94 V170 H{12 + w / 2} V128", NAVY, 2.5)
-        s.text(360, 196, "次の変更に反映する", 14, True, NAVY)
-        s.write("outcome-loop.svg")
-    else:
-        s = Svg(400, 440)
-        y = 8
-        for i, (t, sub, st) in enumerate(steps):
-            s.label(60, y, 240, 70, "".join(t), st, 15, sub=sub, subsize=12)
-            if i < 3:
-                s.arrow(180, y + 72, 180, y + 96, MUTED, 2)
-            y += 100
-        s.path("M300 343 H350 V43 H306", NAVY, 2.5)
-        s.add(f'<text x="372" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="{NAVY}" transform="rotate(90 372 193)">次の変更に反映する</text>')
-        s.h = 392
-        s.write("outcome-loop-narrow.svg")
-
-
-# ---------------------------------------------------------------- 7章 セゾンテクノロジー
-def saison_actor(narrow):
-    steps = [("開発・QA", "正しく動くか、意図どおりか", "gray"), ("製品検査", "初見でわかるか、用語がそろっているか", "white"), ("社内実利用", "実際の使われ方", "gray")]
-    if not narrow:
-        s = Svg(720, 190)
-        for i, (n, sub, st) in enumerate(steps):
-            x = 10 + i * 226
-            s.label(x, 20, 196, 70, n, st, 17)
-            s.text(x + 98, 112, sub if len(sub) < 14 else [sub.split("、")[0] + "、", sub.split("、")[1]], 13, False, MUTED)
-            if i < 2:
-                s.arrow(x + 198, 55, x + 224, 55, MUTED, 2)
-        s.text(10 + 226 + 98, 166, "開発部門から独立して出荷の可否を判定", 13, True, NAVY)
-        s.write("saison-actor.svg")
+                s.arrow(x + w + 2, 50, x + w + gap - 3, 50, MUTED, 2)
+        x2, x4 = 10 + (w + gap) + w / 2, 10 + 3 * (w + gap) + w / 2
+        s.path(f"M{x4} 88 V124 H{x2} V92", MUTED, 2, dash=True)
+        s.text((x2 + x4) / 2, 142, "繰り返す", 13, True, MUTED)
+        s.write("ntt-policy.svg")
     else:
         s = Svg(400, 400)
         y = 8
-        for i, (n, sub, st) in enumerate(steps):
-            extra = "開発部門から独立して出荷の可否を判定" if i == 1 else None
-            subl = [sub] if len(sub) < 18 else [sub.split("、")[0] + "、", sub.split("、")[1]]
-            h = 84 if extra else 70
-            s.label(10, y, 380, h + (16 if len(subl) > 1 else 0), n, st, 17, sub=subl + ([extra] if extra else []), subsize=12)
-            y += h + (16 if len(subl) > 1 else 0)
-            if i < 2:
-                s.arrow(200, y + 2, 200, y + 26, MUTED, 2)
-                y += 30
-        s.h = y + 8
-        s.write("saison-actor-narrow.svg")
+        for i, (t, st) in enumerate(steps):
+            s.label(70, y, 260, 64, t, st, 15)
+            if i < 3:
+                s.arrow(200, y + 66, 200, y + 88, MUTED, 2)
+            y += 92
+        s.path(f"M330 {8 + 3 * 92 + 32} H366 V{8 + 92 + 32} H334", MUTED, 2, dash=True)
+        s.text(366, 8 + 3 * 92 + 52, "繰り返す", 12, True, MUTED, "end")
+        s.h = y - 20
+        s.write("ntt-policy-narrow.svg")
 
 
-# ---------------------------------------------------------------- 8章 NTT データ
 def three_layer(narrow):
     layers = [("入力品質", "要件、ガイドライン", ["曖昧語出現率", "矛盾率"], "human"),
               ("AI プロセス品質", "AI の要件理解、推論", ["要件理解正確度", "推論正確性"], "ai"),
@@ -709,69 +679,312 @@ def release_judge(narrow):
         s.write("release-judge-narrow.svg")
 
 
-# ---------------------------------------------------------------- 9章
-def measure_point(narrow):
-    stages = [("入力", "要件、ガイドライン", ["NTT データ"]),
-              ("AI の処理", "要件理解、推論", ["NTT データ"]),
-              ("成果物の検査", "レビュー、試験、静的解析", ["ゾーン分析", "AUMOVIO", "セゾンテクノロジー", "NTT データ"]),
-              ("取り込んだ後", "取り消し、障害", ["Microsoft", "Anthropic"])]
+# ---------------------------------------------------------------- 5章 NEC
+def two_tier(narrow):
+    rows = [("共通指標", ["工数に応じた品質指標、欠陥検出率、", "DORA の 4Keys"], "組織で維持する", "human"),
+            ("個別指標", ["開発ツールやプロジェクトに", "特有の挙動を捉える指標"], "現場が磨く", "white")]
     if not narrow:
-        s = Svg(720, 300)
-        w, gap = 160, 20
-        for i, (name, sub, who) in enumerate(stages):
-            x = 10 + i * (w + gap)
-            s.label(x, 10, w, 66, name, "white" if i == 2 else "gray", 15, sub=sub, subsize=12)
-            if i < 3:
-                s.arrow(x + w + 2, 43, x + w + gap - 3, 43, MUTED, 2)
-            for j, n in enumerate(who):
-                s.label(x, 92 + j * 50, w, 40, n, "human" if n == "ゾーン分析" else "ai", 14)
-        s.write("measure-point.svg")
+        s = Svg(720, 190)
+        s.text(340, 16, "指標の内容", 14, True, MUTED)
+        s.text(620, 16, "扱い", 14, True, MUTED)
+        for r, (name, ex, how, st) in enumerate(rows):
+            y = 32 + r * 78
+            s.label(10, y, 150, 64, name, st, 17)
+            s.label(170, y, 340, 64, ex, "gray", 14, bold=False)
+            s.label(530, y, 180, 64, how, "plain", 15)
+        s.write("two-tier.svg")
+    else:
+        s = Svg(400, 330)
+        y = 8
+        for name, ex, how, st in rows:
+            s.label(10, y, 380, 40, name, st, 16)
+            s.label(10, y + 46, 380, 60, ex, "gray", 13, bold=False)
+            s.label(10, y + 112, 380, 36, how, "plain", 14)
+            y += 162
+        s.h = y - 6
+        s.write("two-tier-narrow.svg")
+
+
+def screening(narrow):
+    if not narrow:
+        s = Svg(720, 200)
+        s.text(96, 16, "データの役割", 14, True, MUTED)
+        s.label(10, 32, 172, 64, "合格判定", "gray", 16)
+        s.label(204, 32, 150, 64, "定量データ", "plain", 15, bold=False)
+        s.arrow(358, 64, 384, 64, MUTED, 2)
+        s.label(390, 32, 320, 64, "合格かどうかを判定する", "plain", 15, bold=False)
+        s.label(10, 116, 172, 68, ["リスクの", "スクリーニング"], "ai", 16)
+        s.label(204, 116, 150, 68, ["定量データ、", "定性的なリスク情報"], "plain", 14, bold=False)
+        s.arrow(358, 150, 384, 150, MUTED, 2)
+        s.label(390, 116, 140, 68, ["点検する", "箇所を選ぶ"], "plain", 15, bold=False)
+        s.arrow(534, 150, 560, 150, MUTED, 2)
+        s.label(566, 116, 144, 68, ["専門家が", "現物を確認する"], "human", 15)
+        s.write("screening.svg")
     else:
         s = Svg(400, 500)
-        y = 8
-        for i, (name, sub, who) in enumerate(stages):
-            n = len(who)
-            h = max(70, n * 34 + (n - 1) * 6)
-            s.label(10, y, 180, h, name, "white" if i == 2 else "gray", 14, sub=sub, subsize=11)
-            for j, nm in enumerate(who):
-                yy = y + (h - n * 34 - (n - 1) * 6) / 2 + j * 40
-                s.label(204, yy, 186, 34, nm, "human" if nm == "ゾーン分析" else "ai", 13)
-            if i < 3:
-                s.arrow(100, y + h + 2, 100, y + h + 18, MUTED, 2)
-            y += h + 22
-        s.h = y - 14
-        s.write("measure-point-narrow.svg")
+        s.label(10, 8, 380, 40, "合格判定", "gray", 16)
+        s.label(60, 56, 280, 44, "定量データ", "plain", 14, bold=False)
+        s.arrow(200, 102, 200, 118, MUTED, 2)
+        s.label(60, 122, 280, 44, "合格かどうかを判定する", "plain", 14, bold=False)
+        s.label(10, 196, 380, 40, "リスクのスクリーニング", "ai", 16)
+        s.label(60, 244, 280, 60, ["定量データ、", "定性的なリスク情報"], "plain", 14, bold=False)
+        s.arrow(200, 306, 200, 322, MUTED, 2)
+        s.label(60, 326, 280, 44, "点検する箇所を選ぶ", "plain", 14, bold=False)
+        s.arrow(200, 372, 200, 388, MUTED, 2)
+        s.label(60, 392, 280, 48, "専門家が現物を確認する", "human", 15)
+        s.h = 450
+        s.write("screening-narrow.svg")
 
 
-def baseline_source(narrow):
-    left = ("ゾーン分析", "過去のプロジェクトの実績")
-    right = [("AUMOVIO", "人が書いた量産コード"), ("Microsoft", "同じ期間のそれ以外の変更"),
-             ("Anthropic", "自社の以前の値"), ("NTT データ", "正常なケースの分布")]
+# ---------------------------------------------------------------- 6章 日立システムズ
+def cl_density(narrow):
+    dens = [("AI 活用前", 20.2), ("AI 活用後", 58.1)]
+    comp = [("AI 活用前", [90.9, 5.8, 3.3]), ("AI 活用後", [76.6, 7.1, 16.2])]
+    cols = [LIGHT, AMBER, TEAL]
+    names = ["正常値", "異常値", "境界・限界値"]
+
+    def stacked(s, x0, y, w, h, vals, fs):
+        x = x0
+        for v, col in zip(vals, cols):
+            bw = w * v / 100
+            s.add(f'<rect x="{x:.1f}" y="{y}" width="{bw:.1f}" height="{h}" fill="{col}"/>')
+            if bw > 34:
+                s.text(x + bw / 2, y + h / 2, f"{v}", fs, True, "#ffffff" if col != LIGHT else INK)
+            x += bw
+
+    def legend(s, x, y, fs, step):
+        for n, col in zip(names, cols):
+            s.bar(x, y, 14, 14, col)
+            s.text(x + 20, y + 7, n, fs, False, INK, "start")
+            x += step[names.index(n)]
+
     if not narrow:
-        s = Svg(720, 250)
-        s.text(140, 20, "これまで", 15, True, NAVY)
-        s.text(505, 20, "AI の成果物と同じ指標で測った値", 15, True, TEAL_TX)
-        s.label(10, 92, 260, 76, left[1], "human", 16, sub=left[0], subsize=13)
-        for i, (who, src) in enumerate(right):
-            y = 36 + i * 52
-            s.label(300, y, 130, 42, who, "ai", 14)
-            s.label(440, y, 270, 42, src, "gray", 14, bold=False)
-        s.write("baseline-source.svg")
+        s = Svg(720, 220)
+        s.text(10, 16, "試験項目の密度（件/Ks）", 15, True, NAVY, "start")
+        for i, (name, v) in enumerate(dens):
+            y = 40 + i * 58
+            s.text(88, y + 20, name, 14, True, INK, "end")
+            s.bar(98, y, 200 * v / 60, 40, LIGHT if i == 0 else TEAL)
+            s.text(98 + 200 * v / 60 + 8, y + 20, f"{v}", 18, True, MUTED if i == 0 else TEAL_TX, "start")
+        s.text(390, 16, "確認する値の内訳（%）", 15, True, NAVY, "start")
+        for i, (name, vals) in enumerate(comp):
+            y = 40 + i * 58
+            s.text(468, y + 20, name, 14, True, INK, "end")
+            stacked(s, 478, y, 232, 40, vals, 13)
+            if i == 0:
+                s.text(710, y - 8, "5.8　3.3", 11, False, MUTED, "end")
+        legend(s, 390, 176, 13, [90, 90, 0])
+        s.write("cl-density.svg")
     else:
         s = Svg(400, 400)
-        s.text(200, 16, "これまで", 14, True, NAVY)
-        s.label(10, 30, 380, 66, left[1], "human", 16, sub=left[0], subsize=13)
-        s.text(200, 124, "AI の成果物と同じ指標で測った値", 14, True, TEAL_TX)
-        for i, (who, src) in enumerate(right):
-            y = 140 + i * 64
-            s.label(10, y, 380, 54, src, "gray", 14, sub=who, subsize=12)
-        s.h = 140 + 4 * 64
-        s.write("baseline-source-narrow.svg")
+        s.text(10, 16, "試験項目の密度（件/Ks）", 14, True, NAVY, "start")
+        for i, (name, v) in enumerate(dens):
+            y = 36 + i * 54
+            s.text(84, y + 19, name, 13, True, INK, "end")
+            s.bar(92, y, 220 * v / 60, 38, LIGHT if i == 0 else TEAL)
+            s.text(92 + 220 * v / 60 + 6, y + 19, f"{v}", 16, True, MUTED if i == 0 else TEAL_TX, "start")
+        s.text(10, 178, "確認する値の内訳（%）", 14, True, NAVY, "start")
+        for i, (name, vals) in enumerate(comp):
+            y = 210 + i * 62
+            s.text(84, y + 19, name, 13, True, INK, "end")
+            stacked(s, 92, y, 298, 38, vals, 12)
+            if i == 0:
+                s.text(390, y - 8, "5.8　3.3", 11, False, MUTED, "end")
+        legend(s, 40, 346, 13, [100, 100, 0])
+        s.h = 374
+        s.write("cl-density-narrow.svg")
 
 
-FIGS = [metrics, zone_grid, phase_gate, ai_driven, premises, density_example, review_findings, review_bottleneck,
-        metric_form, violations, violation_count, revert, revert_rate, revert_trend, outcome_loop, saison_actor,
-        three_layer, q1_baseline, release_judge, measure_point, baseline_source]
+def judgment_error(narrow):
+    rate = "人の却下判断誤り率 ＝ 19 ÷ 79 ＝ 24%"
+    if not narrow:
+        s = Svg(720, 220)
+        s.text(85, 16, "AI が提案", 14, True, MUTED)
+        s.text(310, 16, "担当者が採否を判断", 14, True, MUTED)
+        s.text(570, 16, "審査者が確認", 14, True, MUTED)
+        s.label(10, 60, 150, 72, "提案", "ai", 16, sub="155 件", subsize=15)
+        s.arrow(164, 78, 224, 56, MUTED, 2)
+        s.arrow(164, 114, 224, 136, MUTED, 2)
+        s.label(230, 32, 160, 52, "採用　76 件", "plain", 15)
+        s.label(230, 112, 160, 52, "却下　79 件", "plain", 15)
+        s.arrow(394, 128, 444, 100, MUTED, 2)
+        s.arrow(394, 148, 444, 160, MUTED, 2)
+        s.label(450, 68, 260, 52, "採用すべきだった　19 件", "red", 15)
+        s.label(450, 134, 260, 44, "却下でよい　60 件", "plain", 14, bold=False)
+        s.text(580, 204, rate, 14, True, RED)
+        s.write("judgment-error.svg")
+    else:
+        s = Svg(400, 430)
+        s.text(200, 14, "AI が提案", 13, True, MUTED)
+        s.label(110, 28, 180, 56, "提案", "ai", 15, sub="155 件", subsize=14)
+        s.arrow(200, 86, 200, 104, MUTED, 2)
+        s.text(200, 120, "担当者が採否を判断", 13, True, MUTED)
+        s.label(10, 134, 186, 48, "採用　76 件", "plain", 14)
+        s.label(204, 134, 186, 48, "却下　79 件", "plain", 14)
+        s.arrow(297, 184, 297, 202, MUTED, 2)
+        s.text(200, 218, "審査者が確認", 13, True, MUTED)
+        s.label(10, 232, 380, 52, "採用すべきだった　19 件", "red", 15)
+        s.label(10, 292, 380, 44, "却下でよい　60 件", "plain", 14, bold=False)
+        s.text(200, 364, rate, 14, True, RED)
+        s.h = 386
+        s.write("judgment-error-narrow.svg")
+
+
+def evidence_gate(narrow):
+    if not narrow:
+        s = Svg(720, 190)
+        s.text(120, 16, "証跡", 14, True, MUTED)
+        s.label(10, 32, 220, 56, "AI エージェントの出力", "ai", 15)
+        s.label(10, 104, 220, 56, ["担当者の採否と、", "その理由"], "gray", 15)
+        s.arrow(234, 60, 276, 86, MUTED, 2)
+        s.arrow(234, 132, 276, 106, MUTED, 2)
+        s.label(282, 58, 170, 76, "審査者が確認", "human", 16)
+        s.arrow(456, 84, 498, 60, TEAL, 2.5)
+        s.arrow(456, 108, 498, 132, RED, 2.5)
+        s.label(504, 32, 206, 56, "次工程へ進む", "ai", 16)
+        s.label(504, 104, 206, 56, ["証跡がなければ", "担当者に差し戻す"], "red", 14)
+        s.write("evidence-gate.svg")
+    else:
+        s = Svg(400, 420)
+        s.text(200, 14, "証跡", 13, True, MUTED)
+        s.label(10, 28, 186, 64, ["AI エージェント", "の出力"], "ai", 14)
+        s.label(204, 28, 186, 64, ["担当者の採否と、", "その理由"], "gray", 14)
+        s.arrow(200, 96, 200, 122, MUTED, 2)
+        s.label(90, 128, 220, 56, "審査者が確認", "human", 16)
+        s.arrow(150, 188, 110, 220, TEAL, 2.5)
+        s.arrow(250, 188, 290, 220, RED, 2.5)
+        s.label(10, 226, 186, 64, "次工程へ進む", "ai", 15)
+        s.label(204, 226, 186, 64, ["証跡がなければ", "担当者に差し戻す"], "red", 13)
+        s.h = 300
+        s.write("evidence-gate-narrow.svg")
+
+
+# ---------------------------------------------------------------- 7章 AUMOVIO
+def metric_form(narrow):
+    rows = [("ゾーン分析", "レビュー指摘率", "指摘件数", "規模", "human"),
+            ("AUMOVIO", "関数あたりの規則違反数", "規則違反数", "関数の数", "ai")]
+    if not narrow:
+        s = Svg(720, 220)
+        s.text(410, 20, "見つかった件数", 15, True, MUTED)
+        s.text(620, 20, "規模", 15, True, MUTED)
+        for r, (who, metric, num, den, st) in enumerate(rows):
+            y = 42 + r * 88
+            s.label(10, y, 280, 70, metric, st, 17, sub=who, subsize=14)
+            s.text(307, y + 35, "＝", 22, True, NAVY)
+            s.label(326, y + 6, 168, 58, num, "amber", 16)
+            s.text(515, y + 35, "÷", 22, True, NAVY)
+            s.label(536, y + 6, 168, 58, den, "gray", 16)
+        s.write("metric-form.svg")
+    else:
+        s = Svg(400, 340)
+        y = 8
+        for who, metric, num, den, st in rows:
+            s.label(10, y, 380, 64, metric, st, 16, sub=who, subsize=13)
+            s.text(24, y + 106, "＝", 20, True, NAVY)
+            s.label(46, y + 78, 150, 56, num, "amber", 15, sub="見つかった件数", subsize=12)
+            s.text(210, y + 106, "÷", 20, True, NAVY)
+            s.label(226, y + 78, 164, 56, den, "gray", 15, sub=None if den == "規模" else "規模", subsize=12)
+            y += 166
+        s.write("metric-form-narrow.svg")
+
+
+def violations(narrow):
+    lo, hi, human, top = 1.22, 1.80, 2.45, 3.0
+    if not narrow:
+        s = Svg(720, 170)
+        s.text(360, 18, "関数あたりの規則違反数（C、コーディング規則）", 15, True, NAVY)
+        x0, w = 214, 420
+        y = 44
+        s.text(200, y + 20, "AI が生成したコード", 15, True, INK, "end")
+        s.bar(x0, y, w, 40, GRAY_BG)
+        s.bar(x0, y, w * hi / top, 40, "#9fd0cc")
+        s.bar(x0, y, w * lo / top, 40, TEAL)
+        s.text(x0 + w * hi / top + 8, y + 20, "1.22〜1.80", 17, True, TEAL_TX, "start")
+        y = 104
+        s.text(200, y + 20, "人が書いた量産コード", 15, True, INK, "end")
+        s.bar(x0, y, w, 40, GRAY_BG)
+        s.bar(x0, y, w * human / top, 40, LIGHT)
+        s.text(x0 + w * human / top + 8, y + 20, "2.45", 17, True, MUTED, "start")
+        s.write("violations.svg")
+    else:
+        s = Svg(400, 210)
+        s.text(200, 16, "関数あたりの規則違反数", 14, True, NAVY)
+        s.text(200, 36, "（C、コーディング規則）", 13, False, NAVY)
+        x0, w = 10, 290
+        y = 56
+        s.text(10, y + 8, "AI が生成したコード", 13, True, INK, "start")
+        s.bar(x0, y + 20, w, 36, GRAY_BG)
+        s.bar(x0, y + 20, w * hi / top, 36, "#9fd0cc")
+        s.bar(x0, y + 20, w * lo / top, 36, TEAL)
+        s.text(x0 + w * hi / top + 6, y + 38, "1.22〜1.80", 15, True, TEAL_TX, "start")
+        y = 132
+        s.text(10, y + 8, "人が書いた量産コード", 13, True, INK, "start")
+        s.bar(x0, y + 20, w, 36, GRAY_BG)
+        s.bar(x0, y + 20, w * human / top, 36, LIGHT)
+        s.text(x0 + w * human / top + 6, y + 38, "2.45", 15, True, MUTED, "start")
+        s.write("violations-narrow.svg")
+
+
+def violation_count(narrow):
+    rows = [("人が書いたコード", ["NULL でないことを呼び出し元で", "保証し、関数の中では確認しない"], "違反と数える", "human", "amber"),
+            ("AI が生成したコード", ["関数ごとに", "NULL かどうかを確認する"], "違反と数えない", "ai", "plain")]
+    if not narrow:
+        s = Svg(720, 230)
+        s.text(360, 20, "コードの書き方", 15, True, MUTED)
+        s.text(618, 20, "検査の結果", 15, True, MUTED)
+        for r, (who, how, res, st, rst) in enumerate(rows):
+            y = 42 + r * 94
+            s.label(10, y, 170, 76, who.replace("コード", "") if False else who, st, 15)
+            s.label(196, y, 328, 76, how, "gray", 15, bold=False)
+            s.arrow(528, y + 38, 546, y + 38, MUTED, 2)
+            s.label(552, y, 158, 76, res, rst, 16)
+        s.write("violation-count.svg")
+    else:
+        s = Svg(400, 400)
+        y = 8
+        for who, how, res, st, rst in rows:
+            s.label(10, y, 380, 44, who, st, 16)
+            s.label(10, y + 52, 380, 68, how, "gray", 14, bold=False)
+            s.arrow(200, y + 124, 200, y + 140, MUTED, 2)
+            s.label(90, y + 144, 220, 40, "検査：" + res, rst, 15)
+            y += 200
+        s.write("violation-count-narrow.svg")
+
+
+# ---------------------------------------------------------------- 8章 SCSK
+def double_check(narrow):
+    if not narrow:
+        s = Svg(720, 200)
+        s.label(10, 60, 120, 80, ["工程の", "成果物"], "gray", 16)
+        s.arrow(134, 86, 170, 58, MUTED, 2)
+        s.arrow(134, 114, 170, 142, MUTED, 2)
+        s.label(176, 14, 250, 76, "品質ゲートチェック", "white", 16, sub="工程ごとに成果物を確認", subsize=13)
+        s.label(176, 110, 250, 76, ["成果物品質チェック", "AI エージェント"], "ai", 15, sub="第三者の視点で確認", subsize=13)
+        s.arrow(430, 58, 466, 86, MUTED, 2)
+        s.arrow(430, 142, 466, 114, MUTED, 2)
+        s.label(472, 50, 150, 100, "人", "human", 18, sub=["AI が指摘した箇所、", "重要な判断を確認"], subsize=12)
+        s.arrow(626, 100, 650, 100, MUTED, 2)
+        s.label(656, 68, 54, 64, ["次", "工程"], "gray", 15)
+        s.write("double-check.svg")
+    else:
+        s = Svg(400, 470)
+        s.label(110, 8, 180, 48, "工程の成果物", "gray", 15)
+        s.arrow(170, 58, 120, 82, MUTED, 2)
+        s.arrow(230, 58, 280, 82, MUTED, 2)
+        s.label(10, 88, 186, 104, ["品質ゲート", "チェック"], "white", 15, sub=["工程ごとに", "成果物を確認"], subsize=12)
+        s.label(204, 88, 186, 104, ["成果物品質チェック", "AI エージェント"], "ai", 14, sub=["第三者の視点で", "確認"], subsize=12)
+        s.arrow(120, 194, 170, 218, MUTED, 2)
+        s.arrow(280, 194, 230, 218, MUTED, 2)
+        s.label(70, 224, 260, 84, "人", "human", 17, sub=["AI が指摘した箇所、", "重要な判断を確認"], subsize=13)
+        s.arrow(200, 310, 200, 332, MUTED, 2)
+        s.label(110, 338, 180, 44, "次工程", "gray", 15)
+        s.h = 392
+        s.write("double-check-narrow.svg")
+
+
+FIGS = [metrics, zone_grid, phase_gate, process_quality, five_m, ai_driven, phase_work, premises, density_example,
+        zone_shift_review, zone_shift_test, viewpoint_coverage, ntt_policy, three_layer, q1_baseline, release_judge,
+        two_tier, screening, cl_density, judgment_error, evidence_gate, metric_form, violations, violation_count, double_check]
 
 if __name__ == "__main__":
     for f in FIGS:
