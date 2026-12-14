@@ -1276,6 +1276,100 @@ def combined(n):
     done(s)
 
 
+def copilot_quick(n):
+    repo = ["コード", "Issue", "プルリクエスト"]
+    info = ["スペースの資料", "SharePoint", "Outlook、Teams", "Office の文書"]
+    if not n:
+        s = new("copilot-quick", n, (720, 216), None)
+        s.box(10, 8, 252, 200, "gray")
+        s.text(136, 32, "GitHub Copilot", 17, True, INK)
+        s.box(24, 54, 224, 142, "plain")
+        s.text(136, 74, "リポジトリ", 15, True, INK)
+        s.line(36, 88, 236, 88, GRAY_LN, 1.5)
+        s.text(136, 142, repo, 14, False, INK, lh=26)
+        s.label(306, 68, 108, 80, "人", "human", 18)
+        s.arrow(302, 108, 268, 108)
+        s.arrow(418, 108, 452, 108)
+        s.text(285, 90, "依頼", 13, False, MUTED)
+        s.text(435, 90, "依頼", 13, False, MUTED)
+        s.box(458, 8, 252, 200, "ai")
+        s.text(584, 32, "AWS Quick", 17, True, TEAL_TX)
+        s.box(472, 54, 224, 142, "aiwhite")
+        s.text(584, 74, "社内の情報", 15, True, TEAL_TX)
+        s.line(484, 88, 684, 88, TEAL_BG, 1.5)
+        s.text(584, 142, info, 14, False, INK, lh=24)
+    else:
+        s = new("copilot-quick", n, None, (400, 322))
+        s.label(10, 8, 380, 44, "人", "human", 17)
+        s.arrow(102, 54, 102, 92)
+        s.arrow(297, 54, 297, 92)
+        s.text(114, 72, "依頼", 13, False, MUTED, "start")
+        s.text(309, 72, "依頼", 13, False, MUTED, "start")
+        s.box(10, 98, 185, 216, "gray")
+        s.text(102, 122, "GitHub Copilot", 16, True, INK)
+        s.box(20, 144, 165, 158, "plain")
+        s.text(102, 166, "リポジトリ", 15, True, INK)
+        s.line(32, 182, 173, 182, GRAY_LN, 1.5)
+        s.text(102, 242, repo, 14, False, INK, lh=28)
+        s.box(205, 98, 185, 216, "ai")
+        s.text(297, 122, "AWS Quick", 16, True, TEAL_TX)
+        s.box(215, 144, 165, 158, "aiwhite")
+        s.text(297, 166, "社内の情報", 15, True, TEAL_TX)
+        s.line(227, 182, 368, 182, TEAL_BG, 1.5)
+        s.text(297, 242, info, 14, False, INK, lh=26)
+    done(s)
+
+
+def copilot_quick_tasks(n):
+    rows = [("仕様書のレビュー", ["リポジトリにある Markdown の", "仕様書を読み、指摘する"],
+             ["Word の仕様書に、", "拡張機能でコメントを付ける"]),
+            ("不具合の調査", ["コードから", "原因を調べる"],
+             ["不具合管理表と Teams の", "議論から経緯をまとめる"]),
+            ("報告", ["変更の内容を", "プルリクエストにまとめる"],
+             ["議事録と不具合管理表から", "週報を作成する"])]
+    if not n:
+        s = new("copilot-quick-tasks", n, (720, 262), None)
+        s.label(160, 8, 270, 44, "GitHub Copilot", "gray", 16)
+        s.label(440, 8, 270, 44, "AWS Quick", "ai", 16)
+        for j, (name, a, b) in enumerate(rows):
+            y = 62 + j * 66
+            s.text(148, y + 29, name, 14, True, MUTED, "end")
+            s.label(160, y, 270, 58, a, "plain", 13, bold=False)
+            s.label(440, y, 270, 58, b, "aiwhite", 13, bold=False, color=INK)
+    else:
+        s = new("copilot-quick-tasks", n, None, (400, 492))
+        for j, (name, a, b) in enumerate(rows):
+            y = 8 + j * 166
+            s.label(10, y, 380, 36, name, "gray", 15)
+            s.text(22, y + 66, ["GitHub", "Copilot"], 12, True, MUTED, "start", lh=16)
+            s.label(92, y + 42, 298, 48, a, "plain", 13, bold=False)
+            s.text(22, y + 120, ["AWS", "Quick"], 12, True, TEAL_TX, "start", lh=16)
+            s.label(92, y + 96, 298, 48, b, "aiwhite", 13, bold=False, color=INK)
+    done(s)
+
+
+def copilot_quick_skills(n):
+    left = [("スキル", "単体テストの作成の手順"), ("カスタムエージェント", "コードレビューの担当")]
+    right = [("スキル", "週報の作成の手順"), ("エージェント", "PM-200 アシスタント")]
+    if not n:
+        s = new("copilot-quick-skills", n, (720, 212), None)
+        pos = [(10, 8), (370, 8)]
+        w = 340
+    else:
+        s = new("copilot-quick-skills", n, None, (400, 416))
+        pos = [(10, 8), (10, 212)]
+        w = 380
+    for (x, y), (title, place, items, st, inner, tc) in zip(pos, [
+            ("GitHub Copilot", "リポジトリなどのフォルダに置く", left, "gray", "plain", INK),
+            ("AWS Quick", "「カスタマイズ」で作成する", right, "ai", "aiwhite", TEAL_TX)]):
+        s.box(x, y, w, 196, st)
+        s.text(x + w / 2, y + 24, title, 17, True, tc)
+        s.text(x + w / 2, y + 48, place, 13, False, MUTED)
+        for i, (name, sub) in enumerate(items):
+            s.label(x + 14, y + 66 + i * 62, w - 28, 54, name, inner, 15, color=tc, sub=sub)
+    done(s)
+
+
 FIGS = [overview, history, building_blocks, screen, availability,
         chat_input, modes, thinking_effort, artifact, citations, research,
         space_effect, space_share, space_chat,
@@ -1284,7 +1378,8 @@ FIGS = [overview, history, building_blocks, screen, availability,
         agent_parts, agent_create, agent_context, agent_share,
         flow_example, step_types, flow_lifecycle, validation, routine,
         extension, ext_office, ext_browser,
-        choose, skill_vs_flow, combined]
+        choose, skill_vs_flow, combined,
+        copilot_quick, copilot_quick_tasks, copilot_quick_skills]
 
 if __name__ == "__main__":
     import sys

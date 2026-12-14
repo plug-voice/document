@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 322" width="400" height="322" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="322" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="44" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="36.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">人</text>
+  <line x1="102" y1="54" x2="102" y2="92" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <line x1="297" y1="54" x2="297" y2="92" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="114" y="76.5" text-anchor="start" font-size="13" fill="#4a5766">依頼</text>
+  <text x="309" y="76.5" text-anchor="start" font-size="13" fill="#4a5766">依頼</text>
+  <rect x="10" y="98" width="185" height="216" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="102" y="127.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">GitHub Copilot</text>
+  <rect x="20" y="144" width="165" height="158" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="102" y="171.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">リポジトリ</text>
+  <line x1="32" y1="182" x2="173" y2="182" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="102" y="218.9" text-anchor="middle" font-size="14" fill="#1c2733">コード</text>
+  <text x="102" y="246.9" text-anchor="middle" font-size="14" fill="#1c2733">Issue</text>
+  <text x="102" y="274.9" text-anchor="middle" font-size="14" fill="#1c2733">プルリクエスト</text>
+  <rect x="205" y="98" width="185" height="216" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="297" y="127.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">AWS Quick</text>
+  <rect x="215" y="144" width="165" height="158" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="297" y="171.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">社内の情報</text>
+  <line x1="227" y1="182" x2="368" y2="182" stroke="#e6f3f2" stroke-width="1.5"/>
+  <text x="297" y="207.9" text-anchor="middle" font-size="14" fill="#1c2733">スペースの資料</text>
+  <text x="297" y="233.9" text-anchor="middle" font-size="14" fill="#1c2733">SharePoint</text>
+  <text x="297" y="259.9" text-anchor="middle" font-size="14" fill="#1c2733">Outlook、Teams</text>
+  <text x="297" y="285.9" text-anchor="middle" font-size="14" fill="#1c2733">Office の文書</text>
+</svg>
