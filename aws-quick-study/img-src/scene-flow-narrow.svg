@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 512" width="400" height="512" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="512" fill="#ffffff"/>
+  <rect x="10" y="8" width="185" height="496" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="102" y="33.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AWS Quick</text>
+  <rect x="205" y="8" width="185" height="496" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="297" y="33.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">GitHub Copilot</text>
+  <rect x="24" y="46" width="157" height="60" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="102.5" y="71.6" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">打ち合わせ</text>
+  <text x="102.5" y="90.6" text-anchor="middle" font-size="12" fill="#4a5766">決定事項の整理</text>
+  <rect x="219" y="142" width="157" height="60" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="297.5" y="167.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">実装</text>
+  <text x="297.5" y="186.7" text-anchor="middle" font-size="12" fill="#4a5766">コードの変更</text>
+  <rect x="219" y="238" width="157" height="60" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="297.5" y="263.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">テスト</text>
+  <text x="297.5" y="282.6" text-anchor="middle" font-size="12" fill="#4a5766">作成と実行</text>
+  <rect x="219" y="334" width="157" height="60" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="297.5" y="359.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">コードレビュー</text>
+  <text x="297.5" y="378.6" text-anchor="middle" font-size="12" fill="#4a5766">変更の確認</text>
+  <rect x="24" y="430" width="157" height="60" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="102.5" y="455.6" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">報告</text>
+  <text x="102.5" y="474.6" text-anchor="middle" font-size="12" fill="#4a5766">週報の作成</text>
+  <path d="M102 108 V172 H215" fill="none" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <line x1="297" y1="205" x2="297" y2="235" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <line x1="297" y1="301" x2="297" y2="331" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <path d="M297 397 V460 H185" fill="none" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+</svg>

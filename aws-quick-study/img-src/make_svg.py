@@ -1276,97 +1276,103 @@ def combined(n):
     done(s)
 
 
-def copilot_quick(n):
-    repo = ["コード", "Issue", "プルリクエスト"]
-    info = ["スペースの資料", "SharePoint", "Outlook、Teams", "Office の文書"]
+def scene_flow(n):
+    # (場面, 依頼する内容, レーン)。レーンは 0 が AWS Quick、1 が GitHub Copilot
+    steps = [("打ち合わせ", "決定事項の整理", 0), ("実装", "コードの変更", 1), ("テスト", "作成と実行", 1),
+             ("コードレビュー", "変更の確認", 1), ("報告", "週報の作成", 0)]
     if not n:
-        s = new("copilot-quick", n, (720, 216), None)
-        s.box(10, 8, 252, 200, "gray")
-        s.text(136, 32, "GitHub Copilot", 17, True, INK)
-        s.box(24, 54, 224, 142, "plain")
-        s.text(136, 74, "リポジトリ", 15, True, INK)
-        s.line(36, 88, 236, 88, GRAY_LN, 1.5)
-        s.text(136, 142, repo, 14, False, INK, lh=26)
-        s.label(306, 68, 108, 80, "人", "human", 18)
-        s.arrow(302, 108, 268, 108)
-        s.arrow(418, 108, 452, 108)
-        s.text(285, 90, "依頼", 13, False, MUTED)
-        s.text(435, 90, "依頼", 13, False, MUTED)
-        s.box(458, 8, 252, 200, "ai")
-        s.text(584, 32, "AWS Quick", 17, True, TEAL_TX)
-        s.box(472, 54, 224, 142, "aiwhite")
-        s.text(584, 74, "社内の情報", 15, True, TEAL_TX)
-        s.line(484, 88, 684, 88, TEAL_BG, 1.5)
-        s.text(584, 142, info, 14, False, INK, lh=24)
+        s = new("scene-flow", n, (720, 250), None)
+        s.box(10, 8, 700, 112, "ai")
+        s.text(24, 26, "AWS Quick", 15, True, TEAL_TX, "start")
+        s.box(10, 130, 700, 112, "gray")
+        s.text(24, 224, "GitHub Copilot", 15, True, INK, "start")
+        for i, (name, sub, lane) in enumerate(steps):
+            x, y = 28 + i * 140, (164 if lane else 42)
+            s.label(x, y, 104, 66, name, "white" if lane else "aiwhite", 13 if len(name) > 6 else 14, sub=sub, subsize=12)
+        s.path("M80 110 V197 H164")
+        s.arrow(275, 197, 305, 197)
+        s.arrow(415, 197, 445, 197)
+        s.path("M555 197 H640 V112")
     else:
-        s = new("copilot-quick", n, None, (400, 322))
-        s.label(10, 8, 380, 44, "人", "human", 17)
-        s.arrow(102, 54, 102, 92)
-        s.arrow(297, 54, 297, 92)
-        s.text(114, 72, "依頼", 13, False, MUTED, "start")
-        s.text(309, 72, "依頼", 13, False, MUTED, "start")
-        s.box(10, 98, 185, 216, "gray")
-        s.text(102, 122, "GitHub Copilot", 16, True, INK)
-        s.box(20, 144, 165, 158, "plain")
-        s.text(102, 166, "リポジトリ", 15, True, INK)
-        s.line(32, 182, 173, 182, GRAY_LN, 1.5)
-        s.text(102, 242, repo, 14, False, INK, lh=28)
-        s.box(205, 98, 185, 216, "ai")
-        s.text(297, 122, "AWS Quick", 16, True, TEAL_TX)
-        s.box(215, 144, 165, 158, "aiwhite")
-        s.text(297, 166, "社内の情報", 15, True, TEAL_TX)
-        s.line(227, 182, 368, 182, TEAL_BG, 1.5)
-        s.text(297, 242, info, 14, False, INK, lh=26)
+        s = new("scene-flow", n, None, (400, 512))
+        s.box(10, 8, 185, 496, "ai")
+        s.text(102, 28, "AWS Quick", 15, True, TEAL_TX)
+        s.box(205, 8, 185, 496, "gray")
+        s.text(297, 28, "GitHub Copilot", 15, True, INK)
+        for i, (name, sub, lane) in enumerate(steps):
+            x, y = (219 if lane else 24), 46 + i * 96
+            s.label(x, y, 157, 60, name, "white" if lane else "aiwhite", 14, sub=sub, subsize=12)
+        s.path("M102 108 V172 H215")
+        s.arrow(297, 205, 297, 235)
+        s.arrow(297, 301, 297, 331)
+        s.path("M297 397 V460 H185")
     done(s)
 
 
-def copilot_quick_tasks(n):
-    rows = [("仕様書のレビュー", ["リポジトリにある Markdown の", "仕様書を読み、指摘する"],
-             ["Word の仕様書に、", "拡張機能でコメントを付ける"]),
-            ("不具合の調査", ["コードから", "原因を調べる"],
-             ["不具合管理表と Teams の", "議論から経緯をまとめる"]),
-            ("報告", ["変更の内容を", "プルリクエストにまとめる"],
-             ["議事録と不具合管理表から", "週報を作成する"])]
+def _scenes(name, n, scenes, style):
+    # 場面と、依頼の例を並べる。scenes は (場面, 使う機能, 依頼の文の行)
+    tc = TEAL_TX if style == "ai" else INK
     if not n:
-        s = new("copilot-quick-tasks", n, (720, 262), None)
-        s.label(160, 8, 270, 44, "GitHub Copilot", "gray", 16)
-        s.label(440, 8, 270, 44, "AWS Quick", "ai", 16)
+        s = new(name, n, (720, 8 + len(scenes) * 64), None)
+        for i, (scene, sub, lines) in enumerate(scenes):
+            y = 8 + i * 64
+            s.label(10, y, 196, 56, scene, style, 15, color=tc, sub=sub, subsize=12)
+            s.say(216, y, 494, 56, "".join(lines), 14, "依頼の例")
+    else:
+        lh, sh = (50 if scenes[0][1] else 40), 78
+        s = new(name, n, None, (400, 8 + len(scenes) * (lh + sh + 20) - 6))
+        for i, (scene, sub, lines) in enumerate(scenes):
+            y = 8 + i * (lh + sh + 20)
+            s.label(10, y, 380, lh, scene, style, 15, color=tc, sub=sub, subsize=12)
+            s.say(10, y + lh + 6, 380, sh, lines, 14, "依頼の例")
+    done(s)
+
+
+def scene_quick(n):
+    _scenes("scene-quick", n, [
+        ("会議の後", "Teams のコネクタ", ["今日の定例の文字起こしから、", "決定事項と宿題をまとめて"]),
+        ("休み明け", "Outlook、Teams のコネクタ", ["先週のメールと Teams の投稿から、", "対応が必要なものをまとめて"]),
+        ("週次の報告", "スキル、スペース", ["今週の週報を作成して"]),
+        ("報告資料の作成", "PowerPoint の拡張機能", ["この週報を、報告会用の 5 枚の", "スライドにして"]),
+        ("技術の調査", "リサーチ", ["通信規格の改訂の内容を調べて、", "レポートにして"]),
+    ], "ai")
+
+
+def scene_copilot(n):
+    _scenes("scene-copilot", n, [
+        ("コードの調査", None, ["通信モジュールの受信処理の流れを", "説明して"]),
+        ("実装と修正", None, ["通信モジュールに、", "再送の処理を追加して"]),
+        ("テスト", None, ["追加した処理の単体テストを作成して、", "実行して"]),
+        ("コードレビュー", None, ["変更したコードをレビューして"]),
+    ], "gray")
+
+
+def scene_split(n):
+    # (場面, AWS Quick に依頼する内容, GitHub Copilot に依頼する内容)
+    rows = [("仕様書のレビュー", ["Word の仕様書に、", "拡張機能でコメントを付ける"],
+             ["リポジトリにある Markdown の", "仕様書を読み、指摘する"]),
+            ("不具合の調査", ["不具合管理表と Teams の", "議論から経緯をまとめる"],
+             ["コードから", "原因を調べる"]),
+            ("試験結果の集計", ["Excel の試験結果の表を、", "拡張機能で集計する"],
+             ["ログを集計するスクリプトを", "作成し、実行する"])]
+    if not n:
+        s = new("scene-split", n, (720, 262), None)
+        s.label(160, 8, 270, 44, "AWS Quick", "ai", 16)
+        s.label(440, 8, 270, 44, "GitHub Copilot", "gray", 16)
         for j, (name, a, b) in enumerate(rows):
             y = 62 + j * 66
             s.text(148, y + 29, name, 14, True, MUTED, "end")
-            s.label(160, y, 270, 58, a, "plain", 13, bold=False)
-            s.label(440, y, 270, 58, b, "aiwhite", 13, bold=False, color=INK)
+            s.label(160, y, 270, 58, a, "aiwhite", 13, bold=False, color=INK)
+            s.label(440, y, 270, 58, b, "plain", 13, bold=False)
     else:
-        s = new("copilot-quick-tasks", n, None, (400, 492))
+        s = new("scene-split", n, None, (400, 492))
         for j, (name, a, b) in enumerate(rows):
             y = 8 + j * 166
             s.label(10, y, 380, 36, name, "gray", 15)
-            s.text(22, y + 66, ["GitHub", "Copilot"], 12, True, MUTED, "start", lh=16)
-            s.label(92, y + 42, 298, 48, a, "plain", 13, bold=False)
-            s.text(22, y + 120, ["AWS", "Quick"], 12, True, TEAL_TX, "start", lh=16)
-            s.label(92, y + 96, 298, 48, b, "aiwhite", 13, bold=False, color=INK)
-    done(s)
-
-
-def copilot_quick_skills(n):
-    left = [("スキル", "単体テストの作成の手順"), ("カスタムエージェント", "コードレビューの担当")]
-    right = [("スキル", "週報の作成の手順"), ("エージェント", "PM-200 アシスタント")]
-    if not n:
-        s = new("copilot-quick-skills", n, (720, 212), None)
-        pos = [(10, 8), (370, 8)]
-        w = 340
-    else:
-        s = new("copilot-quick-skills", n, None, (400, 416))
-        pos = [(10, 8), (10, 212)]
-        w = 380
-    for (x, y), (title, place, items, st, inner, tc) in zip(pos, [
-            ("GitHub Copilot", "リポジトリなどのフォルダに置く", left, "gray", "plain", INK),
-            ("AWS Quick", "「カスタマイズ」で作成する", right, "ai", "aiwhite", TEAL_TX)]):
-        s.box(x, y, w, 196, st)
-        s.text(x + w / 2, y + 24, title, 17, True, tc)
-        s.text(x + w / 2, y + 48, place, 13, False, MUTED)
-        for i, (name, sub) in enumerate(items):
-            s.label(x + 14, y + 66 + i * 62, w - 28, 54, name, inner, 15, color=tc, sub=sub)
+            s.text(22, y + 66, ["AWS", "Quick"], 12, True, TEAL_TX, "start", lh=16)
+            s.label(92, y + 42, 298, 48, a, "aiwhite", 13, bold=False, color=INK)
+            s.text(22, y + 120, ["GitHub", "Copilot"], 12, True, MUTED, "start", lh=16)
+            s.label(92, y + 96, 298, 48, b, "plain", 13, bold=False)
     done(s)
 
 
@@ -1379,7 +1385,7 @@ FIGS = [overview, history, building_blocks, screen, availability,
         flow_example, step_types, flow_lifecycle, validation, routine,
         extension, ext_office, ext_browser,
         choose, skill_vs_flow, combined,
-        copilot_quick, copilot_quick_tasks, copilot_quick_skills]
+        scene_flow, scene_quick, scene_copilot, scene_split]
 
 if __name__ == "__main__":
     import sys

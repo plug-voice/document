@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="262" fill="#ffffff"/>
+  <rect x="160" y="8" width="270" height="44" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="295.0" y="35.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">AWS Quick</text>
+  <rect x="440" y="8" width="270" height="44" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="575.0" y="35.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">GitHub Copilot</text>
+  <text x="148" y="95.9" text-anchor="end" font-size="14" font-weight="700" fill="#4a5766">仕様書のレビュー</text>
+  <rect x="160" y="62" width="270" height="58" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="295.0" y="86.5" text-anchor="middle" font-size="13" fill="#1c2733">Word の仕様書に、</text>
+  <text x="295.0" y="104.7" text-anchor="middle" font-size="13" fill="#1c2733">拡張機能でコメントを付ける</text>
+  <rect x="440" y="62" width="270" height="58" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="575.0" y="86.5" text-anchor="middle" font-size="13" fill="#1c2733">リポジトリにある Markdown の</text>
+  <text x="575.0" y="104.7" text-anchor="middle" font-size="13" fill="#1c2733">仕様書を読み、指摘する</text>
+  <text x="148" y="161.9" text-anchor="end" font-size="14" font-weight="700" fill="#4a5766">不具合の調査</text>
+  <rect x="160" y="128" width="270" height="58" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="295.0" y="152.5" text-anchor="middle" font-size="13" fill="#1c2733">不具合管理表と Teams の</text>
+  <text x="295.0" y="170.7" text-anchor="middle" font-size="13" fill="#1c2733">議論から経緯をまとめる</text>
+  <rect x="440" y="128" width="270" height="58" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="575.0" y="152.5" text-anchor="middle" font-size="13" fill="#1c2733">コードから</text>
+  <text x="575.0" y="170.7" text-anchor="middle" font-size="13" fill="#1c2733">原因を調べる</text>
+  <text x="148" y="227.9" text-anchor="end" font-size="14" font-weight="700" fill="#4a5766">試験結果の集計</text>
+  <rect x="160" y="194" width="270" height="58" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="295.0" y="218.5" text-anchor="middle" font-size="13" fill="#1c2733">Excel の試験結果の表を、</text>
+  <text x="295.0" y="236.7" text-anchor="middle" font-size="13" fill="#1c2733">拡張機能で集計する</text>
+  <rect x="440" y="194" width="270" height="58" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="575.0" y="218.5" text-anchor="middle" font-size="13" fill="#1c2733">ログを集計するスクリプトを</text>
+  <text x="575.0" y="236.7" text-anchor="middle" font-size="13" fill="#1c2733">作成し、実行する</text>
+</svg>

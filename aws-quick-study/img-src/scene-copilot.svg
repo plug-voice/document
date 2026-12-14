@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 264" width="720" height="264" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="264" fill="#ffffff"/>
+  <rect x="10" y="8" width="196" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="108.0" y="41.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">コードの調査</text>
+  <rect x="216" y="8" width="494" height="56" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="230" y="28.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="230" y="46.9" text-anchor="start" font-size="14" fill="#1c2733">通信モジュールの受信処理の流れを説明して</text>
+  <rect x="10" y="72" width="196" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="108.0" y="105.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">実装と修正</text>
+  <rect x="216" y="72" width="494" height="56" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="230" y="92.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="230" y="110.9" text-anchor="start" font-size="14" fill="#1c2733">通信モジュールに、再送の処理を追加して</text>
+  <rect x="10" y="136" width="196" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="108.0" y="169.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">テスト</text>
+  <rect x="216" y="136" width="494" height="56" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="230" y="156.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="230" y="174.9" text-anchor="start" font-size="14" fill="#1c2733">追加した処理の単体テストを作成して、実行して</text>
+  <rect x="10" y="200" width="196" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="108.0" y="233.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">コードレビュー</text>
+  <rect x="216" y="200" width="494" height="56" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="230" y="220.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="230" y="238.9" text-anchor="start" font-size="14" fill="#1c2733">変更したコードをレビューして</text>
+</svg>
