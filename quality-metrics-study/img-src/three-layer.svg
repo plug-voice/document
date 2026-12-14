@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="300" fill="#ffffff"/>
+  <rect x="10" y="10" width="216" height="66" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="118.0" y="40.2" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">入力品質</text>
+  <text x="118.0" y="58.9" text-anchor="middle" font-size="13" fill="#dbe4ee">要件、ガイドライン</text>
+  <line x1="228" y1="43" x2="249" y2="43" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="10" y="86" width="216" height="84" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="118.0" y="108.2" text-anchor="middle" font-size="12" fill="#4a5766">メトリクスの例</text>
+  <text x="118.0" y="133.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">曖昧語出現率</text>
+  <text x="118.0" y="157.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">矛盾率</text>
+  <line x1="118.0" y1="174" x2="118.0" y2="206" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <rect x="252" y="10" width="216" height="66" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360.0" y="40.2" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">AI プロセス品質</text>
+  <text x="360.0" y="58.9" text-anchor="middle" font-size="13" fill="#4a5766">AI の要件理解、推論</text>
+  <line x1="470" y1="43" x2="491" y2="43" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="252" y="86" width="216" height="84" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="360.0" y="108.2" text-anchor="middle" font-size="12" fill="#4a5766">メトリクスの例</text>
+  <text x="360.0" y="133.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">要件理解正確度</text>
+  <text x="360.0" y="157.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">推論正確性</text>
+  <line x1="360.0" y1="174" x2="360.0" y2="206" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <rect x="494" y="10" width="216" height="66" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="602.0" y="40.2" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">成果物品質</text>
+  <text x="602.0" y="58.9" text-anchor="middle" font-size="13" fill="#4a5766">設計書、コード、試験結果</text>
+  <rect x="494" y="86" width="216" height="84" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="602.0" y="108.2" text-anchor="middle" font-size="12" fill="#4a5766">メトリクスの例</text>
+  <text x="602.0" y="133.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">要件適合率</text>
+  <text x="602.0" y="157.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">脆弱性検出率</text>
+  <line x1="602.0" y1="174" x2="602.0" y2="206" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <rect x="10" y="212" width="700" height="74" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="360.0" y="246.2" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">総合品質 ＝ 成果物品質 × √（入力品質 × AI プロセス品質）</text>
+  <text x="360.0" y="264.9" text-anchor="middle" font-size="13" fill="#4a5766">どのスコアも 0〜1。1 に近いほど品質が高い</text>
+</svg>

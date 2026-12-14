@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="220" fill="#ffffff"/>
+  <text x="138" y="25.2" text-anchor="middle" font-size="15" font-weight="700" fill="#4a5766">条件</text>
+  <text x="398" y="25.2" text-anchor="middle" font-size="15" font-weight="700" fill="#4a5766">判定</text>
+  <text x="618" y="25.2" text-anchor="middle" font-size="15" font-weight="700" fill="#4a5766">扱い</text>
+  <rect x="10" y="40" width="256" height="72" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138.0" y="71.5" text-anchor="middle" font-size="14" fill="#1c2733">いずれかのスコアが基準値未満、</text>
+  <text x="138.0" y="90.4" text-anchor="middle" font-size="14" fill="#1c2733">または個別条件が未達</text>
+  <line x1="270" y1="76" x2="292" y2="76" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="298" y="40" width="200" height="72" rx="8" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>
+  <text x="398.0" y="70.8" text-anchor="middle" font-size="16" font-weight="700" fill="#b83232">要是正</text>
+  <text x="398.0" y="92.4" text-anchor="middle" font-size="16" font-weight="700" fill="#b83232">（リリース不可候補）</text>
+  <line x1="502" y1="76" x2="524" y2="76" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="530" y="40" width="180" height="72" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="620.0" y="71.5" text-anchor="middle" font-size="14" fill="#1c2733">是正して、</text>
+  <text x="620.0" y="90.4" text-anchor="middle" font-size="14" fill="#1c2733">同じ観点で再評価</text>
+  <rect x="10" y="130" width="256" height="72" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138.0" y="161.5" text-anchor="middle" font-size="14" fill="#1c2733">すべてのスコアが基準値以上、</text>
+  <text x="138.0" y="180.4" text-anchor="middle" font-size="14" fill="#1c2733">かつ個別条件を達成</text>
+  <line x1="270" y1="166" x2="292" y2="166" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="298" y="130" width="200" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="398.0" y="160.8" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">通常確認</text>
+  <text x="398.0" y="182.4" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">（リリース可候補）</text>
+  <line x1="502" y1="166" x2="524" y2="166" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="530" y="130" width="180" height="72" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="620.0" y="161.5" text-anchor="middle" font-size="14" fill="#1c2733">通常の確認の後、</text>
+  <text x="620.0" y="180.4" text-anchor="middle" font-size="14" fill="#1c2733">リリース可</text>
+</svg>

@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 190" width="720" height="190" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" width="720" height="170" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
-  <rect width="720" height="190" fill="#ffffff"/>
-  <text x="360" y="23.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">関数あたりの違反数（C、コーディング規則）</text>
-  <text x="200" y="67.2" text-anchor="end" font-size="15" font-weight="700" fill="#1c2733">AI が生成したコード</text>
-  <rect x="214" y="42" width="420" height="40" rx="3" fill="#f4f7fa"/>
-  <rect x="214" y="42" width="170.79999999999998" height="40" rx="3" fill="#0b7a75"/>
-  <text x="392.79999999999995" y="68.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b5f5b">1.22</text>
-  <text x="200" y="123.2" text-anchor="end" font-size="15" font-weight="700" fill="#1c2733">人が書いた量産コード</text>
-  <rect x="214" y="98" width="420" height="40" rx="3" fill="#f4f7fa"/>
-  <rect x="214" y="98" width="343.0" height="40" rx="3" fill="#a3b1bf"/>
-  <text x="565.0" y="124.0" text-anchor="start" font-size="17" font-weight="700" fill="#4a5766">2.45</text>
-  <text x="360" y="176.6" text-anchor="middle" font-size="13" fill="#4a5766">AI のコードは、検査が数える形（NULL チェックなど）を多く含む</text>
+  <rect width="720" height="170" fill="#ffffff"/>
+  <text x="360" y="23.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">関数あたりの規則違反数（C、コーディング規則）</text>
+  <text x="200" y="69.2" text-anchor="end" font-size="15" font-weight="700" fill="#1c2733">AI が生成したコード</text>
+  <rect x="214" y="44" width="420" height="40" rx="3" fill="#f4f7fa"/>
+  <rect x="214" y="44" width="252.0" height="40" rx="3" fill="#9fd0cc"/>
+  <rect x="214" y="44" width="170.79999999999998" height="40" rx="3" fill="#0b7a75"/>
+  <text x="474.0" y="70.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b5f5b">1.22〜1.80</text>
+  <text x="200" y="129.2" text-anchor="end" font-size="15" font-weight="700" fill="#1c2733">人が書いた量産コード</text>
+  <rect x="214" y="104" width="420" height="40" rx="3" fill="#f4f7fa"/>
+  <rect x="214" y="104" width="343.0" height="40" rx="3" fill="#a3b1bf"/>
+  <text x="565.0" y="129.9" text-anchor="start" font-size="17" font-weight="700" fill="#4a5766">2.45</text>
 </svg>

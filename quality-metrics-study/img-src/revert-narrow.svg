@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" width="400" height="490" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="490" fill="#ffffff"/>
+  <rect x="90" y="8" width="220" height="46" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="36.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">変更を作成</text>
+  <line x1="200" y1="56" x2="200" y2="74" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="90" y="78" width="220" height="46" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="106.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">レビュー</text>
+  <line x1="200" y1="126" x2="200" y2="144" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="90" y="148" width="220" height="46" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="176.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">マージ</text>
+  <line x1="200" y1="196" x2="200" y2="214" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="90" y="218" width="220" height="46" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="200.0" y="246.2" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4d0f">問題が見つかる</text>
+  <line x1="200" y1="266" x2="200" y2="284" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="90" y="288" width="220" height="46" rx="8" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>
+  <text x="200.0" y="316.2" text-anchor="middle" font-size="15" font-weight="700" fill="#b83232">取り消し</text>
+  <rect x="10" y="364" width="380" height="44" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200.0" y="391.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">取り消しの割合</text>
+  <text x="24" y="457.0" text-anchor="middle" font-size="20" font-weight="700" fill="#14304d">＝</text>
+  <rect x="46" y="420" width="150" height="60" rx="8" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>
+  <text x="121.0" y="445.4" text-anchor="middle" font-size="14" font-weight="700" fill="#b83232">取り消した</text>
+  <text x="121.0" y="464.3" text-anchor="middle" font-size="14" font-weight="700" fill="#b83232">変更の件数</text>
+  <text x="210" y="457.0" text-anchor="middle" font-size="20" font-weight="700" fill="#14304d">÷</text>
+  <rect x="226" y="420" width="164" height="60" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="308.0" y="445.4" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">マージした</text>
+  <text x="308.0" y="464.3" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">変更の件数</text>
+</svg>
