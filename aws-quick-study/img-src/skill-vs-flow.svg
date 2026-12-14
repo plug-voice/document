@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 206" width="720" height="206" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="206" fill="#ffffff"/>
+  <rect x="10" y="8" width="340" height="190" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="180.0" y="35.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">スキル</text>
+  <text x="180.0" y="54.2" text-anchor="middle" font-size="12" fill="#4a5766">エージェントが、手順を読んで進め方を決める</text>
+  <path d="M30.0 94 H128.0 L140.0 106 V144 H30.0 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M128.0 94 V106 H140.0" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="85.0" y="123.9" text-anchor="middle" font-size="14" fill="#1c2733">手順</text>
+  <line x1="144.0" y1="119" x2="174.0" y2="119" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="180.0" y="70" width="150" height="98" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="255.0" y="106.2" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">エージェント</text>
+  <text x="255.0" y="125.3" text-anchor="middle" font-size="12" fill="#4a5766">集め方、書き方を</text>
+  <text x="255.0" y="142.1" text-anchor="middle" font-size="12" fill="#4a5766">その場で判断</text>
+  <rect x="370" y="8" width="340" height="190" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="540.0" y="35.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">フロー</text>
+  <text x="540.0" y="54.2" text-anchor="middle" font-size="12" fill="#4a5766">人が、ステップを事前に決める</text>
+  <rect x="384.0" y="94" width="85.33333333333333" height="50" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="426.6666666666667" y="115.3" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">集める</text>
+  <text x="426.6666666666667" y="133.3" text-anchor="middle" font-size="11" fill="#4a5766">ステップ 1</text>
+  <line x1="472.3333333333333" y1="119" x2="494.3333333333333" y2="119" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="497.3333333333333" y="94" width="85.33333333333333" height="50" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="540.0" y="115.3" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">集計する</text>
+  <text x="540.0" y="133.3" text-anchor="middle" font-size="11" fill="#4a5766">ステップ 2</text>
+  <line x1="585.6666666666666" y1="119" x2="607.6666666666666" y2="119" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="610.6666666666666" y="94" width="85.33333333333333" height="50" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="653.3333333333333" y="115.3" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">書く</text>
+  <text x="653.3333333333333" y="133.3" text-anchor="middle" font-size="11" fill="#4a5766">ステップ 3</text>
+</svg>

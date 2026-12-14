@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="520" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="32.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">指示</text>
+  <text x="22" y="73.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">書く内容</text>
+  <rect x="92" y="52" width="298" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="73.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">役割と目標</text>
+  <text x="22" y="113.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">使われ方</text>
+  <rect x="92" y="92" width="298" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="113.5" text-anchor="middle" font-size="13" fill="#1c2733">すべての会話に適用される</text>
+  <text x="22" y="153.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">例</text>
+  <rect x="92" y="132" width="298" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="153.6" text-anchor="middle" font-size="13" fill="#1c2733">開発メンバーの質問に、スペースの資料で答える</text>
+  <rect x="10" y="180" width="380" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="204.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">参照ドキュメント</text>
+  <text x="22" y="245.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">書く内容</text>
+  <rect x="92" y="224" width="298" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="245.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">変えてはいけない内容</text>
+  <text x="22" y="285.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">使われ方</text>
+  <rect x="92" y="264" width="298" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="285.6" text-anchor="middle" font-size="13" fill="#1c2733">書かれたとおりに使われる</text>
+  <text x="22" y="325.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">例</text>
+  <rect x="92" y="304" width="298" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="325.6" text-anchor="middle" font-size="13" fill="#1c2733">週報のひな形、用語集</text>
+  <rect x="10" y="352" width="380" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="376.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">スペース</text>
+  <text x="22" y="417.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">書く内容</text>
+  <rect x="92" y="396" width="298" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="417.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">変わる知識</text>
+  <text x="22" y="457.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">使われ方</text>
+  <rect x="92" y="436" width="298" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="457.6" text-anchor="middle" font-size="13" fill="#1c2733">必要なときに検索される</text>
+  <text x="22" y="497.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">例</text>
+  <rect x="92" y="476" width="298" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="497.6" text-anchor="middle" font-size="13" fill="#1c2733">議事録、不具合管理表</text>
+</svg>

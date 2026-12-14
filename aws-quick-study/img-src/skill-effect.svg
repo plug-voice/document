@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 236" width="720" height="236" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="236" fill="#ffffff"/>
+  <text x="10" y="61.2" text-anchor="start" font-size="15" font-weight="700" fill="#4a5766">スキルなし</text>
+  <rect x="100" y="8" width="420" height="96" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="114" y="28.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼</text>
+  <text x="114" y="46.6" text-anchor="start" font-size="14" fill="#1c2733">週報を作成して。ひな形は週報のひな形.docx を使って。</text>
+  <text x="114" y="66.9" text-anchor="start" font-size="14" fill="#1c2733">進捗は議事録から、不具合の件数は不具合管理表から</text>
+  <text x="114" y="87.2" text-anchor="start" font-size="14" fill="#1c2733">取って。順序は、進捗、不具合、来週の予定にして。</text>
+  <line x1="524" y1="56" x2="580" y2="56" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="586" y="26" width="124" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="648.0" y="62.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">Quick</text>
+  <line x1="10" y1="118" x2="710" y2="118" stroke="#d5dde6" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="10" y="185.2" text-anchor="start" font-size="15" font-weight="700" fill="#0b5f5b">スキルあり</text>
+  <rect x="100" y="150" width="200" height="60" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="114" y="170.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼</text>
+  <text x="114" y="190.9" text-anchor="start" font-size="14" fill="#1c2733">週報を作成して</text>
+  <text x="318" y="186.3" text-anchor="middle" font-size="18" font-weight="700" fill="#4a5766">＋</text>
+  <rect x="338" y="138" width="182" height="84" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="429.0" y="166.1" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">スキル</text>
+  <text x="429.0" y="186.6" text-anchor="middle" font-size="13" fill="#4a5766">weekly-report</text>
+  <text x="429.0" y="204.8" text-anchor="middle" font-size="13" fill="#4a5766">週報の作成手順</text>
+  <line x1="524" y1="180" x2="580" y2="180" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="586" y="150" width="124" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="648.0" y="185.9" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">Quick</text>
+</svg>

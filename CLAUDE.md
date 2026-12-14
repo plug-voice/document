@@ -366,6 +366,23 @@
 - 図の元データは `quality-metrics-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render.js` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す。1章は品質指標（`metrics`）、ゾーン（`zone-grid`）、工程移行（`phase-gate`）、プロセス品質（`process-quality`）、開発の条件（`five-m`）。2章は `ai-driven` と `phase-work`。3章は `premises`、`density-example`、`zone-shift-review`、`zone-shift-test`。4章は `viewpoint-coverage`、`three-layer`、`ntt-policy`、`q1-baseline`、`release-judge`。5章は `two-tier` と `screening`。6章は `judgment-error`、`cl-density`、`evidence-gate`。7章は `metric-form`、`violations`、`violation-count`。8章は `double-check`
 - 事前調査は `reports/AI駆動開発時代の品質指標 事前調査.md`、`reports/AI駆動開発の品質管理 事例調査.md`、`reports/ゾーン分析の今後 各社動向調査.md` と、同じ題名の `research_notes/` のフォルダ。4〜9章は、3つ目の調査による
 
+### AWS Quick 勉強会資料（aws-quick-study）
+
+- 目的は、社内で使えるようになった AWS Quick を、開発者が基本から応用まで使えるようになること
+- 読む人は、社内の開発者。AWS Quick を使ったことがなく、ブラウザ版を使う
+- 社内の利用条件（依頼者の説明。2026年12月14日）：使えるのは、チャット、スペース、スキル、エージェント、フロー、拡張機能（Word、Excel、PowerPoint、ブラウザ）、コネクタ（SharePoint、Outlook、Teams の読み取り）。コネクタでの書き込み、Outlook の拡張機能、ナレッジ、デスクトップ版は制限されている。制限されている機能の使い方は書かない
+- 章の構成は依頼者の承認済み。変えない。1章＝AWS Quick とは、2章＝チャット、3章＝スペース、4章＝コネクタ、5章＝スキル、6章＝エージェント、7章＝フロー、8章＝拡張機能、9章＝使い分け。リサーチ（2.6）とルーチン（7.5）は、提案して依頼者が承認した
+- 各章の役割：1章＝チャットで依頼すると、AI エージェントが社内の情報とツールを使って作業するサービス。QuickSight から発展し、2026年11月に AWS Quick に改名。社内で使える範囲もここで示す。2章＝依頼の難しさに合わせて、モードと Thinking effort を選び、回答は出典で確認する。3章＝チームの資料をスペースにまとめると、チャットはその資料に基づいて回答する。4章＝SharePoint、Outlook、Teams にある情報を、チャットから読み取れる。書き込みは制限されている。5章＝繰り返す作業の手順をスキルにすると、依頼のたびに手順を説明しなくて済む。6章＝指示、スペース、コネクタ、スキルを組み合わせて、業務専用のエージェントを作成し、チームで共有する。7章＝手順が決まっている作業は、フローにして、同じステップで繰り返し実行する。8章＝Word、Excel、PowerPoint、ブラウザで開いている文書やページを、その場で Quick に渡して作業できる。9章＝使う機能は、何を毎回同じにしたいかで決まる
+- 話は「1章（全体像）→ 2章（チャットで依頼）→ 3・4章（渡す情報を増やす）→ 5〜7章（やり方を残して繰り返す）→ 8章（Office とブラウザから使う）→ 9章（やりたいことから選ぶ）」と進める
+- 例は、ファームウェア開発プロジェクト「PM-200 開発」の週報の作成で通す。スペース「PM-200 開発」（開発計画書、議事録、不具合管理表、週報のひな形）、スキル `weekly-report`、エージェント「PM-200 アシスタント」、フロー「週報の作成」、ルーチン（毎週金曜の16時）。ほかの資料の題材は使わない
+- 仕様は、公式の英語のガイド（docs.aws.amazon.com/quick/latest/userguide/）で確かめる。日本語版のガイドは機械翻訳で版も古いので、根拠にしない。名称と画面は変更が多いので、直すときは最新のガイドと What's New を確かめる
+- 画面の日本語の表記（モードの「高速」「バランス」「スマート」と表示されるモデル、Thinking effort の「考えています…」「オフ」「低」「中」「高」、メニューの「カスタマイズ」「スペース」「リサーチ」「フィード」、「公開」「共有」、「ルーチン」）は、DevelopersIO の記事（2026年11月22日、26日）の画面で確かめた。実際の画面では確かめていない（サインインできないため）
+- 日本語の表記を確かめられない名前は、公式の英語の名前で書く（Thinking effort、Owner、Viewer、Try it、Discovery、Activation、Fast、Deep）。「拡張機能」は公式の extensions で、依頼者の言う「アドイン」に当たる。「決定論的ステップ」「エージェントステップ」「バリデーション」は、DevelopersIO の記事の語に合わせた
+- 画面の画像は入れていない。サインインできず、公式ガイドに画面の画像がなく、第三者の記事の画像はライセンスを確認できないため。操作は図で示す
+- `SKILL.md` の書式（frontmatter）は公式ガイドに記述がないので、例として書式を示さない。チャットで作成する依頼の文を示す
+- 図の元データは `aws-quick-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render.js` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す
+- 事前調査は `reports/Amazon Quick 勉強会 事前調査.md` と `research_notes/Amazon Quick 勉強会 事前調査/`
+
 ## 作業の進め方
 
 1. 変更したら `mkdocs build --strict` を通し、見た目に関わる変更はスクリーンショットで確認する

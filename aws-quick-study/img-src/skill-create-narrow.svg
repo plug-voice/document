@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="330" fill="#ffffff"/>
+  <rect x="10" y="8" width="120" height="110" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="70.0" y="42.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">チャットで</text>
+  <text x="70.0" y="61.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">作成</text>
+  <text x="70.0" y="79.0" text-anchor="middle" font-size="11" fill="#4a5766">作りたいスキルを</text>
+  <text x="70.0" y="94.4" text-anchor="middle" font-size="11" fill="#4a5766">チャットで説明する</text>
+  <line x1="70" y1="120" x2="150" y2="148" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="140" y="8" width="120" height="110" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200.0" y="42.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">ファイルから</text>
+  <text x="200.0" y="61.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">作成</text>
+  <text x="200.0" y="79.0" text-anchor="middle" font-size="11" fill="#4a5766">.md か .zip の</text>
+  <text x="200.0" y="94.4" text-anchor="middle" font-size="11" fill="#4a5766">ファイルを選ぶ</text>
+  <line x1="200" y1="120" x2="200" y2="148" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="270" y="8" width="120" height="110" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="330.0" y="42.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">フォルダから</text>
+  <text x="330.0" y="61.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">作成</text>
+  <text x="330.0" y="79.0" text-anchor="middle" font-size="11" fill="#4a5766">SKILL.md のある</text>
+  <text x="330.0" y="94.4" text-anchor="middle" font-size="11" fill="#4a5766">フォルダを選ぶ</text>
+  <line x1="330" y1="120" x2="250" y2="148" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="90" y="152" width="220" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="177.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">スキル</text>
+  <text x="200.0" y="198.3" text-anchor="middle" font-size="13" fill="#4a5766">下書き</text>
+  <line x1="200" y1="214" x2="200" y2="246" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="212" y="234.6" text-anchor="start" font-size="13" fill="#4a5766">Try it</text>
+  <rect x="60" y="252" width="280" height="70" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="282.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">会話で確認</text>
+  <text x="200.0" y="302.3" text-anchor="middle" font-size="12" fill="#4a5766">スキルを読み込んだ状態で始まる</text>
+</svg>

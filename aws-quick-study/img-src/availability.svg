@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226" width="720" height="226" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="226" fill="#ffffff"/>
+  <rect x="10" y="8" width="440" height="210" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="230" y="36.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">使える</text>
+  <rect x="24" y="50" width="412" height="46" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="230.0" y="77.9" text-anchor="middle" font-size="14" fill="#1c2733">チャット、スペース、スキル、エージェント、フロー</text>
+  <rect x="24" y="104" width="412" height="46" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="230.0" y="131.9" text-anchor="middle" font-size="14" fill="#1c2733">拡張機能：Word、Excel、PowerPoint、ブラウザ</text>
+  <rect x="24" y="158" width="412" height="46" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="230.0" y="185.9" text-anchor="middle" font-size="14" fill="#1c2733">コネクタ：SharePoint、Outlook、Teams の読み取り</text>
+  <rect x="470" y="8" width="240" height="210" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="590" y="36.0" text-anchor="middle" font-size="17" font-weight="700" fill="#4a5766">制限されている</text>
+  <rect x="484" y="50" width="212" height="34" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="590.0" y="71.9" text-anchor="middle" font-size="14" fill="#1c2733">コネクタでの書き込み</text>
+  <rect x="484" y="90" width="212" height="34" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="590.0" y="111.9" text-anchor="middle" font-size="14" fill="#1c2733">Outlook の拡張機能</text>
+  <rect x="484" y="130" width="212" height="34" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="590.0" y="151.9" text-anchor="middle" font-size="14" fill="#1c2733">ナレッジ</text>
+  <rect x="484" y="170" width="212" height="34" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="590.0" y="191.9" text-anchor="middle" font-size="14" fill="#1c2733">デスクトップ版</text>
+</svg>

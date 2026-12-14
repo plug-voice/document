@@ -14,6 +14,7 @@ on:
       - "rag-study/**"
       - "mcp-study/**"
       - "quality-metrics-study/**"
+      - "aws-quick-study/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -46,6 +47,7 @@ jobs:
       - run: mkdocs build --strict -f rag-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/rag-study"
       - run: mkdocs build --strict -f mcp-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/mcp-study"
       - run: mkdocs build --strict -f quality-metrics-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/quality-metrics-study"
+      - run: mkdocs build --strict -f aws-quick-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/aws-quick-study"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v5
         with:

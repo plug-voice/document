@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 372" width="400" height="372" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="372" fill="#ffffff"/>
+  <text x="58" y="46.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">2016年11月</text>
+  <rect x="120" y="8" width="270" height="68" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="255.0" y="37.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">Amazon QuickSight</text>
+  <text x="255.0" y="58.4" text-anchor="middle" font-size="13" fill="#4a5766">BI サービス</text>
+  <line x1="255" y1="78" x2="255" y2="97" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="58" y="138.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">2025年10月</text>
+  <rect x="120" y="100" width="270" height="68" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="255.0" y="129.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">Amazon Quick Suite</text>
+  <text x="255.0" y="150.3" text-anchor="middle" font-size="13" fill="#4a5766">AI エージェントの機能を追加</text>
+  <line x1="255" y1="170" x2="255" y2="189" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="58" y="230.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">2026年2月</text>
+  <rect x="120" y="192" width="270" height="68" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="255.0" y="221.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">Amazon Quick</text>
+  <text x="255.0" y="242.3" text-anchor="middle" font-size="13" fill="#4a5766">名称を変更</text>
+  <line x1="255" y1="262" x2="255" y2="281" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="58" y="322.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">2026年11月</text>
+  <rect x="120" y="284" width="270" height="68" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="255.0" y="313.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">AWS Quick</text>
+  <text x="255.0" y="334.4" text-anchor="middle" font-size="13" fill="#4a5766">名称を変更</text>
+</svg>

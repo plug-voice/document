@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="250" fill="#ffffff"/>
+  <text x="48" y="20.6" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">モード</text>
+  <text x="244" y="20.6" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">Thinking effort</text>
+  <rect x="10" y="32" width="88" height="48" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="54.0" y="60.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">高速</text>
+  <rect x="104" y="32" width="286" height="48" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="247.0" y="51.4" text-anchor="middle" font-size="13" fill="#4a5766">設定できない。</text>
+  <text x="247.0" y="69.6" text-anchor="middle" font-size="13" fill="#4a5766">推論を行わずに回答する</text>
+  <rect x="10" y="90" width="88" height="48" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="54.0" y="118.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">バランス</text>
+  <rect x="104" y="90" width="68" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138.0" y="118.9" text-anchor="middle" font-size="14" fill="#1c2733">オフ</text>
+  <rect x="176" y="90" width="68" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="210.0" y="118.9" text-anchor="middle" font-size="14" fill="#1c2733">低</text>
+  <rect x="248" y="90" width="68" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="282.0" y="118.9" text-anchor="middle" font-size="14" fill="#1c2733">中</text>
+  <rect x="320" y="90" width="68" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="354.0" y="118.9" text-anchor="middle" font-size="14" fill="#1c2733">高</text>
+  <rect x="10" y="148" width="88" height="48" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="54.0" y="176.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">スマート</text>
+  <rect x="104" y="148" width="68" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138.0" y="176.9" text-anchor="middle" font-size="14" fill="#1c2733">オフ</text>
+  <rect x="176" y="148" width="68" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="210.0" y="176.9" text-anchor="middle" font-size="14" fill="#1c2733">低</text>
+  <rect x="248" y="148" width="68" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="282.0" y="176.9" text-anchor="middle" font-size="14" fill="#1c2733">中</text>
+  <rect x="320" y="148" width="68" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="354.0" y="176.9" text-anchor="middle" font-size="14" fill="#1c2733">高</text>
+  <line x1="120" y1="224" x2="380" y2="224" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <text x="250" y="246.6" text-anchor="middle" font-size="13" fill="#4a5766">右ほど、推論の量が多い</text>
+</svg>
