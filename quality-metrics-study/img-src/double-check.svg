@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="200" fill="#ffffff"/>
+  <rect x="10" y="60" width="120" height="80" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="70.0" y="94.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">工程の</text>
+  <text x="70.0" y="116.4" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">成果物</text>
+  <line x1="134" y1="86" x2="170" y2="58" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <line x1="134" y1="114" x2="170" y2="142" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="176" y="14" width="250" height="76" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="301.0" y="48.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">品質ゲートチェック</text>
+  <text x="301.0" y="67.3" text-anchor="middle" font-size="13" fill="#4a5766">工程ごとに成果物を確認</text>
+  <rect x="176" y="110" width="250" height="76" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="301.0" y="134.7" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">成果物品質チェック</text>
+  <text x="301.0" y="154.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <text x="301.0" y="172.4" text-anchor="middle" font-size="13" fill="#4a5766">第三者の視点で確認</text>
+  <line x1="430" y1="58" x2="466" y2="86" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <line x1="430" y1="142" x2="466" y2="114" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="472" y="50" width="150" height="100" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="547.0" y="90.1" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">人</text>
+  <text x="547.0" y="108.1" text-anchor="middle" font-size="12" fill="#dbe4ee">AI が指摘した箇所、</text>
+  <text x="547.0" y="124.3" text-anchor="middle" font-size="12" fill="#dbe4ee">重要な判断を確認</text>
+  <line x1="626" y1="100" x2="650" y2="100" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="656" y="68" width="54" height="64" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="683.0" y="95.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">次</text>
+  <text x="683.0" y="115.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">工程</text>
+</svg>

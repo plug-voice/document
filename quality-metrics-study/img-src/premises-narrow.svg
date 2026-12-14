@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 458" width="400" height="458" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
   <rect width="400" height="458" fill="#ffffff"/>
-  <text x="200" y="23.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">指摘件数 ÷ 規模 を、基準値と比べる</text>
+  <text x="200" y="23.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">量と件数 ÷ 規模 を、基準値と比べる</text>
   <text x="103" y="56.5" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">これまで</text>
   <text x="297" y="56.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f5b">AI 駆動開発</text>
   <rect x="10" y="68" width="380" height="36" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
-  <text x="200.0" y="91.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">指摘件数</text>
+  <text x="200.0" y="91.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">レビュー・試験の量と誤りの件数</text>
   <rect x="10" y="112" width="186" height="66" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
-  <text x="103.0" y="149.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">人のレビュー</text>
+  <text x="103.0" y="149.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">人のレビュー・試験</text>
   <rect x="204" y="112" width="186" height="66" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="297.0" y="149.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">AI のレビュー</text>
+  <text x="297.0" y="149.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">AI のレビュー・試験</text>
   <rect x="10" y="198" width="380" height="36" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
-  <text x="200.0" y="221.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">規模</text>
+  <text x="200.0" y="221.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">規模</text>
   <rect x="10" y="242" width="186" height="66" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
-  <text x="103.0" y="279.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">人が作成したコード</text>
+  <text x="103.0" y="279.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">人が作成した成果物</text>
   <rect x="204" y="242" width="186" height="66" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="297.0" y="279.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">AI が作成したコード</text>
+  <text x="297.0" y="279.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">AI が作成した成果物</text>
   <rect x="10" y="328" width="380" height="36" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
-  <text x="200.0" y="351.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">基準値</text>
+  <text x="200.0" y="351.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">基準値</text>
   <rect x="10" y="372" width="186" height="66" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
   <text x="103.0" y="409.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">人の開発の実績</text>
   <rect x="204" y="372" width="186" height="66" rx="8" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="300" fill="#ffffff"/>
+  <text x="95" y="22.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">開発の条件</text>
+  <text x="320" y="22.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">ソフトウェア開発での例</text>
+  <rect x="10" y="34" width="170" height="42" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="95.0" y="60.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">材料・部品</text>
+  <rect x="190" y="34" width="260" height="42" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="320.0" y="60.2" text-anchor="middle" font-size="15" fill="#1c2733">ライブラリ、フレームワーク</text>
+  <rect x="10" y="86" width="170" height="42" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="95.0" y="112.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">設備・機械</text>
+  <rect x="190" y="86" width="260" height="42" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="320.0" y="112.2" text-anchor="middle" font-size="15" fill="#1c2733">開発ツール、システム基盤</text>
+  <rect x="10" y="138" width="170" height="42" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="95.0" y="164.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">作業者</text>
+  <rect x="190" y="138" width="260" height="42" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="320.0" y="164.2" text-anchor="middle" font-size="15" fill="#1c2733">開発者、テスター</text>
+  <rect x="10" y="190" width="170" height="42" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="95.0" y="216.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">作業方法</text>
+  <rect x="190" y="190" width="260" height="42" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="320.0" y="216.2" text-anchor="middle" font-size="15" fill="#1c2733">開発標準、規約</text>
+  <rect x="10" y="242" width="170" height="42" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="95.0" y="268.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">検査・測定</text>
+  <rect x="190" y="242" width="260" height="42" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="320.0" y="268.2" text-anchor="middle" font-size="15" fill="#1c2733">テスト、メトリクス</text>
+  <path d="M462 36 H476 V282 H462" fill="none" stroke="#4a5766" stroke-width="2"/>
+  <line x1="476" y1="159" x2="502" y2="159" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="510" y="104" width="200" height="110" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="610.0" y="144.8" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">過去のプロジェクトと</text>
+  <text x="610.0" y="165.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">そろっている</text>
+  <text x="610.0" y="185.1" text-anchor="middle" font-size="14" fill="#4a5766">基準値と比べられる</text>
+</svg>

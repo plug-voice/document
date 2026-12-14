@@ -1,14 +1,14 @@
 # 3. ゾーン分析の課題
 
-ゾーン分析は、人が作成とレビューを行い、その実績を基準値にする前提で成り立っており、AI 駆動開発ではこの前提が当てはまらなくなる。
+ゾーン分析は、規模、レビューと試験の量、基準値が人の作業の実績であることを前提にしており、AI 駆動開発では、過去の基準値と比べる判定が難しくなる。
 
 ## 3.1 前提
 
-レビュー指摘率を例にとると、分子の指摘件数、分母の規模、比べる基準値のすべてが、人の作業を前提にしている。
+品質指標の分子、分母、比べる基準値は、どれも人の作業の実績である。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/premises-narrow.png 2x">
-  <img src="img/premises.png" alt="レビュー指摘率は、指摘件数を規模で割り、基準値と比べる。これまでは、指摘件数は人のレビュー、規模は人が作成したコード、基準値は人の開発の実績だった。AI 駆動開発では、指摘件数は AI のレビュー、規模は AI が作成したコードになり、基準値にする実績はまだない">
+  <img src="img/premises.png" alt="品質指標は、レビュー・試験の量と誤りの件数を規模で割り、基準値と比べる。これまでは、量と件数は人のレビュー・試験、規模は人が作成した成果物、基準値は人の開発の実績だった。AI 駆動開発では、量と件数は AI のレビュー・試験、規模は AI が作成した成果物になり、基準値にする実績はまだない">
 </picture>
 
 ## 3.2 規模
@@ -22,52 +22,50 @@ AI が出力するコードの量は毎回異なるので、規模で割った�
 
 <div class="supplement" markdown>
 
-Meta では、人が取り込んだ変更1件あたりの行数が、1年で **105.9%** 増えた。増加の 80% 超は、AI エージェントの支援によるものだった[^2]。
+AI エージェントを導入したオープンソースのリポジトリでは、設計上の問題の件数はほぼ変わらず、コードの行数が **12.8%** 増えたので、規模あたりの件数は **6.7%** 下がった。論文は、これを品質の向上ではなく、分母が増えた効果としている[^2]。
 
 </div>
 
-## 3.3 レビューの時間と指摘
+## 3.3 レビュー
 
-AI のレビューの時間は変更の大きさに合わせてツールが決め、指摘の件数は導入したツールで大きく変わる[^3]。このため、AI のレビューの時間や指摘を取り込んでも、品質指標も斜めの線の傾きも、過去の基準値とは比べにくい。
+レビューを AI エージェントが行うと、人のレビュー工数は減る。AI のレビューの時間や指摘を数えても、時間はツールが決め、指摘の件数はツールで大きく変わる[^3]ので、品質指標も斜めの線の傾きも、過去の基準値とは比べにくい。
 
 <picture>
-  <source media="(max-width: 600px)" srcset="img/review-findings-narrow.png 2x">
-  <img src="img/review-findings.png" alt="Anthropic では、実質的な指摘が付いたプルリクエストの割合が、AI のレビューの導入前の 16% から、導入後は 54% になった">
+  <source media="(max-width: 600px)" srcset="img/zone-shift-review-narrow.png 2x">
+  <img src="img/zone-shift-review.png" alt="レビュー密度とレビュー指摘率のゾーンの図の例。これまでは中央のゾーンにあった点が、人のレビュー工数だけを数えると、レビュー密度が下限を下回って左へ動く。AI のレビューの指摘も数えると、レビュー指摘率が上限を超えて上へ動く">
 </picture>
 
 <div class="supplement" markdown>
 
-Anthropic は、レビューの指摘は主観的で、一貫せず、網羅的でもないので、安全な変更を見分ける評価の基準にできないと判断した[^4]。
+Anthropic の社内では、レビューで実質的な指摘が付いたコードの変更の割合が、AI のレビューの導入前の **16%** から、導入後は **54%** になった[^3]。
 
 </div>
 
-## 3.4 基準値
+## 3.4 試験
 
-AI が作成したコードにどの程度の誤りが含まれるかは事前に予測しにくく、AI 駆動開発に合う新しい基準値を決めることも難しい[^1]。
-
-## 3.5 人のレビュー
-
-変更の量が人のレビューできる量を超え、すべての変更を人がレビューする進め方では追いつかなくなっている[^4]。
+試験項目を AI エージェントが作成すると、件数は人が作成したときより大きく増えるので、試験密度は過去の基準値と比べにくい。
 
 <picture>
-  <source media="(max-width: 600px)" srcset="img/review-bottleneck-narrow.png 2x">
-  <img src="img/review-bottleneck.png" alt="AI エージェントが作成した変更が、人のレビューを待ってたまる">
+  <source media="(max-width: 600px)" srcset="img/zone-shift-test-narrow.png 2x">
+  <img src="img/zone-shift-test.png" alt="試験密度と試験誤り検出率のゾーンの図の例。これまでは中央のゾーンにあった点が、AI エージェントが試験項目を作成すると、試験密度が上限を超えて右へ動く">
 </picture>
 
 <div class="supplement" markdown>
 
-- Meta では、24時間以内にレビューされる変更の割合が下がり、大きな組織では数千件の変更がレビューを待った[^2]
-- Anthropic では、すべての変更をレビューし続けたチームに、数週間分のレビュー待ちがたまった[^4]
+日立システムズでは、試験項目の作成に AI を使うと、試験項目の密度が約2.9倍になった（6章）。
 
 </div>
+
+## 3.5 基準値
+
+AI が作成した成果物にどの程度の誤りが含まれるかは事前に予測しにくく、AI 駆動開発に合う新しい基準値を決めることも難しい[^1]。
 
 <div class="key-message" markdown>
 
-AI 駆動開発では、**規模あたりの量を過去の実績と比べる判定**も、**人がすべての変更をレビューする進め方**も、難しくなる。
+AI 駆動開発では、**作業者と作業方法が過去の実績とそろわなくなる**ので、規模、レビュー、試験の測定値を、過去の基準値と比べる判定が難しくなる。
 
 </div>
 
 [^1]: [生成AIを使って開発したソフトウェアの品質保証（NTTデータ、2025年10月16日）](https://www.nttdata.com/jp/ja/trends/data-insight/2025/1016/)。原文は「生成AIは出力するソースコードの量や構造が毎回異なるため、ソースコードの量に依存する指標の場合、類似プロジェクト等の統計から求めた指標値との比較がしにくくなります」「生成AIを活用した開発に対応した指標値を設定するのも容易ではありません」
-[^2]: [Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency（arXiv、2026年5月28日）](https://arxiv.org/abs/2605.30208)。Meta の研究者の論文。変更1件あたりの行数は、意味のある行だけを数えたもの
-[^3]: [Bringing Code Review to Claude Code（Anthropic、2026年3月9日）](https://claude.com/resources/articles/code-review)。Anthropic の AI のレビューは、変更が大きいほど多くの AI エージェントで深く読み、1回のレビューに平均で約20分かかる。16% と 54% は、Anthropic の社内のプルリクエストの割合
-[^4]: [Our PRs doubled every 45 days. Here's how code review kept up.（claude.dev Blog、2026年12月8日）](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+[^2]: [Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories（arXiv、2026年6月11日）](https://arxiv.org/abs/2606.13298)。SEAA 2026（2026年9月）で発表された論文。Java のリポジトリのうち、AI エージェントを導入した 74 と、導入していない 77 を、13か月にわたって比べた。件数は、アーキテクチャスメルと呼ばれる設計上の問題の数
+[^3]: [Bringing Code Review to Claude Code（Anthropic、2026年3月9日）](https://claude.com/resources/articles/code-review)。Anthropic の AI のレビューは、変更が大きいほど多くの AI エージェントで深く読み、1回のレビューに平均で約20分かかる

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="290" fill="#ffffff"/>
+  <text x="14" y="23.2" text-anchor="start" font-size="15" font-weight="700" fill="#4a5766">例</text>
+  <rect x="262" y="40" width="216" height="186" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <rect x="334" y="102" width="72" height="62" fill="#e6f3f2" stroke="none"/>
+  <line x1="334" y1="40" x2="334" y2="226" stroke="#14304d" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="262" y1="102" x2="478" y2="102" stroke="#14304d" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="406" y1="40" x2="406" y2="226" stroke="#14304d" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="262" y1="164" x2="478" y2="164" stroke="#14304d" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="334" y="244.2" text-anchor="middle" font-size="12" fill="#4a5766">下限</text>
+  <text x="406" y="244.2" text-anchor="middle" font-size="12" fill="#4a5766">上限</text>
+  <text x="256" y="168.2" text-anchor="end" font-size="12" fill="#4a5766">下限</text>
+  <text x="256" y="106.2" text-anchor="end" font-size="12" fill="#4a5766">上限</text>
+  <text x="478" y="269.2" text-anchor="end" font-size="15" font-weight="700" fill="#14304d">レビュー密度 →</text>
+  <text x="262" y="31.2" text-anchor="start" font-size="15" font-weight="700" fill="#14304d">↑ レビュー指摘率</text>
+  <line x1="358.0" y1="133.0" x2="310.0" y2="133.0" stroke="#b83232" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+  <line x1="370.0" y1="121.0" x2="370.0" y2="83.0" stroke="#b83232" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+  <circle cx="370.0" cy="133.0" r="8" fill="#14304d" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="298.0" cy="133.0" r="8" fill="#b83232" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="370.0" cy="71.0" r="8" fill="#b83232" stroke="#ffffff" stroke-width="2"/>
+  <text x="384.0" y="157.2" text-anchor="start" font-size="12" font-weight="700" fill="#14304d">これまで</text>
+  <text x="218" y="127.9" text-anchor="end" font-size="14" font-weight="700" fill="#1c2733">人のレビュー工数だけを数える</text>
+  <text x="218" y="149.6" text-anchor="end" font-size="13" fill="#b83232">レビュー密度が下限を下回る</text>
+  <text x="494" y="65.9" text-anchor="start" font-size="14" font-weight="700" fill="#1c2733">AI のレビューの指摘も数える</text>
+  <text x="494" y="87.5" text-anchor="start" font-size="13" fill="#b83232">レビュー指摘率が上限を超える</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="300" fill="#ffffff"/>
+  <text x="200" y="18.6" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">証跡</text>
+  <rect x="10" y="28" width="186" height="64" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="103.0" y="55.4" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <text x="103.0" y="74.4" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">の出力</text>
+  <rect x="204" y="28" width="186" height="64" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="297.0" y="55.4" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">担当者の採否と、</text>
+  <text x="297.0" y="74.4" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">その理由</text>
+  <line x1="200" y1="96" x2="200" y2="122" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="90" y="128" width="220" height="56" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="161.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">審査者が確認</text>
+  <line x1="150" y1="188" x2="110" y2="220" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="250" y1="188" x2="290" y2="220" stroke="#b83232" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+  <rect x="10" y="226" width="186" height="64" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="103.0" y="263.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">次工程へ進む</text>
+  <rect x="204" y="226" width="186" height="64" rx="8" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>
+  <text x="297.0" y="253.8" text-anchor="middle" font-size="13" font-weight="700" fill="#b83232">証跡がなければ</text>
+  <text x="297.0" y="271.3" text-anchor="middle" font-size="13" font-weight="700" fill="#b83232">担当者に差し戻す</text>
+</svg>
