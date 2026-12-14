@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="500" fill="#ffffff"/>
+  <text x="200" y="20.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">きっかけ</text>
+  <rect x="40" y="30" width="320" height="48" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200.0" y="49.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">スケジュール</text>
+  <text x="200.0" y="68.6" text-anchor="middle" font-size="12" fill="#4a5766">毎週金曜の 16 時</text>
+  <rect x="40" y="86" width="320" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="105.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">メールの受信</text>
+  <text x="200.0" y="124.7" text-anchor="middle" font-size="12" fill="#4a5766">専用のアドレスに届いたとき</text>
+  <rect x="40" y="142" width="320" height="48" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="161.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">Quick のイベント</text>
+  <text x="200.0" y="180.7" text-anchor="middle" font-size="12" fill="#4a5766">スペースへのアップロードなど</text>
+  <line x1="200" y1="196" x2="200" y2="222" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="40" y="228" width="320" height="150" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200" y="255.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">ルーチン</text>
+  <rect x="64" y="270" width="272" height="44" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="296.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">フロー「週報の作成」</text>
+  <text x="200" y="337.2" text-anchor="middle" font-size="12" fill="#4a5766">クラウドで実行。</text>
+  <text x="200" y="355.2" text-anchor="middle" font-size="12" fill="#4a5766">PC の電源が切れていても動く</text>
+  <line x1="200" y1="380" x2="200" y2="406" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="40" y="412" width="320" height="80" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="448.3" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">フィード</text>
+  <text x="200.0" y="468.0" text-anchor="middle" font-size="12" fill="#4a5766">実行の結果が届く</text>
+</svg>

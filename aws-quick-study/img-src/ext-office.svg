@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 252" width="720" height="252" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="252" fill="#ffffff"/>
+  <rect x="10" y="8" width="224" height="42" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="122.0" y="34.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">Word</text>
+  <rect x="10" y="58" width="224" height="100" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="122" y="86.4" text-anchor="middle" font-size="12.5" fill="#1c2733">下書きの作成</text>
+  <text x="122" y="112.4" text-anchor="middle" font-size="12.5" fill="#1c2733">書き直し、要約</text>
+  <text x="122" y="138.4" text-anchor="middle" font-size="12.5" fill="#1c2733">変更履歴とコメントでのレビュー</text>
+  <rect x="10" y="166" width="224" height="78" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="24" y="186.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="24" y="208.6" text-anchor="start" font-size="13" fill="#1c2733">週報のひな形に沿って</text>
+  <text x="24" y="228.6" text-anchor="start" font-size="13" fill="#1c2733">下書きを書いて</text>
+  <rect x="248" y="8" width="224" height="42" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360.0" y="34.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">Excel</text>
+  <rect x="248" y="58" width="224" height="100" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="360" y="86.4" text-anchor="middle" font-size="12.5" fill="#1c2733">数式の説明と修正</text>
+  <text x="360" y="112.4" text-anchor="middle" font-size="12.5" fill="#1c2733">ピボットテーブル、グラフの作成</text>
+  <text x="360" y="138.4" text-anchor="middle" font-size="12.5" fill="#1c2733">表やモデルの作成</text>
+  <rect x="248" y="166" width="224" height="78" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="262" y="186.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="262" y="208.6" text-anchor="start" font-size="13" fill="#1c2733">重要度ごとの件数を</text>
+  <text x="262" y="228.6" text-anchor="start" font-size="13" fill="#1c2733">集計して</text>
+  <rect x="486" y="8" width="224" height="42" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="598.0" y="34.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">PowerPoint</text>
+  <rect x="486" y="58" width="224" height="100" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="598" y="86.4" text-anchor="middle" font-size="12.5" fill="#1c2733">スライドの作成</text>
+  <text x="598" y="112.4" text-anchor="middle" font-size="12.5" fill="#1c2733">書き直し、並べ替え</text>
+  <text x="598" y="138.4" text-anchor="middle" font-size="12.5" fill="#1c2733">文書からのスライド化</text>
+  <rect x="486" y="166" width="224" height="78" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="500" y="186.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼の例</text>
+  <text x="500" y="208.6" text-anchor="start" font-size="13" fill="#1c2733">この週報を</text>
+  <text x="500" y="228.6" text-anchor="start" font-size="13" fill="#1c2733">5 枚のスライドにして</text>
+</svg>

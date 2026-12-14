@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 372" width="400" height="372" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="372" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="33.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">エージェントステップ</text>
+  <text x="22" y="90.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">進め方</text>
+  <rect x="92" y="56" width="298" height="60" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="81.5" text-anchor="middle" font-size="13" fill="#1c2733">指示を読んだエージェントが、</text>
+  <text x="241.0" y="99.7" text-anchor="middle" font-size="13" fill="#1c2733">進め方を判断する</text>
+  <text x="22" y="142.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">向いている</text>
+  <text x="22" y="158.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">作業</text>
+  <rect x="92" y="124" width="298" height="44" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="150.6" text-anchor="middle" font-size="13" fill="#1c2733">要約、文章の作成、分類</text>
+  <rect x="10" y="192" width="380" height="40" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="200.0" y="217.2" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4d0f">決定論的ステップ</text>
+  <text x="22" y="274.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">進め方</text>
+  <rect x="92" y="240" width="298" height="60" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="265.4" text-anchor="middle" font-size="13" fill="#1c2733">Quick が書いたコードを実行する。</text>
+  <text x="241.0" y="283.6" text-anchor="middle" font-size="13" fill="#1c2733">毎回同じ処理になる</text>
+  <text x="22" y="326.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">向いている</text>
+  <text x="22" y="342.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">作業</text>
+  <rect x="92" y="308" width="298" height="44" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="241.0" y="334.6" text-anchor="middle" font-size="13" fill="#1c2733">集計、計算、データの整形</text>
+</svg>

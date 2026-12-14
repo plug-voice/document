@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" width="400" height="540" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="540" fill="#ffffff"/>
+  <rect x="60" y="8" width="280" height="60" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="74" y="28.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼</text>
+  <text x="74" y="48.9" text-anchor="start" font-size="14" fill="#1c2733">週報を作成して</text>
+  <line x1="200" y1="70" x2="200" y2="94" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="40" y="100" width="320" height="200" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="127.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Discovery</text>
+  <text x="200.0" y="146.6" text-anchor="middle" font-size="13" fill="#4a5766">名前と説明だけを見る</text>
+  <rect x="54" y="158" width="292" height="40" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="173.6" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">weekly-report</text>
+  <text x="200.0" y="192.7" text-anchor="middle" font-size="12" fill="#4a5766">週報を作成する</text>
+  <rect x="54" y="204" width="292" height="40" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="219.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">minutes</text>
+  <text x="200.0" y="238.7" text-anchor="middle" font-size="12" fill="#4a5766">議事録を整形する</text>
+  <rect x="54" y="250" width="292" height="40" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="265.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">Presentations</text>
+  <text x="200.0" y="284.6" text-anchor="middle" font-size="12" fill="#4a5766">スライドを作成する</text>
+  <line x1="200" y1="302" x2="200" y2="326" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="40" y="332" width="320" height="200" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="359.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">Activation</text>
+  <text x="200.0" y="378.6" text-anchor="middle" font-size="13" fill="#4a5766">合うスキルの手順を読み込む</text>
+  <path d="M60 394 H328 L340 406 V450 H60 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M328 394 V406 H340" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="200.0" y="426.9" text-anchor="middle" font-size="14" fill="#1c2733">SKILL.md の手順</text>
+  <path d="M60 462 H328 L340 474 V518 H60 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M328 462 V474 H340" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="200.0" y="494.9" text-anchor="middle" font-size="14" fill="#1c2733">週報のひな形.docx</text>
+</svg>

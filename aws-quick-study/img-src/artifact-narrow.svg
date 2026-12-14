@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 416" width="400" height="416" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="416" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="70" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="24" y="28.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼</text>
+  <text x="24" y="43.8" text-anchor="start" font-size="14" fill="#1c2733">議事録と不具合管理表から、</text>
+  <text x="24" y="64.1" text-anchor="start" font-size="14" fill="#1c2733">今週の週報を作成して</text>
+  <path d="M40 90 H178 L190 102 V134 H40 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M178 90 V102 H190" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="115.0" y="116.5" text-anchor="middle" font-size="13" fill="#1c2733">議事録.docx</text>
+  <path d="M210 90 H348 L360 102 V134 H210 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M348 90 V102 H360" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="285.0" y="116.5" text-anchor="middle" font-size="13" fill="#1c2733">不具合管理表.xlsx</text>
+  <line x1="200" y1="140" x2="200" y2="166" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="110" y="172" width="180" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="202.9" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">Quick</text>
+  <line x1="200" y1="226" x2="200" y2="252" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <path d="M110 258 H278 L290 270 V322 H110 Z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M278 258 V270 H290" fill="none" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="286.8" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">週報</text>
+  <text x="200.0" y="306.9" text-anchor="middle" font-size="14" fill="#4a5766">アーティファクト</text>
+  <line x1="200" y1="326" x2="200" y2="352" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="200" y="368.6" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">ダウンロード</text>
+  <rect x="10" y="378" width="92" height="32" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="56.0" y="398.2" text-anchor="middle" font-size="12" fill="#1c2733">Word</text>
+  <rect x="106" y="378" width="92" height="32" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="152.0" y="398.2" text-anchor="middle" font-size="12" fill="#1c2733">Excel</text>
+  <rect x="202" y="378" width="92" height="32" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="248.0" y="398.2" text-anchor="middle" font-size="12" fill="#1c2733">PowerPoint</text>
+  <rect x="298" y="378" width="92" height="32" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="344.0" y="398.2" text-anchor="middle" font-size="12" fill="#1c2733">PDF</text>
+</svg>

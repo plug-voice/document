@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="250" fill="#ffffff"/>
+  <rect x="10" y="8" width="700" height="234" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360" y="38.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">エージェント「PM-200 アシスタント」</text>
+  <rect x="24" y="54" width="216" height="82" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="132.0" y="90.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">指示</text>
+  <text x="132.0" y="110.7" text-anchor="middle" font-size="13" fill="#4a5766">役割、目標、進め方</text>
+  <rect x="252" y="54" width="216" height="82" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360.0" y="90.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">参照ドキュメント</text>
+  <text x="360.0" y="110.7" text-anchor="middle" font-size="13" fill="#4a5766">週報のひな形</text>
+  <rect x="480" y="54" width="216" height="82" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="588.0" y="90.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">スペース</text>
+  <text x="588.0" y="110.7" text-anchor="middle" font-size="13" fill="#4a5766">PM-200 開発</text>
+  <rect x="24" y="146" width="216" height="82" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="132.0" y="182.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">コネクタ</text>
+  <text x="132.0" y="202.7" text-anchor="middle" font-size="13" fill="#4a5766">SharePoint、Outlook、Teams</text>
+  <rect x="252" y="146" width="216" height="82" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360.0" y="182.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">スキル</text>
+  <text x="360.0" y="202.7" text-anchor="middle" font-size="13" fill="#4a5766">weekly-report</text>
+  <rect x="480" y="146" width="216" height="82" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="588.0" y="182.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">Web 検索</text>
+  <text x="588.0" y="202.7" text-anchor="middle" font-size="13" fill="#4a5766">オン、オフ</text>
+</svg>

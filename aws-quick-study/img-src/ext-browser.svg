@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 214" width="720" height="214" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="214" fill="#ffffff"/>
+  <rect x="10" y="8" width="330" height="198" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <rect x="10" y="8" width="330" height="30" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <rect x="20" y="12" width="110" height="24" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="75.0" y="27.9" text-anchor="middle" font-size="11" fill="#4a5766">規格の解説</text>
+  <rect x="134" y="12" width="110" height="24" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="189.0" y="27.9" text-anchor="middle" font-size="11" fill="#4a5766">部品の仕様</text>
+  <text x="110" y="70.5" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">Web ページ</text>
+  <line x1="28" y1="90" x2="192" y2="90" stroke="#d5dde6" stroke-width="4"/>
+  <line x1="28" y1="112" x2="192" y2="112" stroke="#d5dde6" stroke-width="4"/>
+  <line x1="28" y1="134" x2="192" y2="134" stroke="#d5dde6" stroke-width="4"/>
+  <line x1="28" y1="156" x2="192" y2="156" stroke="#d5dde6" stroke-width="4"/>
+  <line x1="28" y1="178" x2="192" y2="178" stroke="#d5dde6" stroke-width="4"/>
+  <rect x="212" y="38" width="128" height="168" rx="0" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="276" y="64.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">Quick</text>
+  <text x="276" y="115.2" text-anchor="middle" font-size="12" fill="#1c2733">ページの内容を</text>
+  <text x="276" y="133.2" text-anchor="middle" font-size="12" fill="#1c2733">読み取る</text>
+  <rect x="380" y="8" width="150" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="455.0" y="42.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">開いているページ</text>
+  <rect x="540" y="8" width="170" height="60" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="554" y="33.5" text-anchor="start" font-size="13" fill="#1c2733">このページを</text>
+  <text x="554" y="53.5" text-anchor="start" font-size="13" fill="#1c2733">要約して</text>
+  <rect x="380" y="76" width="150" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="455.0" y="110.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">複数のタブ</text>
+  <rect x="540" y="76" width="170" height="60" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="554" y="101.5" text-anchor="start" font-size="13" fill="#1c2733">2 つのタブの</text>
+  <text x="554" y="121.5" text-anchor="start" font-size="13" fill="#1c2733">仕様を比べて</text>
+  <rect x="380" y="144" width="150" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="455.0" y="178.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">選択した範囲</text>
+  <rect x="540" y="144" width="170" height="60" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="554" y="169.6" text-anchor="start" font-size="13" fill="#1c2733">選んだ箇所を</text>
+  <text x="554" y="189.6" text-anchor="start" font-size="13" fill="#1c2733">説明して</text>
+</svg>

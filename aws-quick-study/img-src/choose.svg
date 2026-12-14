@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="290" fill="#ffffff"/>
+  <text x="175" y="22.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">毎回同じにしたいもの</text>
+  <text x="545" y="22.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">使う機能</text>
+  <rect x="10" y="34" width="330" height="43" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="175.0" y="60.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">資料</text>
+  <line x1="344" y1="55.5" x2="376" y2="55.5" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="380" y="34" width="330" height="43" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="545.0" y="60.8" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">スペース（3章）</text>
+  <rect x="10" y="85" width="330" height="43" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="175.0" y="111.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">作業の手順</text>
+  <line x1="344" y1="106.5" x2="376" y2="106.5" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="380" y="85" width="330" height="43" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="545.0" y="111.8" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">スキル（5章）</text>
+  <rect x="10" y="136" width="330" height="43" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="175.0" y="162.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">役割</text>
+  <line x1="344" y1="157.5" x2="376" y2="157.5" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="380" y="136" width="330" height="43" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="545.0" y="162.8" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">エージェント（6章）</text>
+  <rect x="10" y="187" width="330" height="43" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="175.0" y="213.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">ステップ</text>
+  <line x1="344" y1="208.5" x2="376" y2="208.5" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="380" y="187" width="330" height="43" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="545.0" y="213.8" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">フロー（7章）</text>
+  <rect x="10" y="238" width="330" height="43" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="175.0" y="264.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">実行する時刻</text>
+  <line x1="344" y1="259.5" x2="376" y2="259.5" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="380" y="238" width="330" height="43" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="545.0" y="264.8" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">ルーチン（7章）</text>
+</svg>

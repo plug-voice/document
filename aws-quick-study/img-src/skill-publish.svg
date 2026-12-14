@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 124" width="720" height="124" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="124" fill="#ffffff"/>
+  <rect x="10" y="22" width="196" height="94" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="108.0" y="55.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">下書き</text>
+  <text x="108.0" y="76.2" text-anchor="middle" font-size="13" fill="#4a5766">編集する版。</text>
+  <text x="108.0" y="94.5" text-anchor="middle" font-size="13" fill="#4a5766">実行には使われない</text>
+  <line x1="210" y1="69" x2="258" y2="69" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="234" y="54.5" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">公開</text>
+  <rect x="262" y="22" width="196" height="94" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360.0" y="64.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">公開版</text>
+  <text x="360.0" y="85.3" text-anchor="middle" font-size="13" fill="#4a5766">実行に使われる版</text>
+  <line x1="462" y1="69" x2="510" y2="69" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="486" y="54.5" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">共有</text>
+  <rect x="514" y="22" width="196" height="94" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="612.0" y="55.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">共有</text>
+  <text x="612.0" y="76.2" text-anchor="middle" font-size="13" fill="#4a5766">相手は Viewer。</text>
+  <text x="612.0" y="94.5" text-anchor="middle" font-size="13" fill="#4a5766">公開版が届く</text>
+</svg>

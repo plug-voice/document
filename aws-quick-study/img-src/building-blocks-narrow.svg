@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 468" width="400" height="468" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="468" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="44" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="36.0" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">人</text>
+  <rect x="10" y="86" width="120" height="100" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="70.0" y="122.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">チャット</text>
+  <text x="70.0" y="141.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">（2章）</text>
+  <text x="70.0" y="160.1" text-anchor="middle" font-size="12" fill="#4a5766">対話で依頼</text>
+  <line x1="140" y1="54" x2="70" y2="82" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <line x1="70" y1="188" x2="140" y2="216" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="140" y="86" width="120" height="100" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200.0" y="113.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">拡張機能</text>
+  <text x="200.0" y="132.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">（8章）</text>
+  <text x="200.0" y="151.7" text-anchor="middle" font-size="12" fill="#4a5766">Office と</text>
+  <text x="200.0" y="168.5" text-anchor="middle" font-size="12" fill="#4a5766">ブラウザから依頼</text>
+  <line x1="200" y1="54" x2="200" y2="82" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <line x1="200" y1="188" x2="200" y2="216" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="270" y="86" width="120" height="100" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="330.0" y="113.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">フロー</text>
+  <text x="330.0" y="132.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">（7章）</text>
+  <text x="330.0" y="151.7" text-anchor="middle" font-size="12" fill="#4a5766">決めたステップ</text>
+  <text x="330.0" y="168.5" text-anchor="middle" font-size="12" fill="#4a5766">で実行</text>
+  <line x1="260" y1="54" x2="330" y2="82" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <line x1="330" y1="188" x2="260" y2="216" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="70" y="220" width="260" height="64" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="257.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">エージェント（6章）</text>
+  <text x="346" y="312.6" text-anchor="middle" font-size="13" fill="#4a5766">使う</text>
+  <rect x="10" y="336" width="120" height="100" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="70.0" y="372.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">スペース</text>
+  <text x="70.0" y="391.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">（3章）</text>
+  <text x="70.0" y="410.1" text-anchor="middle" font-size="12" fill="#4a5766">チームの資料</text>
+  <line x1="140" y1="286" x2="70" y2="332" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="140" y="336" width="120" height="100" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="363.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">コネクタ</text>
+  <text x="200.0" y="382.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">（4章）</text>
+  <text x="200.0" y="401.7" text-anchor="middle" font-size="12" fill="#4a5766">外部の</text>
+  <text x="200.0" y="418.5" text-anchor="middle" font-size="12" fill="#4a5766">サービス</text>
+  <line x1="200" y1="286" x2="200" y2="332" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="270" y="336" width="120" height="100" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="330.0" y="372.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">スキル</text>
+  <text x="330.0" y="391.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">（5章）</text>
+  <text x="330.0" y="410.1" text-anchor="middle" font-size="12" fill="#4a5766">作業の手順</text>
+  <line x1="260" y1="286" x2="330" y2="332" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+</svg>

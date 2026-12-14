@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 166" width="720" height="166" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="166" fill="#ffffff"/>
+  <rect x="10" y="40" width="168" height="86" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="94.0" y="78.6" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">エージェントステップ</text>
+  <text x="94.0" y="97.7" text-anchor="middle" font-size="12" fill="#4a5766">週報の下書きを書く</text>
+  <line x1="182" y1="83" x2="222" y2="83" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="202" y="68.5" text-anchor="middle" font-size="13" fill="#4a5766">出力</text>
+  <rect x="228" y="26" width="250" height="114" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="353.0" y="70.9" text-anchor="middle" font-size="16" font-weight="700" fill="#7a4d0f">バリデーション</text>
+  <text x="353.0" y="90.6" text-anchor="middle" font-size="12" fill="#4a5766">ルール：進捗、不具合、</text>
+  <text x="353.0" y="107.4" text-anchor="middle" font-size="12" fill="#4a5766">来週の予定の 3 つの見出しがある</text>
+  <line x1="482" y1="83" x2="540" y2="83" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="511" y="68.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f5b">満たす</text>
+  <rect x="546" y="48" width="164" height="70" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="628.0" y="88.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">次のステップ</text>
+  <path d="M 353 26 V 12 Q 353 6 347 6 H 100 Q 94 6 94 12 V 36" fill="none" stroke="#b83232" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <text x="224" y="158.6" text-anchor="middle" font-size="13" fill="#b83232">満たさないときは、ステップを再実行する</text>
+</svg>

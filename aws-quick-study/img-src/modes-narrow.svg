@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 486" width="400" height="486" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="486" fill="#ffffff"/>
+  <rect x="10" y="8" width="108" height="112" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="64.0" y="70.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">高速</text>
+  <rect x="126" y="8" width="264" height="112" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138" y="32.9" text-anchor="start" font-size="14" fill="#1c2733">Haiku、GPT Luna、</text>
+  <text x="138" y="52.9" text-anchor="start" font-size="14" fill="#1c2733">または同等モデル</text>
+  <line x1="138" y1="64" x2="378" y2="64" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138" y="84.9" text-anchor="start" font-size="14" fill="#1c2733">短い質問</text>
+  <text x="138" y="104.9" text-anchor="start" font-size="14" fill="#1c2733">簡単な作業</text>
+  <rect x="10" y="132" width="108" height="112" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="64.0" y="193.9" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">バランス</text>
+  <rect x="126" y="132" width="264" height="112" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138" y="156.9" text-anchor="start" font-size="14" fill="#1c2733">Sonnet、GPT Terra、</text>
+  <text x="138" y="176.9" text-anchor="start" font-size="14" fill="#1c2733">または同等モデル</text>
+  <line x1="138" y1="188" x2="378" y2="188" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138" y="208.9" text-anchor="start" font-size="14" fill="#1c2733">文書の作成、要約</text>
+  <text x="138" y="228.9" text-anchor="start" font-size="14" fill="#1c2733">日々の大半の作業</text>
+  <rect x="10" y="256" width="108" height="112" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="64.0" y="317.9" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">スマート</text>
+  <rect x="126" y="256" width="264" height="112" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138" y="280.9" text-anchor="start" font-size="14" fill="#1c2733">Opus、GPT Sol、</text>
+  <text x="138" y="300.9" text-anchor="start" font-size="14" fill="#1c2733">または同等モデル</text>
+  <line x1="138" y1="312" x2="378" y2="312" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="138" y="332.9" text-anchor="start" font-size="14" fill="#1c2733">複雑な分析</text>
+  <text x="138" y="352.9" text-anchor="start" font-size="14" fill="#1c2733">正確さが要る作業</text>
+  <line x1="64" y1="390" x2="64" y2="470" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <text x="84" y="406.9" text-anchor="start" font-size="14" fill="#1c2733">応答は遅く、推論は深くなる</text>
+  <text x="84" y="424.9" text-anchor="start" font-size="14" fill="#1c2733">エージェント時間の消費が</text>
+  <text x="84" y="444.9" text-anchor="start" font-size="14" fill="#1c2733">多くなる</text>
+</svg>
