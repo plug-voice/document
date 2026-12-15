@@ -13,6 +13,8 @@
 | 可読性 | 名前とコメントが、読む人に伝わるか |
 | 仕様との適合 | 仕様の要件が、すべて実装されているか |
 | テストの妥当性 | テストケースが、仕様の要件と境界値を確認しているか |
+| セキュリティ | 脆弱性につながる処理がないか |
+| コーディング規約 | 静的解析で判定できない規約に、従っているか |
 
 ## 5.2 コンテキストウィンドウの分離
 
@@ -31,7 +33,26 @@ Claude Code の開発チームは2026年11月に、ファイルを生成する�
 
 </div>
 
-## 5.3 ツールの機能
+## 5.3 観点ごとのレビュー
+
+レビューする AI エージェントを、観点ごとに分ける方法がある[^5]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/review-lenses-narrow.png 2x">
+  <img src="img/review-lenses.png" alt="実装したコードを、観点ごとの AI エージェントがレビューする。観点は、セキュリティ、コーディング規約、仕様との適合の3つで、AI エージェントも3つある。それぞれの指摘を統合し、1つのレビューの結果にする">
+</picture>
+
+AI エージェントごとにコンテキストウィンドウが分かれ、それぞれが1つの観点だけを確認する。すべての観点を1つの AI エージェントに任せたときに、確認が1種類の問題に偏るのを防ぐ狙いがある。指摘は、統合するときに重複を除く[^5]。
+
+AI エージェントを分けると、その数に比例してトークンを消費する[^5]。分けても、指摘の質が上がるとは限らない。
+
+<div class="supplement" markdown>
+
+2026年10月に公表された研究では、すべての観点を1つの AI エージェントに渡したレビューは、観点ごとに AI エージェントを分けたレビューと比べて、指摘の質が同等以上で、消費したトークンは約10分の1から30分の1だった[^6]。
+
+</div>
+
+## 5.4 ツールの機能
 
 Claude Code と GitHub Copilot は、実装とは別の AI エージェントがレビューする機能を備えている。
 
@@ -39,12 +60,12 @@ Claude Code と GitHub Copilot は、実装とは別の AI エージェントが
 
 | 時点 | Claude Code | GitHub Copilot |
 | --- | --- | --- |
-| 実装の完了前 | `/code-review`：実装の会話を見ていない別の AI エージェントが、差分をレビューする[^2] | Copilot クラウドエージェント：Copilot コードレビューでセカンドオピニオンを得て、指摘された問題の解決を試みる[^5] |
-| 実装の完了後 | Code Review：プルリクエストを、複数の AI エージェントがレビューし、指摘を検証してからコメントする[^6] | Copilot コードレビュー：プルリクエストをレビューし、修正を提案する[^7] |
+| 実装の完了前 | `/code-review`：実装の会話を見ていない別の AI エージェントが、差分をレビューする[^2] | Copilot クラウドエージェント：Copilot コードレビューでセカンドオピニオンを得て、指摘された問題の解決を試みる[^7] |
+| 実装の完了後 | Code Review：プルリクエストを、複数の AI エージェントがレビューし、指摘を検証してからコメントする[^8] | Copilot コードレビュー：プルリクエストをレビューし、修正を提案する[^9] |
 
 </div>
 
-どちらのレビューも、既定ではプルリクエストを承認しない（3.4）[^8]。
+どちらのレビューも、既定ではプルリクエストを承認しない（3.4）[^10]。
 
 <div class="key-message" markdown>
 
@@ -52,11 +73,13 @@ Claude Code と GitHub Copilot は、実装とは別の AI エージェントが
 
 </div>
 
-[^1]: 設計、複雑さ、可読性、テストの妥当性：[What to look for in a code review（Google Engineering Practices Documentation）](https://google.github.io/eng-practices/review/reviewer/looking-for.html) ／ 仕様との適合：[Best practices for Claude Code（Claude Code Docs）](https://code.claude.com/docs/en/best-practices)
+[^1]: 仕様との適合：[Best practices for Claude Code（Claude Code Docs）](https://code.claude.com/docs/en/best-practices) ／ そのほかの観点：[What to look for in a code review（Google Engineering Practices Documentation）](https://google.github.io/eng-practices/review/reviewer/looking-for.html)
 [^2]: [Best practices for Claude Code（Claude Code Docs）](https://code.claude.com/docs/en/best-practices) ／ [Review locally with /code-review（Claude Code Docs）](https://code.claude.com/docs/en/code-review-local)
 [^3]: [Context windows（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/context-windows)
 [^4]: [How the Claude Code team thinks about verification（claude.dev Blog、2026年11月16日）](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)
-[^5]: [GitHub Copilot クラウド エージェントのリスクと軽減策（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations)
-[^6]: [Code Review（Claude Code Docs）](https://code.claude.com/docs/en/code-review)
-[^7]: [GitHub Copilot コード レビュー（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
-[^8]: 脚注6の Claude Code Docs ／ [GitHub Copilotを使ったコードレビュー（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/use-copilot-agents/use-code-review)
+[^5]: [Orchestrate teams of Claude Code sessions（Claude Code Docs）](https://code.claude.com/docs/en/agent-teams)の「Run a parallel code review」 ／ [Use subagents in Visual Studio Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/subagents)。前者はセキュリティ、パフォーマンス、テストカバレッジに、後者は正しさとテストカバレッジに、AI エージェントを分ける例を挙げている
+[^6]: [When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review（arXiv、2026年10月24日）](https://arxiv.org/abs/2611.23283)。Java のコードの変更 328件を、同じ LLM（GPT-4o-mini）でレビューして比べた
+[^7]: [GitHub Copilot クラウド エージェントのリスクと軽減策（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations)
+[^8]: [Code Review（Claude Code Docs）](https://code.claude.com/docs/en/code-review)
+[^9]: [GitHub Copilot コード レビュー（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
+[^10]: 脚注8の Claude Code Docs ／ [GitHub Copilotを使ったコードレビュー（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/use-copilot-agents/use-code-review)
