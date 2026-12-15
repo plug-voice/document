@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" width="400" height="430" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/>
+    </marker>
+  </defs>
+  <rect width="400" height="430" fill="#ffffff"/>
+
+  <!-- 実装したコード -->
+  <rect x="8" y="8" width="384" height="44" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">実装したコード</text>
+
+  <!-- 観点ごとの AI エージェント -->
+  <text x="52" y="82" font-size="16" font-weight="700" fill="#14304d">観点ごとの AI エージェント</text>
+
+  <rect x="52" y="94" width="296" height="52" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="64" y="126" font-size="15" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <rect x="204" y="102" width="134" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="271" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">セキュリティ</text>
+
+  <rect x="52" y="156" width="296" height="52" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="64" y="188" font-size="15" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <rect x="204" y="164" width="134" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="271" y="188" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">コーディング規約</text>
+
+  <rect x="52" y="218" width="296" height="52" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="64" y="250" font-size="15" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <rect x="204" y="226" width="134" height="36" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="271" y="250" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">仕様との適合</text>
+
+  <!-- コードを渡す矢印 -->
+  <path d="M24 52 V120 H44" fill="none" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M24 52 V182 H44" fill="none" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M24 52 V244 H44" fill="none" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- 指摘の矢印 -->
+  <path d="M348 120 H376 V300" fill="none" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M348 182 H376" fill="none" stroke="#0b7a75" stroke-width="2.5"/>
+  <path d="M348 244 H376" fill="none" stroke="#0b7a75" stroke-width="2.5"/>
+  <text x="366" y="292" text-anchor="end" font-size="14" fill="#4a5766">指摘</text>
+
+  <!-- 指摘の統合 -->
+  <rect x="8" y="308" width="384" height="44" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200" y="336" text-anchor="middle" font-size="17" font-weight="700" fill="#14304d">指摘の統合</text>
+
+  <!-- レビューの結果 -->
+  <line x1="200" y1="352" x2="200" y2="370" stroke="#0b7a75" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="8" y="378" width="384" height="44" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="406" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">レビューの結果</text>
+</svg>
