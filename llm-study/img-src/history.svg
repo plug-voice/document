@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 268" width="720" height="268" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="268" fill="#ffffff"/>
+  <text x="120" y="18.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">1回目のリクエスト</text>
+  <rect x="10" y="162" width="220" height="42" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <rect x="22" y="168" width="196" height="26" rx="4" fill="#ffffff" stroke="#14304d" stroke-width="1.5"/>
+  <text x="120.0" y="185.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">プロンプト1</text>
+  <line x1="70" y1="206" x2="70" y2="219" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="30" y="222" width="80" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="70.0" y="246.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">LLM</text>
+  <line x1="114" y1="241" x2="138" y2="241" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="142" y="222" width="80" height="38" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="182.0" y="245.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">回答1</text>
+  <text x="360" y="18.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">2回目のリクエスト</text>
+  <rect x="250" y="102" width="220" height="102" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <rect x="262" y="108" width="196" height="26" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="360.0" y="125.5" text-anchor="middle" font-size="13" fill="#1c2733">プロンプト1</text>
+  <rect x="262" y="138" width="196" height="26" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="360.0" y="155.6" text-anchor="middle" font-size="13" fill="#1c2733">回答1</text>
+  <rect x="262" y="168" width="196" height="26" rx="4" fill="#ffffff" stroke="#14304d" stroke-width="1.5"/>
+  <text x="360.0" y="185.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">プロンプト2</text>
+  <line x1="310" y1="206" x2="310" y2="219" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="270" y="222" width="80" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="310.0" y="246.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">LLM</text>
+  <line x1="354" y1="241" x2="378" y2="241" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="382" y="222" width="80" height="38" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="422.0" y="245.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">回答2</text>
+  <text x="600" y="18.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">3回目のリクエスト</text>
+  <rect x="490" y="42" width="220" height="162" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <rect x="502" y="48" width="196" height="26" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="600.0" y="65.5" text-anchor="middle" font-size="13" fill="#1c2733">プロンプト1</text>
+  <rect x="502" y="78" width="196" height="26" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="600.0" y="95.5" text-anchor="middle" font-size="13" fill="#1c2733">回答1</text>
+  <rect x="502" y="108" width="196" height="26" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="600.0" y="125.5" text-anchor="middle" font-size="13" fill="#1c2733">プロンプト2</text>
+  <rect x="502" y="138" width="196" height="26" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="600.0" y="155.6" text-anchor="middle" font-size="13" fill="#1c2733">回答2</text>
+  <rect x="502" y="168" width="196" height="26" rx="4" fill="#ffffff" stroke="#14304d" stroke-width="1.5"/>
+  <text x="600.0" y="185.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">プロンプト3</text>
+  <line x1="550" y1="206" x2="550" y2="219" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="510" y="222" width="80" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="550.0" y="246.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">LLM</text>
+  <line x1="594" y1="241" x2="618" y2="241" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="622" y="222" width="80" height="38" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="662.0" y="245.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">回答3</text>
+</svg>

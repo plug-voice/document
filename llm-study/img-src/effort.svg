@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 176" width="720" height="176" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="176" fill="#ffffff"/>
+  <text x="10" y="18.6" text-anchor="start" font-size="13" font-weight="700" fill="#4a5766">エフォートレベル</text>
+  <text x="150" y="18.6" text-anchor="start" font-size="13" font-weight="700" fill="#4a5766">出力のトークン</text>
+  <rect x="470" y="5" width="18" height="18" rx="4" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="494" y="18.6" text-anchor="start" font-size="13" fill="#1c2733">思考</text>
+  <rect x="540" y="5" width="18" height="18" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="564" y="18.6" text-anchor="start" font-size="13" fill="#1c2733">回答</text>
+  <text x="64" y="57.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">低</text>
+  <rect x="150" y="34" width="44" height="34" rx="4" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="172.0" y="55.5" text-anchor="middle" font-size="13" fill="#0b5f5b">思考</text>
+  <rect x="194" y="34" width="150" height="34" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="269.0" y="55.5" text-anchor="middle" font-size="13" fill="#1c2733">回答</text>
+  <text x="64" y="103.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">中</text>
+  <rect x="150" y="80" width="160" height="34" rx="4" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="230.0" y="101.5" text-anchor="middle" font-size="13" fill="#0b5f5b">思考</text>
+  <rect x="310" y="80" width="150" height="34" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="385.0" y="101.5" text-anchor="middle" font-size="13" fill="#1c2733">回答</text>
+  <text x="64" y="148.9" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">高</text>
+  <rect x="150" y="126" width="330" height="34" rx="4" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="315.0" y="147.6" text-anchor="middle" font-size="13" fill="#0b5f5b">思考</text>
+  <rect x="480" y="126" width="150" height="34" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="555.0" y="147.6" text-anchor="middle" font-size="13" fill="#1c2733">回答</text>
+  <path d="M660 40 V150" fill="none" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="690" y="82.2" text-anchor="middle" font-size="12" fill="#4a5766">料金と</text>
+  <text x="690" y="99.2" text-anchor="middle" font-size="12" fill="#4a5766">時間が</text>
+  <text x="690" y="116.2" text-anchor="middle" font-size="12" fill="#4a5766">増える</text>
+</svg>

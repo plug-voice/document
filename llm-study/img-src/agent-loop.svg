@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 448" width="720" height="448" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="448" fill="#ffffff"/>
+  <rect x="20" y="8" width="100" height="36" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="70.0" y="31.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">人</text>
+  <rect x="220" y="8" width="180" height="36" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="310.0" y="31.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">ハーネス</text>
+  <rect x="560" y="8" width="120" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="620.0" y="31.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">LLM</text>
+  <line x1="70" y1="46" x2="70" y2="440" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="310" y1="46" x2="310" y2="440" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="620" y1="46" x2="620" y2="440" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="74" y1="76" x2="306" y2="76" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="190.0" y="69.4" text-anchor="middle" font-size="12.5" fill="#1c2733">「CAN の受信フィルタを追加して」</text>
+  <line x1="314" y1="114" x2="616" y2="114" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="465.0" y="107.4" text-anchor="middle" font-size="12.5" fill="#1c2733">指示、コンテキスト、ツールの定義、プロンプト</text>
+  <line x1="616" y1="152" x2="314" y2="152" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="465.0" y="145.4" text-anchor="middle" font-size="12.5" fill="#0b5f5b">ツールの呼び出し「can_driver.c を読む」</text>
+  <rect x="200" y="176" width="220" height="28" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="310.0" y="194.4" text-anchor="middle" font-size="12.5" fill="#1c2733">ファイルを読む</text>
+  <line x1="314" y1="228" x2="616" y2="228" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="465.0" y="221.4" text-anchor="middle" font-size="12.5" fill="#1c2733">ここまでの履歴、ファイルの内容</text>
+  <line x1="616" y1="266" x2="314" y2="266" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="465.0" y="259.4" text-anchor="middle" font-size="12.5" fill="#0b5f5b">ツールの呼び出し「can_driver.c を編集する」</text>
+  <rect x="200" y="290" width="220" height="28" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="310.0" y="308.4" text-anchor="middle" font-size="12.5" fill="#1c2733">承認を確認し、ファイルを編集する</text>
+  <line x1="314" y1="342" x2="616" y2="342" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="465.0" y="335.4" text-anchor="middle" font-size="12.5" fill="#1c2733">ここまでの履歴、編集の結果</text>
+  <line x1="616" y1="380" x2="314" y2="380" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="465.0" y="373.4" text-anchor="middle" font-size="12.5" fill="#0b5f5b">回答「受信フィルタを追加しました」</text>
+  <line x1="306" y1="418" x2="74" y2="418" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="190.0" y="411.4" text-anchor="middle" font-size="12.5" fill="#1c2733">回答</text>
+</svg>

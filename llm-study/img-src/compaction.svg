@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 208" width="720" height="208" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="208" fill="#ffffff"/>
+  <text x="10" y="18.9" text-anchor="start" font-size="14" font-weight="700" fill="#1c2733">圧縮の前</text>
+  <rect x="10" y="28" width="112" height="40" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="66.0" y="51.9" text-anchor="middle" font-size="11" fill="#1c2733">指示、ツールの定義</text>
+  <rect x="122" y="28" width="500" height="40" rx="4" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="372.0" y="52.5" text-anchor="middle" font-size="13" fill="#0b5f5b">メッセージ（プロンプト、回答、ツールの実行結果）</text>
+  <rect x="622" y="28" width="88" height="40" rx="4" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="666.0" y="52.2" text-anchor="middle" font-size="12" fill="#4a5766">空き</text>
+  <line x1="360" y1="72" x2="360" y2="112" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="374" y="96.5" text-anchor="start" font-size="13" fill="#1c2733">圧縮（/compact、または自動）</text>
+  <text x="10" y="132.9" text-anchor="start" font-size="14" font-weight="700" fill="#1c2733">圧縮の後</text>
+  <rect x="10" y="142" width="112" height="40" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="66.0" y="165.8" text-anchor="middle" font-size="11" fill="#1c2733">指示、ツールの定義</text>
+  <rect x="122" y="142" width="130" height="40" rx="4" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="187.0" y="166.6" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4d0f">履歴の要約</text>
+  <rect x="252" y="142" width="458" height="40" rx="4" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="481.0" y="166.2" text-anchor="middle" font-size="12" fill="#4a5766">空き</text>
+  <text x="187" y="201.2" text-anchor="middle" font-size="12" fill="#7a4d0f">細部は含まれないことがある</text>
+</svg>

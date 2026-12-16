@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 196" width="720" height="196" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="196" fill="#ffffff"/>
+  <rect x="10" y="62" width="100" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="60.0" y="104.3" text-anchor="middle" font-size="18" font-weight="700" fill="#0b5f5b">LLM</text>
+  <line x1="114" y1="98" x2="150" y2="98" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="132" y="86.4" text-anchor="middle" font-size="12.5" fill="#4a5766">参照</text>
+  <rect x="154" y="8" width="356" height="180" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="332" y="35.6" text-anchor="middle" font-size="16" font-weight="700" fill="#14304d">コンテキストウィンドウ</text>
+  <text x="332" y="55.4" text-anchor="middle" font-size="12.5" fill="#4a5766">トークン数に上限がある</text>
+  <rect x="168" y="66" width="206" height="108" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="271.0" y="106.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">入力</text>
+  <text x="271.0" y="126.8" text-anchor="middle" font-size="12.5" fill="#4a5766">指示、会話の履歴、</text>
+  <text x="271.0" y="144.2" text-anchor="middle" font-size="12.5" fill="#4a5766">ファイルの内容 など</text>
+  <rect x="384" y="66" width="112" height="108" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="440.0" y="115.6" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">出力</text>
+  <text x="440.0" y="135.5" text-anchor="middle" font-size="12.5" fill="#4a5766">回答</text>
+  <rect x="540" y="30" width="170" height="108" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="625" y="53.5" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">コンテキストウィンドウ</text>
+  <text x="625" y="71.5" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">にない情報</text>
+  <text x="625" y="99.2" text-anchor="middle" font-size="12" fill="#4a5766">読み込んでいないファイル</text>
+  <text x="625" y="117.2" text-anchor="middle" font-size="12" fill="#4a5766">別のセッションの会話</text>
+  <path d="M578.52 157.52 L591.48 170.48 M591.48 157.52 L578.52 170.48" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <text x="598" y="168.6" text-anchor="start" font-size="13" font-weight="700" fill="#b83232">参照できない</text>
+</svg>
