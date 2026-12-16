@@ -5,12 +5,11 @@
   <text x="70.0" y="36.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">VS Code</text>
   <line x1="70" y1="59" x2="70" y2="84" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <rect x="140" y="8" width="120" height="48" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
-  <text x="200.0" y="27.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">GitHub</text>
-  <text x="200.0" y="45.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">Copilot CLI</text>
+  <text x="200.0" y="36.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">Visual Studio</text>
   <line x1="200" y1="59" x2="200" y2="84" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <rect x="270" y="8" width="120" height="48" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
   <text x="330.0" y="27.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">GitHub</text>
-  <text x="330.0" y="45.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">Copilot app</text>
+  <text x="330.0" y="45.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">Copilot CLI</text>
   <line x1="330" y1="59" x2="330" y2="84" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <rect x="10" y="88" width="380" height="240" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="200" y="107.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">Copilot ハーネス</text>

@@ -470,7 +470,7 @@ def context_window(n):
     done(s)
 
 
-CONTENTS = [("システムプロンプト", "GitHub Copilot に組み込まれている指示", "fixed"),
+CONTENTS = [("システムプロンプト", "AI ツールに組み込まれている指示", "fixed"),
             ("カスタム指示", "AGENTS.md など、利用者が用意した指示", "fixed"),
             ("ツールの定義", "ファイルの読み書きなど、LLM が使える操作の説明", "fixed"),
             ("メッセージ", "プロンプト、回答、ツールの実行結果", "msg"),
@@ -601,42 +601,61 @@ def compaction(n):
 
 
 def subagent(n):
-    # サブエージェントは、別のコンテキストウィンドウで作業し、結果だけを返す
+    # 作業をサブエージェントに分けると、作業ごとの履歴は別々のコンテキストウィンドウに入り、メインには結果だけが入る
     if not n:
-        s = new("subagent", n, (720, 236), None)
-        s.box(10, 8, 300, 220, "white")
-        s.text(160, 28, "メインのコンテキストウィンドウ", 14, True, NAVY)
-        seg(s, 22, 46, 276, 30, "会話の履歴", "fixed", 13)
-        seg(s, 22, 82, 276, 30, "依頼「送信処理を調査して」", "prompt", 13)
-        s.text(160, 150, ["調査で読み込んだファイルは", "入らない"], 12, False, MUTED, lh=17)
-        seg(s, 22, 190, 276, 30, "調査の結果", "msg", 13, True)
-        s.box(410, 8, 300, 220, "ai")
-        s.text(560, 28, "サブエージェントのコンテキストウィンドウ", 13, True, TEAL_TX)
-        seg(s, 422, 82, 276, 30, "依頼された作業", "prompt", 13)
-        seg(s, 422, 118, 276, 30, "読み込んだファイルの内容", "fixed", 13)
-        seg(s, 422, 154, 276, 30, "検索の結果", "fixed", 13)
-        seg(s, 422, 190, 276, 30, "調査の結果", "msg", 13, True)
-        s.arrow(314, 97, 406, 97, NAVY)
-        s.text(360, 84, "作業を依頼", 12.5, False, INK)
-        s.arrow(406, 205, 314, 205, TEAL)
-        s.text(360, 192, "結果だけを返す", 12.5, False, TEAL_TX)
+        tasks = ["受信処理の調査", "送信処理の調査", "割り込み処理の調査"]
+        s = new("subagent", n, (720, 330), None)
+        lx, bx = 118, 126
+        s.text(10, 14, "3つの調査を、1つのコンテキストウィンドウで進める", 14, True, INK, "start")
+        s.text(lx, 46, "メイン", 13, True, INK, "end")
+        seg(s, bx, 28, 64, 36, "指示など", "fixed", 11)
+        for i, t in enumerate(tasks):
+            seg(s, bx + 64 + i * 156, 28, 156, 36, t, "msg", 12.5)
+        seg(s, bx + 532, 28, 52, 36, "空き", "free", 11.5)
+        s.text(10, 98, "3つの調査を、サブエージェントに分ける", 14, True, INK, "start")
+        s.text(lx, 130, "メイン", 13, True, INK, "end")
+        seg(s, bx, 112, 64, 36, "指示など", "fixed", 11)
+        for i in range(3):
+            seg(s, bx + 64 + i * 48, 112, 48, 36, "結果", "msg", 11.5, True)
+        seg(s, bx + 208, 112, 376, 36, "空き", "free", 11.5)
+        s.arrow(300, 152, 300, 188, NAVY)
+        s.text(290, 170, "作業を依頼", 12.5, False, INK, "end")
+        s.arrow(430, 188, 430, 152, TEAL)
+        s.text(440, 170, "結果だけを返す", 12.5, False, TEAL_TX, "start")
+        s.box(4, 192, 712, 130, "aiwhite")
+        for i, t in enumerate(tasks):
+            y = 202 + i * 38
+            s.text(lx, y + 16, f"サブエージェント{i + 1}", 12, True, TEAL_TX, "end")
+            seg(s, bx, y, 64, 32, "指示など", "fixed", 11)
+            seg(s, bx + 64, y, 156, 32, t, "msg", 12.5)
+            seg(s, bx + 220, y, 364, 32, "空き", "free", 11.5)
     else:
-        s = new("subagent", n, None, (400, 420))
-        s.box(10, 8, 380, 146, "white")
-        s.text(200, 28, "メインのコンテキストウィンドウ", 14, True, NAVY)
-        seg(s, 22, 44, 356, 30, "会話の履歴", "fixed", 13)
-        seg(s, 22, 80, 356, 30, "依頼「送信処理を調査して」", "prompt", 13)
-        seg(s, 22, 116, 356, 30, "調査の結果", "msg", 13, True)
-        s.arrow(110, 158, 110, 212, NAVY)
-        s.text(120, 185, "作業を依頼", 12.5, False, INK, "start")
-        s.arrow(250, 212, 250, 158, TEAL)
-        s.text(260, 185, "結果だけを返す", 12.5, False, TEAL_TX, "start")
-        s.box(10, 216, 380, 196, "ai")
-        s.text(200, 236, "サブエージェントのコンテキストウィンドウ", 13, True, TEAL_TX)
-        seg(s, 22, 252, 356, 30, "依頼された作業", "prompt", 13)
-        seg(s, 22, 288, 356, 30, "読み込んだファイルの内容", "fixed", 13)
-        seg(s, 22, 324, 356, 30, "検索の結果", "fixed", 13)
-        seg(s, 22, 372, 356, 30, "調査の結果", "msg", 13, True)
+        tasks = ["受信処理", "送信処理", "割り込み処理"]
+        s = new("subagent", n, None, (400, 410))
+        bx = 22
+        s.text(10, 14, "3つの調査を、1つのコンテキストウィンドウで進める", 12.5, True, INK, "start")
+        s.text(bx, 36, "メイン", 12, True, INK, "start")
+        seg(s, bx, 46, 52, 32, "指示など", "fixed", 10.5)
+        for i, t in enumerate(tasks):
+            seg(s, bx + 52 + i * 82, 46, 82, 32, t, "msg", 11.5)
+        seg(s, bx + 298, 46, 58, 32, "空き", "free", 11.5)
+        s.text(10, 106, "3つの調査を、サブエージェントに分ける", 12.5, True, INK, "start")
+        s.text(bx, 128, "メイン", 12, True, INK, "start")
+        seg(s, bx, 138, 52, 32, "指示など", "fixed", 10.5)
+        for i in range(3):
+            seg(s, bx + 52 + i * 38, 138, 38, 32, "結果", "msg", 11, True)
+        seg(s, bx + 166, 138, 190, 32, "空き", "free", 11.5)
+        s.arrow(120, 174, 120, 210, NAVY)
+        s.text(110, 192, "作業を依頼", 12, False, INK, "end")
+        s.arrow(230, 210, 230, 174, TEAL)
+        s.text(240, 192, "結果だけを返す", 12, False, TEAL_TX, "start")
+        s.box(10, 214, 380, 188, "aiwhite")
+        for i, t in enumerate(tasks):
+            y = 224 + i * 60
+            s.text(bx, y + 8, f"サブエージェント{i + 1}", 12, True, TEAL_TX, "start")
+            seg(s, bx, y + 18, 52, 32, "指示など", "fixed", 10.5)
+            seg(s, bx + 52, y + 18, 82, 32, t, "msg", 11.5)
+            seg(s, bx + 134, y + 18, 222, 32, "空き", "free", 11.5)
     done(s)
 
 
@@ -648,7 +667,7 @@ def harness(n):
         s.label(10, 40, 96, 72, "人", "human", 18)
         s.box(172, 8, 318, 200, "white")
         s.text(331, 30, "ハーネス", 17, True, NAVY)
-        s.text(331, 51, "GitHub Copilot", 13, False, MUTED)
+        s.text(331, 51, "GitHub Copilot、Claude Code など", 13, False, MUTED)
         s.text(331, 86, "LLM を、コンテキストとツールにつなぐ", 13, False, INK)
         s.line(257, 100, 257, 118, LIGHT, 1.5)
         s.line(405, 100, 405, 118, LIGHT, 1.5)
@@ -672,7 +691,7 @@ def harness(n):
         s.text(240, 74, "回答", 12, False, MUTED, "start")
         s.box(10, 96, 380, 180, "white")
         s.text(200, 118, "ハーネス", 17, True, NAVY)
-        s.text(200, 139, "GitHub Copilot", 13, False, MUTED)
+        s.text(200, 139, "GitHub Copilot、Claude Code など", 13, False, MUTED)
         s.text(200, 164, "LLM を、コンテキストとツールにつなぐ", 13, False, INK)
         s.label(22, 182, 172, 82, "コンテキスト", "gray", 14, sub=["ファイル、カスタム指示、", "会話の履歴"], subsize=11.5)
         s.label(206, 182, 172, 82, "ツール", "gray", 14, sub=["ファイルの読み書き、", "コマンドの実行"], subsize=11.5)
@@ -747,11 +766,11 @@ def agent_loop(n):
 
 
 def copilot_harness(n):
-    # VS Code と GitHub Copilot CLI は、同じ Copilot ハーネスを使う
+    # VS Code、Visual Studio、GitHub Copilot CLI は、同じ Copilot ハーネスを使う
     funcs = [("リクエストの準備", "（5.2）"), ("ツールの実行と承認", "（5.2）"), ("会話の履歴の管理", "（1.4）"), ("圧縮", "（4.2）"), ("サブエージェント", "（4.3）")]
     if not n:
         s = new("copilot-harness", n, (720, 226), None)
-        for x, t in [(60, "VS Code"), (270, "GitHub Copilot CLI"), (480, "GitHub Copilot app")]:
+        for x, t in [(60, "VS Code"), (270, "Visual Studio"), (480, "GitHub Copilot CLI")]:
             s.label(x, 8, 180, 42, t, "white", 14)
             s.arrow(x + 90, 53, x + 90, 82, NAVY)
         s.box(10, 86, 700, 132, "ai")
@@ -760,7 +779,7 @@ def copilot_harness(n):
             s.label(20 + i * 138, 128, 128, 78, t, "aiwhite", 12.5, sub=ch, subsize=12)
     else:
         s = new("copilot-harness", n, None, (400, 336))
-        for x, t in [(10, "VS Code"), (140, ["GitHub", "Copilot CLI"]), (270, ["GitHub", "Copilot app"])]:
+        for x, t in [(10, "VS Code"), (140, "Visual Studio"), (270, ["GitHub", "Copilot CLI"])]:
             s.label(x, 8, 120, 48, t, "white", 12.5)
             s.arrow(x + 60, 59, x + 60, 84, NAVY)
         s.box(10, 88, 380, 240, "ai")

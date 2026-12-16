@@ -4,7 +4,7 @@ Anthropic と OpenAI のモデルは、性能と単価の違う4段階に分か�
 
 ## 2.1 モデルの段階
 
-Anthropic の Claude と OpenAI の GPT には、どちらも4段階のモデルがある[^1][^2]。GitHub Copilot では、この8つのモデルから、使うモデルを選べる[^3]。
+Anthropic の Claude と OpenAI の GPT には、どちらも4段階のモデルがある[^1][^2]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/tiers-narrow.png 2x">
@@ -28,7 +28,7 @@ Anthropic の Claude と OpenAI の GPT には、どちらも4段階のモデル
 
 ## 2.3 単価
 
-GitHub Copilot の料金は、入力と出力のトークン数に、モデルごとの単価を掛けて決まる[^4]。100万トークンあたりの単価は、最上位と最下位のモデルで**80倍**の差がある。
+GitHub Copilot でこれらのモデルを使うときの料金は、入力と出力のトークン数に、モデルごとの単価を掛けて決まる[^3]。100万トークンあたりの単価は、最上位と最下位のモデルで**80倍**の差がある。
 
 <div class="bars" markdown>
 
@@ -47,24 +47,24 @@ GitHub Copilot の料金は、入力と出力のトークン数に、モデル�
 
 <div class="supplement" markdown>
 
-GitHub Copilot では、料金が AI クレジット（1クレジット＝0.01ドル）に換算され、プランに含まれるクレジットから差し引かれる[^5]。
+GitHub Copilot では、料金が AI クレジット（1クレジット＝0.01ドル）に換算され、プランに含まれるクレジットから差し引かれる[^4]。
 
 </div>
 
 ## 2.4 エフォートレベル
 
-エフォートレベルは、LLM が回答の前に行う思考に使うトークンの量を決める設定である[^6]。上げると、複雑な問題への回答の質が向上することがあるが、料金と時間は増える[^7]。
+エフォートレベルは、LLM が回答の前に行う思考に使うトークンの量を決める設定である[^5]。上げると、複雑な問題への回答の質が向上することがあるが、料金と時間は増える[^6]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/effort-narrow.png 2x">
   <img src="img/effort.png" alt="エフォートレベルと、出力のトークンの関係。エフォートレベルを低、中、高と上げるほど、回答の前の思考のトークンが増える。回答のトークンは変わらない。思考のトークンが増えるほど、料金と時間が増える">
 </picture>
 
-エフォートレベルは、VS Code ではチャットの入力欄のモデルピッカーで、Copilot CLI では `/model` で、モデルと一緒に選ぶ[^8]。
+エフォートレベルは、VS Code ではチャットの入力欄のモデルピッカーで、Copilot CLI では `/model` で、モデルと一緒に選ぶ[^7]。
 
 ## 2.5 選び方
 
-モデルは、Sonnet か Terra から始め、作業の難しさに合わせて、エフォートレベル、モデルの順に変える[^9][^7][^10]。
+モデルは、Sonnet か Terra から始め、作業の難しさに合わせて、エフォートレベル、モデルの順に変える[^8][^6][^9]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/choose-narrow.png 2x">
@@ -79,11 +79,10 @@ GitHub Copilot では、料金が AI クレジット（1クレジット＝0.01�
 
 [^1]: [Models overview（Claude Platform Docs）](https://platform.claude.com/docs/en/models/overview)。2026年12月時点のモデル
 [^2]: [Models（OpenAI API）](https://developers.openai.com/api/docs/models)。2026年12月時点のモデル
-[^3]: [GitHub Copilotでサポートされている AI モデル（GitHub Docs）](https://docs.github.com/ja/copilot/reference/ai-models/supported-models)
-[^4]: [GitHub Copilot のモデルと価格設定（GitHub Docs）](https://docs.github.com/ja/copilot/reference/copilot-billing/models-and-pricing)。単価は、2026年12月時点の米ドルでの価格。入力が一定のトークン数（OpenAI のモデルは 272K、Claude Haiku 5.5 は 100K）を超えると、これより高い単価が適用される
-[^5]: [GitHub Copilot のモデルと価格設定（GitHub Docs）](https://docs.github.com/ja/copilot/reference/copilot-billing/models-and-pricing) ／ [Updates to GitHub Copilot billing and plans（GitHub Changelog、2026年6月1日）](https://blog.github.com/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/)。2026年6月1日から、すべてのプランが AI クレジットでの課金になった
-[^6]: [Effort（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/effort) ／ [Reasoning models（OpenAI API）](https://developers.openai.com/api/docs/guides/reasoning)。思考のトークンは、出力のトークンとして課金される
-[^7]: [GitHub Copilotでサポートされている AI モデル（GitHub Docs）](https://docs.github.com/ja/copilot/reference/ai-models/supported-models) ／ [AI language models in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/language-models)。どちらも、エフォートレベルは既定で使い、複雑な作業のときだけ上げるよう勧めている。エフォートレベルを、GitHub Docs は「推論レベル」、Visual Studio Code Docs は「thinking effort」と呼んでいる
-[^8]: [AI language models in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/language-models) ／ [GITHUB COPILOT CLI コマンド リファレンス（GitHub Docs）](https://docs.github.com/ja/copilot/reference/copilot-cli-reference/cli-command-reference)
-[^9]: [AI モデルの比較（GitHub Docs）](https://docs.github.com/ja/copilot/reference/ai-models/model-comparison)。使うモデルがわからないときは、汎用のモデルから始めるよう勧めている
-[^10]: [Choosing the right model（Claude Platform Docs）](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)。多くの場合、モデルを変えるより、エフォートレベルの調整のほうが有効だとしている
+[^3]: [GitHub Copilot のモデルと価格設定（GitHub Docs）](https://docs.github.com/ja/copilot/reference/copilot-billing/models-and-pricing)。単価は、2026年12月時点の米ドルでの価格。入力が一定のトークン数（OpenAI のモデルは 272K、Claude Haiku 5.5 は 100K）を超えると、これより高い単価が適用される
+[^4]: [GitHub Copilot のモデルと価格設定（GitHub Docs）](https://docs.github.com/ja/copilot/reference/copilot-billing/models-and-pricing) ／ [Updates to GitHub Copilot billing and plans（GitHub Changelog、2026年6月1日）](https://blog.github.com/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/)。2026年6月1日から、すべてのプランが AI クレジットでの課金になった
+[^5]: [Effort（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/effort) ／ [Reasoning models（OpenAI API）](https://developers.openai.com/api/docs/guides/reasoning)。思考のトークンは、出力のトークンとして課金される
+[^6]: [GitHub Copilotでサポートされている AI モデル（GitHub Docs）](https://docs.github.com/ja/copilot/reference/ai-models/supported-models) ／ [AI language models in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/language-models)。どちらも、エフォートレベルは既定で使い、複雑な作業のときだけ上げるよう勧めている。エフォートレベルを、GitHub Docs は「推論レベル」、Visual Studio Code Docs は「thinking effort」と呼んでいる
+[^7]: [AI language models in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/language-models) ／ [GITHUB COPILOT CLI コマンド リファレンス（GitHub Docs）](https://docs.github.com/ja/copilot/reference/copilot-cli-reference/cli-command-reference)
+[^8]: [AI モデルの比較（GitHub Docs）](https://docs.github.com/ja/copilot/reference/ai-models/model-comparison)。使うモデルがわからないときは、汎用のモデルから始めるよう勧めている
+[^9]: [Choosing the right model（Claude Platform Docs）](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)。多くの場合、モデルを変えるより、エフォートレベルの調整のほうが有効だとしている

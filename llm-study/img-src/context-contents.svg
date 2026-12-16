@@ -4,7 +4,7 @@
   <text x="450" y="18.6" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">コンテキストウィンドウ（上限まで）</text>
   <rect x="190" y="28" width="520" height="40" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
   <text x="204" y="52.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">システムプロンプト</text>
-  <text x="352" y="52.4" text-anchor="start" font-size="12.5" fill="#4a5766">GitHub Copilot に組み込まれている指示</text>
+  <text x="352" y="52.4" text-anchor="start" font-size="12.5" fill="#4a5766">AI ツールに組み込まれている指示</text>
   <rect x="190" y="74" width="520" height="40" rx="4" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5"/>
   <text x="204" y="98.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">カスタム指示</text>
   <text x="352" y="98.4" text-anchor="start" font-size="12.5" fill="#4a5766">AGENTS.md など、利用者が用意した指示</text>
