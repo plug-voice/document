@@ -1,10 +1,10 @@
 # 5. ハーネス
 
-人は LLM を直接操作しておらず、GitHub Copilot というハーネスを介して使っている。
+人は LLM を直接操作しておらず、GitHub Copilot を介して使っている。
 
 ## 5.1 ハーネス
 
-ハーネスは、LLM をコンテキストとツールにつなぎ、AI エージェントとして動かすソフトウェアである[^1]。GitHub Copilot は、このハーネスに当たる。
+LLM をコンテキストとツールにつなぎ、AI エージェントとして動かすソフトウェアを、ハーネスと呼ぶ[^1]。GitHub Copilot は、このハーネスに当たる。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/harness-narrow.png 2x">
@@ -50,7 +50,7 @@ VS Code と GitHub Copilot CLI は、画面は違っても、同じ Copilot ハ�
 
 <div class="key-message" markdown>
 
-人が操作しているのは**ハーネス**で、履歴の送り直し、ツールの実行、圧縮は、LLM ではなくハーネスが行う。
+人が操作しているのは**ハーネス**で、履歴の送り直し、ツールの実行、圧縮は、LLM ではなくハーネスが行う。モデルを切り替えても、ハーネスは変わらない。
 
 </div>
 

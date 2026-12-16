@@ -19,7 +19,7 @@
   <text x="625" y="53.5" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">コンテキストウィンドウ</text>
   <text x="625" y="71.5" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">にない情報</text>
   <text x="625" y="99.2" text-anchor="middle" font-size="12" fill="#4a5766">読み込んでいないファイル</text>
-  <text x="625" y="117.2" text-anchor="middle" font-size="12" fill="#4a5766">別のセッションの会話</text>
+  <text x="625" y="117.2" text-anchor="middle" font-size="12" fill="#4a5766">別の会話の履歴</text>
   <path d="M578.52 157.52 L591.48 170.48 M591.48 157.52 L578.52 170.48" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
   <text x="598" y="168.6" text-anchor="start" font-size="13" font-weight="700" fill="#b83232">参照できない</text>
 </svg>

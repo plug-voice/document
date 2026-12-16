@@ -1,45 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
   <rect width="400" height="296" fill="#ffffff"/>
-  <text x="22" y="33.9" text-anchor="middle" font-size="11" fill="#4a5766">単価</text>
-  <text x="22" y="68.2" text-anchor="middle" font-size="12" font-weight="700" fill="#4a5766">高</text>
-  <path d="M22 268 V78" fill="none" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
-  <text x="22" y="288.2" text-anchor="middle" font-size="12" font-weight="700" fill="#4a5766">低</text>
-  <rect x="44" y="8" width="112" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="100.0" y="32.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">Anthropic</text>
-  <rect x="162" y="8" width="112" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="218.0" y="32.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">OpenAI</text>
-  <rect x="280" y="8" width="112" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="336.0" y="23.8" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">GitHub Copilot</text>
-  <text x="336.0" y="40.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1c2733">の分類</text>
-  <rect x="44" y="56" width="112" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="100.0" y="80.3" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Fable</text>
-  <text x="100.0" y="97.6" text-anchor="middle" font-size="10" fill="#4a5766">Claude Fable 5.2</text>
-  <rect x="162" y="56" width="112" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="218.0" y="80.3" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Astra</text>
-  <text x="218.0" y="97.6" text-anchor="middle" font-size="10" fill="#4a5766">GPT-6.3 Astra</text>
-  <rect x="44" y="116" width="112" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="100.0" y="140.3" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Opus</text>
-  <text x="100.0" y="157.6" text-anchor="middle" font-size="10" fill="#4a5766">Claude Opus 5.5</text>
-  <rect x="162" y="116" width="112" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="218.0" y="140.3" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Sol</text>
-  <text x="218.0" y="157.6" text-anchor="middle" font-size="10" fill="#4a5766">GPT-6.2 Sol</text>
-  <rect x="44" y="176" width="112" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="100.0" y="200.3" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Sonnet</text>
-  <text x="100.0" y="217.6" text-anchor="middle" font-size="10" fill="#4a5766">Claude Sonnet 5.5</text>
-  <rect x="162" y="176" width="112" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="218.0" y="200.3" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Terra</text>
-  <text x="218.0" y="217.6" text-anchor="middle" font-size="10" fill="#4a5766">GPT-6.1 Terra</text>
-  <rect x="44" y="236" width="112" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="100.0" y="260.3" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Haiku</text>
-  <text x="100.0" y="277.6" text-anchor="middle" font-size="10" fill="#4a5766">Claude Haiku 5.5</text>
-  <rect x="162" y="236" width="112" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="218.0" y="260.3" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Luna</text>
-  <text x="218.0" y="277.6" text-anchor="middle" font-size="10" fill="#4a5766">GPT-6 Luna</text>
-  <rect x="280" y="56" width="112" height="114" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="336.0" y="117.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">Powerful</text>
-  <rect x="280" y="176" width="112" height="54" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="336.0" y="207.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">Versatile</text>
-  <rect x="280" y="236" width="112" height="54" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="336.0" y="267.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">Lightweight</text>
+  <text x="22" y="26.2" text-anchor="middle" font-size="12" font-weight="700" fill="#14304d">上位</text>
+  <text x="22" y="40.0" text-anchor="middle" font-size="10" fill="#4a5766">単価が</text>
+  <text x="22" y="53.0" text-anchor="middle" font-size="10" fill="#4a5766">高い</text>
+  <path d="M22 246 V62" fill="none" stroke="#4a5766" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <text x="22" y="266.2" text-anchor="middle" font-size="12" font-weight="700" fill="#14304d">下位</text>
+  <text x="22" y="278.0" text-anchor="middle" font-size="10" fill="#4a5766">単価が</text>
+  <text x="22" y="291.0" text-anchor="middle" font-size="10" fill="#4a5766">低い</text>
+  <rect x="48" y="8" width="168" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="132.0" y="32.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Anthropic</text>
+  <rect x="224" y="8" width="168" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="308.0" y="32.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">OpenAI</text>
+  <rect x="48" y="56" width="168" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="132.0" y="79.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Fable</text>
+  <text x="132.0" y="98.0" text-anchor="middle" font-size="11" fill="#4a5766">Claude Fable 5.2</text>
+  <rect x="224" y="56" width="168" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="308.0" y="79.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Astra</text>
+  <text x="308.0" y="98.0" text-anchor="middle" font-size="11" fill="#4a5766">GPT-6.3 Astra</text>
+  <rect x="48" y="116" width="168" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="132.0" y="139.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Opus</text>
+  <text x="132.0" y="158.0" text-anchor="middle" font-size="11" fill="#4a5766">Claude Opus 5.5</text>
+  <rect x="224" y="116" width="168" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="308.0" y="139.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Sol</text>
+  <text x="308.0" y="158.0" text-anchor="middle" font-size="11" fill="#4a5766">GPT-6.2 Sol</text>
+  <rect x="48" y="176" width="168" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="132.0" y="199.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Sonnet</text>
+  <text x="132.0" y="218.0" text-anchor="middle" font-size="11" fill="#4a5766">Claude Sonnet 5.5</text>
+  <rect x="224" y="176" width="168" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="308.0" y="199.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Terra</text>
+  <text x="308.0" y="218.0" text-anchor="middle" font-size="11" fill="#4a5766">GPT-6.1 Terra</text>
+  <rect x="48" y="236" width="168" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="132.0" y="259.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Haiku</text>
+  <text x="132.0" y="278.0" text-anchor="middle" font-size="11" fill="#4a5766">Claude Haiku 5.5</text>
+  <rect x="224" y="236" width="168" height="54" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="308.0" y="259.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Luna</text>
+  <text x="308.0" y="278.0" text-anchor="middle" font-size="11" fill="#4a5766">GPT-6 Luna</text>
 </svg>
