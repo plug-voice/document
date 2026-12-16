@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226" width="720" height="226" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="226" fill="#ffffff"/>
+  <rect x="60" y="8" width="180" height="42" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="150.0" y="33.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">VS Code</text>
+  <line x1="150" y1="53" x2="150" y2="82" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="270" y="8" width="180" height="42" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="360.0" y="33.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">GitHub Copilot CLI</text>
+  <line x1="360" y1="53" x2="360" y2="82" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="480" y="8" width="180" height="42" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="570.0" y="33.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">GitHub Copilot app</text>
+  <line x1="570" y1="53" x2="570" y2="82" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="10" y="86" width="700" height="132" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360" y="113.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">Copilot ハーネス（共通のランタイム）</text>
+  <rect x="20" y="128" width="128" height="78" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="84.0" y="162.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">リクエストの準備</text>
+  <text x="84.0" y="180.6" text-anchor="middle" font-size="12" fill="#4a5766">（5.2）</text>
+  <rect x="158" y="128" width="128" height="78" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="222.0" y="162.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">ツールの実行と承認</text>
+  <text x="222.0" y="180.6" text-anchor="middle" font-size="12" fill="#4a5766">（5.2）</text>
+  <rect x="296" y="128" width="128" height="78" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360.0" y="162.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">会話の履歴の管理</text>
+  <text x="360.0" y="180.6" text-anchor="middle" font-size="12" fill="#4a5766">（1.4）</text>
+  <rect x="434" y="128" width="128" height="78" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="498.0" y="162.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">圧縮</text>
+  <text x="498.0" y="180.6" text-anchor="middle" font-size="12" fill="#4a5766">（4.2）</text>
+  <rect x="572" y="128" width="128" height="78" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="636.0" y="162.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">サブエージェント</text>
+  <text x="636.0" y="180.6" text-anchor="middle" font-size="12" fill="#4a5766">（4.3）</text>
+</svg>

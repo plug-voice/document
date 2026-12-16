@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="250" fill="#ffffff"/>
+  <text x="215" y="18.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">入力</text>
+  <text x="656" y="18.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">次のトークン</text>
+  <rect x="10" y="30" width="410" height="52" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="26" y="61.2" text-anchor="start" font-size="15" fill="#1c2733">CAN の受信フィルタを</text>
+  <line x1="424" y1="56" x2="462" y2="56" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="466" y="30" width="90" height="52" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="511.0" y="61.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">LLM</text>
+  <line x1="560" y1="56" x2="598" y2="56" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="602" y="30" width="108" height="52" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="656.0" y="61.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">追加</text>
+  <path d="M656 84 V95 H330 V105" fill="none" stroke="#0b7a75" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="488" y="99.2" text-anchor="middle" font-size="12" fill="#0b5f5b">入力の末尾に加える</text>
+  <rect x="430" y="87" width="116" height="16" fill="#ffffff"/>
+  <text x="488" y="99.2" text-anchor="middle" font-size="12" fill="#0b5f5b">入力の末尾に加える</text>
+  <rect x="10" y="108" width="410" height="52" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="26" y="139.2" text-anchor="start" font-size="15" fill="#1c2733">CAN の受信フィルタを<tspan font-weight="700" fill="#0b5f5b">追加</tspan></text>
+  <line x1="424" y1="134" x2="462" y2="134" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="466" y="108" width="90" height="52" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="511.0" y="139.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">LLM</text>
+  <line x1="560" y1="134" x2="598" y2="134" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="602" y="108" width="108" height="52" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="656.0" y="139.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">してください</text>
+  <path d="M656 162 V173 H330 V183" fill="none" stroke="#0b7a75" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="488" y="177.2" text-anchor="middle" font-size="12" fill="#0b5f5b">入力の末尾に加える</text>
+  <rect x="430" y="165" width="116" height="16" fill="#ffffff"/>
+  <text x="488" y="177.2" text-anchor="middle" font-size="12" fill="#0b5f5b">入力の末尾に加える</text>
+  <rect x="10" y="186" width="410" height="52" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="26" y="217.2" text-anchor="start" font-size="15" fill="#1c2733">CAN の受信フィルタを追加<tspan font-weight="700" fill="#0b5f5b">してください</tspan></text>
+  <line x1="424" y1="212" x2="462" y2="212" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="466" y="186" width="90" height="52" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="511.0" y="217.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">LLM</text>
+  <line x1="560" y1="212" x2="598" y2="212" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="602" y="186" width="108" height="52" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="656.0" y="217.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">。</text>
+</svg>

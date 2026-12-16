@@ -15,3 +15,4 @@
 | MCP 勉強会 | [📖 サイトを開く](https://xclang-brain.github.io/document/mcp-study/) | [`mcp-study/`](./mcp-study/) |
 | AI 駆動開発時代における品質指標 | [📖 サイトを開く](https://xclang-brain.github.io/document/quality-metrics-study/) | [`quality-metrics-study/`](./quality-metrics-study/) |
 | AWS Quick 勉強会 | [📖 サイトを開く](https://xclang-brain.github.io/document/aws-quick-study/) | [`aws-quick-study/`](./aws-quick-study/) |
+| LLM 勉強会 | [📖 サイトを開く](https://xclang-brain.github.io/document/llm-study/) | [`llm-study/`](./llm-study/) |
