@@ -241,51 +241,62 @@ def tokens(n):
 
 def knowledge(n):
     # 学習は、開発元の企業がリリース前に行う。利用は、ユーザーがリリース後に行い、学習した知識は変わらない
-    know = ["学習した知識", "（パラメータ）"]
     if not n:
-        s = new("knowledge", n, (720, 216), None)
+        s = new("knowledge", n, (720, 320), None)
+        know = "学習した知識（パラメータ）"
         # 学習
-        s.box(8, 8, 296, 200, "outline", rx=10)
-        s.text(22, 30, "学習", 16, True, NAVY, "start")
-        s.text(22, 52, "リリース前に、開発元の企業が行う", 12.5, False, MUTED, "start", maxw=272)
-        s.label(18, 74, 132, 84, "大量のテキスト", "gray", 15, sub=["学習の時点", "までのもの"], subsize=12)
-        s.arrow(154, 116, 190, 116)
-        s.label(194, 74, 100, 84, "LLM", "ai", 17, sub=know, subsize=12)
+        s.box(8, 8, 704, 118, "outline", rx=10)
+        s.text(22, 28, "学習（リリース前）", 15, True, NAVY, "start")
+        s.label(24, 44, 120, 70, "開発元の企業", "human", 14)
+        s.arrow(148, 79, 196, 79)
+        s.text(172, 66, "渡す", 12.5, False, MUTED)
+        s.label(200, 44, 180, 70, "大量のテキスト", "gray", 15, sub="学習の時点までのもの", subsize=12)
+        s.arrow(384, 79, 432, 79)
+        s.text(408, 66, "学習", 12.5, False, MUTED)
+        s.label(436, 44, 176, 70, "LLM", "ai", 17, sub=know, subsize=12)
         # リリース
-        s.arrow(308, 116, 360, 116, NAVY)
-        s.text(334, 100, "リリース", 12.5, True, NAVY)
+        s.arrow(524, 130, 524, 166, NAVY)
+        s.text(536, 148, "リリース", 12.5, True, NAVY, "start")
         # 利用
-        s.box(364, 8, 348, 200, "outline", rx=10)
-        s.text(378, 30, "利用", 16, True, NAVY, "start")
-        s.text(378, 52, "リリース後に、ユーザーが行う", 12.5, False, MUTED, "start", maxw=320)
-        s.label(374, 74, 96, 84, "入力", "white", 15, sub=["プロンプト、", "社内の情報など"], subsize=11.5)
-        s.arrow(474, 116, 500, 116)
-        s.label(504, 74, 100, 84, "LLM", "ai", 17, sub=know, subsize=12)
-        s.arrow(608, 116, 634, 116, TEAL)
-        s.label(638, 74, 64, 84, "出力", "aiwhite", 15)
-        s.text(554, 184, "利用しても、学習した知識は変わらない", 12.5, True, TEAL_TX, maxw=330)
+        s.box(8, 170, 704, 142, "outline", rx=10)
+        s.text(22, 190, "利用（リリース後）", 15, True, NAVY, "start")
+        s.label(24, 206, 120, 70, "ユーザー", "human", 14)
+        s.arrow(148, 241, 196, 241)
+        s.text(172, 228, "渡す", 12.5, False, MUTED)
+        s.label(200, 206, 180, 70, "入力", "white", 15, sub="プロンプト、社内の情報など", subsize=12)
+        s.arrow(384, 241, 432, 241)
+        s.label(436, 206, 176, 70, "LLM", "ai", 17, sub=know, subsize=12)
+        s.arrow(616, 241, 640, 241, TEAL)
+        s.label(644, 206, 58, 70, "出力", "aiwhite", 14)
+        s.text(524, 295, "利用しても、学習した知識は変わらない", 12.5, True, TEAL_TX)
     else:
-        s = new("knowledge", n, None, (400, 386))
+        s = new("knowledge", n, None, (400, 356))
+        know = ["学習した知識", "（パラメータ）"]
         # 学習
-        s.box(8, 8, 384, 150, "outline", rx=10)
-        s.text(22, 28, "学習", 15, True, NAVY, "start")
-        s.text(22, 48, "リリース前に、開発元の企業が行う", 12, False, MUTED, "start", maxw=360)
-        s.label(36, 66, 144, 80, "大量のテキスト", "gray", 14, sub=["学習の時点", "までのもの"], subsize=12)
-        s.arrow(184, 106, 220, 106)
-        s.label(224, 66, 140, 80, "LLM", "ai", 16, sub=know, subsize=12)
+        s.box(4, 6, 392, 112, "outline", rx=10)
+        s.text(16, 24, "学習（リリース前）", 14, True, NAVY, "start")
+        s.label(14, 40, 86, 68, ["開発元の", "企業"], "human", 13)
+        s.arrow(103, 74, 129, 74)
+        s.text(116, 61, "渡す", 11.5, False, MUTED)
+        s.label(132, 40, 112, 68, "大量のテキスト", "gray", 13, sub=["学習の時点", "までのもの"], subsize=11)
+        s.arrow(247, 74, 273, 74)
+        s.text(260, 61, "学習", 11.5, False, MUTED)
+        s.label(276, 40, 110, 68, "LLM", "ai", 15, sub=know, subsize=11)
         # リリース
-        s.arrow(200, 162, 200, 198, NAVY)
-        s.text(212, 179, "リリース", 12.5, True, NAVY, "start")
+        s.arrow(331, 122, 331, 154, NAVY)
+        s.text(322, 138, "リリース", 12, True, NAVY, "end")
         # 利用
-        s.box(8, 202, 384, 176, "outline", rx=10)
-        s.text(22, 222, "利用", 15, True, NAVY, "start")
-        s.text(22, 242, "リリース後に、ユーザーが行う", 12, False, MUTED, "start", maxw=360)
-        s.label(18, 260, 112, 80, "入力", "white", 14, sub=["プロンプト、", "社内の情報など"], subsize=11.5)
-        s.arrow(134, 300, 160, 300)
-        s.label(164, 260, 122, 80, "LLM", "ai", 16, sub=know, subsize=12)
-        s.arrow(290, 300, 316, 300, TEAL)
-        s.label(320, 260, 62, 80, "出力", "aiwhite", 14)
-        s.text(200, 358, "利用しても、学習した知識は変わらない", 12.5, True, TEAL_TX, maxw=360)
+        s.box(4, 158, 392, 190, "outline", rx=10)
+        s.text(16, 176, "利用（リリース後）", 14, True, NAVY, "start")
+        s.label(14, 192, 86, 68, "ユーザー", "human", 13)
+        s.arrow(103, 226, 129, 226)
+        s.text(116, 213, "渡す", 11.5, False, MUTED)
+        s.label(132, 192, 112, 68, "入力", "white", 13, sub=["プロンプト、", "社内の情報など"], subsize=11)
+        s.arrow(247, 226, 273, 226)
+        s.label(276, 192, 110, 68, "LLM", "ai", 15, sub=know, subsize=11)
+        s.arrow(331, 264, 331, 290, TEAL)
+        s.label(276, 294, 110, 44, "出力", "aiwhite", 14)
+        s.text(140, 316, ["利用しても、", "学習した知識は変わらない"], 12, True, TEAL_TX, lh=17)
     done(s)
 
 
@@ -325,38 +336,67 @@ def history(n):
 
 # ================================================================ 2章 各社の LLM
 def tiers(n):
-    # Anthropic と OpenAI の4段階と、GitHub Copilot の分類
+    # Anthropic と OpenAI の4段階
     a = [("Fable", "Claude Fable 5.2"), ("Opus", "Claude Opus 5.5"), ("Sonnet", "Claude Sonnet 5.5"), ("Haiku", "Claude Haiku 5.5")]
     o = [("Astra", "GPT-6.3 Astra"), ("Sol", "GPT-6.2 Sol"), ("Terra", "GPT-6.1 Terra"), ("Luna", "GPT-6 Luna")]
     if not n:
         s = new("tiers", n, (720, 262), None)
-        s.path("M40 250 V62", MUTED, 2.2)
-        s.text(74, 76, ["単価が", "高い"], 13, False, MUTED, lh=18)
-        s.text(74, 234, ["単価が", "低い"], 13, False, MUTED, lh=18)
-        for x, t in [(110, "Anthropic"), (310, "OpenAI"), (520, "GitHub Copilot の分類")]:
-            s.label(x, 8, 190, 34, t, "gray", 14)
+        s.path("M24 250 V58", MUTED, 2.2)
+        s.text(74, 64, "上位", 14, True, NAVY)
+        s.text(74, 84, "単価が高い", 12, False, MUTED)
+        s.text(74, 220, "下位", 14, True, NAVY)
+        s.text(74, 240, "単価が低い", 12, False, MUTED)
+        for x, t in [(116, "Anthropic"), (418, "OpenAI")]:
+            s.label(x, 8, 292, 34, t, "gray", 14)
         for i in range(4):
             y = 50 + i * 52
-            s.label(110, y, 190, 46, a[i][0], "plain", 16, sub=a[i][1], subsize=12)
-            s.label(310, y, 190, 46, o[i][0], "plain", 16, sub=o[i][1], subsize=12)
-        s.label(520, 50, 190, 98, "Powerful", "aiwhite", 15)
-        s.label(520, 154, 190, 46, "Versatile", "aiwhite", 15)
-        s.label(520, 206, 190, 46, "Lightweight", "aiwhite", 15)
+            s.label(116, y, 292, 46, a[i][0], "plain", 16, sub=a[i][1], subsize=12)
+            s.label(418, y, 292, 46, o[i][0], "plain", 16, sub=o[i][1], subsize=12)
     else:
         s = new("tiers", n, None, (400, 296))
-        s.text(22, 30, "単価", 11, False, MUTED)
-        s.text(22, 64, "高", 12, True, MUTED)
-        s.path("M22 268 V78", MUTED, 2)
-        s.text(22, 284, "低", 12, True, MUTED)
-        for x, t in [(44, "Anthropic"), (162, "OpenAI"), (280, ["GitHub Copilot", "の分類"])]:
-            s.label(x, 8, 112, 40, t, "gray", 12)
+        s.text(22, 22, "上位", 12, True, NAVY)
+        s.text(22, 43, ["単価が", "高い"], 10, False, MUTED, lh=13)
+        s.path("M22 246 V62", MUTED, 2)
+        s.text(22, 262, "下位", 12, True, NAVY)
+        s.text(22, 281, ["単価が", "低い"], 10, False, MUTED, lh=13)
+        for x, t in [(48, "Anthropic"), (224, "OpenAI")]:
+            s.label(x, 8, 168, 40, t, "gray", 13)
         for i in range(4):
             y = 56 + i * 60
-            s.label(44, y, 112, 54, a[i][0], "plain", 15, sub=a[i][1], subsize=10)
-            s.label(162, y, 112, 54, o[i][0], "plain", 15, sub=o[i][1], subsize=10)
-        s.label(280, 56, 112, 114, "Powerful", "aiwhite", 14)
-        s.label(280, 176, 112, 54, "Versatile", "aiwhite", 14)
-        s.label(280, 236, 112, 54, "Lightweight", "aiwhite", 14)
+            s.label(48, y, 168, 54, a[i][0], "plain", 15, sub=a[i][1], subsize=11)
+            s.label(224, y, 168, 54, o[i][0], "plain", 15, sub=o[i][1], subsize=11)
+    done(s)
+
+
+def choose(n):
+    # 選び方の順序。Sonnet か Terra から始め、エフォートレベル、モデルの順に変える
+    upper = "Opus、Sol、Fable、Astra"
+    if not n:
+        s = new("choose", n, (720, 212), None)
+        s.text(105, 12, "ここから始める", 12.5, True, TEAL_TX)
+        s.label(10, 26, 190, 76, "Sonnet か Terra", "ai", 16, sub="エフォートレベルは既定", subsize=12)
+        s.arrow(204, 64, 276, 64)
+        s.text(240, 48, "複雑な作業", 12, False, MUTED)
+        s.label(280, 26, 160, 76, ["エフォートレベルを", "上げる"], "white", 14)
+        s.arrow(444, 64, 546, 64)
+        s.text(495, 40, ["期待した結果が", "得られない"], 12, False, MUTED, lh=16)
+        s.label(550, 26, 160, 76, ["上位のモデルに", "変える"], "white", 14, sub=upper, subsize=11.5)
+        s.arrow(105, 106, 105, 146)
+        s.text(117, 126, "単純な作業、繰り返しの作業", 12, False, MUTED, "start")
+        s.label(10, 150, 190, 52, "Haiku か Luna", "white", 15)
+    else:
+        s = new("choose", n, None, (400, 292))
+        s.text(123, 12, "ここから始める", 12.5, True, TEAL_TX)
+        s.label(10, 26, 226, 64, "Sonnet か Terra", "ai", 15, sub="エフォートレベルは既定", subsize=11.5)
+        s.arrow(240, 58, 270, 58)
+        s.label(274, 32, 118, 52, "Haiku か Luna", "white", 13.5)
+        s.text(333, 104, ["単純な作業、", "繰り返しの作業"], 11.5, False, MUTED, lh=16)
+        s.arrow(123, 94, 123, 126)
+        s.text(135, 110, "複雑な作業", 12, False, MUTED, "start")
+        s.label(10, 130, 226, 48, "エフォートレベルを上げる", "white", 14)
+        s.arrow(123, 182, 123, 214)
+        s.text(135, 198, "期待した結果が得られない", 12, False, MUTED, "start")
+        s.label(10, 218, 226, 64, "上位のモデルに変える", "white", 14, sub=upper, subsize=11.5)
     done(s)
 
 
@@ -409,7 +449,7 @@ def context_window(n):
         s.label(384, 66, 112, 108, "出力", "aiwhite", 15, sub="回答", subsize=12.5)
         s.box(540, 30, 170, 108, "outline", dash=True)
         s.text(625, 58, ["コンテキストウィンドウ", "にない情報"], 13, True, MUTED, lh=18)
-        s.text(625, 104, ["読み込んでいないファイル", "別のセッションの会話"], 12, False, MUTED, lh=18)
+        s.text(625, 104, ["読み込んでいないファイル", "別の会話の履歴"], 12, False, MUTED, lh=18)
         s.mark(585, 164, False, 18)
         s.text(598, 164, "参照できない", 13, True, RED, "start")
     else:
@@ -424,53 +464,50 @@ def context_window(n):
         s.label(258, 146, 120, 102, "出力", "aiwhite", 15, sub="回答", subsize=12.5)
         s.box(10, 274, 380, 84, "outline", dash=True)
         s.text(200, 292, "コンテキストウィンドウにない情報", 13, True, MUTED)
-        s.text(200, 313, "読み込んでいないファイル、別のセッションの会話", 12, False, MUTED)
+        s.text(200, 313, "読み込んでいないファイル、別の会話の履歴", 12, False, MUTED)
         s.mark(150, 338, False, 18)
         s.text(163, 338, "参照できない", 13, True, RED, "start")
     done(s)
 
 
-CONTENTS = [(["システム", "プロンプト"], "System Prompt", 110, "fixed"), ("カスタム指示", "Custom Instructions", 120, "fixed"),
-            ("ツールの定義", "System Tools、MCP Tools", 150, "fixed"), ("メッセージ", "Messages", 180, "msg"),
-            ("空き", "Free Space", 90, "free"), ("バッファ", "Buffer", 50, "free")]
+CONTENTS = [("システムプロンプト", "GitHub Copilot に組み込まれている指示", "fixed"),
+            ("カスタム指示", "AGENTS.md など、利用者が用意した指示", "fixed"),
+            ("ツールの定義", "ファイルの読み書きなど、LLM が使える操作の説明", "fixed"),
+            ("メッセージ", "プロンプト、回答、ツールの実行結果", "msg"),
+            ("空き", "まだ使っていない領域", "free"),
+            ("バッファ", "回答の生成のために確保されている領域", "free")]
 
 
 def context_contents(n):
-    # コンテキストウィンドウの中身。Copilot CLI の /context の項目
+    # コンテキストウィンドウの中身と、それぞれの内容。Copilot CLI の /context の項目
+    def color(kind):
+        return TEAL_TX if kind == "msg" else (MUTED if kind == "free" else INK)
     if not n:
-        s = new("context-contents", n, (720, 182), None)
-        s.line(10, 24, 710, 24, MUTED, 1.5)
-        s.line(10, 18, 10, 30, MUTED, 1.5)
-        s.line(710, 18, 710, 30, MUTED, 1.5)
-        s.add('<rect x="250" y="4" width="220" height="18" fill="#ffffff"/>')
-        s.text(360, 13, "コンテキストウィンドウ（上限まで）", 13, True, MUTED)
-        x = 10
-        for name, eng, w, kind in CONTENTS:
-            seg(s, x, 38, w, 56, name, kind, 10.5 if w < 60 else 13, True)
-            s.text(x + w / 2, 108, eng, 10.5, False, MUTED)
-            x += w
-        s.line(12, 126, 388, 126, MUTED, 1.5)
-        s.text(200, 144, "プロンプトを入力する前から入っている", 13, False, INK)
-        s.line(392, 126, 568, 126, TEAL, 1.5)
-        s.text(480, 144, "会話が続くと増える", 13, True, TEAL_TX)
-        s.text(480, 164, "プロンプト、回答、ツールの実行結果", 11.5, False, MUTED)
+        s = new("context-contents", n, (720, 306), None)
+        s.text(450, 14, "コンテキストウィンドウ（上限まで）", 13, True, MUTED)
+        y = 28
+        for name, desc, kind in CONTENTS:
+            seg(s, 190, y, 520, 40, "", kind)
+            s.text(204, y + 20, name, 13.5, True, color(kind), "start")
+            s.text(352, y + 20, desc, 12.5, False, MUTED, "start", maxw=350)
+            y += 46
+        s.line(176, 30, 176, 158, MUTED, 1.5)
+        s.text(92, 94, ["プロンプトを入力する", "前から入っている"], 12.5, False, INK, lh=18)
+        s.line(176, 168, 176, 204, TEAL, 1.5)
+        s.text(92, 186, "会話が続くと増える", 12.5, True, TEAL_TX)
     else:
-        s = new("context-contents", n, None, (400, 356))
+        s = new("context-contents", n, None, (400, 366))
         s.text(243, 14, "コンテキストウィンドウ（上限まで）", 13, True, MUTED)
         y = 28
-        for name, eng, w, kind in CONTENTS:
-            h = 62 if kind == "msg" else 44
-            seg(s, 96, y, 294, h, "", kind)
-            c = TEAL_TX if kind == "msg" else (MUTED if kind == "free" else INK)
-            s.text(108, y + (20 if kind == "msg" else h / 2), "".join(name) if isinstance(name, list) else name, 13, True, c, "start")
-            s.text(380, y + (20 if kind == "msg" else h / 2), eng, 10.5, False, MUTED, "end")
-            if kind == "msg":
-                s.text(108, y + 42, "プロンプト、回答、ツールの実行結果", 11.5, False, MUTED, "start")
-            y += h + 6
-        s.line(86, 30, 86, 176, MUTED, 1.5)
-        s.text(44, 103, ["プロンプトを", "入力する前", "から", "入っている"], 11.5, False, INK, lh=16)
-        s.line(86, 180, 86, 238, TEAL, 1.5)
-        s.text(44, 209, ["会話が続くと", "増える"], 11.5, True, TEAL_TX, lh=16)
+        for name, desc, kind in CONTENTS:
+            seg(s, 96, y, 294, 50, "", kind)
+            s.text(108, y + 17, name, 13, True, color(kind), "start")
+            s.text(108, y + 36, desc, 11, False, MUTED, "start", maxw=276)
+            y += 56
+        s.line(86, 30, 86, 188, MUTED, 1.5)
+        s.text(44, 109, ["プロンプトを", "入力する前から", "入っている"], 11, False, INK, lh=16)
+        s.line(86, 198, 86, 244, TEAL, 1.5)
+        s.text(44, 221, ["会話が続くと", "増える"], 11.5, True, TEAL_TX, lh=16)
     done(s)
 
 
@@ -768,7 +805,7 @@ def model_harness(n):
 
 
 FIGS = [next_token, tokens, knowledge, history,
-        tiers, effort,
+        tiers, effort, choose,
         context_window, context_contents, context_growth,
         session_switch, compaction, subagent,
         harness, agent_loop, copilot_harness, model_harness]
