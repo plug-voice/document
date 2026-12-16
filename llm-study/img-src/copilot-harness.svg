@@ -5,10 +5,10 @@
   <text x="150.0" y="33.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">VS Code</text>
   <line x1="150" y1="53" x2="150" y2="82" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <rect x="270" y="8" width="180" height="42" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
-  <text x="360.0" y="33.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">GitHub Copilot CLI</text>
+  <text x="360.0" y="33.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">Visual Studio</text>
   <line x1="360" y1="53" x2="360" y2="82" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <rect x="480" y="8" width="180" height="42" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
-  <text x="570.0" y="33.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">GitHub Copilot app</text>
+  <text x="570.0" y="33.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">GitHub Copilot CLI</text>
   <line x1="570" y1="53" x2="570" y2="82" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <rect x="10" y="86" width="700" height="132" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="360" y="113.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">Copilot ハーネス（共通のランタイム）</text>

@@ -4,7 +4,7 @@
 
 ## 4.1 セッション
 
-セッションは GitHub Copilot との作業の単位で、会話の履歴はセッションごとに分かれている[^1]。新しいセッションのコンテキストウィンドウには、前のセッションの履歴は入らない。
+セッションは、AI ツールとの作業の単位で、会話の履歴はセッションごとに分かれている[^1]。新しいセッションのコンテキストウィンドウには、前のセッションの履歴は入らない。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/session-switch-narrow.png 2x">
@@ -33,22 +33,24 @@
 
 ## 4.3 サブエージェント
 
-サブエージェントは、作業の一部を任される別の AI エージェントで、メインの会話とは別のコンテキストウィンドウで作業し、結果だけを返す[^4]。
+サブエージェントは、メインの会話から作業の一部を任される別の AI エージェントで、メインの会話とは別のコンテキストウィンドウを持つ[^4]。作業を複数のサブエージェントに分けると、作業ごとの履歴は別々のコンテキストウィンドウに入るので、1つのコンテキストウィンドウには収まらない量の情報を扱える[^5]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/subagent-narrow.png 2x">
-  <img src="img/subagent.png" alt="メインのコンテキストウィンドウには、会話の履歴、依頼「送信処理を調査して」、調査の結果が入る。サブエージェントのコンテキストウィンドウには、依頼された作業、読み込んだファイルの内容、検索の結果、調査の結果が入る。メインは作業を依頼し、サブエージェントは結果だけを返す。調査で読み込んだファイルは、メインのコンテキストウィンドウに入らない">
+  <img src="img/subagent.png" alt="受信処理、送信処理、割り込み処理の3つの調査を進める場合の比較。1つのコンテキストウィンドウで進めると、3つの調査の履歴がすべてメインのコンテキストウィンドウに入り、空きがほとんど残らない。サブエージェントに分けると、3つの調査の履歴は、サブエージェント1、2、3のコンテキストウィンドウに1つずつ入る。メインは作業を依頼し、サブエージェントは結果だけを返すので、メインのコンテキストウィンドウには3つの結果だけが入り、空きが残る">
 </picture>
 
-サブエージェントを使うには、プロンプトで「サブエージェントで送信処理を調査して」のように依頼する。サブエージェントもトークンを消費するので、全体の料金が減るとは限らない[^4]。
+互いに依存しない作業は、サブエージェントで並行して進められる[^6]。サブエージェントを使うには、プロンプトで「受信処理、送信処理、割り込み処理を、サブエージェントで調査して」のように依頼する。サブエージェントもトークンを消費するので、全体の料金が減るとは限らない[^6]。
 
 <div class="key-message" markdown>
 
-セッションは、履歴が今の作業に**必要**なら続け、**不要**なら新しく始める。長い作業は、**圧縮**と**サブエージェント**で続ける。
+セッションは、履歴が今の作業に**必要**なら続け、**不要**なら新しく始める。長い作業は**圧縮**で空きを作り、分けられる作業は**サブエージェント**に任せる。
 
 </div>
 
 [^1]: [Understand AI agents（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/concepts/agents)
 [^2]: [GitHub Copilotのコンテキストの管理（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/prompting-and-context/context-management)
 [^3]: [GITHUB COPILOT CLI コマンド リファレンス（GitHub Docs）](https://docs.github.com/ja/copilot/reference/copilot-cli-reference/cli-command-reference) ／ [Manage agent sessions in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/sessions/manage-sessions)
-[^4]: [Use subagents in Visual Studio Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/subagents) ／ [GitHub Copilotのコンテキストの管理（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/prompting-and-context/context-management)
+[^4]: [GitHub Copilotのコンテキストの管理（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/prompting-and-context/context-management) ／ [Create custom subagents（Claude Code Docs）](https://code.claude.com/docs/en/sub-agents)
+[^5]: [Effective context engineering for AI agents（Anthropic、2025年9月29日）](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)。サブエージェントを、コンテキストの制約に対処する方法の1つとしている
+[^6]: [Use subagents in Visual Studio Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/subagents)
