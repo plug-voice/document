@@ -26,7 +26,7 @@ LLM が返すのは、回答か、ツールの呼び出しのどちらかであ�
   <img src="img/agent-loop.png" alt="人、ハーネス、LLM のやり取り。人が「CAN の受信フィルタを追加して」と入力する。ハーネスは、指示、コンテキスト、ツールの定義、プロンプトを LLM に送る。LLM は、ツールの呼び出し「can_driver.c を読む」を返す。ハーネスは、ファイルを読み、それまでの履歴とファイルの内容を LLM に送る。LLM は、ツールの呼び出し「can_driver.c を編集する」を返す。ハーネスは、承認を確認してファイルを編集し、それまでの履歴と編集の結果を LLM に送る。LLM は、回答「受信フィルタを追加しました」を返し、ハーネスが人に回答を返す">
 </picture>
 
-履歴の送り直し（1.4）、圧縮（4.2）、サブエージェントへの依頼（4.3）も、ハーネスが行っている。
+履歴の送り直し（1.5）、圧縮（4.2）、サブエージェントへの依頼（4.3）も、ハーネスが行っている。
 
 ## 5.3 GitHub Copilot
 
@@ -34,7 +34,7 @@ GitHub Copilot は、VS Code、Visual Studio、GitHub Copilot CLI のどれで�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/copilot-harness-narrow.png 2x">
-  <img src="img/copilot-harness.png" alt="VS Code、Visual Studio、GitHub Copilot CLI は、共通のランタイムで動く Copilot ハーネスを使う。Copilot ハーネスの機能は、リクエストの準備（5.2）、ツールの実行と承認（5.2）、会話の履歴の管理（1.4）、圧縮（4.2）、サブエージェント（4.3）である">
+  <img src="img/copilot-harness.png" alt="VS Code、Visual Studio、GitHub Copilot CLI は、共通のランタイムで動く Copilot ハーネスを使う。Copilot ハーネスの機能は、リクエストの準備（5.2）、ツールの実行と承認（5.2）、会話の履歴の管理（1.5）、圧縮（4.2）、サブエージェント（4.3）である">
 </picture>
 
 ## 5.4 モデルとハーネス
