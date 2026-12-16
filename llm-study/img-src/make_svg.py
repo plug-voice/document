@@ -240,30 +240,52 @@ def tokens(n):
 
 
 def knowledge(n):
-    # LLM の知識は学習の時点まで。含まれない情報は、入力として渡す
+    # 学習は、開発元の企業がリリース前に行う。利用は、ユーザーがリリース後に行い、学習した知識は変わらない
+    know = ["学習した知識", "（パラメータ）"]
     if not n:
-        s = new("knowledge", n, (720, 200), None)
-        s.label(10, 16, 204, 68, "大量のテキスト", "gray", 15, sub="学習の時点までのもの", subsize=12)
-        s.label(10, 116, 204, 68, "知識に含まれない情報", "amber", 15, sub="学習後の出来事、社内の情報", subsize=12)
-        s.label(330, 58, 170, 84, "LLM", "ai", 18, sub="学習した知識（パラメータ）", subsize=12)
-        s.arrow(218, 50, 326, 86)
-        s.text(272, 44, "学習（提供前）", 12.5, False, MUTED)
-        s.arrow(218, 150, 326, 114)
-        s.text(276, 160, "入力として渡す", 12.5, False, MUTED)
-        s.text(276, 177, "（利用のたび）", 12.5, False, MUTED)
-        s.arrow(504, 100, 566, 100, TEAL)
-        s.label(570, 68, 140, 64, "出力", "aiwhite", 16)
+        s = new("knowledge", n, (720, 216), None)
+        # 学習
+        s.box(8, 8, 296, 200, "outline", rx=10)
+        s.text(22, 30, "学習", 16, True, NAVY, "start")
+        s.text(22, 52, "リリース前に、開発元の企業が行う", 12.5, False, MUTED, "start", maxw=272)
+        s.label(18, 74, 132, 84, "大量のテキスト", "gray", 15, sub=["学習の時点", "までのもの"], subsize=12)
+        s.arrow(154, 116, 190, 116)
+        s.label(194, 74, 100, 84, "LLM", "ai", 17, sub=know, subsize=12)
+        # リリース
+        s.arrow(308, 116, 360, 116, NAVY)
+        s.text(334, 100, "リリース", 12.5, True, NAVY)
+        # 利用
+        s.box(364, 8, 348, 200, "outline", rx=10)
+        s.text(378, 30, "利用", 16, True, NAVY, "start")
+        s.text(378, 52, "リリース後に、ユーザーが行う", 12.5, False, MUTED, "start", maxw=320)
+        s.label(374, 74, 96, 84, "入力", "white", 15, sub=["プロンプト、", "社内の情報など"], subsize=11.5)
+        s.arrow(474, 116, 500, 116)
+        s.label(504, 74, 100, 84, "LLM", "ai", 17, sub=know, subsize=12)
+        s.arrow(608, 116, 634, 116, TEAL)
+        s.label(638, 74, 64, 84, "出力", "aiwhite", 15)
+        s.text(554, 184, "利用しても、学習した知識は変わらない", 12.5, True, TEAL_TX, maxw=330)
     else:
-        s = new("knowledge", n, None, (400, 322))
-        s.label(10, 8, 184, 76, "大量のテキスト", "gray", 14, sub=["学習の時点", "までのもの"], subsize=12)
-        s.label(206, 8, 184, 76, ["知識に", "含まれない情報"], "amber", 14, sub=["学習後の出来事、", "社内の情報"], subsize=11)
-        s.arrow(102, 88, 150, 146)
-        s.text(64, 112, ["学習", "（提供前）"], 12, False, MUTED, lh=16)
-        s.arrow(298, 88, 250, 146)
-        s.text(338, 112, ["入力として渡す", "（利用のたび）"], 12, False, MUTED, lh=16)
-        s.label(90, 150, 220, 72, "LLM", "ai", 17, sub="学習した知識（パラメータ）", subsize=12)
-        s.arrow(200, 226, 200, 258, TEAL)
-        s.label(110, 262, 180, 50, "出力", "aiwhite", 15)
+        s = new("knowledge", n, None, (400, 386))
+        # 学習
+        s.box(8, 8, 384, 150, "outline", rx=10)
+        s.text(22, 28, "学習", 15, True, NAVY, "start")
+        s.text(22, 48, "リリース前に、開発元の企業が行う", 12, False, MUTED, "start", maxw=360)
+        s.label(36, 66, 144, 80, "大量のテキスト", "gray", 14, sub=["学習の時点", "までのもの"], subsize=12)
+        s.arrow(184, 106, 220, 106)
+        s.label(224, 66, 140, 80, "LLM", "ai", 16, sub=know, subsize=12)
+        # リリース
+        s.arrow(200, 162, 200, 198, NAVY)
+        s.text(212, 179, "リリース", 12.5, True, NAVY, "start")
+        # 利用
+        s.box(8, 202, 384, 176, "outline", rx=10)
+        s.text(22, 222, "利用", 15, True, NAVY, "start")
+        s.text(22, 242, "リリース後に、ユーザーが行う", 12, False, MUTED, "start", maxw=360)
+        s.label(18, 260, 112, 80, "入力", "white", 14, sub=["プロンプト、", "社内の情報など"], subsize=11.5)
+        s.arrow(134, 300, 160, 300)
+        s.label(164, 260, 122, 80, "LLM", "ai", 16, sub=know, subsize=12)
+        s.arrow(290, 300, 316, 300, TEAL)
+        s.label(320, 260, 62, 80, "出力", "aiwhite", 14)
+        s.text(200, 358, "利用しても、学習した知識は変わらない", 12.5, True, TEAL_TX, maxw=360)
     done(s)
 
 
