@@ -6,12 +6,12 @@
   <text x="112.0" y="65.3" text-anchor="middle" font-size="12" fill="#4a5766">学習の時点までのもの</text>
   <rect x="10" y="116" width="204" height="68" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
   <text x="112.0" y="145.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4d0f">知識に含まれない情報</text>
-  <text x="112.0" y="165.3" text-anchor="middle" font-size="12" fill="#4a5766">学習の後の出来事、社内の情報</text>
+  <text x="112.0" y="165.3" text-anchor="middle" font-size="12" fill="#4a5766">学習後の出来事、社内の情報</text>
   <rect x="330" y="58" width="170" height="84" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="415.0" y="97.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0b5f5b">LLM</text>
   <text x="415.0" y="117.4" text-anchor="middle" font-size="12" fill="#4a5766">学習した知識（パラメータ）</text>
   <line x1="218" y1="50" x2="326" y2="86" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
-  <text x="272" y="48.4" text-anchor="middle" font-size="12.5" fill="#4a5766">学習（提供の前）</text>
+  <text x="272" y="48.4" text-anchor="middle" font-size="12.5" fill="#4a5766">学習（提供前）</text>
   <line x1="218" y1="150" x2="326" y2="114" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
   <text x="276" y="164.4" text-anchor="middle" font-size="12.5" fill="#4a5766">入力として渡す</text>
   <text x="276" y="181.4" text-anchor="middle" font-size="12.5" fill="#4a5766">（利用のたび）</text>

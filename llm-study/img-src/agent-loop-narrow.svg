@@ -22,7 +22,7 @@
   <rect x="110" y="229.0" width="160" height="26" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="190.0" y="246.0" text-anchor="middle" font-size="11.5" fill="#1c2733">ファイルを読む</text>
   <line x1="194" y1="300" x2="352" y2="300" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
-  <text x="273.0" y="279.0" text-anchor="middle" font-size="11.5" fill="#1c2733">ここまでの履歴、</text>
+  <text x="273.0" y="279.0" text-anchor="middle" font-size="11.5" fill="#1c2733">それまでの履歴、</text>
   <text x="273.0" y="294.0" text-anchor="middle" font-size="11.5" fill="#1c2733">ファイルの内容</text>
   <line x1="352" y1="352" x2="194" y2="352" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <text x="273.0" y="331.0" text-anchor="middle" font-size="11.5" fill="#0b5f5b">ツールの呼び出し</text>
@@ -31,7 +31,7 @@
   <text x="190.0" y="394.0" text-anchor="middle" font-size="11.5" fill="#1c2733">承認を確認し、</text>
   <text x="190.0" y="410.1" text-anchor="middle" font-size="11.5" fill="#1c2733">ファイルを編集する</text>
   <line x1="194" y1="456" x2="352" y2="456" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
-  <text x="273.0" y="435.0" text-anchor="middle" font-size="11.5" fill="#1c2733">ここまでの履歴、</text>
+  <text x="273.0" y="435.0" text-anchor="middle" font-size="11.5" fill="#1c2733">それまでの履歴、</text>
   <text x="273.0" y="450.0" text-anchor="middle" font-size="11.5" fill="#1c2733">編集の結果</text>
   <line x1="352" y1="508" x2="194" y2="508" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <text x="273.0" y="487.0" text-anchor="middle" font-size="11.5" fill="#0b5f5b">回答「受信フィルタを</text>

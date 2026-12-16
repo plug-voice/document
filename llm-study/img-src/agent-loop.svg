@@ -19,13 +19,13 @@
   <rect x="200" y="176" width="220" height="28" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="310.0" y="194.4" text-anchor="middle" font-size="12.5" fill="#1c2733">ファイルを読む</text>
   <line x1="314" y1="228" x2="616" y2="228" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
-  <text x="465.0" y="221.4" text-anchor="middle" font-size="12.5" fill="#1c2733">ここまでの履歴、ファイルの内容</text>
+  <text x="465.0" y="221.4" text-anchor="middle" font-size="12.5" fill="#1c2733">それまでの履歴、ファイルの内容</text>
   <line x1="616" y1="266" x2="314" y2="266" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <text x="465.0" y="259.4" text-anchor="middle" font-size="12.5" fill="#0b5f5b">ツールの呼び出し「can_driver.c を編集する」</text>
   <rect x="200" y="290" width="220" height="28" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="310.0" y="308.4" text-anchor="middle" font-size="12.5" fill="#1c2733">承認を確認し、ファイルを編集する</text>
   <line x1="314" y1="342" x2="616" y2="342" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
-  <text x="465.0" y="335.4" text-anchor="middle" font-size="12.5" fill="#1c2733">ここまでの履歴、編集の結果</text>
+  <text x="465.0" y="335.4" text-anchor="middle" font-size="12.5" fill="#1c2733">それまでの履歴、編集の結果</text>
   <line x1="616" y1="380" x2="314" y2="380" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <text x="465.0" y="373.4" text-anchor="middle" font-size="12.5" fill="#0b5f5b">回答「受信フィルタを追加しました」</text>
   <line x1="306" y1="418" x2="74" y2="418" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
