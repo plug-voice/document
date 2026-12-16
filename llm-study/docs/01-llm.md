@@ -1,10 +1,10 @@
 # 1. LLM とは
 
-LLM は、入力されたテキストの続きを生成するモデルで、使えるのは、学習した知識と、入力として渡された情報だけである。
+LLM は入力されたテキストの続きを生成するモデルで、使えるのは、学習した知識と、入力として渡された情報だけである。
 
 ## 1.1 LLM
 
-LLM は Large Language Model の略で、日本語では大規模言語モデルと呼ぶ。大量のテキストで学習し、入力されたテキストの続きを予測する[^1]。続きは「トークン」という単位で1つずつ予測し、予測したトークンを入力の末尾に加えて、次のトークンを予測する[^2]。
+LLM は Large Language Model の略で、日本語では大規模言語モデルと呼ぶ。大量のテキストを学習し、入力されたテキストの続きを予測する[^1]。続きは「トークン」という単位で1つずつ予測し、そのトークンを入力の末尾に加えて、次のトークンを予測する[^2]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/next-token-narrow.png 2x">
@@ -13,22 +13,22 @@ LLM は Large Language Model の略で、日本語では大規模言語モデル
 
 ## 1.2 トークン
 
-トークンは、LLM がテキストを扱う単位で、単語や、単語の一部に当たる[^3]。
+トークンは、LLM がテキストを扱う単位で、単語や単語の一部に当たる[^3]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/tokens-narrow.png 2x">
   <img src="img/tokens.png" alt="「受信フィルタを追加して」（11文字）は、「受」「信」「フィ」「ル」「タ」「を」「追加」「して」の8トークンに区切られる。「Add a receive filter」（20文字）は、「Add」「a」「receive」「filter」の4トークンに区切られる">
 </picture>
 
-LLM の料金（2章）と、入力できる量の上限（3章）は、文字数ではなく、このトークン数で決まる。
+LLM の料金（2章）と入力できる量の上限（3章）は、文字数ではなくトークン数で決まる。
 
 ## 1.3 学習した知識
 
-LLM の知識は、学習に使われたテキストから得たものである。学習の後の出来事や、社内の仕様書とソースコードは、知識に含まれない[^4]。LLM に使わせる情報は、入力として渡す。
+LLM の知識は、学習に使われたテキストから得たものである。学習後の出来事と、社内の仕様書やソースコードは、この知識に含まれない[^4]。知識に含まれない情報は、入力として LLM に渡す。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/knowledge-narrow.png 2x">
-  <img src="img/knowledge.png" alt="LLM は、提供の前に、学習の時点までの大量のテキストを学習する。学習の後の出来事や社内の情報は、学習した知識（パラメータ）に含まれないので、利用のたびに入力として渡す。LLM は、学習した知識と入力から、出力を生成する">
+  <img src="img/knowledge.png" alt="LLM は、提供前に、学習の時点までの大量のテキストを学習する。学習後の出来事や社内の情報は、学習した知識（パラメータ）に含まれないので、利用のたびに入力として渡す。LLM は、学習した知識と入力から、出力を生成する">
 </picture>
 
 ## 1.4 会話の履歴
@@ -40,7 +40,7 @@ LLM は、前のリクエストの内容を覚えていない。会話を続け�
   <img src="img/history.png" alt="1回目のリクエストではプロンプト1を、2回目ではプロンプト1、回答1、プロンプト2を、3回目ではプロンプト1、回答1、プロンプト2、回答2、プロンプト3を、LLM に送る。リクエストのたびに、それまでのプロンプトと回答をまとめて送り直す">
 </picture>
 
-この送り直しは、人ではなく、GitHub Copilot が行っている（5章）。
+この送り直しは、人ではなく GitHub Copilot が行っている（5章）。
 
 <div class="key-message" markdown>
 
@@ -51,5 +51,5 @@ LLM は、前のリクエストの内容を覚えていない。会話を続け�
 [^1]: [Glossary（Claude Platform Docs）](https://platform.claude.com/docs/en/about-claude/glossary)の「LLM」と「Pretraining」 ／ [Machine Learning Glossary の「large language model」（Google for Developers）](https://developers.google.com/machine-learning/glossary#large-language-model)
 [^2]: [Machine Learning Glossary の「auto-regressive model」（Google for Developers）](https://developers.google.com/machine-learning/glossary#auto-regressive-model)
 [^3]: [Glossary（Claude Platform Docs）](https://platform.claude.com/docs/en/about-claude/glossary)の「Tokens」 ／ [Understanding and counting tokens（OpenAI Help Center）](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens)。図の区切りは、この記事が紹介しているライブラリ tiktoken の `o200k_base` で確認したもの
-[^4]: モデルごとの学習の時点は、[Models overview（Claude Platform Docs）](https://platform.claude.com/docs/en/models/overview)の「Training data cutoff」と、[Models（OpenAI API）](https://developers.openai.com/api/docs/models)の「Knowledge cutoff」に書かれている。図の「パラメータ」は、[Machine Learning Glossary の「parameter」（Google for Developers）](https://developers.google.com/machine-learning/glossary#parameter)
+[^4]: モデルごとの学習の時点は、[Models overview（Claude Platform Docs）](https://platform.claude.com/docs/en/models/overview)の「Training data cutoff」と、[Models（OpenAI API）](https://developers.openai.com/api/docs/models)の「Knowledge cutoff」に書かれている。図の「パラメータ」の定義は、[Machine Learning Glossary の「parameter」（Google for Developers）](https://developers.google.com/machine-learning/glossary#parameter)による
 [^5]: [Using the Messages API（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) ／ [Conversation state（OpenAI API）](https://developers.openai.com/api/docs/guides/conversation-state)

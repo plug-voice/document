@@ -8,11 +8,11 @@
   <rect x="206" y="8" width="184" height="76" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
   <text x="298.0" y="25.1" text-anchor="middle" font-size="14" font-weight="700" fill="#7a4d0f">知識に</text>
   <text x="298.0" y="44.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7a4d0f">含まれない情報</text>
-  <text x="298.0" y="62.1" text-anchor="middle" font-size="11" fill="#4a5766">学習の後の出来事、</text>
+  <text x="298.0" y="62.1" text-anchor="middle" font-size="11" fill="#4a5766">学習後の出来事、</text>
   <text x="298.0" y="77.4" text-anchor="middle" font-size="11" fill="#4a5766">社内の情報</text>
   <line x1="102" y1="88" x2="150" y2="146" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
   <text x="64" y="108.2" text-anchor="middle" font-size="12" fill="#4a5766">学習</text>
-  <text x="64" y="124.2" text-anchor="middle" font-size="12" fill="#4a5766">（提供の前）</text>
+  <text x="64" y="124.2" text-anchor="middle" font-size="12" fill="#4a5766">（提供前）</text>
   <line x1="298" y1="88" x2="250" y2="146" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
   <text x="338" y="108.2" text-anchor="middle" font-size="12" fill="#4a5766">入力として渡す</text>
   <text x="338" y="124.2" text-anchor="middle" font-size="12" fill="#4a5766">（利用のたび）</text>
