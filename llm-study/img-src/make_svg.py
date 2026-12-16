@@ -239,6 +239,65 @@ def tokens(n):
     done(s)
 
 
+def parameters(n):
+    # LLM は、入力を、ノード間の接続ごとのパラメータで計算して、次のトークンを予測する
+    def net(s, pts, weights, r, vertical):
+        # pts[層][ノード] = (x, y)。線を先に、ノードを後に描く
+        for a, b in zip(pts, pts[1:]):
+            for x1, y1 in a:
+                for x2, y2 in b:
+                    s.line(x1, y1, x2, y2, "#b9c7d3", 1.1)
+        for (la, na, nb, val) in weights:
+            x1, y1 = pts[la][na]
+            x2, y2 = pts[la + 1][nb]
+            s.line(x1, y1, x2, y2, TEAL, 2.4)
+        for layer in pts:
+            for x, y in layer:
+                s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ffffff" stroke="{TEAL}" stroke-width="1.8"/>')
+        for (la, na, nb, val) in weights:
+            x1, y1 = pts[la][na]
+            x2, y2 = pts[la + 1][nb]
+            mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+            s.add(f'<rect x="{mx - 17}" y="{my - 9}" width="34" height="18" rx="9" fill="#ffffff" stroke="{TEAL}" stroke-width="1.2"/>')
+            s.text(mx, my, val, 10.5, True, TEAL_TX)
+        for layer in pts:
+            (xa, ya), (xb, yb) = layer[-2], layer[-1]
+            s.text((xa + xb) / 2, (ya + yb) / 2, "…" if vertical else "⋮", 14, True, TEAL_TX)
+
+    weights = [(0, 0, 1, "0.8"), (1, 2, 0, "−1.2"), (2, 1, 3, "0.3")]
+    if not n:
+        s = new("parameters", n, (720, 254), None)
+        s.label(10, 92, 144, 68, "入力", "white", 14, sub=["「CAN の受信", "フィルタを」"], subsize=11.5)
+        s.arrow(158, 126, 196, 126, NAVY)
+        s.box(200, 8, 370, 238, "ai")
+        s.text(385, 27, "LLM", 15, True, TEAL_TX)
+        s.text(385, 46, "大量のパラメータを持つニューラルネットワーク", 12, False, TEAL_TX)
+        pts = [[(x, y) for y in (76, 108, 140, 200)] for x in (250, 340, 430, 520)]
+        net(s, pts, weights, 9, False)
+        s.add(f'<circle cx="262" cy="229" r="6" fill="#ffffff" stroke="{TEAL}" stroke-width="1.8"/>')
+        s.text(274, 229, "ノード", 12, False, INK, "start")
+        s.line(334, 229, 360, 229, TEAL, 2.4)
+        s.text(368, 229, "パラメータ（接続ごとの数値）", 12, False, INK, "start")
+        s.arrow(574, 126, 612, 126, TEAL)
+        s.label(616, 92, 94, 68, "次のトークン", "aiwhite", 12.5, sub="「追加」", subsize=12)
+    else:
+        s = new("parameters", n, None, (400, 436))
+        s.label(80, 8, 240, 48, "入力", "white", 13.5, sub="「CAN の受信フィルタを」", subsize=11.5)
+        s.arrow(200, 60, 200, 84, NAVY)
+        s.box(10, 88, 380, 262, "ai")
+        s.text(200, 107, "LLM", 15, True, TEAL_TX)
+        s.text(200, 126, "大量のパラメータを持つニューラルネットワーク", 11.5, False, TEAL_TX)
+        pts = [[(x, y) for x in (80, 150, 220, 320)] for y in (156, 204, 252, 300)]
+        net(s, pts, weights, 9, True)
+        s.add(f'<circle cx="62" cy="331" r="6" fill="#ffffff" stroke="{TEAL}" stroke-width="1.8"/>')
+        s.text(74, 331, "ノード", 12, False, INK, "start")
+        s.line(132, 331, 158, 331, TEAL, 2.4)
+        s.text(166, 331, "パラメータ（接続ごとの数値）", 12, False, INK, "start")
+        s.arrow(200, 354, 200, 378, TEAL)
+        s.label(100, 382, 200, 46, "次のトークン", "aiwhite", 13, sub="「追加」", subsize=12)
+    done(s)
+
+
 def knowledge(n):
     # 学習は、開発元の企業がリリース前に行う。利用は、ユーザーがリリース後に行い、学習した知識は変わらない
     if not n:
@@ -767,7 +826,7 @@ def agent_loop(n):
 
 def copilot_harness(n):
     # VS Code、Visual Studio、GitHub Copilot CLI は、同じ Copilot ハーネスを使う
-    funcs = [("リクエストの準備", "（5.2）"), ("ツールの実行と承認", "（5.2）"), ("会話の履歴の管理", "（1.4）"), ("圧縮", "（4.2）"), ("サブエージェント", "（4.3）")]
+    funcs = [("リクエストの準備", "（5.2）"), ("ツールの実行と承認", "（5.2）"), ("会話の履歴の管理", "（1.5）"), ("圧縮", "（4.2）"), ("サブエージェント", "（4.3）")]
     if not n:
         s = new("copilot-harness", n, (720, 226), None)
         for x, t in [(60, "VS Code"), (270, "Visual Studio"), (480, "GitHub Copilot CLI")]:
@@ -823,7 +882,7 @@ def model_harness(n):
     done(s)
 
 
-FIGS = [next_token, tokens, knowledge, history,
+FIGS = [next_token, tokens, parameters, knowledge, history,
         tiers, effort, choose,
         context_window, context_contents, context_growth,
         session_switch, compaction, subagent,
