@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226" width="720" height="226" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="226" fill="#ffffff"/>
+  <rect x="8" y="8" width="400" height="210" rx="10" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="208" y="33.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">同じチャット</text>
+  <rect x="22" y="46" width="372" height="52" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="36" y="66.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼</text>
+  <text x="36" y="82.7" text-anchor="start" font-size="13.5" fill="#1c2733">NULL のときは、false を返すようにして。</text>
+  <rect x="22" y="106" width="372" height="52" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="36" y="126.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">追加の依頼</text>
+  <text x="36" y="142.7" text-anchor="start" font-size="13.5" fill="#1c2733">rb_init() も、NULL のときは何もしないようにして。</text>
+  <rect x="22" y="170" width="372" height="36" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="208.0" y="192.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">同じ作業の修正や追加</text>
+  <rect x="416" y="8" width="296" height="210" rx="10" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="564" y="33.2" text-anchor="middle" font-size="15" font-weight="700" fill="#14304d">新しいチャット</text>
+  <rect x="430" y="46" width="268" height="52" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="444" y="66.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">依頼</text>
+  <text x="444" y="82.7" text-anchor="start" font-size="13.5" fill="#1c2733">上書きするモードを追加して。</text>
+  <text x="564" y="136.7" text-anchor="middle" font-size="13.5" fill="#4a5766">前の作業の会話は引き継がれない</text>
+  <rect x="430" y="170" width="268" height="36" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="564.0" y="192.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7a4d0f">関係のない作業</text>
+</svg>

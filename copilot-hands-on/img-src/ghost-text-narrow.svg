@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 268" width="400" height="268" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="268" fill="#ffffff"/>
+  <rect x="8" y="8" width="384" height="176" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="22" y="29.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#4a5766">ring_buffer.c</text>
+  <line x1="8" y1="42" x2="392" y2="42" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="20" y="64.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="12" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">/* バッファが空のとき true を返す */</text>
+  <text x="20" y="88.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="12" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">bool rb_is_empty(const ring_buffer_t *rb)</text>
+  <text x="20" y="112.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="12" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">{</text>
+  <text x="20" y="136.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="12" fill="#a3b1bf" font-style="italic" style="font-variant-ligatures:none" xml:space="preserve">    return rb-&gt;count == 0u;</text>
+  <text x="20" y="160.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="12" fill="#a3b1bf" font-style="italic" style="font-variant-ligatures:none" xml:space="preserve">}</text>
+  <line x1="232" y1="122" x2="232" y2="166" stroke="#0b7a75" stroke-width="2"/>
+  <text x="242" y="148.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b5f5b">候補（薄い文字）</text>
+  <rect x="52" y="203" width="44" height="26" rx="5" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/>
+  <text x="74" y="220.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">Tab</text>
+  <text x="104" y="220.6" text-anchor="start" font-size="13" fill="#1c2733">受け入れる</text>
+  <rect x="222" y="203" width="44" height="26" rx="5" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/>
+  <text x="244" y="220.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">Esc</text>
+  <text x="274" y="220.6" text-anchor="start" font-size="13" fill="#1c2733">却下する</text>
+  <text x="200" y="254.2" text-anchor="middle" font-size="12" fill="#4a5766">黒い文字は、入力したコード</text>
+</svg>
