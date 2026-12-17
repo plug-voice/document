@@ -1,0 +1,58 @@
+site_name: GitHub Copilot ハンズオン
+use_directory_urls: false
+theme:
+  name: material
+  language: ja
+  font:
+    text: Noto Sans JP
+    code: Roboto Mono
+  icon:
+    logo: material/keyboard-outline
+  palette:
+    # 色は docs/stylesheets/extra.css で指定する
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+plugins: []
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight
+  - pymdownx.keys
+  - footnotes
+nav:
+  - 概要: index.md
+  - 1. 準備: 01-setup.md
+  - 2. コード補完: 02-completion.md
+  - 3. 質問: 03-ask.md
+  - 4. 編集の依頼: 04-agent.md
+  - 5. 依頼の書き方: 05-prompt.md
+  - 6. 計画: 06-plan.md
+  - 7. カスタム指示: 07-instructions.md
+  - 8. スキル: 08-skill.md

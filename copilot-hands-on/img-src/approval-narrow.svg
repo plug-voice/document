@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="290" fill="#ffffff"/>
+  <rect x="50" y="8" width="300" height="70" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="39.3" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">Copilot</text>
+  <text x="200.0" y="59.0" text-anchor="middle" font-size="12" fill="#4a5766">コマンドを実行する前に、承認を求める</text>
+  <line x1="200" y1="82" x2="200" y2="102" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="50" y="106" width="300" height="66" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="135.3" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">人</text>
+  <text x="200.0" y="155.0" text-anchor="middle" font-size="12" fill="#dbe4ee">コマンドの内容を読む</text>
+  <path d="M150 176 V196 H102 V212" fill="none" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <path d="M250 176 V196 H298 V212" fill="none" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="8" y="216" width="188" height="66" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="102.0" y="244.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">Allow Once</text>
+  <text x="102.0" y="264.3" text-anchor="middle" font-size="12" fill="#4a5766">この1回だけ実行する</text>
+  <rect x="204" y="216" width="188" height="66" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="298.0" y="244.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">Skip</text>
+  <text x="298.0" y="264.3" text-anchor="middle" font-size="12" fill="#4a5766">実行しない</text>
+</svg>

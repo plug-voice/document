@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 196" width="720" height="196" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="196" fill="#ffffff"/>
+  <rect x="10" y="10" width="170" height="78" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="95.0" y="45.3" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">Ask</text>
+  <text x="95.0" y="65.8" text-anchor="middle" font-size="12.5" fill="#4a5766">質問に回答する</text>
+  <line x1="184" y1="49" x2="396" y2="49" stroke="#4a5766" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arrow-gray)"/>
+  <text x="290" y="38.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a5766">読む</text>
+  <rect x="400" y="10" width="180" height="78" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="490.0" y="53.9" text-anchor="middle" font-size="14" fill="#1c2733">プロジェクトのファイル</text>
+  <text x="596" y="44.3" text-anchor="start" font-size="13.5" fill="#4a5766">ファイルは</text>
+  <text x="596" y="63.2" text-anchor="start" font-size="13.5" fill="#4a5766">変更されない</text>
+  <rect x="10" y="108" width="170" height="78" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="95.0" y="143.3" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">Agent</text>
+  <text x="95.0" y="163.9" text-anchor="middle" font-size="12.5" fill="#4a5766">変更を実装する</text>
+  <line x1="184" y1="147" x2="396" y2="147" stroke="#0b7a75" stroke-width="2.6" marker-end="url(#arrow)"/>
+  <text x="290" y="136.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">読む・編集する</text>
+  <rect x="400" y="108" width="180" height="78" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="490.0" y="151.9" text-anchor="middle" font-size="14" fill="#1c2733">プロジェクトのファイル</text>
+  <text x="596" y="142.3" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">ファイルが</text>
+  <text x="596" y="161.2" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">変更される</text>
+</svg>
