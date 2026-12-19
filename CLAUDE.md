@@ -447,6 +447,20 @@
 - 図の元データは `copilot-hands-on/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render_all.sh` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す。2章は `ghost-text`。3章は `ask-agent`。4章は `approval`、`keep-undo`、`checkpoint`。5章は `prompt-compare`、`chat-switch`。6章は `plan-flow`。7章は `agents-md`。8章は `instructions-skill`
 - 事前調査は `reports/Copilot ハンズオン勉強会 事前調査.md` と `research_notes/Copilot ハンズオン勉強会 事前調査/`
 
+### GitHub Spec Kit 勉強会資料（spec-kit-study）
+
+- 目的は、開発者が、Spec Kit の流れ（仕様 → 計画 → タスク → 実装）を理解し、既存のプロジェクトへの機能追加を Spec Kit で進められるようになること（依頼者が選んだ方向「使えるようになる」）
+- 読む人は、GitHub Copilot を VS Code と Copilot CLI で使う、組み込み機器のソフトウェア開発部門の開発者。Spec Kit は使ったことがない。操作は VS Code を主に説明し、Copilot CLI でも同じ呼び出し方で使えることを書く（依頼者の選択）
+- 構成は、依頼者と1件ずつ擦り合わせて決めた（2026年12月19日）。依頼者の選択：例は既存の C プロジェクトへの機能追加。constitution と短い経路の5つ（specify、plan、tasks、implement、converge）を1つずつ説明し、任意の3つ（clarify、checklist、analyze）は1章にまとめる。従来の仕様書・設計書との対応は1節で書く（spec.md は要件、plan.md は設計、tasks.md は実装タスク。図1枚。工程ごとの細かい対応は書かない）。向く場面と向かない場面の章では、`/plan` やほかのツール（Kiro など）と比べない。チームでの運用は1章で扱う。実例のファイルは、Claude Code で Spec Kit を実際に実行して用意する。constitution、spec、plan、tasks は英語のまま書く
+- 章の構成：1章＝仕様駆動開発と Spec Kit、2章＝全体の流れ、3章＝導入、4章＝constitution、5章＝specify、6章＝plan、7章＝tasks、implement、converge、8章＝clarify、checklist、analyze、9章＝チームでの運用、10章＝使いどころ
+- 各章の役割：1章＝仕様駆動開発は、実装の前に仕様と計画をファイルとして作成し、それをもとに AI エージェントが実装する進め方。Spec Kit は、その手順をコマンドとテンプレートで提供する。2章＝constitution を1回作成し、機能ごとに specify → plan → tasks → implement → converge の順に進める。コマンドごとに、人が結果を確認する。3章＝既存のプロジェクトに導入すると、テンプレートとスキルが追加され、VS Code と Copilot CLI から `/speckit-specify` のように呼び出せる。4章＝プロジェクトですでに守っている原則を書いておくと、以降のコマンドがそれに従う。5章＝何を、なぜ作るかを伝え、プロトコル仕様書を渡すと、spec.md が作成される。実現方法は書かない。6章＝実現方法を伝えると、plan.md と設計の文書が作成される。7章＝tasks.md に分解したタスクを順に実装し、実装と仕様の差を確認する。8章＝仕様のあいまいな点と文書間の矛盾を、次のコマンドに進む前に見つける。9章＝spec.md などはコードと同じリポジトリで管理し、プルリクエストでレビューする。完了後の扱いは、チームで決める。10章＝作成される文書が多く、レビューに時間がかかるので、小さな変更には向かない。仕様を先に固めたい規模の機能追加に向く
+- 話は「1章（何のためのツールか）→ 2章（全体の地図）→ 3章（自分のプロジェクトに入れる）→ 4〜7章（例の機能追加を、コマンドの順に進める）→ 8章（確認のコマンドを足す）→ 9章（チームで使う）→ 10章（どの変更に使うか）」と進める
+- 例は、既存の C プロジェクトに、Modbus の仕様書をインプットにして、Modbus TCP クライアントの通信ドライバを追加する（依頼者の指定。「通信ドライバ。仕様やプロトコル仕様などがインプットのようなイメージ」「Modbus TCP クライアントにして」）。ほかの資料の題材は使わない
+- 仕様は、公式のリポジトリ（github/spec-kit）と公式ドキュメント（github.github.io/spec-kit）の最新版で確かめる。2026年12月の最新版は v1.5.1。更新が速く（約3日に1回のリリース）、2025年の記事と Microsoft Learn の教材の一部は、最新版と合わない（`--ai copilot`、`.github/prompts/`、`/speckit.specify`、ブランチの自動作成、コアの `taskstoissues`）。Copilot では、スキル（`.github/skills/speckit-*/SKILL.md`）として `/speckit-specify` のように呼び出す
+- Spec Kit は、人がコマンドを1つずつ実行し、結果を確認して次に進む使い方が基本。AI 駆動開発（AI エージェントがほぼ自律的に進める）の例として書かない
+- 効果を示す独立した定量データと、組み込み・C 言語での事例は、見つかっていない。「品質が上がる」「効率が上がる」と書かない
+- 事前調査は `reports/GitHub Spec Kit 勉強会 事前調査.md` と `research_notes/GitHub Spec Kit 勉強会 事前調査/`
+
 ## 作業の進め方
 
 1. 変更したら `mkdocs build --strict` を通し、見た目に関わる変更はスクリーンショットで確認する
