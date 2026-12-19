@@ -196,109 +196,136 @@ def panel(s, x, y, w, h, title):
     s.line(x, y + 34, x + w, y + 34, GRAY_LN)
 
 
-# ================================================================ 2章 コード補完
-def ghost_text(n):
-    # 入力したコードの続きが、薄い文字の候補として表示される。Tab で受け入れ、Esc で却下する
-    typed = ["/* バッファが空のとき true を返す */", "bool rb_is_empty(const ring_buffer_t *rb)", "{"]
-    ghost = ["    return rb->count == 0u;", "}"]
+# ================================================================ 2章 基本操作
+def context_size(n):
+    # コンテキストサイズは、1回の依頼でモデルが扱える情報の上限。指示、会話の履歴、ファイル、ツールの出力、依頼が入る
+    parts = [("指示", "fixed", 70), ("会話の履歴", "msg", 110), ("ファイル", "msg", 90), ("ツールの出力", "msg", 110), ("依頼", "prompt", 60)]
     if not n:
-        s = new("ghost-text", n, (720, 244), None)
-        panel(s, 10, 10, 440, 224, "ring_buffer.c")
-        for i, l in enumerate(typed):
-            code(s, 26, 66 + i * 28, l)
-        for i, l in enumerate(ghost):
-            code(s, 26, 150 + i * 28, l, color=LIGHT, italic=True)
-        s.line(466, 54, 466, 134, MUTED, 2)
-        s.text(478, 94, "入力したコード", 14, True, INK, "start")
-        s.line(466, 140, 466, 190, TEAL, 2)
-        s.text(478, 156, "候補", 14, True, TEAL_TX, "start")
-        s.text(478, 176, "薄い文字で表示される", 12.5, False, MUTED, "start")
-        key(s, 478, 216, "Tab", "受け入れる")
-        key(s, 602, 216, "Esc", "却下する")
+        s = new("context-size", n, (720, 196), None)
+        rows = [("通常", 520, None), ("長いコンテキスト", 690, "料金が増えることがある")]
+        for i, (name, total, note) in enumerate(rows):
+            y = 36 + i * 86
+            s.text(10, y - 16, name, 14, True, NAVY, "start")
+            x = 10
+            for t, kind, w in parts:
+                seg(s, x, y, w - 4, 40, t, kind, 12.5)
+                x += w
+            seg(s, x, y, 10 + total - x, 40, "空き", "free", 12.5)
+            s.line(10 + total, y - 8, 10 + total, y + 48, AMBER, 2)
+            if note:
+                s.text(10 + total, y + 62, note, 12.5, True, "#7a4d0f", "end")
+        s.text(530, 20, "上限（コンテキストサイズ）", 12.5, True, "#7a4d0f", "end")
     else:
-        s = new("ghost-text", n, None, (400, 268))
-        panel(s, 8, 8, 384, 176, "ring_buffer.c")
-        for i, l in enumerate(typed):
-            code(s, 20, 60 + i * 24, l, 12)
-        for i, l in enumerate(ghost):
-            code(s, 20, 132 + i * 24, l, 12, LIGHT, True)
-        s.line(232, 122, 232, 166, TEAL, 2)
-        s.text(242, 144, "候補（薄い文字）", 12.5, True, TEAL_TX, "start")
-        key(s, 52, 216, "Tab", "受け入れる")
-        key(s, 222, 216, "Esc", "却下する")
-        s.text(200, 250, "黒い文字は、入力したコード", 12, False, MUTED)
+        s = new("context-size", n, None, (400, 300))
+        rows = [("通常", 250, None), ("長いコンテキスト", 384, "料金が増えることがある")]
+        for i, (name, total, note) in enumerate(rows):
+            y = 34 + i * 92
+            s.text(8, y - 16, name, 13.5, True, NAVY, "start")
+            x = 8
+            for t, kind, w in parts:
+                seg(s, x, y, w * 0.42 - 3, 34, "", kind, 11)
+                x += w * 0.42
+            seg(s, x, y, 8 + total - x, 34, "空き", "free", 11.5)
+            s.line(8 + total, y - 6, 8 + total, y + 40, AMBER, 2)
+            if note:
+                s.text(392, y + 54, note, 12, True, "#7a4d0f", "end")
+        s.text(392, 26, "上限", 12, True, "#7a4d0f", "end")
+        # 凡例
+        for i, (t, kind, w) in enumerate(parts):
+            x, y = 8 + (i % 3) * 130, 228 + (i // 3) * 30
+            seg(s, x, y, 24, 20, "", kind)
+            s.text(x + 32, y + 10, t, 12.5, False, INK, "start")
     done(s)
 
 
-# ================================================================ 3章 質問
-def ask_agent(n):
-    # Ask はファイルを読むだけで、Agent はファイルを編集する
-    rows = [("Ask", "質問に回答する", "読む", ["ファイルは", "変更されない"], False),
-            ("Agent", "変更を実装する", "読む・編集する", ["ファイルが", "変更される"], True)]
+def modes(n):
+    # 質問は依頼ごとに次の依頼を待ち、計画はファイルを変更せずに計画を作成して承認を待ち、自律は完了まで次の依頼を待たない
+    rows = [("質問", "Interactive", [("h", "依頼する"), ("c", ["回答する、", "変更する"]), ("h", ["次の依頼を", "する"])]),
+            ("計画", "Plan", [("h", "依頼する"), ("c", ["計画を作成する", "（ファイルは変更しない）"]), ("h", "承認する"), ("c", "実装する")]),
+            ("自律", "Autopilot", [("h", "依頼する"), ("c", "作業する"), ("c", "作業する"), ("c", ["完了と", "判断する"])])]
+    notes = {"質問": "依頼ごとに、次の依頼を待つ", "計画": "承認まで、ファイルは変更されない", "自律": "次の依頼を待たずに、作業を続ける"}
     if not n:
-        s = new("ask-agent", n, (720, 196), None)
-        for i, (name, sub, act, note, edit) in enumerate(rows):
-            y = 10 + i * 98
-            s.label(10, y, 170, 78, name, "ai", 17, sub=sub, subsize=12.5)
-            if edit:
-                s.arrow(184, y + 39, 396, y + 39, TEAL, 2.6)
-            else:
-                s.arrow(184, y + 39, 396, y + 39, MUTED, 2.2, dash=True)
-            s.text(290, y + 24, act, 13.5, True, TEAL_TX if edit else MUTED)
-            s.label(400, y, 180, 78, "プロジェクトのファイル", "gray", 14, bold=False)
-            s.text(596, y + 39, note, 13.5, edit, TEAL_TX if edit else MUTED, "start")
+        s = new("modes", n, (720, 290), None)
+        for i, (name, en, steps) in enumerate(rows):
+            y = 8 + i * 94
+            s.box(8, y, 704, 84, "outline", rx=10)
+            s.text(70, y + 32, name, 16, True, NAVY)
+            s.text(70, y + 54, en, 12.5, False, MUTED)
+            x, bw = 140, 132
+            for j, (who, t) in enumerate(steps):
+                if isinstance(t, list) and len(t[1]) > 8:
+                    t = ["計画を", "作成する"]
+                bx = x + j * 144
+                s.label(bx, y + 10, bw, 44, t, "human" if who == "h" else "ai", 13 if not isinstance(t, list) else 12.5)
+                if j < len(steps) - 1:
+                    s.arrow(bx + bw + 1, y + 32, bx + 143, y + 32, NAVY if who == "h" else TEAL)
+            s.text(140, y + 70, notes[name], 12.5, False, MUTED, "start")
     else:
-        s = new("ask-agent", n, None, (400, 232))
-        for i, (name, sub, act, note, edit) in enumerate(rows):
-            y = 8 + i * 116
-            s.label(8, y, 124, 66, name, "ai", 16, sub=sub, subsize=11.5)
-            if edit:
-                s.arrow(136, y + 33, 228, y + 33, TEAL, 2.6)
-            else:
-                s.arrow(136, y + 33, 228, y + 33, MUTED, 2.2, dash=True)
-            s.text(182, y + 18, act, 11.5, True, TEAL_TX if edit else MUTED)
-            s.label(232, y, 160, 66, ["プロジェクトの", "ファイル"], "gray", 13.5, bold=False)
-            s.text(312, y + 84, "".join(note), 13, edit, TEAL_TX if edit else MUTED)
+        s = new("modes", n, None, (400, 414))
+        for i, (name, en, steps) in enumerate(rows):
+            y = 8 + i * 136
+            s.box(8, y, 384, 126, "outline", rx=10)
+            s.text(20, y + 20, name, 15, True, NAVY, "start")
+            s.text(20 + tw(name, 15, True) + 8, y + 20, en, 12, False, MUTED, "start")
+            bw = 82 if len(steps) == 4 else 112
+            gap = (360 - bw * len(steps)) / (len(steps) - 1)
+            for j, (who, t) in enumerate(steps):
+                bx = 20 + j * (bw + gap)
+                if isinstance(t, list) and len(t[1]) > 8:
+                    t = ["計画を", "作成する"]
+                lines = t if isinstance(t, list) else ([t[:2], t[2:]] if len(t) > 4 else [t])
+                s.label(bx, y + 40, bw, 50, lines, "human" if who == "h" else "ai", 12)
+                if j < len(steps) - 1:
+                    s.arrow(bx + bw + 1, y + 65, bx + bw + gap - 1, y + 65, NAVY if who == "h" else TEAL, 2)
+            s.text(200, y + 108, notes[name], 12, False, MUTED)
     done(s)
 
 
-# ================================================================ 4章 編集の依頼
+# ================================================================ 3章 コード実装
 def approval(n):
-    # コマンドを実行する前に、人が内容を読み、実行するかどうかを選ぶ
+    # 承認を求められる操作と選択肢。VS Code はコマンドの実行、Copilot CLI はファイルの編集とコマンドの実行
+    rows = [("VS Code", ["コマンドを", "実行する前"], ("Allow Once", "この1回だけ実行する"), ("Skip", "実行しない")),
+            ("Copilot CLI", ["ファイルを編集する前、", "コマンドを実行する前"], ("Yes", "この1回だけ許可する"), ("No", "別の方法を伝える"))]
     if not n:
-        s = new("approval", n, (720, 172), None)
-        s.label(10, 41, 210, 90, "Copilot", "ai", 16, sub=["コマンドを実行する前に、", "承認を求める"], subsize=12.5)
-        s.arrow(224, 86, 258, 86, TEAL)
-        s.label(262, 41, 170, 90, "人", "human", 16, sub=["コマンドの内容を", "読む"], subsize=12.5)
-        s.path("M436 72 H462 V46 H486", NAVY)
-        s.path("M436 100 H462 V126 H486", NAVY)
-        s.label(490, 12, 220, 68, "Allow Once", "aiwhite", 15, sub="この1回だけ実行する", subsize=12.5)
-        s.label(490, 92, 220, 68, "Skip", "outline", 15, color=INK, sub="実行しない", subsize=12.5)
+        s = new("approval", n, (720, 216), None)
+        s.text(300, 14, "人が内容を読み、選ぶ", 13, True, MUTED)
+        for i, (tool, when, ok, ng) in enumerate(rows):
+            y = 30 + i * 94
+            s.box(8, y, 704, 80, "outline", rx=10)
+            s.text(24, y + 40, tool, 14.5, True, NAVY, "start")
+            s.label(140, y + 12, 190, 56, when, "ai", 13, bold=False)
+            s.arrow(334, y + 40, 362, y + 40, TEAL)
+            s.label(366, y + 12, 166, 56, ok[0], "aiwhite", 14.5, sub=ok[1], subsize=12)
+            s.label(540, y + 12, 162, 56, ng[0], "outline", 14.5, color=INK, sub=ng[1], subsize=12)
     else:
-        s = new("approval", n, None, (400, 290))
-        s.label(50, 8, 300, 70, "Copilot", "ai", 16, sub="コマンドを実行する前に、承認を求める", subsize=12)
-        s.arrow(200, 82, 200, 102, TEAL)
-        s.label(50, 106, 300, 66, "人", "human", 16, sub="コマンドの内容を読む", subsize=12)
-        s.path("M150 176 V196 H102 V212", NAVY)
-        s.path("M250 176 V196 H298 V212", NAVY)
-        s.label(8, 216, 188, 66, "Allow Once", "aiwhite", 15, sub="この1回だけ実行する", subsize=12)
-        s.label(204, 216, 188, 66, "Skip", "outline", 15, color=INK, sub="実行しない", subsize=12)
+        s = new("approval", n, None, (400, 328))
+        for i, (tool, when, ok, ng) in enumerate(rows):
+            y = 8 + i * 162
+            s.box(8, y, 384, 150, "outline", rx=10)
+            s.text(20, y + 20, tool, 14.5, True, NAVY, "start")
+            s.label(20, y + 34, 360, 40, "".join(when), "ai", 12.5, bold=False)
+            s.arrow(200, y + 76, 200, y + 90, TEAL)
+            s.label(20, y + 92, 176, 50, ok[0], "aiwhite", 14, sub=ok[1], subsize=11.5)
+            s.label(204, y + 92, 176, 50, ng[0], "outline", 14, color=INK, sub=ng[1], subsize=11.5)
     done(s)
 
 
 def keep_undo(n):
     # 変更されたファイルを開くと差分が表示され、Keep で残すか、Undo で戻すかを選ぶ
-    ctx = ["    return true;", "}", ""]
-    add = ["uint16_t rb_count(const ring_buffer_t *rb)", "{", "    return rb->count;", "}"]
+    before = ["bool rb_get(ring_buffer_t *rb, uint8_t *data)", "{"]
+    add = ["    if ((rb == NULL) || (data == NULL)) {", "        return false;", "    }"]
+    after = ["    if (rb->count == 0u) {"]
     if not n:
         s = new("keep-undo", n, (720, 226), None)
         panel(s, 10, 10, 426, 206, "ring_buffer.c")
-        for i, l in enumerate(ctx):
-            code(s, 44, 62 + i * 22, l, 12.5, MUTED)
-        s.add(f'<rect x="11" y="{117}" width="424" height="{4 * 22}" fill="{GREEN_BG}"/>')
+        for i, l in enumerate(before):
+            code(s, 44, 62 + i * 24, l, 12.5, MUTED)
+        s.add(f'<rect x="11" y="98" width="424" height="{3 * 24}" fill="{GREEN_BG}"/>')
         for i, l in enumerate(add):
-            code(s, 24, 128 + i * 22, "+", 12.5, GREEN)
-            code(s, 44, 128 + i * 22, l, 12.5, INK)
+            code(s, 24, 110 + i * 24, "+", 12.5, GREEN)
+            code(s, 44, 110 + i * 24, l, 12.5, INK)
+        for i, l in enumerate(after):
+            code(s, 44, 182 + i * 24, l, 12.5, MUTED)
         s.path("M440 100 H462 V58 H486", NAVY)
         s.path("M440 128 H462 V170 H486", NAVY)
         s.label(490, 24, 220, 68, "Keep", "aiwhite", 15, sub="変更を残す", subsize=12.5)
@@ -306,12 +333,14 @@ def keep_undo(n):
     else:
         s = new("keep-undo", n, None, (400, 318))
         panel(s, 8, 8, 384, 200, "ring_buffer.c")
-        for i, l in enumerate(ctx):
-            code(s, 34, 58 + i * 21, l, 11.5, MUTED)
-        s.add(f'<rect x="9" y="{111}" width="382" height="{4 * 21 + 2}" fill="{GREEN_BG}"/>')
+        for i, l in enumerate(before):
+            code(s, 30, 58 + i * 23, l, 11.5, MUTED)
+        s.add(f'<rect x="9" y="93" width="382" height="{3 * 23}" fill="{GREEN_BG}"/>')
         for i, l in enumerate(add):
-            code(s, 18, 123 + i * 21, "+", 11.5, GREEN)
-            code(s, 34, 123 + i * 21, l, 11.5, INK)
+            code(s, 16, 104 + i * 23, "+", 11.5, GREEN)
+            code(s, 30, 104 + i * 23, l, 11.5, INK)
+        for i, l in enumerate(after):
+            code(s, 30, 173 + i * 23, l, 11.5, MUTED)
         s.path("M150 212 V228 H102 V242", NAVY)
         s.path("M250 212 V228 H298 V242", NAVY)
         s.label(8, 246, 188, 64, "Keep", "aiwhite", 15, sub="変更を残す", subsize=12)
@@ -320,7 +349,7 @@ def keep_undo(n):
 
 
 def checkpoint(n):
-    # Restore Checkpoint は、選んだ依頼より前の状態に、会話とファイルを戻す
+    # Restore Checkpoint と /undo は、選んだ依頼より前の状態に、会話とファイルを戻す
     def chip(s, x, y, w, h, t, kind, size=13):
         if kind == "gone":
             s.label(x, y, w, h, t, "outline", size, bold=False, color=LIGHT, dash=True)
@@ -330,7 +359,7 @@ def checkpoint(n):
             s.label(x, y, w, h, t, "white", size, bold=False, rx=14)
     if not n:
         s = new("checkpoint", n, (720, 204), None)
-        s.text(300, 14, "チャットの会話", 13, True, MUTED)
+        s.text(300, 14, "会話", 13, True, MUTED)
         s.text(578, 14, "ファイル", 13, True, MUTED)
         for i, (name, gone) in enumerate([("戻す前", False), ("戻した後", True)]):
             y = 30 + i * 100
@@ -341,30 +370,29 @@ def checkpoint(n):
             chip(s, 452, y + 14, 122, 44, "依頼1の変更", "file", 12.5)
             chip(s, 582, y + 14, 122, 44, "依頼2の変更", "gone" if gone else "file", 12.5)
         s.arrow(368, 104, 368, 126, NAVY)
-        s.text(380, 115, "依頼2 で Restore Checkpoint を選ぶ", 12.5, True, NAVY, "start")
+        s.text(380, 115, "依頼2 の前に戻す（Restore Checkpoint、/undo）", 12.5, True, NAVY, "start")
     else:
         s = new("checkpoint", n, None, (400, 268))
         for i, (name, gone) in enumerate([("戻す前", False), ("戻した後", True)]):
             y = 8 + i * 140
             s.box(8, y, 384, 112, "outline", rx=10)
             s.text(20, y + 18, name, 14, True, NAVY, "start")
-            s.text(104, y + 42, "チャットの会話", 12, True, MUTED)
+            s.text(104, y + 42, "会話", 12, True, MUTED)
             s.text(296, y + 42, "ファイル", 12, True, MUTED)
             chip(s, 16, y + 58, 84, 40, "依頼1", "say", 12.5)
             chip(s, 106, y + 58, 84, 40, "依頼2", "gone" if gone else "say", 12.5)
             chip(s, 204, y + 58, 88, 40, "依頼1の変更", "file", 11.5)
             chip(s, 298, y + 58, 88, 40, "依頼2の変更", "gone" if gone else "file", 11.5)
         s.arrow(60, 122, 60, 144, NAVY)
-        s.text(72, 134, "依頼2 で Restore Checkpoint を選ぶ", 12, True, NAVY, "start")
+        s.text(72, 134, "依頼2 の前に戻す（Restore Checkpoint、/undo）", 11.5, True, NAVY, "start")
     done(s)
 
 
-# ================================================================ 5章 依頼の書き方
 def prompt_compare(n):
     # あいまいな依頼は Copilot が推測で補い、具体的な依頼は目的、対象、制約、確認の方法を伝える
     qs = ["どの関数に？", "どのエラーを？", "どう処理する？"]
     items = [("目的", "ポインタが NULL のときは false を返す"),
-             ("対象", "変更するのは ring_buffer.c だけ"),
+             ("対象", "変更するのは ring_buffer.c と docs/spec.md"),
              ("制約", "引数と戻り値の型は変えない"),
              ("確認の方法", "変更した関数を表で報告する")]
     if not n:
@@ -380,7 +408,7 @@ def prompt_compare(n):
         for i, (tag, t) in enumerate(items):
             y = 48 + i * 36
             s.label(288, y, 100, 28, tag, "ai", 13)
-            s.text(398, y + 14, t, 13.5, False, INK, "start", maxw=306)
+            s.text(398, y + 14, t, 13, False, INK, "start", maxw=306)
         s.label(288, 194, 410, 36, "Copilot が推測する部分が減る", "aiwhite", 13.5)
     else:
         s = new("prompt-compare", n, None, (400, 440))
@@ -394,102 +422,41 @@ def prompt_compare(n):
         for i, (tag, t) in enumerate(items):
             y = 246 + i * 34
             s.label(20, y, 88, 26, tag, "ai", 12)
-            s.text(116, y + 13, t, 12, False, INK, "start", maxw=270)
+            s.text(116, y + 13, t, 11.5, False, INK, "start", maxw=270)
         s.label(22, 386, 356, 34, "Copilot が推測する部分が減る", "aiwhite", 13.5)
     done(s)
 
 
-def chat_switch(n):
-    # 同じ作業の修正や追加は同じチャットで依頼し、関係のない作業は新しいチャットで始める
-    a, b, c = "NULL のときは、false を返すようにして。", "rb_init() も、NULL のときは何もしないようにして。", "上書きするモードを追加して。"
-    note = "前の作業の会話は引き継がれない"
+# ================================================================ 4章 コードレビュー
+def review_flow(n):
+    # 観点を書いてレビューを依頼し、指摘をコードと照らし合わせて採否を決め、採用した指摘だけ修正を依頼する
+    steps = [("h", "レビューを依頼する", ["対象、観点、制約、", "報告の形式を書く"]),
+             ("c", "指摘を報告する", ["関数、観点、問題、", "修正案の表"]),
+             ("h", "採否を決める", ["指摘をコードと", "照らし合わせる"]),
+             ("c", "修正する", ["採用した指摘だけ"])]
     if not n:
-        s = new("chat-switch", n, (720, 226), None)
-        s.box(8, 8, 400, 210, "outline", rx=10)
-        s.text(208, 28, "同じチャット", 15, True, NAVY)
-        s.say(22, 46, 372, 52, a, 13.5)
-        s.say(22, 106, 372, 52, b, 13.5, who="追加の依頼")
-        s.label(22, 170, 372, 36, "同じ作業の修正や追加", "aiwhite", 13.5)
-        s.box(416, 8, 296, 210, "outline", rx=10)
-        s.text(564, 28, "新しいチャット", 15, True, NAVY)
-        s.say(430, 46, 268, 52, c, 13.5)
-        s.text(564, 132, note, 13.5, False, MUTED)
-        s.label(430, 170, 268, 36, "関係のない作業", "amber", 13.5)
+        s = new("review-flow", n, (720, 112), None)
+        bw, step = 162, 180
+        for i, (who, t, sub) in enumerate(steps):
+            x = 8 + i * step
+            s.label(x, 10, bw, 92, t, "human" if who == "h" else "ai", 14.5, sub=sub, subsize=12)
+            if i < len(steps) - 1:
+                s.arrow(x + bw + 2, 56, x + step - 2, 56, NAVY if who == "h" else TEAL)
     else:
-        s = new("chat-switch", n, None, (400, 372))
-        s.box(8, 8, 384, 202, "outline", rx=10)
-        s.text(200, 28, "同じチャット", 15, True, NAVY)
-        s.say(22, 46, 356, 50, a, 13)
-        s.say(22, 104, 356, 50, b, 13, who="追加の依頼")
-        s.label(22, 164, 356, 34, "同じ作業の修正や追加", "aiwhite", 13.5)
-        s.box(8, 222, 384, 142, "outline", rx=10)
-        s.text(200, 242, "新しいチャット", 15, True, NAVY)
-        s.say(22, 260, 356, 50, c, 13)
-        s.label(22, 318, 356, 34, "関係のない作業", "amber", 13.5)
+        s = new("review-flow", n, None, (400, 360))
+        for i, (who, t, sub) in enumerate(steps):
+            y = 8 + i * 88
+            s.label(50, y, 300, 70, t, "human" if who == "h" else "ai", 14.5, sub="".join(sub), subsize=12)
+            if i < len(steps) - 1:
+                s.arrow(200, y + 72, 200, y + 86, NAVY if who == "h" else TEAL)
     done(s)
 
 
-# ================================================================ 6章 計画
-def plan_flow(n):
-    # /plan で始めると、人が計画を承認するまで、プロジェクトのファイルは変更されない
-    steps = [("h", ["/plan で", "依頼する"]), ("c", ["コードを調べ、", "質問する"]), ("h", ["質問に", "回答する"]),
-             ("c", ["計画を", "提示する"]), ("h", ["計画を確認し、", "承認する"]), ("c", ["実装する"]),
-             ("h", ["差分を", "確認する"])]
-    if not n:
-        s = new("plan-flow", n, (720, 236), None)
-        s.text(40, 45, "人", 15, True, NAVY)
-        s.text(40, 145, "Copilot", 14, True, TEAL_TX)
-        bw, step, x0 = 144, 81, 80
-        for i, (who, t) in enumerate(steps):
-            x = x0 + i * step
-            if who == "h":
-                s.label(x, 14, bw, 62, t, "human", 13.5)
-            else:
-                s.label(x, 114, bw, 62, t, "ai", 13.5)
-            if i < len(steps) - 1:
-                ax = x + step + (bw - step) / 2
-                if who == "h":
-                    s.arrow(ax, 80, ax, 110, NAVY)
-                else:
-                    s.arrow(ax, 110, ax, 80, TEAL)
-        # 承認の前後
-        bx = x0 + 5 * step - 9
-        s.line(bx, 100, bx, 226, AMBER, 1.5, dash=True)
-        s.line(x0, 196, bx - 12, 196, LIGHT)
-        s.text((x0 + bx - 12) / 2, 214, "プロジェクトのファイルは変更されない", 13, False, MUTED)
-        s.line(bx + 12, 196, 710, 196, TEAL)
-        s.text((bx + 12 + 710) / 2, 214, "ファイルが変更される", 13, True, TEAL_TX)
-    else:
-        s = new("plan-flow", n, None, (400, 440))
-        s.text(98, 16, "人", 15, True, NAVY)
-        s.text(302, 16, "Copilot", 14, True, TEAL_TX)
-        y0, step, bh, gap = 34, 52, 42, 44
-        ys = [y0 + i * step + (gap if i >= 5 else 0) for i in range(len(steps))]
-        for i, (who, t) in enumerate(steps):
-            y = ys[i]
-            t1 = "".join(t)
-            if who == "h":
-                s.label(8, y, 180, bh, t1, "human", 13.5)
-            else:
-                s.label(212, y, 180, bh, t1, "ai", 13.5)
-            if i < len(steps) - 1:
-                if who == "h":
-                    s.path(f"M192 {y + bh / 2} H302 V{ys[i + 1] - 4}", NAVY)
-                else:
-                    s.path(f"M208 {y + bh / 2} H98 V{ys[i + 1] - 4}", TEAL)
-        # 承認の前後
-        by = ys[4] + bh + (gap + step - bh) / 2
-        s.line(8, by, 392, by, AMBER, 1.5, dash=True)
-        s.text(8, by - 13, "プロジェクトのファイルは変更されない", 12, False, MUTED, "start")
-        s.text(8, by + 14, "ファイルが変更される", 12, True, TEAL_TX, "start")
-    done(s)
-
-
-# ================================================================ 7章 カスタム指示
+# ================================================================ 5章 AGENTS.md
 def agents_md(n):
     # 依頼のたびに書いていた決まりを AGENTS.md に書くと、どの依頼にも自動で読み込まれる
     rule = "ビルドとテストは実行しない"
-    reqs = ["rb_peek() を追加して。", "rb_put() のコメントを直して。"]
+    reqs = ["rb_peek() を追加して。", "NULL のときは false を返して。"]
     if not n:
         s = new("agents-md", n, (720, 230), None)
         s.box(8, 8, 300, 214, "outline", rx=10)
@@ -508,7 +475,7 @@ def agents_md(n):
         for i in range(2):
             y = 46 + i * 72
             s.box(528, y, 172, 58, "white", rx=14)
-            t = ["rb_peek() を", "追加して。"] if i == 0 else ["rb_put() の", "コメントを直して。"]
+            t = ["rb_peek() を", "追加して。"] if i == 0 else ["NULL のときは", "false を返して。"]
             s.text(614, y + 29, t, 12.5, False, INK)
             s.arrow(492, 112, 524, y + 29, TEAL)
         s.text(518, 202, "依頼のたびに、自動で読み込まれる", 12.5, True, TEAL_TX)
@@ -530,17 +497,17 @@ def agents_md(n):
         for i in range(2):
             y = 272 + i * 76
             s.box(212, y, 166, 58, "white", rx=14)
-            t = ["rb_peek() を", "追加して。"] if i == 0 else ["rb_put() の", "コメントを直して。"]
+            t = ["rb_peek() を", "追加して。"] if i == 0 else ["NULL のときは", "false を返して。"]
             s.text(295, y + 29, t, 12.5, False, INK)
             s.arrow(176, 339, 208, y + 29, TEAL)
         s.text(200, 428, "依頼のたびに、自動で読み込まれる", 12.5, True, TEAL_TX)
     done(s)
 
 
-# ================================================================ 8章 スキル
+# ================================================================ 6章 スキル
 def instructions_skill(n):
     # カスタム指示は依頼のたびに読み込まれ、スキルの本文は、そのスキルを使うときだけ読み込まれる
-    cols = [("関数の追加を依頼したとき", False), ("/test-cases を実行したとき", True)]
+    cols = [("関数の追加を依頼したとき", False), ("/code-review を実行したとき", True)]
 
     def col(s, x, y, w, title, used, size=13):
         s.box(x, y, w, 222, "outline", rx=10)
@@ -562,7 +529,7 @@ def instructions_skill(n):
     done(s)
 
 
-FIGS = [ghost_text, ask_agent, approval, keep_undo, checkpoint, prompt_compare, chat_switch, plan_flow, agents_md, instructions_skill]
+FIGS = [context_size, modes, approval, keep_undo, checkpoint, prompt_compare, review_flow, agents_md, instructions_skill]
 
 if __name__ == "__main__":
     import sys

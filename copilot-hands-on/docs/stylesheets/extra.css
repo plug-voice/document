@@ -890,7 +890,7 @@ body {
     word-break: normal;
     overflow-wrap: anywhere;
   }
-  .md-typeset .fit-narrow table:not([class]) :is(th, td):first-child {
+  .md-typeset .fit-narrow table:not([class]) :is(th, td):is(:first-child, :nth-child(2)) {
     word-break: auto-phrase;
     overflow-wrap: normal;
   }

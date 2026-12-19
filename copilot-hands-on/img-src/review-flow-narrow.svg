@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="360" fill="#ffffff"/>
+  <rect x="50" y="8" width="300" height="70" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="38.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">レビューを依頼する</text>
+  <text x="200.0" y="58.0" text-anchor="middle" font-size="12" fill="#dbe4ee">対象、観点、制約、報告の形式を書く</text>
+  <line x1="200" y1="80" x2="200" y2="94" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="50" y="96" width="300" height="70" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="126.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">指摘を報告する</text>
+  <text x="200.0" y="146.0" text-anchor="middle" font-size="12" fill="#4a5766">関数、観点、問題、修正案の表</text>
+  <line x1="200" y1="168" x2="200" y2="182" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="50" y="184" width="300" height="70" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="214.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">採否を決める</text>
+  <text x="200.0" y="234.0" text-anchor="middle" font-size="12" fill="#dbe4ee">指摘をコードと照らし合わせる</text>
+  <line x1="200" y1="256" x2="200" y2="270" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="50" y="272" width="300" height="70" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="302.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">修正する</text>
+  <text x="200.0" y="322.0" text-anchor="middle" font-size="12" fill="#4a5766">採用した指摘だけ</text>
+</svg>

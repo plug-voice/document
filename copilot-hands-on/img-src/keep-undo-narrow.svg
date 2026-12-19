@@ -4,18 +4,16 @@
   <rect x="8" y="8" width="384" height="200" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="22" y="29.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#4a5766">ring_buffer.c</text>
   <line x1="8" y1="42" x2="392" y2="42" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="34" y="62.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#4a5766" style="font-variant-ligatures:none" xml:space="preserve">    return true;</text>
-  <text x="34" y="83.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#4a5766" style="font-variant-ligatures:none" xml:space="preserve">}</text>
-  <text x="34" y="104.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#4a5766" style="font-variant-ligatures:none" xml:space="preserve"></text>
-  <rect x="9" y="111" width="382" height="86" fill="#e7f5ea"/>
-  <text x="18" y="127.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#2f855a" style="font-variant-ligatures:none" xml:space="preserve">+</text>
-  <text x="34" y="127.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">uint16_t rb_count(const ring_buffer_t *rb)</text>
-  <text x="18" y="148.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#2f855a" style="font-variant-ligatures:none" xml:space="preserve">+</text>
-  <text x="34" y="148.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">{</text>
-  <text x="18" y="169.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#2f855a" style="font-variant-ligatures:none" xml:space="preserve">+</text>
-  <text x="34" y="169.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">    return rb-&gt;count;</text>
-  <text x="18" y="190.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#2f855a" style="font-variant-ligatures:none" xml:space="preserve">+</text>
-  <text x="34" y="190.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">}</text>
+  <text x="30" y="62.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#4a5766" style="font-variant-ligatures:none" xml:space="preserve">bool rb_get(ring_buffer_t *rb, uint8_t *data)</text>
+  <text x="30" y="85.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#4a5766" style="font-variant-ligatures:none" xml:space="preserve">{</text>
+  <rect x="9" y="93" width="382" height="69" fill="#e7f5ea"/>
+  <text x="16" y="108.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#2f855a" style="font-variant-ligatures:none" xml:space="preserve">+</text>
+  <text x="30" y="108.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">    if ((rb == NULL) || (data == NULL)) {</text>
+  <text x="16" y="131.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#2f855a" style="font-variant-ligatures:none" xml:space="preserve">+</text>
+  <text x="30" y="131.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">        return false;</text>
+  <text x="16" y="154.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#2f855a" style="font-variant-ligatures:none" xml:space="preserve">+</text>
+  <text x="30" y="154.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#1c2733" style="font-variant-ligatures:none" xml:space="preserve">    }</text>
+  <text x="30" y="177.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', 'Noto Sans JP', monospace" font-size="11.5" fill="#4a5766" style="font-variant-ligatures:none" xml:space="preserve">    if (rb-&gt;count == 0u) {</text>
   <path d="M150 212 V228 H102 V242" fill="none" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <path d="M250 212 V228 H298 V242" fill="none" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <rect x="8" y="246" width="188" height="64" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>

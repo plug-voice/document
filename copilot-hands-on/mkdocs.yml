@@ -49,10 +49,8 @@ markdown_extensions:
 nav:
   - 概要: index.md
   - 1. 準備: 01-setup.md
-  - 2. コード補完: 02-completion.md
-  - 3. 質問: 03-ask.md
-  - 4. 編集の依頼: 04-agent.md
-  - 5. 依頼の書き方: 05-prompt.md
-  - 6. 計画: 06-plan.md
-  - 7. カスタム指示: 07-instructions.md
-  - 8. スキル: 08-skill.md
+  - 2. 基本操作: 02-basics.md
+  - 3. コード実装: 03-implement.md
+  - 4. コードレビュー: 04-review.md
+  - 5. AGENTS.md: 05-agents-md.md
+  - 6. スキル: 06-skill.md
