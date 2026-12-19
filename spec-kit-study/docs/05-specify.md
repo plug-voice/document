@@ -1,6 +1,6 @@
 # 5. specify
 
-specify は、作りたい機能の説明から、仕様の文書である spec.md を作成する。
+specify は、作りたい機能の説明から、仕様を書いた spec.md を作成する。
 
 ## 5.1 入力と出力
 
@@ -19,14 +19,14 @@ specify は、作りたい機能の説明から、仕様の文書である spec.
 
 ## 5.2 spec.md の構成
 
-spec.md には、利用者から見た機能の単位であるユーザーストーリーと、その受け入れの条件が、実現方法を含まない形で書かれる。
+spec.md には、機能を利用者の視点で書いたユーザーストーリーとその受け入れシナリオが書かれ、実現方法は含まれない。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/spec-structure-narrow.png 2x">
   <img src="img/spec-structure.png" alt="spec.md の4つの節。User Scenarios & Testing は、ユーザーストーリーと受け入れシナリオで、例は「US1 計測値の読み出し（P1）」。Requirements は、機能要件で、例は「FR-004 有効電力を 1 W の分解能で、負の値を含めて読み出せる」。Success Criteria は、成功基準で、例は「SC-002 書き込んだ計測周期を読み戻すと一致する」。Assumptions は、AI エージェントが置いた前提で、例は「対象の EM-300 は1台」">
 </picture>
 
-受け入れの条件は、Given、When、Then の形で書かれる。
+受け入れシナリオは、Given、When、Then の形で書かれる。
 
 ```markdown
 ### User Story 3 - 失敗の原因の区別 (Priority: P1)
@@ -42,10 +42,10 @@ spec.md には、利用者から見た機能の単位であるユーザースト
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/spec-review-narrow.png 2x">
-  <img src="img/spec-review.png" alt="プロンプトに書かれていない点について、AI エージェントは、妥当な前提を置いて Assumptions に書くか、判断を人に残して [NEEDS CLARIFICATION] の印を付ける。印は最大3つである。人は、この2か所を確認する">
+  <img src="img/spec-review.png" alt="プロンプトに書かれていない点について、AI エージェントは、妥当な前提を置いて Assumptions に書くか、判断を人に残して [NEEDS CLARIFICATION] の印を付ける。人は、この2か所を確認する">
 </picture>
 
-例では、応答がないと判断するまでの待ち時間が、具体的な値のないまま、前提に置かれていた。
+例では、応答がないと判断するまでの待ち時間が、値を決めないまま Assumptions に書かれていた。
 
 ```markdown
 ## Assumptions
@@ -56,9 +56,9 @@ spec.md には、利用者から見た機能の単位であるユーザースト
 
 <div class="key-message" markdown>
 
-specify に**何を、なぜ**作るかを伝えると、ユーザーストーリーと受け入れの条件を書いた spec.md が作成される。確認は、AI エージェントが置いた**前提**から行う。
+specify に**何を、なぜ**作るかを伝えると、ユーザーストーリーと受け入れシナリオを書いた spec.md が作成される。確認は、AI エージェントが置いた**前提**から行う。
 
 </div>
 
 [^1]: [Spec-Driven Development Quickstart（Spec Kit Documentation）](https://github.github.io/spec-kit/quickstart.html)
-[^2]: 前提の置き方と、印の数の上限は、[specify のコマンドの定義（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/commands/specify.md)による
+[^2]: [specify のコマンドの定義（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/commands/specify.md)

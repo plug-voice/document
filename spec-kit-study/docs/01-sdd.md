@@ -1,10 +1,10 @@
 # 1. 仕様駆動開発と Spec Kit
 
-AI エージェントに実装を任せる前に、何を作るかと、どう作るかをファイルにまとめる進め方があり、Spec Kit はその手順を提供する。
+Spec Kit は、AI エージェントに実装を任せる前に、何をどう作るかを文書にまとめるためのツールである。
 
 ## 1.1 仕様駆動開発
 
-仕様駆動開発は、実装の前に、仕様、計画、タスクをファイルとして作成し、それをもとに AI エージェントが実装する進め方である[^1]。
+仕様駆動開発は、仕様、計画、タスクを実装の前にファイルとして作成し、それをもとに AI エージェントが実装する進め方である[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/sdd-compare-narrow.png 2x">
@@ -15,18 +15,18 @@ AI エージェントに実装を任せる前に、何を作るかと、どう�
 
 ## 1.2 Spec Kit
 
-Spec Kit は、仕様駆動開発の手順を、AI エージェントのコマンドとテンプレートとして提供する、GitHub のオープンソースのツールキットである[^2]。
+Spec Kit は、仕様駆動開発の手順を AI エージェントのコマンドとテンプレートにまとめた、GitHub のオープンソースのツールキットである[^2]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/speckit-parts-narrow.png 2x">
   <img src="img/speckit-parts.png" alt="Spec Kit は、specify CLI（プロジェクトに導入する）、コマンド（AI エージェントが実行する手順）、テンプレート（作成する文書のひな形）で構成される。人がコマンドを実行すると、GitHub Copilot などの AI エージェントが、コマンドとテンプレートを読み込み、仕様、計画、タスクを作成する">
 </picture>
 
-Spec Kit 自体に AI は含まれず、文書とコードを作成するのは、すでに使っている GitHub Copilot などの AI エージェントである。
+Spec Kit 自体に AI は含まれず、文書とコードを作成するのは、普段使っている GitHub Copilot などの AI エージェントである。
 
 ## 1.3 従来の文書との対応
 
-Spec Kit で作成する spec.md、plan.md、tasks.md は、従来の開発の要件、設計、実装タスクに当たる。
+Spec Kit で作成する spec.md、plan.md、tasks.md は、従来の開発での要件、設計、実装タスクに当たる。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/artifacts-narrow.png 2x">
@@ -35,7 +35,7 @@ Spec Kit で作成する spec.md、plan.md、tasks.md は、従来の開発の�
 
 <div class="key-message" markdown>
 
-**仕様駆動開発**では、実装の前に、従来の要件、設計、実装タスクに当たる文書を作成し、人が確認する。**Spec Kit** は、その手順を、AI エージェントのコマンドとテンプレートとして提供する。
+**仕様駆動開発**では、従来の要件、設計、実装タスクに当たる文書を実装の前に作成し、人が確認する。**Spec Kit** は、その手順を AI エージェントのコマンドとテンプレートにまとめたツールである。
 
 </div>
 
