@@ -26,6 +26,8 @@ constitution.md は、コードの書き方やテストの方針など、プロ�
   <img src="img/constitution-example.png" alt="README.md の「開発の決まり」の7項目と、constitution.md の対応。コードで守られている5項目（C11 で書き、警告はエラーとして扱う。動的メモリは使わない。エラーは戻り値で返す。OS に依存する処理は抽象層の裏に置く。コメントと文書は日本語で書く）は、原則 I〜V になった。コードで守られていない2項目（整数は固定幅の型を使う。公開関数に単体テストを書く）は、int の変数が残っている、テストのない公開関数がある、という理由で、原則にならなかった">
 </picture>
 
+文書の言語を指定する設定はないので、spec.md などを日本語で作成したいときは、例の原則 V のように、文書を日本語で書くことを原則に含める[^3]。
+
 原則は、守ることを MUST などの語で言い切る形で書かれる。
 
 ```markdown
@@ -42,3 +44,4 @@ constitution には、プロジェクトで**すでに守っている原則**だ
 
 [^1]: [Spec-Driven Development Quickstart（Spec Kit Documentation）](https://github.github.io/spec-kit/quickstart.html)
 [^2]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html)
+[^3]: 公式ドキュメントが、文書の言語を変える手段として挙げているのは、テンプレートとコマンドを差し替えるプリセットである。[How to adapt Spec Kit to your way of working（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/customization.html)
