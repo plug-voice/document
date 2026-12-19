@@ -936,6 +936,93 @@ def converge_loop(n):
     done(s)
 
 
+def test_first(n):
+    # ユーザーストーリーのフェーズの中で、テストのタスクが実装のタスクより前に置かれる
+    steps = [("テストのタスク", "T009、T010", "先に作成し、失敗を確認する"),
+             ("実装のタスク", "T011〜T013", "実装し、テストの成功を確認する")]
+    if not n:
+        s = new("test-first", n, (720, 118), None)
+        s.box(10, 14, 120, 90, "aiwhite")
+        s.text(70, 34, "US1", 13.5, True, TEAL_TX)
+        s.text(70, 62, ["計測値の", "読み出し"], 12, False, INK, lh=16)
+        s.text(70, 90, "T009〜T013", 11, False, MUTED)
+        s.line(130, 59, 148, 59, LIGHT, 1.5)
+        s.path("M160 20 h-12 V98 h12", LIGHT, 1.5, arrow=False)
+        for i, (name, rng, note) in enumerate(steps):
+            x = 172 + i * 280
+            s.box(x, 20, 258, 78, "gray")
+            s.text(x + 129, 40, name, 14, True, INK)
+            s.text(x + 129, 60, rng, 11.5, False, MUTED)
+            s.text(x + 129, 80, note, 12.5, False, INK, maxw=248)
+            if i == 0:
+                s.arrow(x + 260, 59, x + 278, 59, MUTED, 2)
+    else:
+        s = new("test-first", n, None, (400, 222))
+        s.box(10, 8, 380, 40, "aiwhite")
+        s.text(24, 28, "US1", 13.5, True, TEAL_TX, "start")
+        s.text(70, 28, "計測値の読み出し", 12.5, False, INK, "start")
+        s.text(378, 28, "T009〜T013", 11, False, MUTED, "end")
+        s.line(24, 48, 24, 178, LIGHT, 1.5)
+        for i, (name, rng, note) in enumerate(steps):
+            y = 62 + i * 84
+            s.line(24, y + 34, 40, y + 34, LIGHT, 1.5)
+            s.box(40, y, 350, 68, "gray")
+            s.text(54, y + 22, name, 14, True, INK, "start")
+            s.text(378, y + 22, rng, 11.5, False, MUTED, "end")
+            s.text(54, y + 46, note, 12.5, False, INK, "start", maxw=330)
+            if i == 0:
+                s.arrow(215, y + 70, 215, y + 82, MUTED, 1.8)
+    done(s)
+
+
+REWORK = [("作るものが違う", 0), ("実現方法が違う", 1), ("タスクの分け方が違う", 2), ("コードが文書と違う", 3)]
+REWORK_COLS = [("spec.md", "仕様", None), ("plan.md", "計画", "plan"), ("tasks.md", "タスク", "tasks"), ("コード", None, "implement、converge")]
+
+
+def rework(n):
+    # 意図との違いに当たる文書を直し、それより後のコマンドをやり直す
+    if not n:
+        s = new("rework", n, (720, 276), None)
+        xs, ws = [160, 294, 428, 562], [120, 120, 120, 150]
+        s.text(10, 30, "意図との違い", 12.5, True, MUTED, "start")
+        for j, (name, sub, _) in enumerate(REWORK_COLS):
+            if sub:
+                s.file(xs[j], 8, ws[j], 44, name, 13.5, sub=sub)
+            else:
+                s.label(xs[j], 8, ws[j], 44, name, "gray", 13.5)
+        for i, (label, fix) in enumerate(REWORK):
+            y = 66 + i * 46
+            s.text(10, y + 18, label, 13.5, True, INK, "start", maxw=146)
+            if fix < 3:
+                s.label(xs[fix], y, ws[fix], 36, "直す", "amber", 13.5)
+            for j in range(max(fix, 0) + (1 if fix < 3 else 0), 4):
+                cmd = REWORK_COLS[j][2] if fix < 3 else "converge、implement"
+                s.label(xs[j], y, ws[j], 36, cmd, "ai", 12.5)
+                if j > fix:
+                    s.arrow(xs[j - 1] + ws[j - 1] + 1, y + 18, xs[j] - 2, y + 18, MUTED, 1.6)
+        s.box(190, 252, 18, 14, "amber", rx=3)
+        s.text(216, 259, "人が直す文書", 12.5, False, INK, "start")
+        s.box(380, 252, 18, 14, "ai", rx=3)
+        s.text(406, 259, "やり直すコマンド", 12.5, False, INK, "start")
+    else:
+        s = new("rework", n, None, (400, 330))
+        redo = ["plan → tasks → implement → converge", "tasks → implement → converge", "implement → converge", "converge → implement"]
+        y = 8
+        for i, (label, fix) in enumerate(REWORK):
+            h = 78 if fix < 3 else 56
+            s.box(10, y, 380, h, "gray")
+            s.text(24, y + 19, label, 13.5, True, INK, "start")
+            yy = y + 42
+            if fix < 3:
+                w = chip(s, 24, yy, "直す", "amber", 11.5)
+                s.text(24 + w + 8, yy, REWORK_COLS[fix][0], 13, False, INK, "start")
+                yy += 22
+            w = chip(s, 24, yy, "やり直す", "ai", 11.5)
+            s.text(24 + w + 8, yy, redo[i], 12.5, False, INK, "start", maxw=380 - 24 - w - 16)
+            y += h + 8
+    done(s)
+
+
 # ---------- 8章 ----------
 
 GATES = [("specify", None), ("clarify", ["仕様の", "あいまいな点"]), ("plan", None), ("checklist", ["要件の", "抜け"]),
@@ -1258,7 +1345,7 @@ FIGS = [sdd_compare, speckit_parts, artifacts,
         constitution_use, constitution_example,
         specify_io, spec_structure, spec_review,
         plan_io, plan_files, plan_review,
-        tasks_phases, implement_result, converge_loop,
+        tasks_phases, test_first, implement_result, converge_loop, rework,
         gates, clarify_qa, checklist_target, analyze_scope,
         commits, pr_review,
         volume, fit]

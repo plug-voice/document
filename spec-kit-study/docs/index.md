@@ -21,7 +21,7 @@ hide:
 | [4. constitution](04-constitution.md) | 役割、作成 |
 | [5. specify](05-specify.md) | 入力と出力、spec.md の構成、確認 |
 | [6. plan](06-plan.md) | 入力と出力、作成される文書、Constitution Check、確認 |
-| [7. tasks、implement、converge](07-implement.md) | tasks、implement、converge |
+| [7. tasks、implement、converge](07-implement.md) | tasks、implement、converge、意図と違う結果 |
 | [8. clarify、checklist、analyze](08-quality.md) | 実行する位置、clarify、checklist、analyze |
 | [9. チームでの運用](09-team.md) | リポジトリでの管理、プルリクエストでのレビュー、完了後の扱い |
 | [10. 使いどころ](10-usage.md) | 文書の量、向く変更 |
