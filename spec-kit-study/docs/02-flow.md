@@ -35,7 +35,7 @@ constitution.md はプロジェクトに1つで、そのほかの文書は機能
 
 <div class="key-message" markdown>
 
-**constitution** を最初に1回作成し、機能ごとに specify から converge までを順に実行する。コマンドごとに、作成された文書を**人が確認**してから次に進む。
+**constitution** を最初に1回作成し、機能ごとに specify から converge までを順に実行する。文書は機能ごとのフォルダに作成され、コマンドごとに**人が確認**する。
 
 </div>
 
