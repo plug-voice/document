@@ -9,7 +9,7 @@ void rb_init(ring_buffer_t *rb)
 
 bool rb_put(ring_buffer_t *rb, uint8_t data)
 {
-    if (rb->count >= RB_SIZE) {
+    if (rb->count > RB_SIZE) {
         return false;
     }
 

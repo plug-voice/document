@@ -4,21 +4,26 @@
 
 ## 1.1 題材
 
-題材は、リングバッファを C で実装した小さなプロジェクトである。[ring-buffer.zip](download/ring-buffer.zip) をダウンロードして展開する。
+題材は、リングバッファを C で実装した小さなプロジェクトである。題材と、5章と6章で使うサンプルのファイルを、[copilot-hands-on.zip](download/copilot-hands-on.zip) にまとめた。ダウンロードして展開する。
 
 ```text
-ring-buffer/
-├── ring_buffer.h    関数の宣言
-├── ring_buffer.c    rb_init()、rb_put()、rb_get() の実装
-└── docs/
-    └── spec.md      仕様
+copilot-hands-on/
+├── ring-buffer/          VS Code と Copilot CLI で開くフォルダ
+│   ├── ring_buffer.h     関数の宣言
+│   ├── ring_buffer.c     rb_init()、rb_put()、rb_get() の実装
+│   └── docs/
+│       └── spec.md       仕様
+└── samples/              5章と6章でコピーするファイル
+    ├── AGENTS.md
+    └── code-review/
+        └── SKILL.md
 ```
 
 ハンズオンでは、GitHub Copilot による変更を差分で確認するところまでを行い、ビルドは行わない。
 
 ## 1.2 VS Code
 
-1. VS Code の「File」>「Open Folder」で、展開した `ring-buffer` フォルダを開く。フォルダを信頼するかどうかを尋ねられたら、信頼する[^1]
+1. VS Code の「File」>「Open Folder」で、展開した `copilot-hands-on` の中の `ring-buffer` フォルダを開く。フォルダを信頼するかどうかを尋ねられたら、信頼する[^1]
 2. タイトルバーの「Sign In」を選び、GitHub Copilot を使える GitHub アカウントでサインインする[^2]
 
     ![VS Code で ring-buffer フォルダを開いた画面。左の Explorer に docs/spec.md、ring_buffer.c、ring_buffer.h が表示され、タイトルバーの右に Sign In のボタン、画面の右に Chat ビューがある](img/vscode-window.png)
@@ -37,10 +42,10 @@ Copilot CLI は、ターミナルから GitHub Copilot を使うツールであ�
     npm install -g @github/copilot
     ```
 
-2. 展開した `ring-buffer` フォルダに移動し、Copilot CLI を起動する
+2. `ring-buffer` フォルダに移動し、Copilot CLI を起動する
 
     ```shell
-    cd ring-buffer
+    cd copilot-hands-on/ring-buffer
     copilot
     ```
 

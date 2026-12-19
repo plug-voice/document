@@ -13,15 +13,16 @@
 
 ## 5.2 作成
 
-3章と4章で依頼のたびに書いた「ビルドとテストは実行しない」と「docs/spec.md の関数の表も更新する」を、`AGENTS.md` に書く。
+3章と4章で依頼のたびに書いた「ビルドとテストは実行しない」「docs/spec.md の関数の表も更新する」「表で報告して」を、`AGENTS.md` に書く。
 
-1. VS Code の Explorer で、`ring-buffer` フォルダの直下に `AGENTS.md` を作成し、次の内容を書いて保存する
+1. `samples/AGENTS.md` を、`ring-buffer` フォルダの直下にコピーする。内容は次のとおり
 
     ```markdown
     # ring-buffer
 
     - ビルドとテストのコマンドは実行しない。このプロジェクトは、実機向けの環境でだけビルドする
     - 関数を追加または変更したら、`docs/spec.md` の関数の表も更新する
+    - 完了したら、変更したファイルと関数を表で報告する
     ```
 
 2. VS Code では、コマンドパレット（++ctrl+shift+p++）で「Chat: Open Customizations」を実行し、「Instructions」の「Workspace」に `AGENTS.md` が表示されることを確認する
@@ -43,7 +44,10 @@
     次に読み出すデータを、取り出さずに返す関数 rb_peek() を追加して。
     ```
 
-3. ビルドやテストのコマンドの承認を求められないことと、`docs/spec.md` の関数の表に `rb_peek()` が追加されたことを確認する
+3. 次の3つを確認する
+    - ビルドやテストのコマンドの承認を求められない
+    - `docs/spec.md` の関数の表に `rb_peek()` が追加される
+    - 変更したファイルと関数が、表で報告される
 
 <div class="supplement" markdown>
 

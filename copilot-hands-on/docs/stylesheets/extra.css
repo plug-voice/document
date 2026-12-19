@@ -513,7 +513,7 @@ body {
     font-size: 1.7em;
   }
 
-  /* 目次：列を横に並べず、1行目に章、2行目に内容を置く */
+  /* 目次：列を横に並べず、1行目に章と時間の目安、2行目に内容を置く */
   .md-typeset .agenda table:not([class]),
   .md-typeset .agenda table:not([class]) tbody {
     display: block;
@@ -546,9 +546,15 @@ body {
   }
   .md-typeset .agenda table:not([class]) td:first-child {
     flex: 1 1 0;
+    order: 1;
   }
   .md-typeset .agenda table:not([class]) td:last-child {
+    flex: 0 0 auto;
+    order: 2;
+  }
+  .md-typeset .agenda table:not([class]) td:nth-child(2) {
     flex: 1 0 100%;
+    order: 3;
   }
 }
 

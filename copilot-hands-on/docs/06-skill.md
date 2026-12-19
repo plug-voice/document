@@ -15,9 +15,7 @@
 
 4章のレビューの依頼に書いた観点と報告の形式を、スキル `code-review` に書く。プロジェクトの `.github/skills` に置いたスキルは、VS Code[^1] でも Copilot CLI[^2] でも使える。
 
-1. VS Code のコマンドパレットで「Chat: Open Customizations」を実行し、「Skills」を選ぶ
-2. 「Workspace」の「+」を選び、保存先に `.github/skills` を選んで、スキルの名前に `code-review` を入力する
-3. 作成された `SKILL.md` を、次の内容に書き換えて保存する
+1. `samples/code-review` フォルダを、`ring-buffer` フォルダの `.github/skills/` の下にコピーする。`SKILL.md` の内容は次のとおり
 
     ```markdown
     ---
@@ -36,9 +34,11 @@
     4. ファイルは変更しない
     ```
 
-    ![VS Code の Customizations の画面。Skills を選ぶと、Workspace に code-review と、その SKILL.md のパス .github/skills/code-review/SKILL.md が表示され、右に新しいスキルを作成する「+」がある](img/vscode-skills.png)
+2. VS Code では、コマンドパレットで「Chat: Open Customizations」を実行し、「Skills」の「Workspace」に `code-review` が表示されることを確認する
 
-4. Copilot CLI を起動したままのときは、`/skills reload` で、スキルを読み込み直す[^2]
+    ![VS Code の Customizations の画面。Skills を選ぶと、Workspace に code-review と、その SKILL.md のパス .github/skills/code-review/SKILL.md が表示されている](img/vscode-skills.png)
+
+3. Copilot CLI を起動したままのときは、`/skills reload` で、スキルを読み込み直す[^2]
 
 `description` には、スキルが何をするかと、いつ使うかを書く。GitHub Copilot は、`description` を読んで、依頼に合うスキルを選ぶ[^1]。
 
