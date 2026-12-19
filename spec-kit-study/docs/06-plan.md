@@ -4,7 +4,7 @@ plan は、spec.md に実現方法の指定を加えて、設計の文書を作�
 
 ## 6.1 入力と出力
 
-`/speckit-plan` には、使う技術や、既存のコードのどこに実装するかなど、実現方法を伝える[^1]。
+`/speckit-plan` には、使う技術や実装する場所などの実現方法を伝える[^1]。
 
 ```text
 /speckit-plan 既存の tcp_port.h の抽象層の上に、src/modbus_client.h と src/modbus_client.c として実装する。フレームの組み立てと解析は、通信をしない関数に分ける。単体テストは tests/ に書き、tcp_port.h のスタブを使って、EM-300 なしで PC 上で実行する。
@@ -17,16 +17,16 @@ plan は、spec.md に実現方法の指定を加えて、設計の文書を作�
 
 ## 6.2 作成される文書
 
-plan は、plan.md を含む5つのファイルを作成し、設計の判断と、その理由も文書に残す。
+plan は、plan.md を含む5つのファイルを作成し、設計の判断とその理由も文書に残す。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/plan-files-narrow.png 2x">
-  <img src="img/plan-files.png" alt="specs/001-em300-modbus-client/ に作成されるファイル。plan.md は、技術的な前提とファイル構成。research.md は、設計の判断と、その理由。data-model.md は、構造体と値の定義。contracts/modbus_client_api.md は、公開する関数の仕様。quickstart.md は、動作確認の手順">
+  <img src="img/plan-files.png" alt="specs/001-em300-modbus-client/ に作成されるファイル。plan.md は、技術的な前提とファイル構成。research.md は、設計の判断とその理由。data-model.md は、構造体と値の定義。contracts/modbus_client_api.md は、公開する関数の仕様。quickstart.md は、動作確認の手順">
 </picture>
 
 ## 6.3 Constitution Check
 
-plan.md の Constitution Check の節には、計画が constitution の原則に違反していないかどうかを、原則ごとに確認した結果が書かれる[^2]。
+plan.md の Constitution Check の節には、計画を constitution の原則ごとに確認した結果が書かれる[^2]。
 
 | 原則 | 判定 | 根拠 |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ plan.md の Constitution Check の節には、計画が constitution の原則�
 
 ## 6.4 確認
 
-plan の確認では、設計が、既存のアーキテクチャ、依存関係、テストの方法を再利用しているかどうかを見る[^3]。例では、AI エージェントが、仕様からは決まらなかった3点を報告し、人が判断した。
+plan の確認では、設計が、既存のアーキテクチャ、依存ライブラリ、テストの方法に沿っているかどうかを見る[^3]。例では、仕様からは決まらなかった3点を AI エージェントが報告し、人が判断した。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/plan-review-narrow.png 2x">
@@ -49,7 +49,7 @@ plan の確認では、設計が、既存のアーキテクチャ、依存関係
 
 <div class="key-message" markdown>
 
-plan には、**実現方法**を伝える。作成された設計は、constitution の原則と、**既存のコードの設計**に沿っているかどうかを確認する。
+plan には、**実現方法**を伝える。作成された設計は、constitution の原則と**既存のコードの設計**に沿っているかどうかを確認する。
 
 </div>
 

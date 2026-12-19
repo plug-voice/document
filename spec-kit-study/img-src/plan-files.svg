@@ -36,7 +36,7 @@
   <text x="520.0" y="94.5" text-anchor="middle" font-size="13" fill="#1c2733">技術的な前提、ファイル構成</text>
   <line x1="176" y1="123" x2="326" y2="123" stroke="#a3b1bf" stroke-width="1.3" stroke-dasharray="5 4"/>
   <rect x="330" y="109" width="380" height="28" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="520.0" y="127.5" text-anchor="middle" font-size="13" fill="#1c2733">設計の判断と、その理由</text>
+  <text x="520.0" y="127.5" text-anchor="middle" font-size="13" fill="#1c2733">設計の判断とその理由</text>
   <line x1="194" y1="156" x2="326" y2="156" stroke="#a3b1bf" stroke-width="1.3" stroke-dasharray="5 4"/>
   <rect x="330" y="142" width="380" height="28" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="520.0" y="160.6" text-anchor="middle" font-size="13" fill="#1c2733">構造体と値の定義</text>

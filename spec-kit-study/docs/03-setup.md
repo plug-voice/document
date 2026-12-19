@@ -15,7 +15,11 @@ Spec Kit は、既存のプロジェクトに、コードを変更せずに導�
 
 ## 3.2 インストールと初期化
 
-specify CLI をインストールし、プロジェクトのルートで初期化する[^2]。インストールには、Python 3.11 以上と uv が必要である。Windows で PowerShell のスクリプトを選ぶときは、PowerShell 7 以上も必要である。
+specify CLI をインストールし、プロジェクトのルートで初期化する[^2]。インストールには、次のものが必要である。
+
+- Python 3.11 以上
+- uv
+- Windows では、PowerShell 7 以上（既定の PowerShell のスクリプトを使うとき）
 
 ```sh
 uv tool install specify-cli
@@ -23,14 +27,14 @@ cd meter-gateway
 specify init --here --force --integration copilot
 ```
 
-初期化すると、コマンドが、作業の手順を書いたファイルであるスキルとして追加される。
+初期化すると、コマンドごとに、手順を書いたスキルが追加される。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/init-tree-narrow.png 2x">
   <img src="img/init-tree.png" alt="初期化すると、meter-gateway に、.github/skills/（speckit-constitution、speckit-specify など、コマンドに当たる AI エージェントのスキル9個）と、.specify/（memory/constitution.md、templates/、scripts/。constitution.md はひな形の状態）が追加される。docs/、src/、tests/、Makefile、README.md などの既存のファイルは変更されない">
 </picture>
 
-初期化の前に、作業中の変更をコミットしておくと、追加されたファイルを差分で確認できる[^3]。
+初期化の前に作業中の変更をコミットしておくと、追加されたファイルを差分で確認できる[^3]。
 
 ## 3.3 コマンドの呼び出し
 
@@ -42,11 +46,11 @@ GitHub Copilot CLI でも、同じ名前で呼び出せる[^5]。
 
 <div class="key-message" markdown>
 
-初期化すると、既存のファイルを変更せずに、コマンドが**スキル**として追加される。VS Code でも GitHub Copilot CLI でも、チャットから `/speckit-specify` のように呼び出す。
+初期化すると、既存のファイルは変更されず、コマンドが**スキル**として追加される。VS Code でも GitHub Copilot CLI でも、`/speckit-specify` のように呼び出す。
 
 </div>
 
-[^1]: 電力計 EM-300 と、その通信仕様書は、この資料のために作成した架空のものである。コマンドの実行には Claude Code を使った。コマンドの内容は、GitHub Copilot 用に追加されるスキルと同じである
+[^1]: 電力計 EM-300 とその通信仕様書は、この資料のために作成した架空のものである。コマンドの実行には Claude Code を使った。コマンドの内容は、GitHub Copilot 用に追加されるスキルと同じである
 [^2]: [Installation Guide（Spec Kit Documentation）](https://github.github.io/spec-kit/installation.html)
 [^3]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html)
 [^4]: [GitHub Copilot（Spec Kit Documentation）](https://github.github.io/spec-kit/integrations/copilot.html) ／ [Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)

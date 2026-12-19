@@ -22,6 +22,6 @@
   <text x="510" y="101.4" text-anchor="start" font-size="12.5" fill="#1c2733">以内に応答の全体を受信できない</text>
   <text x="510" y="120.4" text-anchor="start" font-size="12.5" fill="#1c2733">ときは、「応答なし」であること</text>
   <text x="510" y="139.4" text-anchor="start" font-size="12.5" fill="#1c2733">を知らせる</text>
-  <text x="360" y="18.4" text-anchor="middle" font-size="12.5" fill="#1c2733">要件の文が、もれなく、あいまいさなく書かれているかを確認する</text>
+  <text x="360" y="18.4" text-anchor="middle" font-size="12.5" fill="#1c2733">要件の文を対象に、抜けとあいまいな点を確認する</text>
   <text x="482" y="194.2" text-anchor="middle" font-size="12" fill="#4a5766">人が方針を決め、修正を依頼</text>
 </svg>

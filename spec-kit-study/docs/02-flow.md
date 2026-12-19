@@ -4,7 +4,7 @@ Spec Kit では、コマンドを決まった順に1つずつ実行し、その�
 
 ## 2.1 コマンドの順序
 
-プロジェクトの原則を定める constitution を最初に1回実行し、その後は機能ごとに、specify、plan、tasks、implement、converge の順に実行する[^1]。
+プロジェクトの原則を定める constitution を最初に1回実行し、その後は機能ごとに specify、plan、tasks、implement、converge の順に実行する[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/flow-narrow.png 2x">
@@ -22,11 +22,11 @@ Spec Kit では、コマンドを決まった順に1つずつ実行し、その�
   <img src="img/review.png" alt="人が specify を実行すると、AI エージェントが spec.md を作成する。人は spec.md を確認して修正を依頼し、AI エージェントが spec.md を修正する。その後に、人が plan を実行し、AI エージェントが plan.md を作成する">
 </picture>
 
-前のコマンドで作成された文書が、次のコマンドの入力になるので、誤りを残したまま進むと、後の文書とコードに引き継がれる。
+前のコマンドで作成された文書が次のコマンドの入力になるので、誤りを残したまま進むと、後の文書とコードに引き継がれる。
 
 ## 2.3 ファイルの置き場所
 
-作成される文書は、プロジェクトのフォルダの中に、constitution はプロジェクトに1つ、そのほかは機能ごとのフォルダに分かれて保存される。
+constitution.md はプロジェクトに1つで、そのほかの文書は機能ごとのフォルダに保存される。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/feature-tree-narrow.png 2x">
@@ -35,7 +35,7 @@ Spec Kit では、コマンドを決まった順に1つずつ実行し、その�
 
 <div class="key-message" markdown>
 
-**constitution** を最初に1回作成し、機能ごとに、specify から converge までを順に実行する。コマンドごとに、作成された文書を**人が確認**してから、次に進む。
+**constitution** を最初に1回作成し、機能ごとに specify から converge までを順に実行する。コマンドごとに、作成された文書を**人が確認**してから次に進む。
 
 </div>
 

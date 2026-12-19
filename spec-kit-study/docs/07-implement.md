@@ -1,6 +1,6 @@
 # 7. tasks、implement、converge
 
-tasks で計画をタスクに分解し、implement で実装して、converge で実装と文書の差を確認し、結果が意図と違うときは、文書に戻って直す。
+tasks で分解したタスクを implement で実装し、converge で文書との差を確認して、結果が意図と違うときは文書から直す。
 
 ## 7.1 tasks
 
@@ -25,7 +25,7 @@ tasks で計画をタスクに分解し、implement で実装して、converge �
   <img src="img/test-first.png" alt="例の US1（計測値の読み出し、T009〜T013）のフェーズの中の順序。テストのタスク T009、T010 は、先に作成し、失敗を確認する。その後に、実装のタスク T011〜T013 で実装し、テストの成功を確認する">
 </picture>
 
-implement もこの順に実行するので、テストを実装より先に作成するテスト駆動開発で進められる[^2]。常にこの順で進めたいときは、テスト駆動開発を constitution の原則にする[^3]。
+implement もこの順に実行するので、テスト駆動開発で進められる[^2]。常にテスト駆動開発で進めたいときは、constitution の原則にする[^3]。
 
 ## 7.2 implement
 
@@ -36,22 +36,22 @@ implement もこの順に実行するので、テストを実装より先に作�
   <img src="img/implement-result.png" alt="tasks.md を、AI エージェントが /speckit-implement で読み込み、コードを作成・変更する。src/modbus_client.h と src/modbus_client.c は新規、src/tcp_port.h ほか1ファイルは変更、tests/ の4ファイルは新規、Makefile は変更で、make test は成功した。tasks.md では、T001 から T027 までの完了したタスクに [X] が付く">
 </picture>
 
-大きな機能では、1回の実行で進めるフェーズを指定し、フェーズごとに分けて実装する[^4]。
+大きな機能は、実行するフェーズを指定して、数回に分けて実装する[^4]。
 
 ## 7.3 converge
 
-`/speckit-converge` は、コードを spec.md、plan.md、tasks.md と照合し、実装されていない点を、新しいタスクとして tasks.md に追記する[^1]。
+`/speckit-converge` は、コードを spec.md、plan.md、tasks.md と照合し、実装されていない点を新しいタスクとして tasks.md に追記する[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/converge-loop-narrow.png 2x">
   <img src="img/converge-loop.png" alt="1回目は、implement が27件のタスクを実装し、converge がコードと文書を照合して、不足を1件見つけ、tasks.md に T028 を追記した。2回目は、implement が T028 を実装し、converge が照合して、Converged と報告した。不足がなくなるまで、implement と converge を繰り返す">
 </picture>
 
-例で見つかった不足は、例外応答の後に入力の誤りで失敗すると、前回の例外コードが残ったままになるというもので、単体テストは成功していた。
+例の不足は、設計の文書に書かれた振る舞いの一部で、単体テストでは見つからなかった。
 
 ## 7.4 意図と違う結果
 
-実装の結果が意図と違うときに、どの文書から直すかを判断するコマンドはないので、人が文書とコードを読んで判断する。その文書を直し、それより後は、コマンドをやり直すか、文書を同じように直す[^5]。
+実装の結果が意図と違うときに、どの文書から直すかを判断するコマンドはないので、人が文書とコードを読んで判断する。その文書を直してから、後のコマンドをやり直す[^5]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/rework-narrow.png 2x">

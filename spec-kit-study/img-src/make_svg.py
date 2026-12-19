@@ -674,7 +674,7 @@ def spec_review(n):
         s.arrow(364, 74, 426, 48, TEAL)
         s.arrow(364, 100, 426, 128, TEAL)
         s.label(430, 10, 280, 72, "妥当な前提を置く", "ai", 14.5, sub="Assumptions に書く", subsize=12.5)
-        s.label(430, 96, 280, 72, "判断を人に残す", "amber", 14.5, sub="[NEEDS CLARIFICATION] の印を付ける。最大3つ", subsize=11.5)
+        s.label(430, 96, 280, 72, "判断を人に残す", "amber", 14.5, sub="[NEEDS CLARIFICATION] の印を付ける", subsize=12.5)
         w = chip(s, 482, 190, "人", "navy", 12)
         s.text(482 + w + 8, 190, "この2か所を確認する", 13, False, INK, "start")
     else:
@@ -685,7 +685,7 @@ def spec_review(n):
         s.arrow(160, 132, 110, 162, TEAL)
         s.arrow(240, 132, 290, 162, TEAL)
         s.label(10, 166, 185, 96, "妥当な前提を置く", "ai", 14, sub="Assumptions に書く", subsize=12)
-        s.label(205, 166, 185, 96, "判断を人に残す", "amber", 14, sub=["[NEEDS CLARIFICATION]", "の印を付ける。最大3つ"], subsize=11)
+        s.label(205, 166, 185, 96, "判断を人に残す", "amber", 14, sub=["[NEEDS CLARIFICATION]", "の印を付ける"], subsize=11)
         w = chip(s, 100, 292, "人", "navy", 12)
         s.text(100 + w + 8, 292, "この2か所を確認する", 13, False, INK, "start")
     done(s)
@@ -738,7 +738,7 @@ def plan_io(n):
 PLAN_ROWS = [(0, "specs/001-em300-modbus-client/", "d", "bold", None),
              (1, "spec.md", "f", "dim", None),
              (1, "plan.md", "f", None, "技術的な前提、ファイル構成"),
-             (1, "research.md", "f", None, "設計の判断と、その理由"),
+             (1, "research.md", "f", None, "設計の判断とその理由"),
              (1, "data-model.md", "f", None, "構造体と値の定義"),
              (1, "contracts/", "d", None, None),
              (2, "modbus_client_api.md", "f", None, "公開する関数の仕様"),
@@ -1127,7 +1127,7 @@ def checklist_target(n):
         page(s, 498, 30, 212, 140)
         s.text(510, 50, "修正した FR-010", 13, True, NAVY, "start")
         s.left(510, 78, a, 12.5, False, INK, lh=19, maxw=194)
-        s.text(360, 14, "要件の文が、もれなく、あいまいさなく書かれているかを確認する", 12.5, False, INK)
+        s.text(360, 14, "要件の文を対象に、抜けとあいまいな点を確認する", 12.5, False, INK)
         s.text(482, 190, "人が方針を決め、修正を依頼", 12, False, MUTED)
     else:
         s = new("checklist-target", n, None, (400, 402))
