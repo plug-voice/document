@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="300" fill="#ffffff"/>
+  <rect x="130" y="8" width="140" height="44" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="35.2" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">レビュアー</text>
+  <line x1="150" y1="56" x2="110" y2="126" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <line x1="250" y1="56" x2="290" y2="126" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="118" y="80.2" text-anchor="end" font-size="12" fill="#1c2733">意図と設計</text>
+  <text x="118" y="96.2" text-anchor="end" font-size="12" fill="#1c2733">を確認</text>
+  <text x="282" y="80.2" text-anchor="start" font-size="12" fill="#1c2733">実装を</text>
+  <text x="282" y="96.2" text-anchor="start" font-size="12" fill="#1c2733">確認</text>
+  <rect x="10" y="104" width="380" height="188" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200" y="123.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14304d">プルリクエスト</text>
+  <rect x="22" y="130" width="174" height="150" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="109.0" y="182.9" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">文書</text>
+  <text x="109.0" y="202.7" text-anchor="middle" font-size="12.5" fill="#4a5766">spec.md、</text>
+  <text x="109.0" y="220.2" text-anchor="middle" font-size="12.5" fill="#4a5766">plan.md、</text>
+  <text x="109.0" y="237.7" text-anchor="middle" font-size="12.5" fill="#4a5766">tasks.md など</text>
+  <rect x="204" y="130" width="174" height="150" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="291.0" y="191.6" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">コード</text>
+  <text x="291.0" y="211.4" text-anchor="middle" font-size="12.5" fill="#4a5766">src/、tests/、</text>
+  <text x="291.0" y="228.9" text-anchor="middle" font-size="12.5" fill="#4a5766">Makefile</text>
+</svg>

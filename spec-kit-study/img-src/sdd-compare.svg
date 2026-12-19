@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 236" width="720" height="236" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="236" fill="#ffffff"/>
+  <text x="10" y="20.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">プロンプトから直接実装する</text>
+  <rect x="10" y="30" width="76" height="52" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="48.0" y="61.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">人</text>
+  <line x1="90" y1="56" x2="164" y2="56" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="127" y="48.0" text-anchor="middle" font-size="11.5" fill="#1c2733">プロンプト</text>
+  <rect x="168" y="30" width="134" height="52" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="235.0" y="61.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <path d="M640 32 H698 L710 44 V80 H640 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M698 32 V44 H710" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="675.0" y="60.9" text-anchor="middle" font-size="14" fill="#1c2733">コード</text>
+  <text x="10" y="124.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">仕様駆動開発</text>
+  <rect x="10" y="134" width="76" height="52" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="48.0" y="165.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">人</text>
+  <line x1="90" y1="160" x2="164" y2="160" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="127" y="152.0" text-anchor="middle" font-size="11.5" fill="#1c2733">プロンプト</text>
+  <rect x="168" y="134" width="134" height="52" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="235.0" y="165.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <path d="M640 136 H698 L710 148 V184 H640 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M698 136 V148 H710" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="675.0" y="164.9" text-anchor="middle" font-size="14" fill="#1c2733">コード</text>
+  <line x1="306" y1="56" x2="636" y2="56" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="10" y1="100" x2="710" y2="100" stroke="#d5dde6" stroke-width="1"/>
+  <line x1="306" y1="160" x2="336" y2="160" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M340 134 H408 L420 146 V186 H340 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M408 134 V146 H420" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="380.0" y="157.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">仕様</text>
+  <text x="380.0" y="174.7" text-anchor="middle" font-size="12" fill="#4a5766">何を、なぜ</text>
+  <line x1="423" y1="160" x2="437" y2="160" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M440 134 H508 L520 146 V186 H440 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M508 134 V146 H520" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="480.0" y="157.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">計画</text>
+  <text x="480.0" y="174.7" text-anchor="middle" font-size="12" fill="#4a5766">実現方法</text>
+  <line x1="523" y1="160" x2="537" y2="160" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M540 134 H608 L620 146 V186 H540 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M608 134 V146 H620" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="580.0" y="157.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">タスク</text>
+  <text x="580.0" y="174.7" text-anchor="middle" font-size="12" fill="#4a5766">作業の分解</text>
+  <line x1="623" y1="160" x2="637" y2="160" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M340 194 v8 h280 v-8" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="480" y="224.6" text-anchor="middle" font-size="13" fill="#1c2733">実装の前にファイルとして作成し、人が確認する</text>
+</svg>

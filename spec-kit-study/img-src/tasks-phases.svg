@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 150" width="720" height="150" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="150" fill="#ffffff"/>
+  <path d="M248 34 v-8 h342 v8" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="419" y="18.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">ユーザーストーリーごとに1フェーズ</text>
+  <rect x="10" y="44" width="104" height="96" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="62" y="66.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">Setup</text>
+  <text x="62" y="96.2" text-anchor="middle" font-size="12" fill="#1c2733">下準備</text>
+  <text x="62" y="129.8" text-anchor="middle" font-size="11" fill="#4a5766">T001〜T005</text>
+  <line x1="116" y1="92" x2="127" y2="92" stroke="#4a5766" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <rect x="129" y="44" width="104" height="96" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="181" y="66.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">Foundational</text>
+  <text x="181" y="96.2" text-anchor="middle" font-size="12" fill="#1c2733">全体の前提</text>
+  <text x="181" y="129.8" text-anchor="middle" font-size="11" fill="#4a5766">T006〜T008</text>
+  <line x1="235" y1="92" x2="246" y2="92" stroke="#4a5766" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <rect x="248" y="44" width="104" height="96" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="300" y="66.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">US1</text>
+  <text x="300" y="88.2" text-anchor="middle" font-size="12" fill="#1c2733">計測値の</text>
+  <text x="300" y="104.2" text-anchor="middle" font-size="12" fill="#1c2733">読み出し</text>
+  <text x="300" y="129.8" text-anchor="middle" font-size="11" fill="#4a5766">T009〜T013</text>
+  <line x1="354" y1="92" x2="365" y2="92" stroke="#4a5766" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <rect x="367" y="44" width="104" height="96" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="419" y="66.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">US2</text>
+  <text x="419" y="88.2" text-anchor="middle" font-size="12" fill="#1c2733">計測周期の</text>
+  <text x="419" y="104.2" text-anchor="middle" font-size="12" fill="#1c2733">読み書き</text>
+  <text x="419" y="129.8" text-anchor="middle" font-size="11" fill="#4a5766">T014〜T018</text>
+  <line x1="473" y1="92" x2="484" y2="92" stroke="#4a5766" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <rect x="486" y="44" width="104" height="96" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="538" y="66.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">US3</text>
+  <text x="538" y="88.2" text-anchor="middle" font-size="12" fill="#1c2733">失敗の原因の</text>
+  <text x="538" y="104.2" text-anchor="middle" font-size="12" fill="#1c2733">区別</text>
+  <text x="538" y="129.8" text-anchor="middle" font-size="11" fill="#4a5766">T019〜T023</text>
+  <line x1="592" y1="92" x2="603" y2="92" stroke="#4a5766" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <rect x="605" y="44" width="104" height="96" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="657" y="66.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">Polish</text>
+  <text x="657" y="96.2" text-anchor="middle" font-size="12" fill="#1c2733">仕上げ</text>
+  <text x="657" y="129.8" text-anchor="middle" font-size="11" fill="#4a5766">T024〜T027</text>
+</svg>

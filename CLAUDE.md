@@ -459,6 +459,13 @@
 - 仕様は、公式のリポジトリ（github/spec-kit）と公式ドキュメント（github.github.io/spec-kit）の最新版で確かめる。2026年12月の最新版は v1.5.1。更新が速く（約3日に1回のリリース）、2025年の記事と Microsoft Learn の教材の一部は、最新版と合わない（`--ai copilot`、`.github/prompts/`、`/speckit.specify`、ブランチの自動作成、コアの `taskstoissues`）。Copilot では、スキル（`.github/skills/speckit-*/SKILL.md`）として `/speckit-specify` のように呼び出す
 - Spec Kit は、人がコマンドを1つずつ実行し、結果を確認して次に進む使い方が基本。AI 駆動開発（AI エージェントがほぼ自律的に進める）の例として書かない
 - 効果を示す独立した定量データと、組み込み・C 言語での事例は、見つかっていない。「品質が上がる」「効率が上がる」と書かない
+- 例のプロジェクトは `meter-gateway`（電力計の計測値を収集するゲートウェイのファームウェア）。接続先の電力計 EM-300 と、その通信仕様書 `docs/em300-modbus-tcp.md` は、資料のために作成した架空のもの。modbus.org の仕様書は取得できなかった（サイトに拒否された）ので、使っていない
+- 実例の文書とコードは、Spec Kit 1.5.1 を Claude Code で実際に実行して作成した（constitution → specify → clarify → plan → checklist → tasks → analyze → implement → converge → implement → converge）。コマンドの内容は、GitHub Copilot 用に追加されるスキルと同じ。実行し終えたプロジェクトは `spec-kit-study/sample/meter-gateway/` に置き、3.1 からリンクする。`.github/skills/` と `.specify/` は Spec Kit のファイル（MIT License。`sample/LICENSE-spec-kit`）。資料に書いた件数（タスク27件と T028、analyze の指摘12件、checklist 35項目、Clarifications 7件、文書840行、src 496行、tests 926行）は、この実行の結果
+- 3.3 の画面は、サインインしていないデスクトップ版の VS Code 1.151 で撮影した。Copilot CLI 1.0.129 の `copilot skill list` で、9つのスキルが認識されることを確認した。Copilot でコマンドを実行した画面はない
+- 節の構成：1章は仕様駆動開発、Spec Kit、従来の文書との対応。2章はコマンドの順序、人の確認、ファイルの置き場所。3章は例のプロジェクト、インストールと初期化、コマンドの呼び出し。4章は役割、作成。5章は入力と出力、spec.md の構成、確認。6章は入力と出力、作成される文書、Constitution Check、確認。7章は tasks、implement、converge。8章は実行する位置、clarify、checklist、analyze。9章はリポジトリでの管理、プルリクエストでのレビュー、完了後の扱い。10章は文書の量、向く変更
+- 10章の根拠は、例の実測値（文書の行数）と公式ドキュメント。Thoughtworks の Technology Radar（2026年4月）は、補足の枠に書いた。Böckeler の記事（2025年10月）は、当時の版の評価なので使っていない。バグ修正と、アイデアの評価の手順（Spec Kit の拡張機能）は、扱っていない
+- 図の元データは `spec-kit-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render_all.sh` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す。1章は `sdd-compare`、`speckit-parts`、`artifacts`。2章は `flow`、`review`、`feature-tree`。3章は `example`、`init-tree`。4章は `constitution-use`、`constitution-example`。5章は `specify-io`、`spec-structure`、`spec-review`。6章は `plan-io`、`plan-files`、`plan-review`。7章は `tasks-phases`、`implement-result`、`converge-loop`。8章は `gates`、`clarify-qa`、`checklist-target`、`analyze-scope`。9章は `commits`、`pr-review`。10章は `volume`、`fit`
+- リポジトリは `plug-voice/document` に移り、サイトは `https://plug-voice.github.io/document/` で公開されている。`xclang-brain.github.io/document/` は開けない（2026年12月に確認。README のリンクを直した）
 - 事前調査は `reports/GitHub Spec Kit 勉強会 事前調査.md` と `research_notes/GitHub Spec Kit 勉強会 事前調査/`
 
 ## 作業の進め方

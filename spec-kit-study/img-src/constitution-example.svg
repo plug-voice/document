@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" width="720" height="312" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="312" fill="#ffffff"/>
+  <text x="170" y="20.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">README.md の「開発の決まり」</text>
+  <text x="555" y="20.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">constitution.md</text>
+  <rect x="10" y="32" width="320" height="30" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="22" y="51.5" text-anchor="start" font-size="13" fill="#1c2733">C11 で書く。警告はエラーとして扱う</text>
+  <circle cx="365" cy="47" r="8.4" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <rect x="400" y="32" width="310" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="412" y="51.5" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">I. C11 と警告のエラー扱い</text>
+  <rect x="10" y="68" width="320" height="30" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="22" y="87.5" text-anchor="start" font-size="13" fill="#1c2733">動的メモリは使わない</text>
+  <circle cx="365" cy="83" r="8.4" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <rect x="400" y="68" width="310" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="412" y="87.5" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">II. 動的メモリを使わない</text>
+  <rect x="10" y="104" width="320" height="30" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="22" y="123.5" text-anchor="start" font-size="13" fill="#1c2733">整数は固定幅の型を使う</text>
+  <path d="M357.8 111.8 L372.2 126.2 M372.2 111.8 L357.8 126.2" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <rect x="400" y="104" width="310" height="30" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="412" y="123.4" text-anchor="start" font-size="12.5" fill="#4a5766">原則にしない：int の変数が残っている</text>
+  <rect x="10" y="140" width="320" height="30" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="22" y="159.6" text-anchor="start" font-size="13" fill="#1c2733">エラーは戻り値で返す</text>
+  <circle cx="365" cy="155" r="8.4" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <rect x="400" y="140" width="310" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="412" y="159.6" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">III. エラーは戻り値で返す</text>
+  <rect x="10" y="176" width="320" height="30" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="22" y="195.6" text-anchor="start" font-size="13" fill="#1c2733">OS に依存する処理は抽象層の裏に置く</text>
+  <circle cx="365" cy="191" r="8.4" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <rect x="400" y="176" width="310" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="412" y="195.6" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">IV. OS 依存は抽象層の裏に置く</text>
+  <rect x="10" y="212" width="320" height="30" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="22" y="231.6" text-anchor="start" font-size="13" fill="#1c2733">公開関数に単体テストを書く</text>
+  <path d="M357.8 219.8 L372.2 234.2 M372.2 219.8 L357.8 234.2" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <rect x="400" y="212" width="310" height="30" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="412" y="231.4" text-anchor="start" font-size="12.5" fill="#4a5766">原則にしない：テストのない公開関数がある</text>
+  <rect x="10" y="248" width="320" height="30" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="22" y="267.6" text-anchor="start" font-size="13" fill="#1c2733">コメントと文書は日本語で書く</text>
+  <circle cx="365" cy="263" r="8.4" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <rect x="400" y="248" width="310" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="412" y="267.6" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">V. コメントと文書は日本語</text>
+  <circle cx="160" cy="296" r="6.72" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <text x="174" y="300.4" text-anchor="start" font-size="12.5" fill="#1c2733">コードで守られている</text>
+  <path d="M394.24 290.24 L405.76 301.76 M405.76 290.24 L394.24 301.76" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <text x="414" y="300.4" text-anchor="start" font-size="12.5" fill="#1c2733">コードで守られていない</text>
+</svg>

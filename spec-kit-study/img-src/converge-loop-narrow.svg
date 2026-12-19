@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 372" width="400" height="372" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="372" fill="#ffffff"/>
+  <rect x="10" y="8" width="200" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="110.0" y="29.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">implement</text>
+  <text x="110.0" y="47.8" text-anchor="middle" font-size="11.5" fill="#4a5766">27件のタスクを実装</text>
+  <line x1="110" y1="60" x2="110" y2="72" stroke="#4a5766" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <rect x="10" y="74" width="200" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="110.0" y="95.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">converge</text>
+  <text x="110.0" y="113.8" text-anchor="middle" font-size="11.5" fill="#4a5766">コードと文書を照合</text>
+  <line x1="110" y1="126" x2="110" y2="138" stroke="#4a5766" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <line x1="210" y1="99" x2="236" y2="99" stroke="#a3b1bf" stroke-width="1.5"/>
+  <rect x="240" y="89" width="67" height="20" rx="10" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.2"/>
+  <text x="273.4616" y="103.2" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4d0f">不足 1件</text>
+  <text x="314.9232" y="103.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">1回目</text>
+  <path d="M10 140 H198 L210 152 V190 H10 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M198 140 V152 H210" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="110.0" y="162.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">tasks.md</text>
+  <text x="110.0" y="179.7" text-anchor="middle" font-size="12" fill="#4a5766">T028 を追記</text>
+  <line x1="110" y1="192" x2="110" y2="204" stroke="#4a5766" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <rect x="10" y="206" width="200" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="110.0" y="227.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">implement</text>
+  <text x="110.0" y="245.8" text-anchor="middle" font-size="11.5" fill="#4a5766">T028 を実装</text>
+  <line x1="110" y1="258" x2="110" y2="270" stroke="#4a5766" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <rect x="10" y="272" width="200" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="110.0" y="293.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">converge</text>
+  <text x="110.0" y="311.8" text-anchor="middle" font-size="11.5" fill="#4a5766">コードと文書を照合</text>
+  <line x1="210" y1="297" x2="236" y2="297" stroke="#a3b1bf" stroke-width="1.5"/>
+  <rect x="240" y="287" width="78" height="20" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="279.1472" y="301.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">Converged</text>
+  <text x="326.2944" y="301.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">2回目</text>
+  <text x="200" y="345.9" text-anchor="middle" font-size="12.5" fill="#1c2733">不足がなくなるまで、</text>
+  <text x="200" y="362.9" text-anchor="middle" font-size="12.5" fill="#1c2733">implement と converge を繰り返す</text>
+</svg>

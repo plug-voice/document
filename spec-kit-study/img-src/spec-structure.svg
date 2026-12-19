@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 272" width="720" height="272" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="272" fill="#ffffff"/>
+  <path d="M10 8 H694 L710 24 V264 H10 Z" fill="#ffffff" stroke="#14304d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M694 8 V24 H710" fill="none" stroke="#14304d" stroke-width="2"/>
+  <text x="28" y="35.6" text-anchor="start" font-size="16" font-weight="700" fill="#14304d">spec.md</text>
+  <text x="142" y="60.2" text-anchor="middle" font-size="12" font-weight="700" fill="#4a5766">節</text>
+  <text x="350" y="60.2" text-anchor="middle" font-size="12" font-weight="700" fill="#4a5766">内容</text>
+  <text x="570" y="60.2" text-anchor="middle" font-size="12" font-weight="700" fill="#4a5766">例</text>
+  <rect x="24" y="70" width="236" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="142.0" y="94.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">User Scenarios & Testing</text>
+  <text x="350" y="86.0" text-anchor="middle" font-size="13" fill="#1c2733">ユーザーストーリーと</text>
+  <text x="350" y="103.0" text-anchor="middle" font-size="13" fill="#1c2733">受け入れシナリオ</text>
+  <text x="450" y="94.2" text-anchor="start" font-size="12" fill="#4a5766">US1 計測値の読み出し（P1）</text>
+  <rect x="24" y="117" width="236" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="142.0" y="141.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">Requirements</text>
+  <text x="350" y="141.6" text-anchor="middle" font-size="13" fill="#1c2733">機能要件</text>
+  <text x="450" y="133.2" text-anchor="start" font-size="12" fill="#4a5766">FR-004 有効電力を 1 W の分解能で、</text>
+  <text x="450" y="149.2" text-anchor="start" font-size="12" fill="#4a5766">負の値を含めて読み出せる</text>
+  <rect x="24" y="164" width="236" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="142.0" y="188.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">Success Criteria</text>
+  <text x="350" y="188.6" text-anchor="middle" font-size="13" fill="#1c2733">成功基準</text>
+  <text x="450" y="180.2" text-anchor="start" font-size="12" fill="#4a5766">SC-002 書き込んだ計測周期を</text>
+  <text x="450" y="196.2" text-anchor="start" font-size="12" fill="#4a5766">読み戻すと一致する</text>
+  <rect x="24" y="211" width="236" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="142.0" y="235.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">Assumptions</text>
+  <text x="350" y="227.1" text-anchor="middle" font-size="13" fill="#1c2733">AI エージェントが</text>
+  <text x="350" y="244.1" text-anchor="middle" font-size="13" fill="#1c2733">置いた前提</text>
+  <text x="450" y="235.2" text-anchor="start" font-size="12" fill="#4a5766">対象の EM-300 は1台</text>
+</svg>

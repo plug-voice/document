@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 474" width="400" height="474" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="474" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="150" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="200" y="30.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">照合する文書</text>
+  <path d="M140 40 H248 L260 52 V80 H140 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M248 40 V52 H260" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="200.0" y="64.9" text-anchor="middle" font-size="14" fill="#1c2733">spec.md</text>
+  <path d="M40 106 H148 L160 118 V146 H40 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M148 106 V118 H160" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="100.0" y="130.9" text-anchor="middle" font-size="14" fill="#1c2733">plan.md</text>
+  <path d="M240 106 H348 L360 118 V146 H240 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M348 106 V118 H360" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="300.0" y="130.9" text-anchor="middle" font-size="14" fill="#1c2733">tasks.md</text>
+  <line x1="170" y1="84" x2="126" y2="102" stroke="#4a5766" stroke-width="2"/>
+  <line x1="230" y1="84" x2="274" y2="102" stroke="#4a5766" stroke-width="2"/>
+  <line x1="164" y1="126" x2="236" y2="126" stroke="#4a5766" stroke-width="2"/>
+  <text x="200" y="104.2" text-anchor="middle" font-size="12" fill="#1c2733">矛盾と抜け</text>
+  <line x1="200" y1="162" x2="200" y2="186" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="110" y="190" width="180" height="58" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="214.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <text x="200.0" y="234.3" text-anchor="middle" font-size="12" fill="#4a5766">/speckit-analyze</text>
+  <text x="302" y="215.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">ファイルは</text>
+  <text x="302" y="231.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">変更しない</text>
+  <line x1="200" y1="252" x2="200" y2="276" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M10 280 H374 L390 296 V466 H10 Z" fill="#ffffff" stroke="#14304d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M374 280 V296 H390" fill="none" stroke="#14304d" stroke-width="2"/>
+  <text x="24" y="304.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">分析のレポート</text>
+  <text x="24" y="330.6" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">指摘 12件（HIGH 1、MEDIUM 5、LOW 6）</text>
+  <text x="24" y="360.2" text-anchor="start" font-size="12" font-weight="700" fill="#1c2733">F1（HIGH）</text>
+  <text x="24" y="380.0" text-anchor="start" font-size="11.5" fill="#1c2733">T008 が、後の T011 で作成する関数を使っている</text>
+  <text x="24" y="414.2" text-anchor="start" font-size="12" font-weight="700" fill="#1c2733">F5（MEDIUM）</text>
+  <text x="24" y="434.0" text-anchor="start" font-size="11.5" fill="#1c2733">応答の長さの上限が、plan.md と data-model.md で違う</text>
+</svg>

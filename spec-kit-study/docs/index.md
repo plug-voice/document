@@ -1,0 +1,29 @@
+---
+hide:
+  - toc
+---
+
+<div class="hero" markdown>
+
+# GitHub Spec Kit 勉強会
+
+</div>
+
+## 目次
+
+<div class="agenda" markdown>
+
+| 章 | 内容 |
+| --- | --- |
+| [1. 仕様駆動開発と Spec Kit](01-sdd.md) | 仕様駆動開発、Spec Kit、従来の文書との対応 |
+| [2. 全体の流れ](02-flow.md) | コマンドの順序、人の確認、ファイルの置き場所 |
+| [3. 導入](03-setup.md) | 例のプロジェクト、インストールと初期化、コマンドの呼び出し |
+| [4. constitution](04-constitution.md) | 役割、作成 |
+| [5. specify](05-specify.md) | 入力と出力、spec.md の構成、確認 |
+| [6. plan](06-plan.md) | 入力と出力、作成される文書、Constitution Check、確認 |
+| [7. tasks、implement、converge](07-implement.md) | tasks、implement、converge |
+| [8. clarify、checklist、analyze](08-quality.md) | 実行する位置、clarify、checklist、analyze |
+| [9. チームでの運用](09-team.md) | リポジトリでの管理、プルリクエストでのレビュー、完了後の扱い |
+| [10. 使いどころ](10-usage.md) | 文書の量、向く変更 |
+
+</div>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 386" width="720" height="386" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="386" fill="#ffffff"/>
+  <text x="44" y="20.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">コミット</text>
+  <text x="380" y="20.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">変更されたファイル</text>
+  <line x1="24" y1="40" x2="24" y2="337" stroke="#a3b1bf" stroke-width="2"/>
+  <circle cx="24" cy="40" r="6" fill="#0b7a75"/>
+  <text x="44" y="44.7" text-anchor="start" font-size="13.5" fill="#1c2733">Spec Kit を導入</text>
+  <text x="380" y="44.4" text-anchor="start" font-size="12.5" fill="#4a5766">.github/skills/、.specify/</text>
+  <circle cx="24" cy="67" r="6" fill="#0b7a75"/>
+  <text x="44" y="71.7" text-anchor="start" font-size="13.5" fill="#1c2733">constitution を作成</text>
+  <text x="380" y="71.4" text-anchor="start" font-size="12.5" fill="#4a5766">constitution.md</text>
+  <circle cx="24" cy="94" r="6" fill="#0b7a75"/>
+  <text x="44" y="98.7" text-anchor="start" font-size="13.5" fill="#1c2733">spec を作成</text>
+  <text x="380" y="98.4" text-anchor="start" font-size="12.5" fill="#4a5766">spec.md、checklists/requirements.md</text>
+  <circle cx="24" cy="121" r="6" fill="#0b7a75"/>
+  <text x="44" y="125.7" text-anchor="start" font-size="13.5" fill="#1c2733">clarify の回答を spec に反映</text>
+  <text x="380" y="125.4" text-anchor="start" font-size="12.5" fill="#4a5766">spec.md</text>
+  <circle cx="24" cy="148" r="6" fill="#0b7a75"/>
+  <text x="44" y="152.7" text-anchor="start" font-size="13.5" fill="#1c2733">plan を作成</text>
+  <text x="380" y="152.4" text-anchor="start" font-size="12.5" fill="#4a5766">plan.md、research.md など5ファイル</text>
+  <circle cx="24" cy="175" r="6" fill="#0b7a75"/>
+  <text x="44" y="179.7" text-anchor="start" font-size="13.5" fill="#1c2733">checklist を作成</text>
+  <text x="380" y="179.4" text-anchor="start" font-size="12.5" fill="#4a5766">checklists/communication-errors.md</text>
+  <circle cx="24" cy="202" r="6" fill="#0b7a75"/>
+  <text x="44" y="206.7" text-anchor="start" font-size="13.5" fill="#1c2733">checklist の指摘を spec と plan に反映</text>
+  <text x="380" y="206.4" text-anchor="start" font-size="12.5" fill="#4a5766">spec.md、plan.md など7ファイル</text>
+  <circle cx="24" cy="229" r="6" fill="#0b7a75"/>
+  <text x="44" y="233.7" text-anchor="start" font-size="13.5" fill="#1c2733">tasks を作成</text>
+  <text x="380" y="233.4" text-anchor="start" font-size="12.5" fill="#4a5766">tasks.md</text>
+  <circle cx="24" cy="256" r="6" fill="#0b7a75"/>
+  <text x="44" y="260.7" text-anchor="start" font-size="13.5" fill="#1c2733">analyze の指摘を反映</text>
+  <text x="380" y="260.4" text-anchor="start" font-size="12.5" fill="#4a5766">tasks.md、plan.md など5ファイル</text>
+  <circle cx="24" cy="283" r="6" fill="#14304d"/>
+  <text x="44" y="287.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">Modbus TCP クライアントを実装</text>
+  <text x="380" y="287.4" text-anchor="start" font-size="12.5" fill="#4a5766">src/、tests/、Makefile、tasks.md</text>
+  <circle cx="24" cy="310" r="6" fill="#0b7a75"/>
+  <text x="44" y="314.7" text-anchor="start" font-size="13.5" fill="#1c2733">converge が T028 を追記</text>
+  <text x="380" y="314.4" text-anchor="start" font-size="12.5" fill="#4a5766">tasks.md</text>
+  <circle cx="24" cy="337" r="6" fill="#14304d"/>
+  <text x="44" y="341.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">T028 を実装</text>
+  <text x="380" y="341.4" text-anchor="start" font-size="12.5" fill="#4a5766">src/、tests/、tasks.md</text>
+  <circle cx="200" cy="370" r="6" fill="#0b7a75"/>
+  <text x="214" y="374.4" text-anchor="start" font-size="12.5" fill="#1c2733">文書の変更</text>
+  <circle cx="360" cy="370" r="6" fill="#14304d"/>
+  <text x="374" y="374.4" text-anchor="start" font-size="12.5" fill="#1c2733">コードの変更</text>
+</svg>

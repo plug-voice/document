@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 262" width="400" height="262" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="262" fill="#ffffff"/>
+  <text x="70" y="20.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">従来の開発</text>
+  <text x="275" y="20.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">Spec Kit</text>
+  <rect x="10" y="32" width="120" height="52" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="70.0" y="63.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">要件</text>
+  <line x1="130" y1="58" x2="160" y2="58" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M160 32 H378 L390 44 V84 H160 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M378 32 V44 H390" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="275.0" y="55.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">spec.md</text>
+  <text x="275.0" y="73.8" text-anchor="middle" font-size="13" fill="#4a5766">何を、なぜ作るか</text>
+  <rect x="10" y="96" width="120" height="52" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="70.0" y="127.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">設計</text>
+  <line x1="130" y1="122" x2="160" y2="122" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M160 96 H378 L390 108 V148 H160 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M378 96 V108 H390" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="275.0" y="119.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">plan.md</text>
+  <text x="275.0" y="137.8" text-anchor="middle" font-size="13" fill="#4a5766">どう実現するか</text>
+  <rect x="10" y="160" width="120" height="52" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="70.0" y="191.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">実装タスク</text>
+  <line x1="130" y1="186" x2="160" y2="186" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M160 160 H378 L390 172 V212 H160 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M378 160 V172 H390" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="275.0" y="183.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">tasks.md</text>
+  <text x="275.0" y="201.8" text-anchor="middle" font-size="13" fill="#4a5766">どの順に作業するか</text>
+  <path d="M160 220 v8 h230 v-8" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="275" y="248.4" text-anchor="middle" font-size="12.5" fill="#1c2733">機能追加ごとに、1組を作成する</text>
+</svg>
