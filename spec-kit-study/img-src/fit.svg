@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 176" width="720" height="176" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="176" fill="#ffffff"/>
+  <rect x="10" y="8" width="300" height="160" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <path d="M26.8 24.8 L41.2 39.2 M41.2 24.8 L26.8 39.2" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <text x="52" y="37.2" text-anchor="start" font-size="15" font-weight="700" fill="#1c2733">向かない変更</text>
+  <text x="34" y="72.7" text-anchor="start" font-size="13.5" fill="#1c2733">・1つのファイルで済む小さな修正</text>
+  <text x="34" y="102.7" text-anchor="start" font-size="13.5" fill="#1c2733">・バグ修正</text>
+  <rect x="330" y="8" width="380" height="160" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <circle cx="354" cy="32" r="8.4" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <text x="372" y="37.2" text-anchor="start" font-size="15" font-weight="700" fill="#0b5f5b">向く変更</text>
+  <text x="354" y="72.7" text-anchor="start" font-size="13.5" fill="#1c2733">・複数のファイルにまたがる機能追加</text>
+  <text x="354" y="102.7" text-anchor="start" font-size="13.5" fill="#1c2733">・プロトコル仕様書など、外部の仕様に基づく機能</text>
+  <text x="354" y="132.7" text-anchor="start" font-size="13.5" fill="#1c2733">・異常時の振る舞いを、実装の前に決めたい機能</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 372" width="400" height="372" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="372" fill="#ffffff"/>
+  <path d="M10 8 H374 L390 24 V364 H10 Z" fill="#ffffff" stroke="#14304d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M374 8 V24 H390" fill="none" stroke="#14304d" stroke-width="2"/>
+  <text x="26" y="35.6" text-anchor="start" font-size="16" font-weight="700" fill="#14304d">spec.md</text>
+  <rect x="22" y="48" width="356" height="70" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="34" y="68.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">User Scenarios & Testing</text>
+  <text x="34" y="87.4" text-anchor="start" font-size="12.5" fill="#1c2733">ユーザーストーリーと受け入れシナリオ</text>
+  <text x="34" y="105.7" text-anchor="start" font-size="10.5" fill="#4a5766">例：US1 計測値の読み出し（P1）</text>
+  <rect x="22" y="126" width="356" height="70" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="34" y="146.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">Requirements</text>
+  <text x="34" y="165.4" text-anchor="start" font-size="12.5" fill="#1c2733">機能要件</text>
+  <text x="34" y="183.7" text-anchor="start" font-size="10.5" fill="#4a5766">例：FR-004 有効電力を 1 W の分解能で、負の値を含めて読み出せる</text>
+  <rect x="22" y="204" width="356" height="70" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="34" y="224.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">Success Criteria</text>
+  <text x="34" y="243.4" text-anchor="start" font-size="12.5" fill="#1c2733">成功基準</text>
+  <text x="34" y="261.7" text-anchor="start" font-size="10.5" fill="#4a5766">例：SC-002 書き込んだ計測周期を読み戻すと一致する</text>
+  <rect x="22" y="282" width="356" height="70" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="34" y="302.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">Assumptions</text>
+  <text x="34" y="321.4" text-anchor="start" font-size="12.5" fill="#1c2733">AI エージェントが置いた前提</text>
+  <text x="34" y="339.7" text-anchor="start" font-size="10.5" fill="#4a5766">例：対象の EM-300 は1台</text>
+</svg>

@@ -1,0 +1,56 @@
+site_name: GitHub Spec Kit 勉強会
+use_directory_urls: false
+theme:
+  name: material
+  language: ja
+  font:
+    text: Noto Sans JP
+    code: Roboto Mono
+  icon:
+    logo: material/file-document-check-outline
+  palette:
+    # 色は docs/stylesheets/extra.css で指定する
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+plugins: []
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.keys
+  - footnotes
+nav:
+  - 概要: index.md
+  - 1. 仕様駆動開発と Spec Kit: 01-sdd.md
+  - 2. 全体の流れ: 02-flow.md
+  - 3. 導入: 03-setup.md
+  - 4. constitution: 04-constitution.md
+  - 5. specify: 05-specify.md
+  - 6. plan: 06-plan.md
+  - 7. tasks、implement、converge: 07-implement.md
+  - 8. clarify、checklist、analyze: 08-quality.md
+  - 9. チームでの運用: 09-team.md
+  - 10. 使いどころ: 10-usage.md

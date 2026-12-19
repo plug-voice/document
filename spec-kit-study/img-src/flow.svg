@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="720" height="232" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="232" fill="#ffffff"/>
+  <text x="71" y="44.2" text-anchor="middle" font-size="12" font-weight="700" fill="#4a5766">プロジェクトごとに1回</text>
+  <rect x="10" y="58" width="122" height="62" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="71.0" y="85.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">constitution</text>
+  <text x="71.0" y="103.8" text-anchor="middle" font-size="11.5" fill="#4a5766">プロジェクトの原則</text>
+  <line x1="71" y1="120" x2="71" y2="150" stroke="#a3b1bf" stroke-width="1.5"/>
+  <path d="M14 150 H116 L128 162 V186 H14 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M116 150 V162 H128" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="71.0" y="172.2" text-anchor="middle" font-size="12" fill="#1c2733">constitution.md</text>
+  <rect x="148" y="22" width="562" height="200" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="429" y="44.2" text-anchor="middle" font-size="12" font-weight="700" fill="#4a5766">機能ごとに繰り返す</text>
+  <line x1="134" y1="89" x2="156" y2="89" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="160" y="58" width="92" height="62" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="206.0" y="85.4" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">specify</text>
+  <text x="206.0" y="103.6" text-anchor="middle" font-size="11" fill="#4a5766">何を、なぜ</text>
+  <line x1="254" y1="89" x2="270" y2="89" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="206" y1="120" x2="206" y2="150" stroke="#a3b1bf" stroke-width="1.5"/>
+  <path d="M160 150 H240 L252 162 V186 H160 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M240 150 V162 H252" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="206.0" y="172.4" text-anchor="middle" font-size="12.5" fill="#1c2733">spec.md</text>
+  <rect x="272" y="58" width="92" height="62" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="318.0" y="85.4" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">plan</text>
+  <text x="318.0" y="103.6" text-anchor="middle" font-size="11" fill="#4a5766">実現方法</text>
+  <line x1="366" y1="89" x2="382" y2="89" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="318" y1="120" x2="318" y2="150" stroke="#a3b1bf" stroke-width="1.5"/>
+  <path d="M272 150 H352 L364 162 V186 H272 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M352 150 V162 H364" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="318.0" y="172.4" text-anchor="middle" font-size="12.5" fill="#1c2733">plan.md</text>
+  <rect x="384" y="58" width="92" height="62" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="430.0" y="85.4" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">tasks</text>
+  <text x="430.0" y="103.6" text-anchor="middle" font-size="11" fill="#4a5766">タスクに分解</text>
+  <line x1="478" y1="89" x2="494" y2="89" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="430" y1="120" x2="430" y2="150" stroke="#a3b1bf" stroke-width="1.5"/>
+  <path d="M384 150 H464 L476 162 V186 H384 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M464 150 V162 H476" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="430.0" y="172.4" text-anchor="middle" font-size="12.5" fill="#1c2733">tasks.md</text>
+  <rect x="496" y="58" width="92" height="62" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="542.0" y="85.4" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">implement</text>
+  <text x="542.0" y="103.6" text-anchor="middle" font-size="11" fill="#4a5766">タスクを実装</text>
+  <line x1="590" y1="89" x2="606" y2="89" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="542" y1="120" x2="542" y2="150" stroke="#a3b1bf" stroke-width="1.5"/>
+  <path d="M496 150 H576 L588 162 V186 H496 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M576 150 V162 H588" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="542.0" y="172.4" text-anchor="middle" font-size="12.5" fill="#1c2733">コード</text>
+  <rect x="608" y="58" width="92" height="62" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="654.0" y="85.4" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">converge</text>
+  <text x="654.0" y="103.6" text-anchor="middle" font-size="11" fill="#4a5766">仕様との差分</text>
+  <text x="654" y="164.7" text-anchor="middle" font-size="10.5" fill="#4a5766">不足のタスクを</text>
+  <text x="654" y="178.7" text-anchor="middle" font-size="10.5" fill="#4a5766">tasks.md に追記</text>
+  <text x="429" y="210.4" text-anchor="middle" font-size="12.5" fill="#1c2733">コマンドごとに、ファイルが作成される</text>
+</svg>

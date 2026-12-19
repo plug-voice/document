@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 342" width="400" height="342" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="342" fill="#ffffff"/>
+  <path d="M10 16 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="31" y="26.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">specs/001-em300-modbus-client/</text>
+  <line x1="17" y1="31" x2="17" y2="52" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="17" y1="52" x2="27" y2="52" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M32 45 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="51" y="56.7" text-anchor="start" font-size="13.5" fill="#4a5766">spec.md</text>
+  <line x1="17" y1="31" x2="17" y2="82" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="17" y1="82" x2="27" y2="82" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M32 75 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="51" y="86.7" text-anchor="start" font-size="13.5" fill="#1c2733">plan.md</text>
+  <text x="51" y="104.0" text-anchor="start" font-size="11.5" fill="#4a5766">技術的な前提、ファイル構成</text>
+  <line x1="17" y1="31" x2="17" y2="128" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="17" y1="128" x2="27" y2="128" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M32 121 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="51" y="132.7" text-anchor="start" font-size="13.5" fill="#1c2733">research.md</text>
+  <text x="51" y="150.0" text-anchor="start" font-size="11.5" fill="#4a5766">設計の判断と、その理由</text>
+  <line x1="17" y1="31" x2="17" y2="174" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="17" y1="174" x2="27" y2="174" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M32 167 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="51" y="178.7" text-anchor="start" font-size="13.5" fill="#1c2733">data-model.md</text>
+  <text x="51" y="196.0" text-anchor="start" font-size="11.5" fill="#4a5766">構造体と値の定義</text>
+  <line x1="17" y1="31" x2="17" y2="220" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="17" y1="220" x2="27" y2="220" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M30 214 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="51" y="224.7" text-anchor="start" font-size="13.5" fill="#1c2733">contracts/</text>
+  <line x1="37" y1="229" x2="37" y2="250" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="37" y1="250" x2="47" y2="250" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M52 243 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="71" y="254.7" text-anchor="start" font-size="13.5" fill="#1c2733">modbus_client_api.md</text>
+  <text x="71" y="272.0" text-anchor="start" font-size="11.5" fill="#4a5766">公開する関数の仕様</text>
+  <line x1="17" y1="31" x2="17" y2="296" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="17" y1="296" x2="27" y2="296" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M32 289 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="51" y="300.7" text-anchor="start" font-size="13.5" fill="#1c2733">quickstart.md</text>
+  <text x="51" y="318.0" text-anchor="start" font-size="11.5" fill="#4a5766">動作確認の手順</text>
+</svg>

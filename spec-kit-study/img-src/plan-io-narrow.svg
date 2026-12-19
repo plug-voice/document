@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="500" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="96" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="24" y="28.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">人のプロンプト（実現方法）</text>
+  <text x="24" y="47.7" text-anchor="start" font-size="13" fill="#1c2733">既存の tcp_port.h の抽象層の上に、</text>
+  <text x="24" y="66.5" text-anchor="start" font-size="13" fill="#1c2733">src/modbus_client.h と .c として</text>
+  <text x="24" y="85.4" text-anchor="start" font-size="13" fill="#1c2733">実装する。…</text>
+  <path d="M10 114 H182 L194 126 V156 H10 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M182 114 V126 H194" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="102.0" y="139.7" text-anchor="middle" font-size="13.5" fill="#1c2733">spec.md</text>
+  <path d="M206 114 H378 L390 126 V156 H206 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M378 114 V126 H390" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="298.0" y="139.6" text-anchor="middle" font-size="13" fill="#1c2733">constitution.md</text>
+  <path d="M10 166 H378 L390 178 V216 H10 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M378 166 V178 H390" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="200.0" y="188.3" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">既存のコード</text>
+  <text x="200.0" y="205.2" text-anchor="middle" font-size="11.5" fill="#4a5766">src/tcp_port.h、Makefile など</text>
+  <line x1="200" y1="220" x2="200" y2="252" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="210" y="240.2" text-anchor="start" font-size="12" fill="#1c2733">読み込む</text>
+  <rect x="110" y="256" width="180" height="58" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="280.6" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI エージェント</text>
+  <text x="200.0" y="300.5" text-anchor="middle" font-size="12.5" fill="#4a5766">/speckit-plan</text>
+  <line x1="200" y1="318" x2="200" y2="346" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="210" y="336.2" text-anchor="start" font-size="12" fill="#0b5f5b">作成</text>
+  <rect x="10" y="350" width="380" height="142" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="200" y="370.0" text-anchor="middle" font-size="11.5" fill="#4a5766">specs/001-em300-modbus-client/</text>
+  <path d="M22 380 H126 L138 392 V424 H22 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M126 380 V392 H138" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="80.0" y="406.4" text-anchor="middle" font-size="12.5" fill="#1c2733">plan.md</text>
+  <path d="M142 380 H246 L258 392 V424 H142 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M246 380 V392 H258" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="200.0" y="406.4" text-anchor="middle" font-size="12.5" fill="#1c2733">research.md</text>
+  <path d="M262 380 H366 L378 392 V424 H262 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M366 380 V392 H378" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="320.0" y="406.4" text-anchor="middle" font-size="12.5" fill="#1c2733">data-model.md</text>
+  <path d="M82 436 H186 L198 448 V480 H82 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M186 436 V448 H198" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="140.0" y="462.4" text-anchor="middle" font-size="12.5" fill="#1c2733">contracts/</text>
+  <path d="M202 436 H306 L318 448 V480 H202 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M306 436 V448 H318" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="260.0" y="462.4" text-anchor="middle" font-size="12.5" fill="#1c2733">quickstart.md</text>
+</svg>

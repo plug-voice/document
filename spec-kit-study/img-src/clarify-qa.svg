@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226" width="720" height="226" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="226" fill="#ffffff"/>
+  <path d="M10 30 H190 L206 46 V162 H10 Z" fill="#ffffff" stroke="#14304d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M190 30 V46 H206" fill="none" stroke="#14304d" stroke-width="2"/>
+  <text x="22" y="54.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">spec.md</text>
+  <text x="22" y="80.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">Assumptions</text>
+  <text x="22" y="102.4" text-anchor="start" font-size="12.5" fill="#1c2733">無応答の待ち時間は、</text>
+  <text x="22" y="121.4" text-anchor="start" font-size="12.5" fill="#1c2733">仕様の 200 ms に余裕を</text>
+  <text x="22" y="140.4" text-anchor="start" font-size="12.5" fill="#1c2733">加えた固定値とする</text>
+  <line x1="210" y1="96" x2="240" y2="96" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="244" y="8" width="232" height="150" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="258" y="30.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b5f5b">AI エージェントの質問</text>
+  <text x="258" y="54.4" text-anchor="start" font-size="12.5" fill="#1c2733">応答がないと判断するまでの</text>
+  <text x="258" y="72.4" text-anchor="start" font-size="12.5" fill="#1c2733">待ち時間は、何ミリ秒にしますか？</text>
+  <text x="258" y="98.4" text-anchor="start" font-size="12.5" fill="#1c2733">A　300 ms</text>
+  <text x="258" y="117.4" text-anchor="start" font-size="12.5" fill="#1c2733">B　500 ms（推奨）</text>
+  <text x="258" y="136.4" text-anchor="start" font-size="12.5" fill="#1c2733">C　1000 ms</text>
+  <line x1="330" y1="162" x2="330" y2="184" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="390" y1="184" x2="390" y2="162" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <rect x="290" y="188" width="140" height="32" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="360.0" y="208.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">人の回答：B</text>
+  <line x1="480" y1="96" x2="510" y2="96" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M514 30 H694 L710 46 V162 H514 Z" fill="#ffffff" stroke="#14304d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M694 30 V46 H710" fill="none" stroke="#14304d" stroke-width="2"/>
+  <text x="526" y="54.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">spec.md</text>
+  <text x="526" y="80.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">Assumptions</text>
+  <text x="526" y="102.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b5f5b">無応答の待ち時間は、</text>
+  <text x="526" y="121.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b5f5b">500 ms の固定値とする</text>
+  <text x="612" y="184.2" text-anchor="middle" font-size="12" fill="#4a5766">回答が反映される</text>
+  <text x="108" y="184.2" text-anchor="middle" font-size="12" fill="#4a5766">clarify の前</text>
+</svg>
