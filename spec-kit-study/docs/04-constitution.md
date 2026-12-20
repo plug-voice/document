@@ -55,6 +55,6 @@ constitution には、**すでに守っている原則**か、採用を決めた
 
 [^1]: [Spec-Driven Development Quickstart（Spec Kit Documentation）](https://github.github.io/spec-kit/quickstart.html)
 [^2]: [Use custom instructions in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/custom-instructions)
-[^3]: カスタム指示のファイルを更新するのは、追加で導入する拡張機能 agent-context だけである。[Coding Agent Context Extension（github/spec-kit）](https://github.com/github/spec-kit/blob/main/extensions/agent-context/README.md)
+[^3]: カスタム指示のファイルを更新するのは、追加で導入する拡張機能 agent-context だけである（10.2）。[Coding Agent Context Extension（github/spec-kit）](https://github.com/github/spec-kit/blob/main/extensions/agent-context/README.md)
 [^4]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html)
 [^5]: 公式ドキュメントが、文書の言語を変える手段として挙げているのは、テンプレートとコマンドを差し替えるプリセットである。[How to adapt Spec Kit to your way of working（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/customization.html)

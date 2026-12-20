@@ -587,6 +587,74 @@ def init_tree(n):
     done(s)
 
 
+def share_clone(n):
+    # 初期化で追加されたファイルをコミットして共有すると、clone した人は、インストールも初期化もせずにコマンドを使える
+    lanes = ["導入する人の PC", "GitHub のリポジトリ", "ほかの人の PC"]
+    W = 720 if not n else 400
+    s = new("share-clone", n, (720, 286), (400, 286))
+    for i, name in enumerate(lanes):
+        y = 6 + i * 94
+        s.box(6, y, W - 12, 86, "outline")
+        s.text(20, y + 16, name, 12.5, True, MUTED, "start")
+    if not n:
+        s.label(20, 34, 180, 50, "specify init", "ai", 14.5, sub="スキルなどが追加される", subsize=12)
+        s.arrow(202, 59, 226, 59)
+        s.label(230, 34, 160, 50, "コミット、push", "gray", 14.5)
+        s.arrow(310, 86, 310, 124)
+        s.label(230, 128, 300, 50, "初期化で追加されたファイル", "gray", 14, sub=".github/skills/、.specify/", subsize=12)
+        s.arrow(470, 180, 470, 218)
+        s.label(410, 222, 120, 50, "clone", "gray", 14.5)
+        s.arrow(532, 247, 556, 247)
+        s.label(560, 222, 146, 50, "/speckit-specify", "ai", 14, sub="インストールせずに使う", subsize=12)
+    else:
+        s.label(14, 34, 176, 50, "specify init", "ai", 14, sub="スキルなどが追加される", subsize=12)
+        s.arrow(192, 59, 206, 59)
+        s.label(210, 34, 176, 50, "コミット、push", "gray", 14)
+        s.arrow(298, 86, 298, 124)
+        s.label(14, 128, 372, 50, "初期化で追加されたファイル", "gray", 14, sub=".github/skills/、.specify/", subsize=12)
+        s.arrow(126, 180, 126, 218)
+        s.label(14, 222, 130, 50, "clone", "gray", 14)
+        s.arrow(146, 247, 162, 247)
+        s.label(166, 222, 220, 50, "/speckit-specify", "ai", 14, sub="インストールせずに使う", subsize=12)
+    done(s)
+
+
+def share_branch(n):
+    # コマンドは、チェックアウトしたブランチのスキルを読み込むので、ブランチだけに導入しても使える。マージするまで main では使えない
+    def dot(x, y, col):
+        s.add(f'<circle cx="{x}" cy="{y}" r="7" fill="{col}"/>')
+
+    def centered_chip(cx, y, text, style):
+        w = tw(text, 11.5, True) + 16
+        chip(s, cx - w / 2, y, text, style)
+    ym, yb = 62, 146
+    if not n:
+        s = new("share-branch", n, (720, 192), None)
+        c1, b1, b2, m1, x0, x1, lx = 160, 300, 470, 550, 130, 706, 14
+        cm, cb, ca = 355, 400, 628
+        k = 40
+    else:
+        s = new("share-branch", n, None, (400, 192))
+        c1, b1, b2, m1, x0, x1, lx = 104, 150, 250, 284, 96, 394, 8
+        cm, cb, ca = 194, 205, 337
+        k = 20
+    s.text(lx, ym, "main", 14, True, NAVY, "start")
+    s.text(lx, yb, "try-speckit", 13 if n else 14, True, TEAL_TX, "start")
+    s.line(x0, ym, x1, ym, LIGHT, 3)
+    s.path(f"M{c1} {ym} C {c1 + k} {ym}, {c1 + k} {yb}, {c1 + 2 * k} {yb} H {b2} "
+           f"C {b2 + (m1 - b2) / 2} {yb}, {b2 + (m1 - b2) / 2} {ym}, {m1} {ym}", LIGHT, 3, arrow=False)
+    dot(c1, ym, NAVY)
+    s.text(c1, ym - 26, "既存のコード", 13, False, INK)
+    dot(b1, yb, TEAL)
+    s.text(b1, yb + 26, "初期化してコミット", 13 if not n else 12.5, False, INK)
+    dot(m1, ym, NAVY)
+    s.text(m1, ym - 26, "マージ", 13, False, INK)
+    centered_chip(cm, ym, "コマンドなし", "gray")
+    centered_chip(cb, yb, "コマンド 9個", "ai")
+    centered_chip(ca, ym, "コマンド 9個", "ai")
+    done(s)
+
+
 # ---------- 4章 ----------
 
 def constitution_use(n):
@@ -1551,6 +1619,114 @@ COMMITS = [("Spec Kit を導入", ".github/skills/、.specify/", "d"),
            ("T028 を実装", "src/、tests/、tasks.md", "c")]
 
 
+EXT_ROWS = [(0, "meter-gateway/", "d", "bold"),
+            (1, ".github/skills/", "d", None),
+            (2, "speckit-git-feature/", "d", "new"),
+            (2, "speckit-git-commit/", "d", "new"),
+            (2, "…（ほか3個）", "-", "new"),
+            (2, "speckit-specify/ など", "d", "dim"),
+            (1, ".specify/", "d", None),
+            (2, "extensions/git/", "d", "new"),
+            (2, "extensions.yml", "f", "new")]
+
+
+def ext_install(n):
+    # 拡張機能をインストールすると、コマンドはスキルとして、フックは extensions.yml に追加される。git の拡張機能の例
+    if not n:
+        s = new("ext-install", n, (720, 300), None)
+        s.label(10, 112, 190, 60, ["specify extension", "add git"], "gray", 14.5, bold=False)
+        s.arrow(204, 142, 236, 142)
+        ys = tree(s, 246, 22, EXT_ROWS, 29, 14)
+        brace(s, 450, ys[2] - 10, ys[4] + 10, color=TEAL)
+        s.line(458, ys[3], 486, ys[3], TEAL, 1.3)
+        s.label(490, ys[3] - 26, 220, 52, "追加：コマンド 5個", "ai", 14, sub="/speckit-git-feature など", subsize=12)
+        s.line(438, ys[7], 486, ys[7], TEAL, 1.3)
+        s.label(490, ys[7] - 30, 220, 36, "追加：拡張機能のファイル", "ai", 13.5)
+        s.line(430, ys[8], 486, ys[8], TEAL, 1.3)
+        s.label(490, ys[8] - 14, 220, 52, "追加：フックの登録", "ai", 13.5, sub="specify の前にブランチを作成、など", subsize=11.5)
+    else:
+        s = new("ext-install", n, None, (400, 340))
+        s.label(10, 8, 380, 40, "specify extension add git", "gray", 14, bold=False)
+        s.arrow(200, 50, 200, 66)
+        ys = tree(s, 10, 86, EXT_ROWS, 28, 13.5, 20)
+        chip(s, 232, ys[3], "追加：コマンド 5個", "ai")
+        chip(s, 196, ys[7], "追加：拡張機能のファイル", "ai")
+        chip(s, 196, ys[8], "追加：フックの登録", "ai")
+        s.h = ys[8] + 22
+    done(s)
+
+
+def ext_catalogs(n):
+    # 公式のカタログの拡張機能は名前でインストールでき、コミュニティのカタログの拡張機能は、中身を確認してから URL でインストールする
+    rows = [("公式のカタログ", "5件。specify CLI に同梱", None, ["specify extension add git"]),
+            ("コミュニティのカタログ", "219件。中身は審査されていない", "中身を確認する",
+             ["specify extension add v-model", "--from アーカイブの URL"])]
+    if not n:
+        s = new("ext-catalogs", n, (720, 162), None)
+        for i, (name, sub, check, cmd) in enumerate(rows):
+            y = 10 + i * 82
+            s.label(10, y, 210, 62, name, "gray", 14.5, sub=sub, subsize=12)
+            if check:
+                s.arrow(222, y + 31, 248, y + 31)
+                s.label(252, y + 6, 130, 50, check, "human", 14)
+                s.arrow(384, y + 31, 410, y + 31)
+            else:
+                s.arrow(222, y + 31, 410, y + 31)
+            s.label(414, y, 296, 62, cmd, "aiwhite", 13.5, bold=False, color=INK)
+    else:
+        s = new("ext-catalogs", n, None, (400, 400))
+        y = 8
+        for name, sub, check, cmd in rows:
+            s.label(10, y, 380, 56, name, "gray", 14, sub=sub, subsize=12)
+            y += 58
+            if check:
+                s.arrow(200, y, 200, y + 18)
+                y += 22
+                s.label(110, y, 180, 44, check, "human", 14)
+                y += 46
+            s.arrow(200, y, 200, y + 18)
+            y += 22
+            h = 40 if len(cmd) == 1 else 58
+            s.label(10, y, 380, h, cmd, "aiwhite", 13.5, bold=False, color=INK)
+            y += h + 26
+        s.h = y - 18
+    done(s)
+
+
+def ext_own(n):
+    # extension.yml とコマンドのファイルで、implement の後にコードレビューを実行する拡張機能を作成した。実行した結果
+    rows = [(0, "review/", "d", "bold"), (1, "extension.yml", "f", None), (1, "commands/", "d", None), (2, "run.md", "f", None)]
+    notes = {1: "コマンドとフックを定義", 3: "レビューの手順"}
+    if not n:
+        s = new("ext-own", n, (720, 256), None)
+        s.text(10, 16, "作成した拡張機能", 12.5, True, MUTED, "start")
+        ys = tree(s, 14, 50, rows, 32, 14)
+        for i, t in notes.items():
+            s.line(166 if i == 1 else 134, ys[i], 186, ys[i], LIGHT, 1.3)
+            s.text(192, ys[i], t, 13, False, MUTED, "start")
+        s.arrow(336, 132, 388, 132)
+        x0, y0 = 400, 0
+        s.text(x0, 16, "--dev でインストールし、implement を実行した結果", 12.5, True, MUTED, "start")
+    else:
+        s = new("ext-own", n, None, (400, 420))
+        s.text(10, 16, "作成した拡張機能", 12.5, True, MUTED, "start")
+        ys = tree(s, 14, 48, rows, 30, 13.5, 20)
+        for i, t in notes.items():
+            s.line(160 if i == 1 else 128, ys[i], 178, ys[i], LIGHT, 1.3)
+            s.text(184, ys[i], t, 12.5, False, MUTED, "start")
+        x0, y0 = 50, 168
+        s.text(10, y0 + 16, "--dev でインストールし、implement を実行した結果", 12.5, True, MUTED, "start")
+    w = 300
+    cx = x0 + w / 2
+    s.label(x0, y0 + 32, w, 44, "/speckit-implement", "ai", 14)
+    s.arrow(cx, y0 + 78, cx, y0 + 110)
+    s.text(cx + 12, y0 + 94, "after_implement のフック", 12.5, False, MUTED, "start")
+    s.label(x0, y0 + 114, w, 52, "/speckit-review-run", "ai", 14, sub="拡張機能のコマンド", subsize=12)
+    s.arrow(cx, y0 + 168, cx, y0 + 196)
+    s.file(cx - 80, y0 + 200, 160, 48, "review.md", 14, sub="指摘 LOW 2件")
+    done(s)
+
+
 def commits(n):
     # 例のコミットの履歴。コマンドごとにコミットした
     def dot(x, y, kind):
@@ -1739,13 +1915,14 @@ def fit(n):
 
 FIGS = [sdd_compare, speckit_parts, artifacts, existing_docs,
         flow, review, feature_tree, increments,
-        example, init_tree,
+        example, init_tree, share_clone, share_branch,
         constitution_use, constitution_agents, constitution_example,
         specify_io, spec_structure, spec_review, draft_file, split,
         plan_io, plan_files, plan_review,
         tasks_phases, implement_result, converge_loop, rework,
         gates, clarify_qa, checklist_target, analyze_scope,
         gate_support, test_kinds, test_first, gate_constitution, gate_pr,
+        ext_install, ext_catalogs, ext_own,
         commits, pr_review, spec_change,
         volume, fit]
 
