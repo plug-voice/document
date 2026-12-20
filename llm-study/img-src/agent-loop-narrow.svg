@@ -28,7 +28,7 @@
   <text x="273.0" y="331.0" text-anchor="middle" font-size="11.5" fill="#0b5f5b">ツールの呼び出し</text>
   <text x="273.0" y="346.0" text-anchor="middle" font-size="11.5" fill="#0b5f5b">「can_driver.c を編集」</text>
   <rect x="110" y="378.0" width="160" height="40" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="190.0" y="394.0" text-anchor="middle" font-size="11.5" fill="#1c2733">承認を確認し、</text>
+  <text x="190.0" y="394.0" text-anchor="middle" font-size="11.5" fill="#1c2733">承認を得て、</text>
   <text x="190.0" y="410.1" text-anchor="middle" font-size="11.5" fill="#1c2733">ファイルを編集する</text>
   <line x1="194" y1="456" x2="352" y2="456" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <text x="273.0" y="435.0" text-anchor="middle" font-size="11.5" fill="#1c2733">それまでの履歴、</text>
