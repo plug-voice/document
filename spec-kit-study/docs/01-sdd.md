@@ -15,7 +15,7 @@ Spec Kit は、AI エージェントに実装を任せる前に、何をどう�
 
 ## 1.2 Spec Kit
 
-Spec Kit は、仕様駆動開発の手順を AI エージェントのコマンドとテンプレートにまとめた、GitHub のオープンソースのツールキットである[^2]。
+Spec Kit は、GitHub が公開しているオープンソースのツールキットで、仕様駆動開発の手順を、AI エージェントが実行するコマンドとテンプレートにまとめている[^2]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/speckit-parts-narrow.png 2x">

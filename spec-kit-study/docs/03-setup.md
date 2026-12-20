@@ -8,7 +8,7 @@ Spec Kit は、既存のプロジェクトにコードを変更せずに導入�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/example-narrow.png 2x">
-  <img src="img/example.png" alt="ゲートウェイ（meter-gateway）は、アプリケーション、追加する機能である Modbus TCP クライアント、既存のコードである TCP の抽象層（tcp_port.h）で構成される。ゲートウェイは、Modbus TCP サーバーである電力計 EM-300 に要求を送り、応答を受け取る。EM-300 の通信仕様書 em300-modbus-tcp.md が、機能追加のインプットになる">
+  <img src="img/example.png" alt="ゲートウェイ（meter-gateway）は、アプリケーション、追加する Modbus TCP クライアント、既存の TCP の抽象層（tcp_port.h）で構成される。ゲートウェイは、電力計 EM-300（Modbus TCP サーバー）に要求を送り、応答を受け取る。EM-300 の通信仕様書 em300-modbus-tcp.md が、機能追加のインプットになる">
 </picture>
 
 4章以降の文書とコードは、このプロジェクトで Spec Kit を実際に実行して作成したもので、全体を[リポジトリ](https://github.com/plug-voice/document/tree/main/spec-kit-study/sample/meter-gateway)で公開している[^1]。

@@ -1,6 +1,6 @@
 # 9. 品質ゲート
 
-Spec Kit の標準のコマンドが確認するのは文書が中心なので、テストは種類を plan で決めてタスクにし、静的解析とコードレビューは constitution の原則とプルリクエストで補う。
+Spec Kit の標準のコマンドは主に文書を確認するので、テストは plan で種類を決めてタスクにし、静的解析とコードレビューは constitution の原則とプルリクエストで補う。
 
 ## 9.1 標準の確認
 
@@ -8,7 +8,7 @@ Spec Kit の標準のコマンドが確認するのは文書が中心なので�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/gate-support-narrow.png 2x">
-  <img src="img/gate-support.png" alt="標準のコマンドが確認するもの。文書のあいまいな点、抜け、矛盾は、clarify、checklist、analyze が確認する。計画が原則に合っているかは、plan の Constitution Check が確認する。コードが文書どおりかは、converge が確認する。追加が必要なもの。テストは、求めたときだけ、タスクになる。ビルド確認、lint、静的解析と、コードレビューは、実行するコマンドがない">
+  <img src="img/gate-support.png" alt="標準のコマンドが確認するもの。文書のあいまいな点、抜け、矛盾は、clarify、checklist、analyze が確認する。計画が原則に合っているかどうかは、plan の Constitution Check が確認する。コードが文書どおりかどうかは、converge が確認する。追加が必要なもの。テストは、求めたときだけ、タスクになる。ビルド確認、lint、静的解析と、コードレビューは、実行するコマンドがない">
 </picture>
 
 converge が照合するのは、文書と constitution に書かれたことだけである[^2]。
@@ -33,7 +33,7 @@ converge が照合するのは、文書と constitution に書かれたことだ
 
 テストの失敗を確認してから実装するこの順序は、テスト駆動開発の Red と Green に当たる。Refactor の段階はない[^5]。
 
-AI エージェントは、implement でテストのタスクを先に実行するよう指示されるが、順序が守られたことを確認するコマンドはない[^3]。
+implement の手順には、テストのタスクを先に実行するよう書かれているが、その順序が守られたかどうかを確認するコマンドはない[^3]。
 
 <div class="supplement" markdown>
 
@@ -64,16 +64,16 @@ converge で不足がなくなったら、プルリクエストを作成し[^2]�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/gate-pr-narrow.png 2x">
-  <img src="img/gate-pr.png" alt="Spec Kit のコマンドの implement と converge の後に、プルリクエストを作成する。プルリクエストで、CI（ビルド、テスト、静的解析）と、人や AI によるコードレビューを行う">
+  <img src="img/gate-pr.png" alt="implement と converge の後に、プルリクエストを作成する。プルリクエストで、CI（ビルド、テスト、静的解析）と、人や AI によるコードレビューを行う">
 </picture>
 
 <div class="supplement" markdown>
 
-Spec Kit の開発でも、テスト、lint、コードスキャンは GitHub Actions で実行しており、converge は、これらの確認を補うものとされている[^7]。
+Spec Kit の開発でも、テスト、lint、コードスキャンは GitHub Actions で実行しており、converge はこれらの確認を補う位置づけである[^7]。
 
 </div>
 
-コードレビューを implement の直後に実行したいときは、拡張機能のフックを使うと、コマンドの前後に別のコマンドを実行できる（10章）[^8]。
+implement の直後にコードレビューを実行したいときは、拡張機能のフックを使う（10章）[^8]。
 
 <div class="key-message" markdown>
 
