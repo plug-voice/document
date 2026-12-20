@@ -2,7 +2,15 @@
 
 実装の依頼には、目的、対象、制約、確認の方法を書き、GitHub Copilot による変更は、承認、差分、取り消しで人が確認する。
 
-この章からの演習は、VS Code と Copilot CLI のどちらで行ってもよい。演習ではビルドを行わないので、コマンドの実行の承認を求められたら、「Skip」か「No」を選ぶ。
+この章からの演習は、VS Code と Copilot CLI のどちらで行ってもよい。演習ではビルドを行わないので、コマンドの実行の承認を求められたら、実行せずに進める。
+
+=== "VS Code"
+
+    「Skip」を選ぶ
+
+=== "Copilot CLI"
+
+    「No」を選ぶ
 
 ## 3.1 依頼の書き方
 
@@ -38,21 +46,23 @@ rb_put() と rb_get() で、引数のポインタが NULL のときは、何も�
 
 ## 3.3 差分
 
-VS Code では、編集の後に差分を読み、「Keep」で変更を残すか、「Undo」で変更前に戻す[^4]。Copilot CLI では、編集の承認を求める画面に差分が表示されるので、差分を読んでから承認する[^5]。
-
-<picture>
-  <source media="(max-width: 600px)" srcset="img/keep-undo-narrow.png 2x">
-  <img src="img/keep-undo.png" alt="VS Code での差分の確認。ring_buffer.c の rb_get() に追加された、ポインタが NULL のときに false を返す3行が、追加された行として表示されている。Keep を選ぶと変更が残り、Undo を選ぶと変更前に戻る">
-</picture>
+GitHub Copilot による変更は、差分を読んでから、残すかどうかを決める。
 
 === "VS Code"
+
+    ファイルは承認なしで編集されるので、編集の後に差分を読み、「Keep」で変更を残すか、「Undo」で変更前に戻す[^4]。
+
+    <picture>
+      <source media="(max-width: 600px)" srcset="img/keep-undo-narrow.png 2x">
+      <img src="img/keep-undo.png" alt="VS Code での差分の確認。ring_buffer.c の rb_get() に追加された、ポインタが NULL のときに false を返す3行が、追加された行として表示されている。Keep を選ぶと変更が残り、Undo を選ぶと変更前に戻る">
+    </picture>
 
     1. 変更された `ring_buffer.c` と `docs/spec.md` をエディタで開き、差分を読む
     2. 下の「確認すること」を満たしていれば、「Keep」を選ぶ
 
 === "Copilot CLI"
 
-    1. 編集の承認を求める画面で差分を読み、「Yes」を選ぶ
+    1. 編集の承認を求める画面に表示される差分を読み、「Yes」を選ぶ[^5]
     2. 完了したら `/diff` を実行し、変更をまとめて読む[^6]
 
 !!! success "確認すること"
@@ -65,7 +75,7 @@ VS Code では、編集の後に差分を読み、「Keep」で変更を残す�
 
 ## 3.4 取り消し
 
-VS Code の「Restore Checkpoint」[^4]と Copilot CLI の `/undo`[^7] は、選んだ依頼の前の状態に、会話とファイルを戻す。
+取り消すと、選んだ依頼の前の状態に、会話とファイルが戻る。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/checkpoint-narrow.png 2x">
@@ -82,7 +92,7 @@ VS Code の「Restore Checkpoint」[^4]と Copilot CLI の `/undo`[^7] は、選
 
     1. ピッカーの Agent mode で Autopilot を選び、上の依頼を送信する
     2. 完了したら、変更されたファイルと関数を見る
-    3. この依頼にカーソルを合わせて「Restore Checkpoint」を選ぶ
+    3. この依頼にカーソルを合わせて「Restore Checkpoint」を選ぶ[^4]
     4. Agent mode を Interactive に戻す
 
 === "Copilot CLI"

@@ -283,31 +283,26 @@ def modes(n):
 
 # ================================================================ 3章 コード実装
 def approval(n):
-    # 承認を求められる操作と選択肢。VS Code はコマンドの実行、Copilot CLI はファイルの編集とコマンドの実行
-    rows = [("VS Code", ["コマンドを", "実行する前"], ("Allow Once", "この1回だけ実行する"), ("Skip", "実行しない")),
-            ("Copilot CLI", ["ファイルを編集する前、", "コマンドを実行する前"], ("Yes", "この1回だけ許可する"), ("No", "別の方法を伝える"))]
-    if not n:
-        s = new("approval", n, (720, 216), None)
-        s.text(300, 14, "人が内容を読み、選ぶ", 13, True, MUTED)
-        for i, (tool, when, ok, ng) in enumerate(rows):
-            y = 30 + i * 94
-            s.box(8, y, 704, 80, "outline", rx=10)
-            s.text(24, y + 40, tool, 14.5, True, NAVY, "start")
-            s.label(140, y + 12, 190, 56, when, "ai", 13, bold=False)
-            s.arrow(334, y + 40, 362, y + 40, TEAL)
-            s.label(366, y + 12, 166, 56, ok[0], "aiwhite", 14.5, sub=ok[1], subsize=12)
-            s.label(540, y + 12, 162, 56, ng[0], "outline", 14.5, color=INK, sub=ng[1], subsize=12)
-    else:
-        s = new("approval", n, None, (400, 328))
-        for i, (tool, when, ok, ng) in enumerate(rows):
-            y = 8 + i * 162
-            s.box(8, y, 384, 150, "outline", rx=10)
-            s.text(20, y + 20, tool, 14.5, True, NAVY, "start")
-            s.label(20, y + 34, 360, 40, "".join(when), "ai", 12.5, bold=False)
-            s.arrow(200, y + 76, 200, y + 90, TEAL)
-            s.label(20, y + 92, 176, 50, ok[0], "aiwhite", 14, sub=ok[1], subsize=11.5)
-            s.label(204, y + 92, 176, 50, ng[0], "outline", 14, color=INK, sub=ng[1], subsize=11.5)
-    done(s)
+    # 承認を求められる操作と選択肢。2.5 のタブごとに1枚。VS Code はコマンドの実行、Copilot CLI はファイルの編集とコマンドの実行
+    rows = [("approval-vscode", ["コマンドを", "実行する前"], ("Allow Once", "この1回だけ実行する"), ("Skip", "実行しない")),
+            ("approval-cli", ["ファイルを編集する前、", "コマンドを実行する前"], ("Yes", "この1回だけ許可する"), ("No", "別の方法を伝える"))]
+    for name, when, ok, ng in rows:
+        if not n:
+            s = new(name, n, (720, 122), None)
+            s.text(506, 14, "人が内容を読み、選ぶ", 13, True, MUTED)
+            s.box(8, 30, 704, 84, "outline", rx=10)
+            s.label(20, 44, 240, 56, when, "ai", 13.5, bold=False)
+            s.arrow(264, 72, 296, 72, TEAL)
+            s.label(300, 44, 200, 56, ok[0], "aiwhite", 14.5, sub=ok[1], subsize=12)
+            s.label(508, 44, 196, 56, ng[0], "outline", 14.5, color=INK, sub=ng[1], subsize=12)
+        else:
+            s = new(name, n, None, (400, 148))
+            s.box(8, 8, 384, 132, "outline", rx=10)
+            s.label(20, 20, 360, 40, "".join(when), "ai", 12.5, bold=False)
+            s.arrow(200, 62, 200, 76, TEAL)
+            s.label(20, 78, 176, 50, ok[0], "aiwhite", 14, sub=ok[1], subsize=11.5)
+            s.label(204, 78, 176, 50, ng[0], "outline", 14, color=INK, sub=ng[1], subsize=11.5)
+        done(s)
 
 
 def keep_undo(n):

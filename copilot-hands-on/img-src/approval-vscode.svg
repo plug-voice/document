@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 122" width="720" height="122" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="122" fill="#ffffff"/>
+  <text x="506" y="18.6" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">人が内容を読み、選ぶ</text>
+  <rect x="8" y="30" width="704" height="84" rx="10" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <rect x="20" y="44" width="240" height="56" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="140.0" y="67.3" text-anchor="middle" font-size="13.5" fill="#0b5f5b">コマンドを</text>
+  <text x="140.0" y="86.2" text-anchor="middle" font-size="13.5" fill="#0b5f5b">実行する前</text>
+  <line x1="264" y1="72" x2="296" y2="72" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="300" y="44" width="200" height="56" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="400.0" y="67.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">Allow Once</text>
+  <text x="400.0" y="87.0" text-anchor="middle" font-size="12" fill="#4a5766">この1回だけ実行する</text>
+  <rect x="508" y="44" width="196" height="56" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="606.0" y="67.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">Skip</text>
+  <text x="606.0" y="87.0" text-anchor="middle" font-size="12" fill="#4a5766">実行しない</text>
+</svg>
