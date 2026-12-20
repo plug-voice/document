@@ -433,6 +433,7 @@
 - 章末の結論で強調する語は、短くする。`.key-message strong` は行の途中で分かれないので、長い語句を強調すると、狭い画面で改行が崩れる
 - 6.1 の表は、1列目が文の3列の表なので、`<div class="wrap-first" markdown>` で囲む（`docs/stylesheets/extra.css` の20）
 - 図の元データは `llm-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render_all.sh` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す。1章は `next-token`、`tokens`、`parameters`、`knowledge`、`history`。2章は `tiers`、`effort`、`choose`。3章は `context-window`、`context-contents`、`context-growth`。4章は `session-switch`、`compaction`、`subagent`。5章は `harness`、`agent-loop`、`copilot-harness`、`model-harness`
+- 公開の後に、依頼者の依頼で、日本語の自然さを検証した（2026年12月20日）。直した種類：同格の修飾（「接続ごとの数値である「パラメータ」」）、並列の「と」の後の読点、1文の途中での主語の変化（2章の冒頭）、1文の中での同じ語の重複（2.5 の「モデルは〜モデルの順に」）、用途の列に性質を書いたセル（Sonnet の行）、「の」の連続（2.4 の alt）
 - 事前調査は `reports/LLM 勉強会 事前調査.md` と `research_notes/LLM 勉強会 事前調査/`
 
 ### GitHub Copilot ハンズオン（copilot-hands-on）
