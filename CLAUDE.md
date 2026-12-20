@@ -72,6 +72,7 @@
 - ツールの機能は、そのツールの公式の名前で書く（Obsidian の「ライブプレビュー」「リーディングビュー」）。名前を書く前に、公式のヘルプで確かめる
 - 読む人が実際に目にし、選ぶ単位で書く。公式ドキュメントにあっても、読む人が見たことのない分類や、使わない機能を、説明の軸にしない（LLM 勉強会の2章で、GitHub Docs のモデルのカテゴリ Powerful、Versatile、Lightweight で選び方を書いた。依頼者の指摘：見たことがない、話がややこしくなるだけ。読む人は、Fable や Astra などのモデルの名前で選ぶ）
 - メリットやデメリットなどの項目は、資料の目的に直接つながるものに絞る。ほかの手段でも得られることを、メリットに挙げない
+- ハンズオンを頼まれたら、説明資料にしない。節ごとに、参加者が配布したサンプルに対して行う操作と依頼の手順と、結果で確かめることを置く。機能の効果は、使う前と後で同じ依頼の結果を比べるか、ファイルに書いた内容が結果に表れたかを照らし合わせて、演習の中で確かめられるようにする。結果で確かめられない例（「ビルドとテストは実行しない」）は使わない。配布物と、当日までに済ませる準備は、最初の章にまとめる（Copilot ハンズオンで、機能の説明と依頼の例を並べただけの資料を作った。依頼者の指摘：ハンズオンになっていない、配布した zip を使っていない、AGENTS.md の効果をハンズオンの中で確認できない）
 - 使い分けを頼まれたら、読む人の業務の場面ごとに、どれを使うかを書く。機能、仕組み、操作方法の違いを並べない（AWS Quick 勉強会の「GitHub Copilot との使い分け」の章で、扱う情報の違いと、スキルとエージェントの違いを書いた。依頼者の指摘。求められていたのは、どの場面でどちらの AI を使うかだった）
 - 例は、伝えたいことが伝わる最小限にする。同じことを示す例を、2つ並べない
 - 例は、説明する概念を述べた後に、その例として出す。概念を述べる節で、いきなり例の題材を出さない（RAG 勉強会の 1.1 で、LLM が使える情報の説明に、SPI フラッシュメモリのドライバの例を混ぜた。依頼者の指摘）
@@ -435,24 +436,28 @@
 ### GitHub Copilot ハンズオン（copilot-hands-on）
 
 - 目的は、GitHub Copilot を使い慣れていない開発者が、入門的な使い方から少し発展的な使い方までを、手を動かして身に付けること（依頼者の言葉：部署に展開したが、使い慣れていない人が多い。入門的な内容からちょっとした発展的な内容までを、ハンズオン形式で実施したい）
-- 読む人は、GitHub Copilot を展開された部署の開発者。使い慣れていない
-- 分量は、90分で終わる量にする。時間の目安は、目次（`docs/index.md` の表の「時間の目安」の列）にだけ書く。1章 10分、2章 30分、3章 15分、4章 10分、5章 10分、6章 15分。本文には時間を書かない（依頼者の指定。時間をたくさん書くと読みづらくなる）
+- 読む人は、GitHub Copilot を展開された部署の開発者。使い慣れていない。全員が GitHub Copilot Enterprise を持っている前提だが、準備物には書く（依頼者の指定）
+- ハンズオンの形式にする（依頼者の指摘。最初の版は説明資料になっていた）。節ごとに、VS Code と Copilot CLI の手順をタブ（`=== "VS Code"`、`=== "Copilot CLI"`）で並べ、結果で確かめることを `!!! success "確認すること"` に書く。`mkdocs.yml` に `pymdownx.tabbed`（alternate_style）と `pymdownx.details` を入れた。画面の画像は、その操作の手順の中に置く
+- 分量は、90分で終わる量にする。時間の目安は、目次（`docs/index.md` の表の「時間の目安」の列）にだけ書く。1章 10分、2章 25分、3章 15分、4章 10分、5章 15分、6章 15分。本文には時間を書かない（依頼者の指定。時間をたくさん書くと読みづらくなる）
+- 準備物は 1.1 にまとめる（依頼者の指定。当日に準備すると時間が足りなくなる）：GitHub Copilot Enterprise が割り当てられた GitHub アカウント、教材の zip、最新版の VS Code とサインイン、Copilot CLI のインストールとサインイン。VS Code を使う人も、Copilot CLI は別にインストールする。VS Code の Session Target の「Copilot」は、VS Code で GitHub Copilot にサインインすれば選べ、Copilot CLI や Copilot SDK のインストールは要らない（VS Code Docs の「Choose an agent harness」の要件による。依頼者の質問への答え）
 - 機能ごとに、効果がわかるサンプル（題材のコード、依頼の文、`AGENTS.md` と `SKILL.md`）を用意する。参加者が一から準備すると時間が足りなくなる（依頼者の指定）
-- VS Code と Copilot CLI の両方を扱う（依頼者の指定。最初の版は VS Code だけだったが、Copilot CLI の使い方を加えるよう指示された）。2章の基本操作は、節ごとに VS Code と Copilot CLI を並べる。3〜6章の依頼は、どちらで行ってもよい
+- VS Code と Copilot CLI の両方を扱う（依頼者の指定）。2章の演習は両方で行い、3〜6章の演習は、どちらで行ってもよい
 - コード補完は扱わない（依頼者の指定）
-- C のコードをビルドできない参加者がいるので、ビルドを使わない演習にする。変更は、差分を読んで確認するところまで（依頼者の選択）
-- 章の構成は依頼者の承認済み。変えない。1章＝準備、2章＝基本操作（2.1 モデル、2.2 コンテキストサイズ、2.3 ファイルの指定、2.4 モード、2.5 権限）、3章＝コード実装、4章＝コードレビュー、5章＝AGENTS.md、6章＝スキル。3章と4章は、カスタマイズを使わない普通の依頼で行い、5章と6章は発展的な内容として、毎回依頼に書いていたことをファイルに移す（依頼者の指定。毎回プロンプトを書かない、という対比）
-- 各章の役割：1章＝VS Code と Copilot CLI のどちらでも、題材のフォルダを開き、サインインする。2章＝依頼の前に、モデルとコンテキストサイズ、渡すファイル、任せる範囲を決めるモードと権限を選ぶ。VS Code と Copilot CLI は、操作は違うが、同じものを選べる。3章＝依頼には目的、対象、制約、確認の方法を書き、変更は承認、差分、取り消しで人が確認する。4章＝レビューは、観点と報告の形式を書いて依頼し、指摘の採否は人が決める。5章＝3章と4章の依頼のたびに書いた決まり（ビルドとテストは実行しない、docs/spec.md の関数の表も更新する、表で報告する）を `AGENTS.md` に書く。6章＝4章のレビューの観点と報告の形式を、スキル `code-review` に書き、`/code-review` で呼び出す
+- C のコードをビルドできない参加者がいるので、ビルドを使わない演習にする。変更は、差分を読んで確認するところまで（依頼者の選択）。3章の冒頭に、コマンドの実行の承認を求められたら Skip か No を選ぶ、と書く
+- 章の構成は依頼者の承認済み。変えない。1章＝準備（1.1 準備物、1.2 教材、1.3 VS Code、1.4 Copilot CLI）、2章＝基本操作（2.1 モデル、2.2 コンテキストサイズ、2.3 ファイルの指定、2.4 モード、2.5 権限）、3章＝コード実装、4章＝コードレビュー、5章＝AGENTS.md、6章＝スキル。3章と4章は、カスタマイズを使わない普通の依頼で行い、5章と6章は発展的な内容として、依頼に書いていたことをファイルに移す（依頼者の指定。毎回プロンプトを書かない、という対比）
+- 各章の役割：1章＝当日までに、教材を展開し、VS Code と Copilot CLI で GitHub Copilot にサインインして、回答が返ることを確認しておく。2章＝依頼の前に、モデルとコンテキストサイズ、渡すファイル、任せる範囲を決めるモードと権限を選ぶ。3章＝依頼には目的、対象、制約、確認の方法を書き、変更は承認、差分、取り消しで人が確認する。4章＝レビューは、観点と報告の形式を書いて依頼し、指摘の採否は人が決める。5章＝3章の依頼に書いた決まりを `AGENTS.md` に書くと、依頼に書かなくても守られる。置く前（5.2）と置いた後（5.4）で同じ依頼を送り、結果を比べる。6章＝4章の依頼に書いたレビューの観点と報告の形式を、スキル `code-review` に書き、`/code-review` で呼び出す。`SKILL.md` の手順と回答を照らし合わせる
+- 効果を確かめる演習にする（依頼者の指摘。「ビルドとテストは実行しない」は、ハンズオンの中で確かめられない）。`AGENTS.md` の決まりは、結果で確かめられる3つ（`ring_buffer.h` の宣言の前に Doxygen 形式のコメント、`docs/spec.md` の関数の表の更新、3列の表での報告）。題材の `ring_buffer.h` のコメントは1行の `/* */` なので、置く前と後でコメントの形式が変わる。`SKILL.md` の手順は、回答で確かめられるもの（確認した仕様の箇条書き、ID と重要度のある表、「R2：指摘なし」、重要度ごとの件数、ファイルを変更しない）にした。図 `skill-output` で、手順と回答の対応を示す
 - 「質問、計画、自律」は依頼者の語。VS Code と Copilot CLI の表示は、どちらも Interactive、Plan、Autopilot。権限の表示は、VS Code が Manual permissions、Assisted permissions、Allow all、Copilot CLI が Manual Approval、Assisted Permissions、Allow All
-- 承認を求める操作は、VS Code はコマンドの実行（ファイルの編集は承認なしで、後から Keep か Undo を選ぶ）、Copilot CLI はファイルの編集とコマンドの実行（承認の画面に差分が表示される）。取り消しは、VS Code が Restore Checkpoint、Copilot CLI が `/undo`
-- 題材は、リングバッファを C で実装したプロジェクト `ring-buffer`（`copilot-hands-on/materials/ring-buffer/`。`ring_buffer.h`、`ring_buffer.c`、`docs/spec.md`）。5章と6章でコピーするサンプルは `copilot-hands-on/materials/samples/`（`AGENTS.md`、`code-review/SKILL.md`）。サンプルを `ring-buffer` の中に置かないのは、3章と4章で効いてしまい、5章と6章の対比が崩れるため。両方を `docs/download/copilot-hands-on.zip` にまとめて配布する（展開すると `copilot-hands-on/ring-buffer/` と `copilot-hands-on/samples/`）。題材かサンプルを変更したら、zip を作成し直す
-- `ring_buffer.c` の `rb_put()` には、4章のレビューで指摘が出るように、満杯の判定の誤り（`count >= RB_SIZE` を `count > RB_SIZE` と書いた境界値の不具合）をわざと入れた。直さない。資料には、不具合を入れたことを書かない
-- 各章の例は、2章が構成の説明の質問（2.1、モデルを替えて比べる）、`/context` と入力欄の表示での使用量の確認（2.2）、`rb_put()` についての質問（2.3）、上書きモードの計画（2.4、Plan で作成し、実装しない）、`mkdir` の承認を Skip か No で断る（2.5）。3章が NULL のチェックと、コメントの英語化を Restore Checkpoint か `/undo` で取り消す演習。4章が `ring_buffer.c` のレビューと、`rb_put()` の満杯の判定の修正。5章が `rb_peek()`。6章がスキル `code-review`。ほかの資料の題材は使わない
-- 承認の説明と図 `approval` は 2.5 に置き、3章では承認の手順を1文で書く
+- 承認を求める操作は、VS Code はコマンドの実行（ファイルの編集は承認なしで、後から Keep か Undo を選ぶ）、Copilot CLI はファイルの編集とコマンドの実行（承認の画面に差分が表示される。`/diff` でまとめて読む）。取り消しは、VS Code が Restore Checkpoint、Copilot CLI が `/undo`（「Conversation + files」を選ぶ）
+- 題材は、リングバッファを C で実装したプロジェクト `ring-buffer`（`copilot-hands-on/materials/ring-buffer/`。`ring_buffer.h`、`ring_buffer.c`、`docs/spec.md`）。5章と6章でコピーするサンプルは `copilot-hands-on/materials/samples/`（`AGENTS.md`、`code-review/SKILL.md`）。サンプルを `ring-buffer` の中に置かないのは、3章と4章で効いてしまい、5章と6章の対比が崩れるため。両方を `docs/download/copilot-hands-on.zip` にまとめて配布する（展開すると `copilot-hands-on/ring-buffer/` と `copilot-hands-on/samples/`）。題材かサンプルを変更したら、zip を作成し直し、`materials/` と diff で一致を確かめる
+- `ring_buffer.c` の `rb_put()` には、4章のレビューで指摘が出るように、満杯の判定の誤り（`count >= RB_SIZE` を `count > RB_SIZE` と書いた境界値の不具合）をわざと入れた。直さない。4.1 に誤りを1つ入れたことを書き、4.2 の折りたたみ（`??? note "答え"`）で答えと図 `rb-full` を示す。参加者が、レビューの指摘を答えと照らし合わせて確かめられるようにするため
+- 各章の例は、2章が構成の説明の質問（2.1、モデルを替えて比べる）、コンテキストウィンドウの表示と `/context` での使用量の確認（2.2）、`rb_put()` についての質問（2.3）、上書きモードの計画（2.4、Plan で作成し、実装しない。Autopilot は 3.4 で試す）、`mkdir` の承認を Skip か No で断る（2.5）。3章が NULL のチェックの依頼（3.2）と、あいまいな依頼「エラー処理を追加して。」を Autopilot で送り、Restore Checkpoint か `/undo` で取り消す演習（3.4。Copilot CLI は「Use Allow All for this session」を選び、終わったら `/permissions default` で戻す）。4章が `ring_buffer.c` のレビューと、`rb_put()` の満杯の判定の修正。5章が `rb_peek()` の追加。6章がスキル `code-review` の実行と、`/code-review` を付けない依頼。ほかの資料の題材は使わない
+- 承認の説明と図 `approval` は 2.5 に置く
 - 画面の操作の名前は、英語の表示のまま書く。仕様は、VS Code Docs（VS Code 1.151）と GitHub Docs の Copilot CLI のページ（Copilot CLI 1.0.129）の原文で確かめた
-- 画面は、Copilot にサインインしていないデスクトップ版の VS Code 1.151 と Copilot CLI 1.0.129 で撮影した。Copilot CLI の画面は、tmux の画面を HTML に変換して撮影した。サインインが必要な画面（モデルの一覧、応答、承認、差分、チェックポイント）は撮影できないので、VS Code のモデルのピッカー、モデルの設定、コンテキストウィンドウの表示は VS Code Docs の画像（CC BY 3.0 US。脚注に書いた）を使い、ほかは SVG の図で示した
-- `AGENTS.md` は `ring-buffer` の直下に、スキルは `ring-buffer/.github/skills/` の下に、サンプルをコピーする手順にした。VS Code の Customizations で、Instructions に `AGENTS.md`、Skills に `code-review` が表示されることを、実際の画面で確かめた。Copilot CLI も `.github/skills` のスキルと `AGENTS.md` を読み込む
-- 図の元データは `copilot-hands-on/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render_all.sh` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す。2章は `context-size`、`modes`。2.5 は `approval`。3章は `prompt-compare`、`keep-undo`、`checkpoint`。4章は `review-flow`。5章は `agents-md`。6章は `instructions-skill`
+- 画面は、Copilot にサインインしていないデスクトップ版の VS Code 1.151 と Copilot CLI 1.0.129 で撮影した。Copilot CLI の画面は、tmux の画面を HTML に変換して撮影した。サインインが必要な画面（モデルの一覧、応答、承認、差分、チェックポイント）は撮影できないので、VS Code のモデルのピッカー、モデルの設定、コンテキストウィンドウの表示、Chat ビューの入力欄は VS Code Docs の画像（CC BY 3.0 US。脚注に書いた）を使い、ほかは SVG の図で示した
+- `AGENTS.md` は `ring-buffer` の直下に、スキルは `ring-buffer/.github/skills/` の下に、サンプルをコピーする手順にした。VS Code の Customizations で、Instructions に `AGENTS.md`、Skills に `code-review` が表示されることを、実際の画面で確かめた。Copilot CLI は、`/instructions` と `/skills list` で確かめる
+- 図の元データは `copilot-hands-on/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render_all.sh` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す。2章は `context-size`、`modes`、`approval`。3章は `prompt-compare`、`keep-undo`、`checkpoint`。4章は `review-flow`、`rb-full`。5章は `agents-md`。6章は `instructions-skill`、`skill-output`
+- 公開されているのは、最初の版（8章、VS Code だけ）だけである（2026年12月20日に確認）。6章に組み直した版は開発ブランチに push したが、このセッションからは plug-voice/document のプルリクエストを作成できないので、main にマージされていない
 - 事前調査は `reports/Copilot ハンズオン勉強会 事前調査.md` と `research_notes/Copilot ハンズオン勉強会 事前調査/`
 
 ### GitHub Spec Kit 勉強会資料（spec-kit-study）

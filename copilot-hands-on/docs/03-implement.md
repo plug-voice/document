@@ -1,6 +1,8 @@
 # 3. コード実装
 
-実装の依頼には、目的、対象、制約、確認の方法を書き、GitHub Copilot による変更は、承認、差分、取り消しで確認する。
+実装の依頼には、目的、対象、制約、確認の方法を書き、GitHub Copilot による変更は、承認、差分、取り消しで人が確認する。
+
+この章からの演習は、VS Code と Copilot CLI のどちらで行ってもよい。演習ではビルドを行わないので、コマンドの実行の承認を求められたら、「Skip」か「No」を選ぶ。
 
 ## 3.1 依頼の書き方
 
@@ -13,21 +15,26 @@
 
 ## 3.2 依頼
 
-ここからの依頼は、VS Code と Copilot CLI のどちらで行ってもよい。
+演習では、`ring-buffer` の `rb_put()` と `rb_get()` に、引数のポインタが NULL のときの処理を、図の具体的な依頼で追加する。
 
-1. VS Code は「New Chat」（+）で[^2]、Copilot CLI は `/new` で[^3]、新しい会話を始める
-2. 次の依頼をコピーして入力欄に貼り付け、送信する
+```text
+rb_put() と rb_get() で、引数のポインタが NULL のときは、何もせずに false を返すようにして。
+- 変更するのは ring_buffer.c と docs/spec.md だけにする
+- 関数の引数と戻り値の型は変えない
+- docs/spec.md の関数の表も更新する
+完了したら、変更したファイル、関数、変更の内容の3列の表で報告して。
+```
 
-    ```text
-    rb_put() と rb_get() で、引数のポインタが NULL のときは、何もせずに false を返すようにして。
-    - 変更するのは ring_buffer.c と docs/spec.md だけにする
-    - 関数の引数と戻り値の型は変えない
-    - docs/spec.md の関数の表も更新する
-    - ビルドとテストは実行しない
-    完了したら、変更した関数と、NULL のときの戻り値を表で報告して。
-    ```
+=== "VS Code"
 
-3. 承認を求められたら、2.5 と同じように内容を読んで選ぶ。ビルドやテストのコマンドは、「Skip」か「No」を選ぶ
+    1. 「New Chat」（+）で新しい会話を始める。Agent mode が Interactive、Permissions が Manual permissions になっていることを確認する[^2]
+    2. 上の依頼をコピーして入力欄に貼り付け、送信する
+
+=== "Copilot CLI"
+
+    1. `/new` で新しい会話を始める。画面の下の表示が Interactive と Manual Approval になっていることを確認する[^3]
+    2. 上の依頼をコピーして入力欄に貼り付け、送信する
+    3. ファイルの編集の承認を求められたら、3.3 の手順で差分を読んでから「Yes」を選ぶ
 
 ## 3.3 差分
 
@@ -38,27 +45,59 @@ VS Code では、編集の後に差分を読み、「Keep」で変更を残す�
   <img src="img/keep-undo.png" alt="VS Code での差分の確認。ring_buffer.c の rb_get() に追加された、ポインタが NULL のときに false を返す3行が、追加された行として表示されている。Keep を選ぶと変更が残り、Undo を選ぶと変更前に戻る">
 </picture>
 
-1. 変更された `ring_buffer.c` と `docs/spec.md` の差分を、依頼と照らし合わせて確認する
-2. 報告の表を、差分と照らし合わせて確認する
-3. VS Code では、問題がなければ「Keep」を選ぶ
+=== "VS Code"
+
+    1. 変更された `ring_buffer.c` と `docs/spec.md` をエディタで開き、差分を読む
+    2. 下の「確認すること」を満たしていれば、「Keep」を選ぶ
+
+=== "Copilot CLI"
+
+    1. 編集の承認を求める画面で差分を読み、「Yes」を選ぶ
+    2. 完了したら `/diff` を実行し、変更をまとめて読む[^6]
+
+!!! success "確認すること"
+
+    - 変更されたのは `ring_buffer.c` と `docs/spec.md` だけである
+    - `rb_put()` と `rb_get()` の先頭に、ポインタが NULL のときに false を返す処理が追加された
+    - 関数の引数と戻り値の型は変わっていない
+    - `docs/spec.md` の関数の表に、NULL のときの戻り値が書かれた
+    - 報告が、変更したファイル、関数、変更の内容の3列の表になっている
 
 ## 3.4 取り消し
 
-VS Code の「Restore Checkpoint」[^4]と Copilot CLI の `/undo`[^6] は、選んだ依頼の前の状態に、会話とファイルを戻す。
+VS Code の「Restore Checkpoint」[^4]と Copilot CLI の `/undo`[^7] は、選んだ依頼の前の状態に、会話とファイルを戻す。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/checkpoint-narrow.png 2x">
   <img src="img/checkpoint.png" alt="取り消しの前後。戻す前は、会話に依頼1と依頼2があり、ファイルに依頼1の変更と依頼2の変更がある。依頼2の前に戻すと、会話から依頼2が消え、ファイルから依頼2の変更が消える">
 </picture>
 
-1. 次の依頼を送信し、`ring_buffer.h` のコメントが英語に変わったことを確認する
+演習では、3.1 の図のあいまいな依頼を Autopilot で送信し、GitHub Copilot が推測で決めた変更を見てから、取り消す。
 
-    ```text
-    ring_buffer.h のコメントを、すべて英語にして。
-    ```
+```text
+エラー処理を追加して。
+```
 
-2. この依頼の前に戻す。VS Code では、この依頼にカーソルを合わせて「Restore Checkpoint」を選ぶ。Copilot CLI では、`/undo` でこの依頼を選び、「Conversation + files」を選ぶ
-3. コメントが日本語に戻り、3.2 の変更は残っていることを確認する
+=== "VS Code"
+
+    1. ピッカーの Agent mode で Autopilot を選び、上の依頼を送信する
+    2. 完了したら、変更されたファイルと関数を見る
+    3. この依頼にカーソルを合わせて「Restore Checkpoint」を選ぶ
+    4. Agent mode を Interactive に戻す
+
+=== "Copilot CLI"
+
+    1. 画面の下の表示が Autopilot になるまで ++shift+tab++ を押す。権限を尋ねられたら、「Use Allow All for this session」を選ぶ[^6]
+    2. 上の依頼を送信する
+    3. 完了したら `/diff` を実行し、変更されたファイルと関数を見る
+    4. `/undo` でこの依頼を選び、「Conversation + files」を選ぶ[^7]
+    5. 表示が Interactive になるまで ++shift+tab++ を押し、`/permissions default` で権限を Manual Approval に戻す[^3]
+
+!!! success "確認すること"
+
+    - GitHub Copilot は、途中で次の依頼を待たずに、完了まで作業を続ける
+    - どの関数に、どのエラー処理を追加するかを、GitHub Copilot が推測で決めている
+    - 取り消した後、この依頼の変更は消え、3.2 の変更は残っている
 
 <div class="key-message" markdown>
 
@@ -71,4 +110,5 @@ VS Code の「Restore Checkpoint」[^4]と Copilot CLI の `/undo`[^6] は、選
 [^3]: [GitHub Copilot CLI command reference（GitHub Docs）](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference)
 [^4]: [Review and revert agent changes（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/review-code-edits)
 [^5]: [Changelog（github/copilot-cli）](https://github.com/github/copilot-cli/blob/main/changelog.md)。「File diffs in permission prompts」の項
-[^6]: [Canceling operations and rolling back changes in GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/roll-back-changes)
+[^6]: [Using Autopilot mode in GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/use-autopilot-mode)
+[^7]: [Canceling operations and rolling back changes in GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/roll-back-changes)

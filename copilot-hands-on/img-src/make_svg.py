@@ -454,53 +454,38 @@ def review_flow(n):
 
 # ================================================================ 5章 AGENTS.md
 def agents_md(n):
-    # 依頼のたびに書いていた決まりを AGENTS.md に書くと、どの依頼にも自動で読み込まれる
-    rule = "ビルドとテストは実行しない"
-    reqs = ["rb_peek() を追加して。", "NULL のときは false を返して。"]
+    # AGENTS.md を置く前と後で、同じ依頼の結果を比べる
+    req = "次に読み出すデータを、取り出さずに返す関数 rb_peek() を追加して。"
+    items = ["コメント", "docs/spec.md", "報告"]
+    after = ["Doxygen 形式", "rb_peek() を追加", "3列の表"]
+
+    def col(s, x, y, w, with_md):
+        s.box(x, y, w, 214, "outline", rx=10)
+        s.text(x + w / 2, y + 20, "AGENTS.md あり（5.4）" if with_md else "AGENTS.md なし（5.2）", 14, True, NAVY, maxw=w - 10)
+        if with_md:
+            s.text(x + w / 2, y + 42, "AGENTS.md が自動で読み込まれる", 12, True, TEAL_TX, maxw=w - 10)
+        else:
+            s.text(x + w / 2, y + 42, "決まりを、どこにも書いていない", 12, False, MUTED, maxw=w - 10)
+        for i, it in enumerate(items):
+            yy = y + 60 + i * 50
+            s.label(x + 14, yy, 112, 40, it, "gray", 12.5, bold=False)
+            if with_md:
+                s.label(x + 136, yy, w - 150, 40, after[i], "ai", 13)
+            else:
+                s.label(x + 136, yy, w - 150, 40, "Copilot が決める", "outline", 13, bold=False)
     if not n:
-        s = new("agents-md", n, (720, 230), None)
-        s.box(8, 8, 300, 214, "outline", rx=10)
-        s.text(158, 28, "依頼に毎回書く", 15, True, NAVY)
-        for i, r in enumerate(reqs):
-            y = 46 + i * 86
-            s.box(22, y, 272, 74, "white", rx=14)
-            s.text(36, y + 22, r, 13, False, INK, "start")
-            s.label(34, y + 38, 248, 26, rule, "amber", 12.5, bold=False)
-        s.box(324, 8, 388, 214, "outline", rx=10)
-        s.text(518, 28, "AGENTS.md に書く", 15, True, NAVY)
-        s.file(338, 66, 150, 92, "", 13.5, "plain")
-        s.text(413, 90, "AGENTS.md", 13.5, True, INK)
-        s.add(f'<rect x="346" y="112" width="134" height="36" rx="6" fill="{AMBER_BG}" stroke="{AMBER}" stroke-width="1.5"/>')
-        s.text(413, 130, ["ビルドとテストは", "実行しない"], 11.5, False, "#7a4d0f", lh=15)
-        for i in range(2):
-            y = 46 + i * 72
-            s.box(528, y, 172, 58, "white", rx=14)
-            t = ["rb_peek() を", "追加して。"] if i == 0 else ["NULL のときは", "false を返して。"]
-            s.text(614, y + 29, t, 12.5, False, INK)
-            s.arrow(492, 112, 524, y + 29, TEAL)
-        s.text(518, 202, "依頼のたびに、自動で読み込まれる", 12.5, True, TEAL_TX)
+        s = new("agents-md", n, (720, 306), None)
+        s.say(8, 8, 704, 56, req, 14)
+        for x in (180, 540):
+            s.arrow(x, 66, x, 82, NAVY)
+        col(s, 8, 84, 344, False)
+        col(s, 368, 84, 344, True)
     else:
-        s = new("agents-md", n, None, (400, 452))
-        s.box(8, 8, 384, 214, "outline", rx=10)
-        s.text(200, 28, "依頼に毎回書く", 15, True, NAVY)
-        for i, r in enumerate(reqs):
-            y = 46 + i * 86
-            s.box(22, y, 356, 74, "white", rx=14)
-            s.text(36, y + 22, r, 13, False, INK, "start")
-            s.label(34, y + 38, 332, 26, rule, "amber", 12.5, bold=False)
-        s.box(8, 234, 384, 210, "outline", rx=10)
-        s.text(200, 254, "AGENTS.md に書く", 15, True, NAVY)
-        s.file(22, 296, 150, 86, "", 13.5, "plain")
-        s.text(97, 318, "AGENTS.md", 13.5, True, INK)
-        s.add(f'<rect x="30" y="338" width="134" height="36" rx="6" fill="{AMBER_BG}" stroke="{AMBER}" stroke-width="1.5"/>')
-        s.text(97, 356, ["ビルドとテストは", "実行しない"], 11.5, False, "#7a4d0f", lh=15)
-        for i in range(2):
-            y = 272 + i * 76
-            s.box(212, y, 166, 58, "white", rx=14)
-            t = ["rb_peek() を", "追加して。"] if i == 0 else ["NULL のときは", "false を返して。"]
-            s.text(295, y + 29, t, 12.5, False, INK)
-            s.arrow(176, 339, 208, y + 29, TEAL)
-        s.text(200, 428, "依頼のたびに、自動で読み込まれる", 12.5, True, TEAL_TX)
+        s = new("agents-md", n, None, (400, 552))
+        s.say(8, 8, 384, 72, ["次に読み出すデータを、取り出さずに", "返す関数 rb_peek() を追加して。"], 14)
+        s.arrow(200, 82, 200, 98, NAVY)
+        col(s, 8, 100, 384, False)
+        col(s, 8, 330, 384, True)
     done(s)
 
 
@@ -529,7 +514,61 @@ def instructions_skill(n):
     done(s)
 
 
-FIGS = [context_size, modes, approval, keep_undo, checkpoint, prompt_compare, review_flow, agents_md, instructions_skill]
+def skill_output(n):
+    # SKILL.md の手順のとおりにレビューされたかを、回答の対応する箇所で確かめる
+    steps = ["1 確認した仕様を示す", "3 表で報告する", "4 指摘のない観点を書く", "5 件数を書く"]
+    outs = [["確認した仕様", "（箇条書き）"], ["表：ID、関数、観点、", "重要度、問題、修正案"], ["R2：指摘なし"], ["高 0 件、中 1 件、", "低 0 件"]]
+
+    def draw(s, lx, lw, rx, rw, size):
+        s.box(lx, 8, lw, 252, "plain")
+        s.text(lx + 14, 25, "SKILL.md の手順", 12.5, True, MUTED, "start")
+        s.line(lx, 42, lx + lw, 42, GRAY_LN)
+        s.box(rx, 8, rw, 252, "plain")
+        s.text(rx + 14, 25, "回答", 12.5, True, MUTED, "start")
+        s.line(rx, 42, rx + rw, 42, GRAY_LN)
+        for i in range(4):
+            y = 56 + i * 50
+            s.label(lx + 12, y, lw - 24, 40, steps[i], "gray", size, bold=False)
+            s.label(rx + 12, y, rw - 24, 40, outs[i], "ai", size)
+            s.arrow(lx + lw - 10, y + 20, rx + 8, y + 20, TEAL)
+    if not n:
+        s = new("skill-output", n, (720, 268), None)
+        draw(s, 8, 300, 400, 312, 13)
+    else:
+        s = new("skill-output", n, None, (400, 268))
+        draw(s, 8, 176, 212, 180, 11.5)
+    done(s)
+
+
+# ================================================================ 4章 コードレビュー
+def rb_full(n):
+    # 満杯のときの rb_put() の判定。> では最も古いデータを上書きし、>= では書き込まない
+    W, H = (400, 292) if n else (720, 214)
+    s = new("rb-full", n, (720, 214), (400, 292))
+    cw, ch = (22, 30) if n else (36, 36)
+    x0, y0 = (W - cw * 16) / 2, 34
+    s.text(W / 2, 16, "満杯のとき（count が 16）。数字は書き込んだ順", 12.5 if n else 13.5, True, MUTED, maxw=W - 16)
+    for i in range(16):
+        order = (i - 4) % 16 + 1
+        style = "red" if order == 1 else "gray"
+        s.box(x0 + i * cw, y0, cw, ch, style, rx=3)
+        s.text(x0 + i * cw + cw / 2, y0 + ch / 2, str(order), 11 if n else 13, order == 1, RED if order == 1 else INK)
+    px = x0 + 4 * cw + cw / 2
+    s.arrow(px, y0 + ch + 30, px, y0 + ch + 6, MUTED)
+    s.text(px - 8, y0 + ch + 42, "head と tail が同じ位置（最も古いデータ）", 12 if n else 13, False, INK, "start", maxw=W - px)
+    cases = [("red", "rb->count > RB_SIZE（誤り）", ["16 > 16 は偽なので書き込み、", "最も古いデータを上書きする"]),
+             ("ai", "rb->count >= RB_SIZE（正しい）", ["16 >= 16 は真なので、", "書き込まずに false を返す"])]
+    top = y0 + ch + 62
+    for i, (st, t, sub) in enumerate(cases):
+        if n:
+            x, y, w = 8, top + i * 84, W - 16
+        else:
+            x, y, w = 8 + i * 356, top, 348
+        s.label(x, y, w, 74, t, st, 14 if n else 15, sub=sub, subsize=12.5 if n else 13)
+    done(s)
+
+
+FIGS = [context_size, modes, approval, keep_undo, checkpoint, prompt_compare, review_flow, agents_md, instructions_skill, skill_output, rb_full]
 
 if __name__ == "__main__":
     import sys
