@@ -85,6 +85,8 @@ Git では、**push するまで、変更はほかの人に届かない。**
 | A instead of B | 制約ではなくノイズになる | 役に立たない指摘が増える |
 | 同格で名詞を説明する（X, the Y） | 仕様の文書である spec.md | 仕様を書いた spec.md |
 | 英語の動詞をそのまま訳す（provides the steps） | その手順を提供する | その手順をまとめている |
+| What X returns is A or B で書く | LLM が返すのは、回答か、ツールの呼び出しのどちらかである | LLM は、回答かツールの呼び出しのどちらかを返す |
+| 比べる相手のない比較級（larger models） | Sonnet と Opus をより大きなモデルと呼ぶ | Sonnet と Opus を、Haiku より大きなモデルと呼ぶ |
 
 ## 文と用語
 

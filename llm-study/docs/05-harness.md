@@ -19,18 +19,18 @@ LLM をコンテキストとツールにつなぎ、AI エージェントとし�
 
 ## 5.2 プロンプトから回答まで
 
-LLM が返すのは、回答か、ツールの呼び出しのどちらかである。ファイルの読み書きやコマンドの実行は、ハーネスが行い、その結果を LLM に送る[^1][^4]。
+LLM は、回答かツールの呼び出しのどちらかを返す。ファイルの読み書きやコマンドの実行は、ハーネスが行い、その結果を LLM に送る[^1][^4]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/agent-loop-narrow.png 2x">
-  <img src="img/agent-loop.png" alt="人、ハーネス、LLM のやり取り。人が「CAN の受信フィルタを追加して」と入力する。ハーネスは、指示、コンテキスト、ツールの定義、プロンプトを LLM に送る。LLM は、ツールの呼び出し「can_driver.c を読む」を返す。ハーネスは、ファイルを読み、それまでの履歴とファイルの内容を LLM に送る。LLM は、ツールの呼び出し「can_driver.c を編集する」を返す。ハーネスは、承認を確認してファイルを編集し、それまでの履歴と編集の結果を LLM に送る。LLM は、回答「受信フィルタを追加しました」を返し、ハーネスが人に回答を返す">
+  <img src="img/agent-loop.png" alt="人、ハーネス、LLM のやり取り。人が「CAN の受信フィルタを追加して」と入力する。ハーネスは、指示、コンテキスト、ツールの定義、プロンプトを LLM に送る。LLM は、ツールの呼び出し「can_driver.c を読む」を返す。ハーネスは、ファイルを読み、それまでの履歴とファイルの内容を LLM に送る。LLM は、ツールの呼び出し「can_driver.c を編集する」を返す。ハーネスは、人の承認を得てファイルを編集し、それまでの履歴と編集の結果を LLM に送る。LLM は、回答「受信フィルタを追加しました」を返し、ハーネスが人に回答を返す">
 </picture>
 
-履歴の送り直し（1.5）、圧縮（4.2）、サブエージェントへの依頼（4.3）も、ハーネスが行っている。
+ハーネスは、ほかに、履歴を送り直し（1.5）、圧縮し（4.2）、サブエージェントに作業を依頼する（4.3）。
 
 ## 5.3 GitHub Copilot
 
-GitHub Copilot は、VS Code、Visual Studio、GitHub Copilot CLI のどれで使っても、同じ Copilot ハーネスで動いている[^1][^5]。
+GitHub Copilot は、VS Code でも、Visual Studio でも、GitHub Copilot CLI でも、同じ Copilot ハーネスで動いている[^1][^5]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/copilot-harness-narrow.png 2x">
@@ -39,7 +39,7 @@ GitHub Copilot は、VS Code、Visual Studio、GitHub Copilot CLI のどれで�
 
 ## 5.4 モデルとハーネス
 
-モデルとハーネスは、別のものである。Copilot ハーネスで Claude のモデルを選んでも、ハーネスは Copilot のままである[^1]。
+モデルとハーネスは別物で、Copilot ハーネスで Claude のモデルを選んでも、ハーネスは Copilot のままである[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/model-harness-narrow.png 2x">
@@ -50,7 +50,7 @@ GitHub Copilot は、VS Code、Visual Studio、GitHub Copilot CLI のどれで�
 
 <div class="key-message" markdown>
 
-人が操作しているのは、GitHub Copilot などの**ハーネス**で、履歴の送り直し、ツールの実行、圧縮は、LLM ではなくハーネスが行う。モデルを切り替えても、ハーネスは変わらない。
+人が操作しているのは、GitHub Copilot などの**ハーネス**で、ツールの実行も、履歴の送り直しも、圧縮も、LLM ではなくハーネスが行う。モデルを切り替えても、ハーネスは変わらない。
 
 </div>
 

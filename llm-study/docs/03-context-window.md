@@ -54,5 +54,5 @@ LLM は前のリクエストを覚えていないので（1.5）、リクエス�
 [^3]: [Models overview（Claude Platform Docs）](https://platform.claude.com/docs/en/models/overview) ／ [Models（OpenAI API）](https://developers.openai.com/api/docs/models)。2026年12月時点で、Claude の4つのモデルは100万トークン、GPT の4つのモデルは105万トークン
 [^4]: [GitHub Copilotのコンテキストの管理（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/prompting-and-context/context-management)
 [^5]: [GitHub Copilotのコンテキストの管理（GitHub Docs）](https://docs.github.com/ja/copilot/concepts/prompting-and-context/context-management) ／ [Manage agent sessions in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/sessions/manage-sessions)
-[^6]: [Conversation state（OpenAI API）](https://developers.openai.com/api/docs/guides/conversation-state) ／ [GitHub Copilot のモデルと価格設定（GitHub Docs）](https://docs.github.com/ja/copilot/reference/copilot-billing/models-and-pricing)。モデルが再利用する入力（キャッシュされた入力）には、通常の入力より低い単価が適用される
+[^6]: [Conversation state（OpenAI API）](https://developers.openai.com/api/docs/guides/conversation-state) ／ [GitHub Copilot のモデルと価格設定（GitHub Docs）](https://docs.github.com/ja/copilot/reference/copilot-billing/models-and-pricing)。キャッシュされた入力には、通常の入力より低い単価が適用される
 [^7]: [Context windows（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/context-windows)。Anthropic は、この現象を「context rot」と呼んでいる

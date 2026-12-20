@@ -23,7 +23,7 @@
   <line x1="616" y1="266" x2="314" y2="266" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <text x="465.0" y="259.4" text-anchor="middle" font-size="12.5" fill="#0b5f5b">ツールの呼び出し「can_driver.c を編集する」</text>
   <rect x="200" y="290" width="220" height="28" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="310.0" y="308.4" text-anchor="middle" font-size="12.5" fill="#1c2733">承認を確認し、ファイルを編集する</text>
+  <text x="310.0" y="308.4" text-anchor="middle" font-size="12.5" fill="#1c2733">承認を得て、ファイルを編集する</text>
   <line x1="314" y1="342" x2="616" y2="342" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <text x="465.0" y="335.4" text-anchor="middle" font-size="12.5" fill="#1c2733">それまでの履歴、編集の結果</text>
   <line x1="616" y1="380" x2="314" y2="380" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
