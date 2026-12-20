@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 424" width="400" height="424" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="424" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="204" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="22" y="32.9" text-anchor="start" font-size="14" font-weight="700" fill="#1c2733">新しい機能のフォルダに書く</text>
+  <rect x="219.46" y="18" width="124" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
+  <text x="281.3908" y="31.9" text-anchor="middle" font-size="11" font-weight="700" fill="#4a5766">Flow-forward spec</text>
+  <rect x="14" y="44" width="68" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48.0" y="66.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">specify</text>
+  <line x1="83" y1="63" x2="89" y2="63" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="90" y="44" width="68" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="124.0" y="66.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">plan</text>
+  <line x1="159" y1="63" x2="165" y2="63" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="166" y="44" width="68" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="66.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">tasks</text>
+  <line x1="235" y1="63" x2="241" y2="63" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="242" y="44" width="68" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="276.0" y="66.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">implement</text>
+  <line x1="311" y1="63" x2="317" y2="63" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="318" y="44" width="68" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="352.0" y="66.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">converge</text>
+  <path d="M22 98 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="43" y="108.2" text-anchor="start" font-size="12" fill="#1c2733">specs/001-em300-modbus-client/</text>
+  <text x="43" y="128.2" text-anchor="start" font-size="12" fill="#1c2733">変更されない</text>
+  <path d="M22 144 h5 l2 2 h8 v10 h-15 z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="43" y="154.2" text-anchor="start" font-size="12" font-weight="700" fill="#0b5f5b">specs/002-configurable-response-timeout/</text>
+  <text x="43" y="174.2" text-anchor="start" font-size="12" fill="#1c2733">新しく作成される（8ファイル、タスク16件）</text>
+  <rect x="22" y="188" width="84" height="20" rx="10" fill="#14304d" stroke="#14304d" stroke-width="1.2"/>
+  <text x="63.99" y="201.8" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">変更後の仕様</text>
+  <text x="113.98" y="202.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#1c2733">001 と 002 の spec.md に分かれる</text>
+  <rect x="10" y="222" width="380" height="194" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="22" y="246.9" text-anchor="start" font-size="14" font-weight="700" fill="#1c2733">既存の文書を直す</text>
+  <rect x="147.36" y="232" width="86" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
+  <text x="190.2564" y="245.8" text-anchor="middle" font-size="11" font-weight="700" fill="#4a5766">Living spec</text>
+  <rect x="14" y="258" width="68" height="38" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="48.0" y="273.2" text-anchor="middle" font-size="11" font-weight="700" fill="#7a4d0f">spec.md</text>
+  <text x="48.0" y="288.6" text-anchor="middle" font-size="11" font-weight="700" fill="#7a4d0f">を直す</text>
+  <line x1="83" y1="277" x2="89" y2="277" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="90" y="258" width="68" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="124.0" y="280.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">plan</text>
+  <line x1="159" y1="277" x2="165" y2="277" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="166" y="258" width="68" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="280.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">tasks</text>
+  <line x1="235" y1="277" x2="241" y2="277" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="242" y="258" width="68" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="276.0" y="280.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">implement</text>
+  <line x1="311" y1="277" x2="317" y2="277" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="318" y="258" width="68" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="352.0" y="280.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">converge</text>
+  <path d="M22 312 h5 l2 2 h8 v10 h-15 z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="43" y="322.2" text-anchor="start" font-size="12" font-weight="700" fill="#0b5f5b">specs/001-em300-modbus-client/</text>
+  <text x="43" y="342.2" text-anchor="start" font-size="12" fill="#1c2733">spec.md の要件を変更し、FR-019 を追加</text>
+  <text x="43" y="360.2" text-anchor="start" font-size="12" fill="#1c2733">plan.md など5ファイルを更新</text>
+  <text x="43" y="378.2" text-anchor="start" font-size="12" fill="#1c2733">tasks.md に T029〜T035 を追記</text>
+  <rect x="22" y="392" width="84" height="20" rx="10" fill="#14304d" stroke="#14304d" stroke-width="1.2"/>
+  <text x="63.99" y="405.9" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">変更後の仕様</text>
+  <text x="113.98" y="406.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#1c2733">001 の spec.md にまとまる</text>
+</svg>
