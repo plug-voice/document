@@ -54,11 +54,36 @@ spec.md には、機能を利用者の視点で書いたユーザーストーリ
 - 自動再試行は本機能に含めない。再試行するかどうかは、失敗の原因を見てアプリケーションが判断する。
 ```
 
+## 5.4 仕様案のファイル
+
+何を、なぜ作るかの説明が長くなるときは、仕様案としてファイルにまとめ、プロンプトにはファイルのパスを書く。
+
+```text
+/speckit-specify docs/em300-client-draft.md の仕様案をもとに、仕様を作成する。
+```
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/draft-file-narrow.png 2x">
+  <img src="img/draft-file.png" alt="仕様案のファイル docs/em300-client-draft.md と、/speckit-specify で作成された spec.md の対応。仕様案の「やりたいこと」の3項目（電圧、電流、有効電力などを読み出す。計測周期を読み出し、変更する。例外応答と無応答を区別できる）は、ユーザーストーリーの US1 計測値の読み出し、US2 計測周期の読み出しと変更、US3 失敗原因の区別になった。「対象外」の2項目（複数台の EM-300 との同時通信、失敗したときの自動再試行）は、機能要件の FR-012 通信する EM-300 は1台、FR-011 自動で再試行しない、になった">
+</picture>
+
+## 5.5 機能の分割
+
+1回の流れで扱いきれない大きさの機能は、独立して仕様にできる単位に分けた表を roadmap.md として作成し、単位ごとに、specify から順にコマンドを実行する[^3]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/roadmap-narrow.png 2x">
+  <img src="img/roadmap.png" alt="roadmap.md の例。表の列は ID、単位、依存で、R1 は Modbus TCP クライアント（依存なし）、R2 は計測値の定期収集（R1 に依存）、R3 は通信異常の通知（R1 に依存）。単位ごとに、specify から順に実行し、spec.md、plan.md、tasks.md を作成する">
+</picture>
+
+分割は、大きな機能を扱う方法のうち負担が最も大きいので、まず implement を数回に分ける方法（7.2）を試す[^3]。
+
 <div class="key-message" markdown>
 
-specify に**何を、なぜ**作るかを伝えると、ユーザーストーリーと受け入れシナリオを書いた spec.md が作成される。確認は、AI エージェントが置いた**前提**から行う。
+specify に、**何を、なぜ**作るかをプロンプトか仕様案のファイルで伝えると、ユーザーストーリーと受け入れシナリオを書いた spec.md が作成される。確認は AI エージェントが置いた**前提**から行い、1回の流れで扱いきれない機能は単位に分ける。
 
 </div>
 
 [^1]: [Spec-Driven Development Quickstart（Spec Kit Documentation）](https://github.github.io/spec-kit/quickstart.html)
 [^2]: [specify のコマンドの定義（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/commands/specify.md)
+[^3]: [How to break a large feature into smaller specifications（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/spec-of-specs.html)

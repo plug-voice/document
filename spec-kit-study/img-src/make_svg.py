@@ -315,6 +315,47 @@ def artifacts(n):
     done(s)
 
 
+def existing_docs(n):
+    # 既存の文書はインプットになり、Spec Kit の文書は機能追加ごとに作成する
+    old = ["仕様書・設計書", "プロトコル仕様書", "README"]
+    new_ = ["spec.md", "plan.md", "tasks.md"]
+    if not n:
+        s = new("existing-docs", n, (720, 216), None)
+        s.box(10, 8, 220, 178, "outline", dash=True)
+        s.text(120, 26, "既存の文書", 13.5, True, NAVY)
+        for y, name in zip([40, 86, 132], old):
+            s.file(22, y, 196, 40, name, 14)
+        s.text(120, 202, "置き換えない", 12.5, False, INK)
+        s.arrow(234, 97, 286, 97, MUTED)
+        s.text(260, 84, "読み込む", 12, False, INK)
+        s.label(290, 62, 150, 70, "AI エージェント", "ai", 15, sub="Spec Kit のコマンド", subsize=12.5)
+        s.arrow(444, 97, 486, 97, TEAL)
+        s.text(465, 84, "作成", 12, False, TEAL_TX)
+        s.box(490, 8, 220, 178, "outline", dash=True)
+        s.text(600, 26, "Spec Kit の文書", 13.5, True, NAVY)
+        for y, name in zip([40, 86, 132], new_):
+            s.file(502, y, 196, 40, name, 14)
+        s.text(600, 202, "機能追加ごとに、変更する内容だけを書く", 12, False, INK)
+    else:
+        s = new("existing-docs", n, None, (400, 362))
+        s.box(10, 8, 380, 104, "outline", dash=True)
+        s.text(200, 25, "既存の文書", 13.5, True, NAVY)
+        for x, name in zip([22, 143, 264], old):
+            s.file(x, 38, 114, 40, name, 12.5)
+        s.text(200, 95, "置き換えない", 12.5, False, INK)
+        s.arrow(200, 116, 200, 146, MUTED)
+        s.text(210, 131, "読み込む", 12, False, INK, "start")
+        s.label(110, 150, 180, 60, "AI エージェント", "ai", 15, sub="Spec Kit のコマンド", subsize=12.5)
+        s.arrow(200, 214, 200, 244, TEAL)
+        s.text(210, 229, "作成", 12, False, TEAL_TX, "start")
+        s.box(10, 248, 380, 104, "outline", dash=True)
+        s.text(200, 265, "Spec Kit の文書", 13.5, True, NAVY)
+        for x, name in zip([22, 143, 264], new_):
+            s.file(x, 278, 114, 40, name, 13.5)
+        s.text(200, 335, "機能追加ごとに、変更する内容だけを書く", 12, False, INK)
+    done(s)
+
+
 # ---------- 2章 ----------
 
 FLOW = [("specify", "何を、なぜ", "spec.md"), ("plan", "実現方法", "plan.md"), ("tasks", "タスクに分解", "tasks.md"),
@@ -539,6 +580,39 @@ def constitution_use(n):
     done(s)
 
 
+def constitution_agents(n):
+    # AGENTS.md は依頼の内容を問わず読み込まれ、constitution.md は Spec Kit のコマンドの実行時に読み込まれる
+    rows = [("Spec Kit のコマンド", "/speckit-plan など", True), ("そのほかの依頼", "質問、小さな修正など", False)]
+    if not n:
+        s = new("constitution-agents", n, (720, 184), None)
+        s.text(135, 16, "依頼", 13, True, NAVY)
+        s.text(505, 16, "AI エージェントが読み込むファイル", 13, True, NAVY)
+        for y, (name, sub, on) in zip([32, 112], rows):
+            s.label(10, y, 250, 60, name, "gray", 15, sub=sub, subsize=12.5)
+            s.arrow(264, y + 30, 296, y + 30, MUTED)
+            s.file(300, y + 6, 195, 48, "AGENTS.md", 14.5)
+            if on:
+                s.file(515, y + 6, 195, 48, "constitution.md", 14.5, style="ai")
+            else:
+                s.box(515, y + 6, 195, 48, "outline", dash=True)
+                s.text(612, y + 30, "読み込まれない", 13, False, MUTED)
+        s.line(10, 102, 710, 102, GRAY_LN, 1.2, dash=True)
+    else:
+        s = new("constitution-agents", n, None, (400, 286))
+        for y, (name, sub, on) in zip([8, 152], rows):
+            s.label(10, y, 380, 50, name, "gray", 15, sub=sub, subsize=12.5)
+            s.arrow(200, y + 53, 200, y + 76, MUTED)
+            s.text(210, y + 64, "読み込むファイル", 11.5, False, INK, "start")
+            s.file(10, y + 80, 185, 46, "AGENTS.md", 14)
+            if on:
+                s.file(205, y + 80, 185, 46, "constitution.md", 14, style="ai")
+            else:
+                s.box(205, y + 80, 185, 46, "outline", dash=True)
+                s.text(297, y + 103, "読み込まれない", 13, False, MUTED)
+        s.line(10, 143, 390, 143, GRAY_LN, 1.2, dash=True)
+    done(s)
+
+
 CONST_ROWS = [("C11 で書く。警告はエラーとして扱う", True, "I. C11 と警告のエラー扱い"),
               ("動的メモリは使わない", True, "II. 動的メモリを使わない"),
               ("整数は固定幅の型を使う", False, "int の変数が残っている"),
@@ -691,10 +765,102 @@ def spec_review(n):
     done(s)
 
 
-# ---------- 6章 ----------
 
 PLAN_FILES = ["plan.md", "research.md", "data-model.md", "contracts/", "quickstart.md"]
 
+
+DRAFT_L = [("h", "やりたいこと"), ("i", "・電圧、電流、有効電力などを読み出す"), ("i", "・計測周期を読み出し、変更する"),
+           ("i", "・例外応答と無応答を区別できる"), ("h", "対象外"), ("i", "・複数台の EM-300 との同時通信"),
+           ("i", "・失敗したときの自動再試行")]
+DRAFT_R = [("h", "ユーザーストーリー"), ("i", "US1 計測値の読み出し"), ("i", "US2 計測周期の読み出しと変更"),
+           ("i", "US3 失敗原因の区別"), ("h", "機能要件（12件から抜粋）"), ("i", "FR-012 通信する EM-300 は1台"),
+           ("i", "FR-011 自動で再試行しない")]
+
+
+def draft_file(n):
+    # 仕様案のファイルの項目が、spec.md のユーザーストーリーと機能要件になる
+    def rows(s, x, ys, data, maxw):
+        for y, (k, t) in zip(ys, data):
+            if k == "h":
+                s.text(x, y, t, 13.5, True, NAVY, "start", maxw=maxw)
+            else:
+                s.text(x, y, t, 13, False, INK, "start", maxw=maxw)
+    if not n:
+        s = new("draft-file", n, (720, 252), None)
+        ys = [50, 78, 106, 134, 168, 196, 224]
+        s.text(155, 14, "docs/em300-client-draft.md（仕様案）", 12.5, False, MUTED)
+        page(s, 10, 28, 290, 216)
+        rows(s, 26, ys, DRAFT_L, 262)
+        s.text(565, 14, "spec.md", 12.5, False, MUTED)
+        page(s, 420, 28, 290, 216)
+        rows(s, 436, ys, DRAFT_R, 262)
+        s.text(360, 50, "/speckit-specify", 12, True, TEAL_TX)
+        for y, (k, _) in zip(ys, DRAFT_L):
+            if k == "i":
+                s.arrow(306, y, 414, y, TEAL, 1.8)
+    else:
+        s = new("draft-file", n, None, (400, 492))
+        s.text(200, 14, "docs/em300-client-draft.md（仕様案）", 12.5, False, MUTED)
+        page(s, 10, 28, 380, 196)
+        rows(s, 26, [48, 74, 100, 126, 156, 182, 208], DRAFT_L, 350)
+        s.arrow(200, 228, 200, 260, TEAL)
+        s.text(210, 244, "/speckit-specify", 12, True, TEAL_TX, "start")
+        s.text(200, 276, "spec.md", 12.5, False, MUTED)
+        page(s, 10, 288, 380, 196)
+        rows(s, 26, [308, 334, 360, 386, 416, 442, 468], DRAFT_R, 350)
+    done(s)
+
+
+ROADMAP = [("R1", "Modbus TCP クライアント", "—"), ("R2", "計測値の定期収集", "R1"), ("R3", "通信異常の通知", "R1")]
+
+
+def roadmap(n):
+    # 大きな機能を roadmap.md で単位に分け、単位ごとに文書を作成して実装する
+    files = ["spec.md", "plan.md", "tasks.md"]
+    run = "単位ごとに、specify から順に実行する"
+    if not n:
+        s = new("roadmap", n, (720, 220), None)
+        s.text(170, 14, "roadmap.md（例）", 12.5, False, MUTED)
+        page(s, 10, 28, 320, 184)
+        for x, t in zip([28, 74, 272], ["ID", "単位", "依存"]):
+            s.text(x, 52, t, 13, True, NAVY, "start")
+        s.line(22, 68, 318, 68, LIGHT, 1.5)
+        s.text(545, 52, run, 12.5, False, INK)
+        for i, (rid, name, dep) in enumerate(ROADMAP):
+            y = 94 + i * 46
+            s.text(28, y, rid, 13.5, True, INK, "start")
+            s.text(74, y, name, 13.5, False, INK, "start", maxw=190)
+            s.text(272, y, dep, 13.5, False, INK, "start")
+            if i:
+                s.line(22, y - 23, 318, y - 23, GRAY_LN, 1.2)
+            s.arrow(334, y, 376, y, TEAL)
+            s.box(380, y - 20, 330, 40, "outline", dash=True)
+            for x, f in zip([388, 495, 602], files):
+                s.file(x, y - 14, 100, 28, f, 12.5)
+    else:
+        s = new("roadmap", n, None, (400, 394))
+        s.text(200, 14, "roadmap.md（例）", 12.5, False, MUTED)
+        page(s, 10, 28, 380, 150)
+        for x, t in zip([26, 72, 328], ["ID", "単位", "依存"]):
+            s.text(x, 50, t, 13, True, NAVY, "start")
+        s.line(22, 64, 378, 64, LIGHT, 1.5)
+        for i, (rid, name, dep) in enumerate(ROADMAP):
+            y = 86 + i * 32
+            s.text(26, y, rid, 13.5, True, INK, "start")
+            s.text(72, y, name, 13.5, False, INK, "start", maxw=240)
+            s.text(328, y, dep, 13.5, False, INK, "start")
+        s.arrow(200, 182, 200, 210, TEAL)
+        s.text(200, 226, run, 12, False, INK)
+        for i, (rid, _, _) in enumerate(ROADMAP):
+            y = 246 + i * 48
+            s.text(26, y + 20, rid, 13.5, True, INK, "start")
+            s.box(56, y, 334, 40, "outline", dash=True)
+            for x, f in zip([64, 171, 278], files):
+                s.file(x, y + 6, 100, 28, f, 12.5)
+    done(s)
+
+
+# ---------- 6章 ----------
 
 def plan_io(n):
     # plan の入力（プロンプト、spec.md、constitution.md、既存のコード）と出力
@@ -1339,11 +1505,11 @@ def fit(n):
     done(s)
 
 
-FIGS = [sdd_compare, speckit_parts, artifacts,
+FIGS = [sdd_compare, speckit_parts, artifacts, existing_docs,
         flow, review, feature_tree,
         example, init_tree,
-        constitution_use, constitution_example,
-        specify_io, spec_structure, spec_review,
+        constitution_use, constitution_agents, constitution_example,
+        specify_io, spec_structure, spec_review, draft_file, roadmap,
         plan_io, plan_files, plan_review,
         tasks_phases, test_first, implement_result, converge_loop, rework,
         gates, clarify_qa, checklist_target, analyze_scope,
