@@ -50,4 +50,4 @@ spec.md、plan.md、tasks.md に書かれるのは、機能追加で変更する
 
 [^1]: [How to understand Spec-Driven Development（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/sdd.html)
 [^2]: [github/spec-kit（GitHub）](https://github.com/github/spec-kit)。この資料は、2026年12月時点の v1.5.1 による
-[^3]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html)
+[^3]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html) ／ [How to evolve specifications in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/evolving-specs.html)

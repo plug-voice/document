@@ -527,6 +527,15 @@
 - 公開の後に、依頼者の指摘（10章の日本語が全体的に不自然。2026年12月20日）を受けて、10章を書き直し、ほかの章にも水平展開した。原因は、カタログや README の英語の説明文の語順と名詞の並べ方を、そのまま日本語にしたこと
     - 10章：表の「内容」の列は、英語の説明文を訳さず、何をするものかを日本語で書き直した。名詞を並べて「〜を行う」で受ける書き方、「〜とともに推奨する」、「公式、コミュニティ、自作のどれも」、訳しすぎ（配置、推奨の書き方、中身）を直した。図 `ext-catalogs` の「中身」は「コード」にした
     - ほかの章で直した箇所：1.2、3.1 の図の alt、4.3、6.4 の図の alt、7.1、8.3、9章の冒頭、9.1 の図の alt、9.3、9.5、12.1 の補足の枠。2章と11章は直していない
+- 公開の後に、依頼者の依頼で、ファクトチェックとリンクの検証をした（2026年12月20日）。リンク38件は、開けること、転送がないこと、リンクの文字がページの題名と合うことを確かめた。事実は、公式の原文（2026年12月17日の main）、例の実行の記録（scratchpad の `run/meter-gateway` の git の履歴と `logs/`）で確かめ、次を直した
+    - 3.1：sample で公開しているのは、例の機能追加の結果だけ。5.4、5.5、9.4、10.4、11.4 の実行は入っていないので、「全体を公開している」と書かない
+    - 3章の結論：初期化で変更されないのは「既存のコード」。`--force` は、Spec Kit が管理するパスのファイルを置き換えることがある（existing-projects）
+    - 4.3 の脚注：見出しを日本語にするには、1つのプロジェクトなら `.specify/templates/overrides/` のテンプレート、複数のプロジェクトならプリセットで差し替える（customization の Project-local overrides。override が使われることは `resolve-template.sh` で確かめた）。プリセットだけを手段として書かない
+    - 図 constitution-example：原則 IV の名前を、実際の「IV. OS・ハードウェア依存は抽象層の裏に置く」にした
+    - 7.3：converge が追記するのは、実装が足りない点と文書と違う点（gap type の missing、partial、contradicts、unrequested）。8.2：clarify の質問は、選択肢か短い回答で、どちらにも推奨の回答が付く
+    - 11.1：コミットは、文書やコードが変わるたび（2回目の converge は変更がなく、コミットしていない）。12.1：496行は、例の機能追加で src に追加された行数（今の src 全体は710行）
+    - 脚注：4.1 にコマンドの定義、1.4 に evolving-specs を出典に足した。10.3 のコミュニティのカタログの件数（219件）に確認した日を書いた
+    - 直していないもの：Thoughtworks Technology Radar（2026年4月）は、2026年11月の版に Spec Kit の項目がなく、今も最新の評価なので残した
 - 事前調査は `reports/GitHub Spec Kit 勉強会 事前調査.md` と `research_notes/GitHub Spec Kit 勉強会 事前調査/`。公開の後の質問の調査は、同じフォルダの `06_followup_tdd_language_rework.md`、`07_followup_existing_docs_and_large_features.md`、`08_followup_incremental_features_and_quality_gates.md`、`09_followup_spec_change_and_test_kinds.md`、`10_followup_extensions_and_sharing.md`
 
 ## 作業の進め方
