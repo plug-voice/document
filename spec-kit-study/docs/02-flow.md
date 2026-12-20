@@ -35,11 +35,11 @@ constitution.md はプロジェクトに1つで、そのほかの文書は機能
 
 ## 2.4 機能の追加
 
-機能は1つずつ追加し、1つの機能を converge まで終えてから、次の機能を `/speckit-specify` で始める[^2]。
+機能は1つずつ追加し、1つの機能を converge まで終えてから、次の機能の仕様を `/speckit-specify` で作成する[^2]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/increments-narrow.png 2x">
-  <img src="img/increments.png" alt="機能 1（specs/001-…/）について、specify、plan、tasks、implement、converge を順に実行する。converge まで終えてから、次の機能を specify で始め、機能 2（specs/002-…/）について、同じ5つのコマンドを順に実行する。機能 3（specs/003-…/）も同じように進める">
+  <img src="img/increments.png" alt="機能 1（specs/001-…/）について、specify、plan、tasks、implement、converge を順に実行する。converge まで終えてから、次の機能の仕様を specify で作成し、機能 2（specs/002-…/）について、同じ5つのコマンドを順に実行する。機能 3（specs/003-…/）も同じように進める">
 </picture>
 
 <div class="key-message" markdown>

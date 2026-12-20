@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" width="720" height="276" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="276" fill="#ffffff"/>
+  <rect x="10" y="8" width="700" height="126" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="26" y="32.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">標準のコマンドが確認する</text>
+  <rect x="22" y="44" width="676" height="25" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="36" y="61.0" text-anchor="start" font-size="13" fill="#1c2733">文書のあいまいな点、抜け、矛盾</text>
+  <text x="370" y="61.0" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">clarify、checklist、analyze</text>
+  <rect x="22" y="73" width="676" height="25" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="36" y="90.0" text-anchor="start" font-size="13" fill="#1c2733">計画が原則に合っているか</text>
+  <text x="370" y="90.0" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">plan（Constitution Check）</text>
+  <rect x="22" y="102" width="676" height="25" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="36" y="119.0" text-anchor="start" font-size="13" fill="#1c2733">コードが文書どおりか</text>
+  <text x="370" y="119.0" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">converge</text>
+  <rect x="10" y="144" width="700" height="126" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="26" y="168.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#7a4d0f">追加が必要</text>
+  <rect x="22" y="180" width="676" height="25" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="36" y="197.1" text-anchor="start" font-size="13" fill="#1c2733">テスト</text>
+  <text x="370" y="197.1" text-anchor="start" font-size="13" fill="#1c2733">求めたときだけ、タスクになる</text>
+  <rect x="22" y="209" width="676" height="25" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="36" y="226.1" text-anchor="start" font-size="13" fill="#1c2733">ビルド確認、lint、静的解析</text>
+  <text x="370" y="226.1" text-anchor="start" font-size="13" fill="#1c2733">実行するコマンドがない</text>
+  <rect x="22" y="238" width="676" height="25" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="36" y="255.1" text-anchor="start" font-size="13" fill="#1c2733">コードレビュー</text>
+  <text x="370" y="255.1" text-anchor="start" font-size="13" fill="#1c2733">実行するコマンドがない</text>
+</svg>

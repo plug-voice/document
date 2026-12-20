@@ -49,7 +49,7 @@ Spec Kit のコマンドは、AGENTS.md を作成も変更もしない[^3]。
 
 <div class="key-message" markdown>
 
-constitution には、プロジェクトで**すでに守っている原則**だけを書く。AGENTS.md と違い、読み込まれるのは **Spec Kit のコマンド**を実行したときである。
+constitution には、**すでに守っている原則**か、採用を決めた原則だけを書く。AGENTS.md と違い、読み込まれるのは **Spec Kit のコマンド**を実行したときである。
 
 </div>
 
