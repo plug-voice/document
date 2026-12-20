@@ -27,5 +27,6 @@ compatibility: Python 3 と mkdocs-material が必要
 
 5. `python scripts/new_material.py <フォルダ名> "<資料の題名>"` を実行し、資料のフォルダを作成する
 6. 章ごとに、`docs/01-git.md` のように章番号を付けた Markdown のファイルを作成し、`mkdocs.yml` の `nav` と `docs/index.md` の目次に追加する。本文は[資料の書き方](references/writing-rules.md)に従って書き、図は Mermaid か SVG で作成する。SVG の図は、手本の `img-src/` の SVG と同じ作りにする
-7. `mkdocs build --strict -f <フォルダ名>/mkdocs.yml` を実行し、警告がなくなるまで修正する
-8. `study-material-review` スキルで資料をレビューし、手本と読み比べる。指摘がなくなるまで、修正とレビューを繰り返す
+7. 英語の出典から書いた文を、表のセル、図の語、画像の alt まで含めて抜き出し、[資料の書き方](references/writing-rules.md)の「英語の出典から書く文」の表で1文ずつ確かめる。英語の形が残っている文は、何をするものかを考えて日本語で書き直す
+8. `mkdocs build --strict -f <フォルダ名>/mkdocs.yml` を実行し、警告がなくなるまで修正する
+9. `study-material-review` スキルで資料をレビューし、手本と読み比べる。指摘がなくなるまで、修正とレビューを繰り返す
