@@ -31,7 +31,7 @@ tasks で分解したタスクを implement で実装し、converge で文書と
 
 ## 7.3 converge
 
-`/speckit-converge` は、コードを spec.md、plan.md、tasks.md と照合し、実装されていない点を新しいタスクとして tasks.md に追記する[^1]。
+`/speckit-converge` は、コードを spec.md、plan.md、tasks.md と照合し、実装が足りない点や文書と違う点を、新しいタスクとして tasks.md に追記する[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/converge-loop-narrow.png 2x">

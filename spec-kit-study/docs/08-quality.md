@@ -13,7 +13,7 @@ clarify、checklist、analyze は任意のコマンドで、文書の問題を�
 
 ## 8.2 clarify
 
-`/speckit-clarify` は、spec.md のあいまいな点を、選択肢付きの質問で1つずつ尋ね、回答を spec.md に反映する[^2]。
+`/speckit-clarify` は、spec.md のあいまいな点を、推奨の回答を付けた質問で1つずつ尋ね、回答を spec.md に反映する[^2]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/clarify-qa-narrow.png 2x">

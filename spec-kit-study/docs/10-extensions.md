@@ -122,7 +122,7 @@ specify extension add --dev ./review
 [^2]: フックは、specify、plan、tasks、implement、converge などの前後に登録できる。[Developing extensions（Spec Kit Documentation）](https://github.github.io/spec-kit/extensions/developing.html)
 [^3]: git の拡張機能をインストールしてコミットしたリポジトリを、specify CLI のない別の環境に clone して確かめた。GitHub Copilot CLI の `copilot skill list` に、拡張機能の5つのスキルが表示された
 [^4]: [Extension Catalogs（Spec Kit Documentation）](https://github.github.io/spec-kit/extensions/catalogs.html) ／ [公式のカタログ（github/spec-kit）](https://github.com/github/spec-kit/blob/main/extensions/catalog.json)
-[^5]: [Extension Catalogs（Spec Kit Documentation）](https://github.github.io/spec-kit/extensions/catalogs.html) ／ [Spec Kit Extensions（github/spec-kit）](https://github.com/github/spec-kit/blob/main/extensions/README.md)
+[^5]: コミュニティのカタログの件数は、2026年12月20日に確認した値である。[Extension Catalogs（Spec Kit Documentation）](https://github.github.io/spec-kit/extensions/catalogs.html) ／ [Spec Kit Extensions（github/spec-kit）](https://github.com/github/spec-kit/blob/main/extensions/README.md)
 [^6]: スター数は2026年12月20日に確認した値で、安全性の評価ではない。deja-vu session recall はツールの deja-vu を呼び出す拡張機能で、スター数は deja-vu のリポジトリのものである。[Community Extensions（Spec Kit Documentation）](https://github.github.io/spec-kit/community/extensions.html)
 [^7]: 作者は、コミュニティのカタログの記載による。Spec Kit のメンテナーとしたのは、github/spec-kit の [CODEOWNERS](https://github.com/github/spec-kit/blob/main/.github/CODEOWNERS) でリポジトリ全体のコードオーナーに指定されている人である
 [^8]: [Developing extensions（Spec Kit Documentation）](https://github.github.io/spec-kit/extensions/developing.html)

@@ -24,10 +24,10 @@
   <rect x="400" y="140" width="310" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="412" y="159.6" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">III. エラーは戻り値で返す</text>
   <rect x="10" y="176" width="320" height="30" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="22" y="195.6" text-anchor="start" font-size="13" fill="#1c2733">OS に依存する処理は抽象層の裏に置く</text>
+  <text x="22" y="195.6" text-anchor="start" font-size="13" fill="#1c2733">OS・ハードウェア依存の処理は抽象層の裏に置く</text>
   <circle cx="365" cy="191" r="8.4" fill="none" stroke="#0b7a75" stroke-width="3"/>
   <rect x="400" y="176" width="310" height="30" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="412" y="195.6" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">IV. OS 依存は抽象層の裏に置く</text>
+  <text x="412" y="195.6" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">IV. OS・ハードウェア依存は抽象層の裏に置く</text>
   <rect x="10" y="212" width="320" height="30" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="22" y="231.6" text-anchor="start" font-size="13" fill="#1c2733">公開関数に単体テストを書く</text>
   <path d="M357.8 219.8 L372.2 234.2 M372.2 219.8 L357.8 234.2" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>

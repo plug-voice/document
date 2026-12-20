@@ -11,7 +11,7 @@ Spec Kit は、既存のプロジェクトにコードを変更せずに導入�
   <img src="img/example.png" alt="ゲートウェイ（meter-gateway）は、アプリケーション、追加する Modbus TCP クライアント、既存の TCP の抽象層（tcp_port.h）で構成される。ゲートウェイは、電力計 EM-300（Modbus TCP サーバー）に要求を送り、応答を受け取る。EM-300 の通信仕様書 em300-modbus-tcp.md が、機能追加のインプットになる">
 </picture>
 
-4章以降の文書とコードは、このプロジェクトで Spec Kit を実際に実行して作成したもので、全体を[リポジトリ](https://github.com/plug-voice/document/tree/main/spec-kit-study/sample/meter-gateway)で公開している[^1]。
+4章以降の文書とコードは、このプロジェクトで Spec Kit を実際に実行して作成したもので、例の機能追加の結果を[リポジトリ](https://github.com/plug-voice/document/tree/main/spec-kit-study/sample/meter-gateway)で公開している[^1]。
 
 ## 3.2 インストールと初期化
 
@@ -64,7 +64,7 @@ GitHub Copilot CLI でも、同じ名前で呼び出せる[^5]。
 
 <div class="key-message" markdown>
 
-初期化すると、既存のファイルは変更されず、コマンドが**スキル**として追加され、VS Code でも GitHub Copilot CLI でも `/speckit-specify` のように呼び出せる。追加されたファイルを**コミット**すれば、clone した人もインストールせずに使える。
+初期化すると、既存のコードは変更されず、コマンドが**スキル**として追加され、VS Code でも GitHub Copilot CLI でも `/speckit-specify` のように呼び出せる。追加されたファイルを**コミット**すれば、clone した人もインストールせずに使える。
 
 </div>
 
