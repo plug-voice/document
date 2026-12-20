@@ -17,7 +17,8 @@ urls = {}
 for path in sorted(Path(sys.argv[1], "docs").rglob("*.md")):
     text = re.sub(r"```.*?```", "", path.read_text(encoding="utf-8"), flags=re.S)
     for url in re.findall(r"https?://[^\s<>\"`*\]、。「」（）]+", text):
-        url = url.rstrip(".,")
+        # URL の直後に続く日本語の文を除く
+        url = re.match(r"[\x21-\x7e]+", url).group().rstrip(".,")
         # Markdown のリンクの閉じ括弧を除く。URL の中の括弧は残す
         while url.endswith(")") and url.count(")") > url.count("("):
             url = url[:-1].rstrip(".,")

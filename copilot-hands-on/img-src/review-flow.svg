@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 112" width="720" height="112" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="112" fill="#ffffff"/>
+  <rect x="8" y="10" width="162" height="92" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="89.0" y="43.3" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">レビューを依頼する</text>
+  <text x="89.0" y="62.6" text-anchor="middle" font-size="12" fill="#dbe4ee">対象、観点、制約、</text>
+  <text x="89.0" y="79.4" text-anchor="middle" font-size="12" fill="#dbe4ee">報告の形式を書く</text>
+  <line x1="172" y1="56" x2="186" y2="56" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="188" y="10" width="162" height="92" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="269.0" y="43.3" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">指摘を報告する</text>
+  <text x="269.0" y="62.6" text-anchor="middle" font-size="12" fill="#4a5766">関数、観点、問題、</text>
+  <text x="269.0" y="79.4" text-anchor="middle" font-size="12" fill="#4a5766">修正案の表</text>
+  <line x1="352" y1="56" x2="366" y2="56" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="368" y="10" width="162" height="92" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="449.0" y="43.3" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">採否を決める</text>
+  <text x="449.0" y="62.6" text-anchor="middle" font-size="12" fill="#dbe4ee">指摘をコードと</text>
+  <text x="449.0" y="79.4" text-anchor="middle" font-size="12" fill="#dbe4ee">照らし合わせる</text>
+  <line x1="532" y1="56" x2="546" y2="56" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="548" y="10" width="162" height="92" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="629.0" y="51.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">修正する</text>
+  <text x="629.0" y="71.0" text-anchor="middle" font-size="12" fill="#4a5766">採用した指摘だけ</text>
+</svg>

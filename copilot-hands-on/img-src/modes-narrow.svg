@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 414" width="400" height="414" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="414" fill="#ffffff"/>
+  <rect x="8" y="8" width="384" height="126" rx="10" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="20" y="33.2" text-anchor="start" font-size="15" font-weight="700" fill="#14304d">質問</text>
+  <text x="58.900000000000006" y="32.2" text-anchor="start" font-size="12" fill="#4a5766">Interactive</text>
+  <rect x="20.0" y="48" width="112" height="50" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="76.0" y="77.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">依頼する</text>
+  <line x1="133.0" y1="73" x2="143.0" y2="73" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <rect x="144.0" y="48" width="112" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="68.8" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">回答する、</text>
+  <text x="200.0" y="85.6" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">変更する</text>
+  <line x1="257.0" y1="73" x2="267.0" y2="73" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="268.0" y="48" width="112" height="50" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="324.0" y="68.8" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">次の依頼を</text>
+  <text x="324.0" y="85.6" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">する</text>
+  <text x="200" y="120.2" text-anchor="middle" font-size="12" fill="#4a5766">依頼ごとに、次の依頼を待つ</text>
+  <rect x="8" y="144" width="384" height="126" rx="10" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="20" y="169.2" text-anchor="start" font-size="15" font-weight="700" fill="#14304d">計画</text>
+  <text x="58.900000000000006" y="168.2" text-anchor="start" font-size="12" fill="#4a5766">Plan</text>
+  <rect x="20.0" y="184" width="82" height="50" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="61.0" y="213.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">依頼する</text>
+  <line x1="103.0" y1="209" x2="111.66666666666667" y2="209" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <rect x="112.66666666666667" y="184" width="82" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="153.66666666666669" y="204.8" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">計画を</text>
+  <text x="153.66666666666669" y="221.6" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">作成する</text>
+  <line x1="195.66666666666669" y1="209" x2="204.33333333333334" y2="209" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="205.33333333333334" y="184" width="82" height="50" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="246.33333333333334" y="213.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">承認する</text>
+  <line x1="288.33333333333337" y1="209" x2="297.00000000000006" y2="209" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <rect x="298.0" y="184" width="82" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="339.0" y="213.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">実装する</text>
+  <text x="200" y="256.2" text-anchor="middle" font-size="12" fill="#4a5766">承認まで、ファイルは変更されない</text>
+  <rect x="8" y="280" width="384" height="126" rx="10" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="20" y="305.2" text-anchor="start" font-size="15" font-weight="700" fill="#14304d">自律</text>
+  <text x="58.900000000000006" y="304.2" text-anchor="start" font-size="12" fill="#4a5766">Autopilot</text>
+  <rect x="20.0" y="320" width="82" height="50" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="61.0" y="349.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">依頼する</text>
+  <line x1="103.0" y1="345" x2="111.66666666666667" y2="345" stroke="#14304d" stroke-width="2" marker-end="url(#arrow-navy)"/>
+  <rect x="112.66666666666667" y="320" width="82" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="153.66666666666669" y="349.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">作業する</text>
+  <line x1="195.66666666666669" y1="345" x2="204.33333333333334" y2="345" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="205.33333333333334" y="320" width="82" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="246.33333333333334" y="349.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">作業する</text>
+  <line x1="288.33333333333337" y1="345" x2="297.00000000000006" y2="345" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="298.0" y="320" width="82" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="339.0" y="340.8" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">完了と</text>
+  <text x="339.0" y="357.6" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">判断する</text>
+  <text x="200" y="392.2" text-anchor="middle" font-size="12" fill="#4a5766">次の依頼を待たずに、作業を続ける</text>
+</svg>
