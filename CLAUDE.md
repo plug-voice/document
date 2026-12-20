@@ -459,7 +459,7 @@
 - 画面は、Copilot にサインインしていないデスクトップ版の VS Code 1.151 と Copilot CLI 1.0.129 で撮影した。Copilot CLI の画面は、tmux の画面を HTML に変換して撮影した。サインインが必要な画面（モデルの一覧、応答、承認、差分、チェックポイント）は撮影できないので、VS Code のモデルのピッカー、モデルの設定、コンテキストウィンドウの表示、Chat ビューの入力欄は VS Code Docs の画像（CC BY 3.0 US。脚注に書いた）を使い、ほかは SVG の図で示した
 - `AGENTS.md` は `ring-buffer` の直下に、スキルは `ring-buffer/.github/skills/` の下に、サンプルをコピーする手順にした。VS Code の Customizations で、Instructions に `AGENTS.md`、Skills に `code-review` が表示されることを、実際の画面で確かめた。Copilot CLI は、`/instructions` と `/skills list` で確かめる
 - 図の元データは `copilot-hands-on/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render_all.sh` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す。2章は `context-size`、`modes`、`approval`。3章は `prompt-compare`、`keep-undo`、`checkpoint`。4章は `review-flow`、`rb-full`。5章は `agents-md`。6章は `instructions-skill`、`skill-output`
-- 公開されているのは、最初の版（8章、VS Code だけ）だけである（2026年12月20日に確認）。6章に組み直した版は開発ブランチに push したが、このセッションからは plug-voice/document のプルリクエストを作成できないので、main にマージされていない
+- 6章のハンズオンの版は、プルリクエスト #160 で公開した（2026年12月20日に、公開サイトで確認）
 - 事前調査は `reports/Copilot ハンズオン勉強会 事前調査.md` と `research_notes/Copilot ハンズオン勉強会 事前調査/`
 
 ### GitHub Spec Kit 勉強会資料（spec-kit-study）
