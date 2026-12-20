@@ -478,6 +478,41 @@ def feature_tree(n):
     done(s)
 
 
+def increments(n):
+    # 機能は1つずつ追加する。1つの機能を converge まで終えてから、次の機能を specify で始める
+    names = [f[0] for f in FLOW]
+    feats = [("機能 1", "specs/001-…/"), ("機能 2", "specs/002-…/"), ("機能 3", "specs/003-…/")]
+    if not n:
+        s = new("increments", n, (720, 236), None)
+        for r, (name, d) in enumerate(feats):
+            y = 8 + r * 82
+            s.label(10, y, 118, 54, name, "gray", 15, sub=d, subsize=11.5)
+            s.arrow(130, y + 27, 144, y + 27, MUTED, 2)
+            for i, c in enumerate(names):
+                x = 148 + i * 115
+                s.label(x, y + 6, 100, 42, c, "ai", 13.5)
+                if i < 4:
+                    s.arrow(x + 101, y + 27, x + 113, y + 27, TEAL, 2)
+            if r < 2:
+                s.arrow(69, y + 56, 69, y + 80, NAVY)
+                s.text(82, y + 68, "converge まで終えてから、次の機能を specify で始める", 12, False, INK, "start")
+    else:
+        s = new("increments", n, None, (400, 304))
+        for r, (name, d) in enumerate(feats):
+            y = 8 + r * 114
+            s.text(10, y + 10, name, 14.5, True, INK, "start")
+            s.text(66, y + 10, d, 11.5, False, MUTED, "start")
+            for i, c in enumerate(names):
+                x = 10 + i * 77
+                s.label(x, y + 24, 70, 36, c, "ai", 11)
+                if i < 4:
+                    s.arrow(x + 70.5, y + 42, x + 76, y + 42, TEAL, 1.6)
+            if r < 2:
+                s.arrow(40, y + 64, 40, y + 104, NAVY)
+                s.text(54, y + 84, ["converge まで終えてから、", "次の機能を specify で始める"], 12, False, INK, "start", lh=16)
+    done(s)
+
+
 # ---------- 3章 ----------
 
 def example(n):
@@ -811,52 +846,43 @@ def draft_file(n):
     done(s)
 
 
-ROADMAP = [("R1", "Modbus TCP クライアント", "—"), ("R2", "計測値の定期収集", "R1"), ("R3", "通信異常の通知", "R1")]
+SPLIT = [("機能 1", "接続と切断", "specs/001-em300-connect/", 20, 9),
+         ("機能 2", "計測値の読み出し", "specs/002-em300-read-measurements/", 26, 33),
+         ("機能 3", "計測周期の読み書き", "specs/003-em300-measurement-period/", 28, 52)]
 
 
-def roadmap(n):
-    # 大きな機能を roadmap.md で単位に分け、単位ごとに文書を作成して実装する
-    files = ["spec.md", "plan.md", "tasks.md"]
-    run = "単位ごとに、specify から順に実行する"
+def split(n):
+    # 例のドライバを3つの機能に分け、1つずつ追加した結果。機能を追加するたびに、ドライバにできることが増える
     if not n:
-        s = new("roadmap", n, (720, 220), None)
-        s.text(170, 14, "roadmap.md（例）", 12.5, False, MUTED)
-        page(s, 10, 28, 320, 184)
-        for x, t in zip([28, 74, 272], ["ID", "単位", "依存"]):
-            s.text(x, 52, t, 13, True, NAVY, "start")
-        s.line(22, 68, 318, 68, LIGHT, 1.5)
-        s.text(545, 52, run, 12.5, False, INK)
-        for i, (rid, name, dep) in enumerate(ROADMAP):
-            y = 94 + i * 46
-            s.text(28, y, rid, 13.5, True, INK, "start")
-            s.text(74, y, name, 13.5, False, INK, "start", maxw=190)
-            s.text(272, y, dep, 13.5, False, INK, "start")
-            if i:
-                s.line(22, y - 23, 318, y - 23, GRAY_LN, 1.2)
-            s.arrow(334, y, 376, y, TEAL)
-            s.box(380, y - 20, 330, 40, "outline", dash=True)
-            for x, f in zip([388, 495, 602], files):
-                s.file(x, y - 14, 100, 28, f, 12.5)
+        s = new("split", n, (720, 250), None)
+        for i, (no, name, d, tasks, tests) in enumerate(SPLIT):
+            x = 10 + i * 240
+            s.box(x, 8, 220, 76, "gray")
+            s.text(x + 110, 26, f"{no}　{name}", 14, True, INK, maxw=210)
+            s.text(x + 110, 47, d, 10.5, False, MUTED, maxw=214)
+            s.text(x + 110, 68, f"タスク {tasks}件", 12, False, INK)
+            if i < 2:
+                s.arrow(x + 222, 46, x + 238, 46, NAVY, 2)
+            s.line(x + 110, 84, x + 110, 100, LIGHT, 1.5)
+            s.text(x + 110, 110, "追加後のドライバ", 11.5, False, MUTED)
+            for j in range(i + 1):
+                y = 126 + j * 32
+                s.label(x + 14, y, 192, 26, SPLIT[j][1], "ai" if j == i else "plain", 12.5, bold=(j == i), rx=6)
+            s.text(x + 110, 236, f"テスト {tests}件、すべて成功", 12, False, INK)
     else:
-        s = new("roadmap", n, None, (400, 394))
-        s.text(200, 14, "roadmap.md（例）", 12.5, False, MUTED)
-        page(s, 10, 28, 380, 150)
-        for x, t in zip([26, 72, 328], ["ID", "単位", "依存"]):
-            s.text(x, 50, t, 13, True, NAVY, "start")
-        s.line(22, 64, 378, 64, LIGHT, 1.5)
-        for i, (rid, name, dep) in enumerate(ROADMAP):
-            y = 86 + i * 32
-            s.text(26, y, rid, 13.5, True, INK, "start")
-            s.text(72, y, name, 13.5, False, INK, "start", maxw=240)
-            s.text(328, y, dep, 13.5, False, INK, "start")
-        s.arrow(200, 182, 200, 210, TEAL)
-        s.text(200, 226, run, 12, False, INK)
-        for i, (rid, _, _) in enumerate(ROADMAP):
-            y = 246 + i * 48
-            s.text(26, y + 20, rid, 13.5, True, INK, "start")
-            s.box(56, y, 334, 40, "outline", dash=True)
-            for x, f in zip([64, 171, 278], files):
-                s.file(x, y + 6, 100, 28, f, 12.5)
+        s = new("split", n, None, (400, 404))
+        for i, (no, name, d, tasks, tests) in enumerate(SPLIT):
+            y = 8 + i * 136
+            s.box(10, y, 380, 50, "gray")
+            s.text(22, y + 17, f"{no}　{name}", 14, True, INK, "start")
+            s.text(378, y + 17, f"タスク {tasks}件", 12, False, INK, "end")
+            s.text(22, y + 37, d, 10.5, False, MUTED, "start")
+            s.text(10, y + 64, "追加後のドライバ", 11.5, False, MUTED, "start")
+            for j in range(i + 1):
+                s.label(10 + j * 128, y + 76, 124, 26, SPLIT[j][1], "ai" if j == i else "plain", 11.5, bold=(j == i), rx=6)
+            s.text(10, y + 116, f"テスト {tests}件、すべて成功", 12, False, INK, "start")
+            if i < 2:
+                s.arrow(360, y + 106, 360, y + 132, NAVY, 2)
     done(s)
 
 
@@ -1371,6 +1397,113 @@ def analyze_scope(n):
 
 # ---------- 9章 ----------
 
+GATE_STD = [("文書のあいまいな点、抜け、矛盾", "clarify、checklist、analyze"),
+            ("計画が原則に合っているか", "plan（Constitution Check）"),
+            ("コードが文書どおりか", "converge")]
+GATE_ADD = [("テスト", "求めたときだけ、タスクになる"),
+            ("ビルド確認、lint、静的解析", "実行するコマンドがない"),
+            ("コードレビュー", "実行するコマンドがない")]
+
+
+def gate_support(n):
+    # 品質ゲートのうち、Spec Kit の標準のコマンドが確認するものと、追加が必要なもの
+    groups = [("標準のコマンドが確認する", GATE_STD, "ai", TEAL_TX), ("追加が必要", GATE_ADD, "amber", "#7a4d0f")]
+    if not n:
+        s = new("gate-support", n, (720, 276), None)
+        for g, (title, rows, style, col) in enumerate(groups):
+            y = 8 + g * 136
+            s.box(10, y, 700, 126, style)
+            s.text(26, y + 20, title, 13.5, True, col, "start")
+            for i, (what, how) in enumerate(rows):
+                yy = y + 36 + i * 29
+                s.box(22, yy, 676, 25, "plain", rx=5)
+                s.text(36, yy + 12.5, what, 13, False, INK, "start", maxw=300)
+                s.text(370, yy + 12.5, how, 13, g == 0, INK, "start", maxw=320)
+    else:
+        s = new("gate-support", n, None, (400, 392))
+        for g, (title, rows, style, col) in enumerate(groups):
+            y = 8 + g * 194
+            s.box(10, y, 380, 184, style)
+            s.text(24, y + 20, title, 13.5, True, col, "start")
+            for i, (what, how) in enumerate(rows):
+                yy = y + 36 + i * 48
+                s.box(20, yy, 360, 44, "plain", rx=5)
+                s.text(32, yy + 14, what, 13, False, INK, "start", maxw=340)
+                s.text(32, yy + 32, how, 12, g == 0, MUTED if g else TEAL_TX, "start", maxw=340)
+    done(s)
+
+
+GATE_CHAIN = [("constitution.md", "f", ["原則 VI「テストを先に書く」と、VII「変更を終える前に", "make test と make lint」を追加した"]),
+              ("plan.md", "f", ["Constitution Check に、VI と VII をタスクで守ると書かれた"]),
+              ("tasks.md", "f", ["テストのタスクが実装のタスクの前に置かれ、最後に", "make test（T024）と make lint（T025）のタスクが入った"]),
+              ("implement", "c", ["テストを先に作成し、92件の失敗を確認してから実装した。", "make test と make lint は成功した"]),
+              ("converge", "c", ["原則 I〜VII への適合を確認した"])]
+GATE_CHAIN_N = [["原則 VI「テストを先に書く」と、", "VII「変更を終える前に make test と", "make lint」を追加した"],
+                ["Constitution Check に、VI と VII を", "タスクで守ると書かれた"],
+                ["テストのタスクが実装のタスクの前に", "置かれ、最後に make test（T024）と", "make lint（T025）のタスクが入った"],
+                ["テストを先に作成し、92件の失敗を", "確認してから実装した。make test と", "make lint は成功した"],
+                ["原則 I〜VII への適合を確認した"]]
+
+
+def gate_constitution(n):
+    # テストの先行と、make test・make lint の実行を constitution の原則にした例。原則が、plan、tasks、implement、converge に引き継がれる
+    if not n:
+        s = new("gate-constitution", n, (720, 300), None)
+        for i, (name, kind, lines) in enumerate(GATE_CHAIN):
+            y = 8 + i * 60
+            if kind == "f":
+                s.file(10, y, 170, 44, name, 14)
+            else:
+                s.label(10, y, 170, 44, name, "ai", 14)
+            s.left(200, y + 22 - (len(lines) - 1) * 10, lines, 13, lh=20, maxw=510)
+            if i < 4:
+                s.arrow(95, y + 46, 95, y + 58, MUTED, 1.8)
+    else:
+        s = new("gate-constitution", n, None, (400, 430))
+        for i, (name, kind, _) in enumerate(GATE_CHAIN):
+            y = 8 + i * 86
+            lines = GATE_CHAIN_N[i]
+            if kind == "f":
+                s.file(10, y + 14, 132, 40, name, 12.5)
+            else:
+                s.label(10, y + 14, 132, 40, name, "ai", 13)
+            s.left(154, y + 34 - (len(lines) - 1) * 9.5, lines, 12.5, lh=19, maxw=240)
+            if i < 4:
+                s.arrow(76, y + 58, 76, y + 96, MUTED, 1.8)
+    done(s)
+
+
+def gate_pr(n):
+    # converge の後はプルリクエストを作成する。CI とコードレビューは、Spec Kit のコマンドの外で、プルリクエストで行う
+    if not n:
+        s = new("gate-pr", n, (720, 150), None)
+        s.box(10, 8, 300, 134, "outline", dash=True)
+        s.text(160, 28, "Spec Kit のコマンド", 12.5, False, MUTED)
+        s.label(26, 58, 122, 50, "implement", "ai", 14)
+        s.arrow(150, 83, 170, 83, TEAL, 2)
+        s.label(174, 58, 122, 50, "converge", "ai", 14)
+        s.arrow(312, 83, 346, 83, NAVY)
+        s.box(350, 8, 360, 134, "gray")
+        s.text(530, 28, "プルリクエスト", 14, True, NAVY)
+        s.label(366, 48, 160, 80, "CI", "white", 14.5, sub=["ビルド、テスト、", "静的解析"], subsize=12)
+        s.label(536, 48, 160, 80, "コードレビュー", "white", 14.5, sub=["人、AI"], subsize=12)
+    else:
+        s = new("gate-pr", n, None, (400, 274))
+        s.box(10, 8, 380, 96, "outline", dash=True)
+        s.text(200, 26, "Spec Kit のコマンド", 12.5, False, MUTED)
+        s.label(30, 44, 150, 46, "implement", "ai", 14)
+        s.arrow(182, 67, 216, 67, TEAL, 2)
+        s.label(220, 44, 150, 46, "converge", "ai", 14)
+        s.arrow(200, 106, 200, 128, NAVY)
+        s.box(10, 132, 380, 134, "gray")
+        s.text(200, 152, "プルリクエスト", 14, True, NAVY)
+        s.label(24, 172, 170, 80, "CI", "white", 14.5, sub=["ビルド、テスト、", "静的解析"], subsize=12)
+        s.label(206, 172, 170, 80, "コードレビュー", "white", 14.5, sub=["人、AI"], subsize=12)
+    done(s)
+
+
+# ---------- 10章 ----------
+
 COMMITS = [("Spec Kit を導入", ".github/skills/、.specify/", "d"),
            ("constitution を作成", "constitution.md", "d"),
            ("spec を作成", "spec.md、checklists/requirements.md", "d"),
@@ -1448,7 +1581,7 @@ def pr_review(n):
     done(s)
 
 
-# ---------- 10章 ----------
+# ---------- 11章 ----------
 
 BARS = [("文書（Markdown、9ファイル）", 840, True), ("ソースコード（src/）", 496, False), ("テストコード（tests/）", 926, False)]
 
@@ -1506,13 +1639,14 @@ def fit(n):
 
 
 FIGS = [sdd_compare, speckit_parts, artifacts, existing_docs,
-        flow, review, feature_tree,
+        flow, review, feature_tree, increments,
         example, init_tree,
         constitution_use, constitution_agents, constitution_example,
-        specify_io, spec_structure, spec_review, draft_file, roadmap,
+        specify_io, spec_structure, spec_review, draft_file, split,
         plan_io, plan_files, plan_review,
-        tasks_phases, test_first, implement_result, converge_loop, rework,
+        tasks_phases, implement_result, converge_loop, rework,
         gates, clarify_qa, checklist_target, analyze_scope,
+        gate_support, test_first, gate_constitution, gate_pr,
         commits, pr_review,
         volume, fit]
 
