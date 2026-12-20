@@ -15,7 +15,7 @@ Spec Kit では、人が確認する文書が多いので、使うかどうか�
 
 <div class="supplement" markdown>
 
-Thoughtworks は、Spec Kit を試したチームから、Markdown の出力が冗長で認知負荷が高まった、という報告があったと述べている[^1]。
+Thoughtworks によると、Spec Kit を試したチームから、Markdown の出力が冗長で認知負荷が高いという報告があった[^1]。
 
 </div>
 

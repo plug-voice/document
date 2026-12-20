@@ -4,7 +4,7 @@ tasks で分解したタスクを implement で実装し、converge で文書と
 
 ## 7.1 tasks
 
-`/speckit-tasks` は、plan.md などの設計の文書から、実装の順に並べたタスクの一覧 tasks.md を作成する[^1]。
+`/speckit-tasks` は、plan.md などの設計の文書をもとに、タスクを実装の順に並べた tasks.md を作成する[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/tasks-phases-narrow.png 2x">
