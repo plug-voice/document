@@ -1,6 +1,6 @@
 # 3. 導入
 
-Spec Kit は、既存のプロジェクトに、コードを変更せずに導入できる。
+Spec Kit は、既存のプロジェクトにコードを変更せずに導入でき、導入したファイルをコミットすれば、リポジトリを使う全員が使える。
 
 ## 3.1 例のプロジェクト
 
@@ -44,9 +44,27 @@ specify init --here --force --integration copilot
 
 GitHub Copilot CLI でも、同じ名前で呼び出せる[^5]。
 
+## 3.4 リポジトリでの共有
+
+初期化で追加されたファイルをコミットして共有すると、clone した人は、specify CLI のインストールも初期化もせずに、コマンドを使える[^6]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/share-clone-narrow.png 2x">
+  <img src="img/share-clone.png" alt="導入する人の PC で specify init を実行すると、スキルなどが追加される。コミットして push すると、GitHub のリポジトリに、初期化で追加されたファイル（.github/skills/、.specify/）が入る。ほかの人の PC では、clone するだけで、インストールせずに /speckit-specify を使う">
+</picture>
+
+初期化に Git は必要ないので、git init は、初期化の前でも後でもよい[^2]。
+
+コマンドは、チェックアウトしているブランチの `.github/skills/` から読み込まれるので、main 以外のブランチだけに導入しても使える[^7]。そのブランチをマージするまで、ほかのブランチでは使えない。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/share-branch-narrow.png 2x">
+  <img src="img/share-branch.png" alt="main の既存のコードから、ブランチ try-speckit を作成し、初期化してコミットした。try-speckit ではコマンドが9個使え、main ではマージするまでコマンドがない。マージした後は、main でもコマンドが9個使える">
+</picture>
+
 <div class="key-message" markdown>
 
-初期化すると、既存のファイルは変更されず、コマンドが**スキル**として追加される。VS Code でも GitHub Copilot CLI でも、`/speckit-specify` のように呼び出す。
+初期化すると、既存のファイルは変更されず、コマンドが**スキル**として追加され、VS Code でも GitHub Copilot CLI でも `/speckit-specify` のように呼び出せる。追加されたファイルを**コミット**すれば、clone した人もインストールせずに使える。
 
 </div>
 
@@ -55,3 +73,5 @@ GitHub Copilot CLI でも、同じ名前で呼び出せる[^5]。
 [^3]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html)
 [^4]: [GitHub Copilot（Spec Kit Documentation）](https://github.github.io/spec-kit/integrations/copilot.html) ／ [Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)
 [^5]: [GitHub Copilot CLI のスキルを追加する（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-cli/customize-copilot/add-skills)
+[^6]: 新しいリポジトリで初期化してコミットし、specify CLI のない別の環境に clone して確かめた。GitHub Copilot CLI の `copilot skill list` に9つのスキルが表示され、コマンドが使うスクリプトも動いた
+[^7]: ブランチ try-speckit だけで初期化してコミットしたリポジトリで、`copilot skill list` を実行した。try-speckit では9つのスキルが表示され、main では表示されなかった。[Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)

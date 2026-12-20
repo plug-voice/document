@@ -894,6 +894,15 @@ body {
     word-break: auto-phrase;
     overflow-wrap: normal;
   }
+  /* 2列目の短い語（数値、コマンド名、作者）と見出しは、語の途中で折り返さない */
+  .md-typeset .fit-narrow table:not([class]) :is(th, td):nth-child(2) {
+    word-break: auto-phrase;
+    overflow-wrap: normal;
+  }
+  .md-typeset .fit-narrow table:not([class]) th {
+    white-space: nowrap;
+    overflow-wrap: normal;
+  }
 }
 
 /* ------------------------------------------------------------------

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="286" fill="#ffffff"/>
+  <rect x="6" y="6" width="388" height="86" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="20" y="26.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#4a5766">導入する人の PC</text>
+  <rect x="6" y="100" width="388" height="86" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="20" y="120.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#4a5766">GitHub のリポジトリ</text>
+  <rect x="6" y="194" width="388" height="86" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="20" y="214.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#4a5766">ほかの人の PC</text>
+  <rect x="14" y="34" width="176" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="102.0" y="54.6" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">specify init</text>
+  <text x="102.0" y="73.6" text-anchor="middle" font-size="12" fill="#4a5766">スキルなどが追加される</text>
+  <line x1="192" y1="59" x2="206" y2="59" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="210" y="34" width="176" height="50" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="298.0" y="63.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">コミット、push</text>
+  <line x1="298" y1="86" x2="298" y2="124" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="14" y="128" width="372" height="50" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="148.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">初期化で追加されたファイル</text>
+  <text x="200.0" y="167.7" text-anchor="middle" font-size="12" fill="#4a5766">.github/skills/、.specify/</text>
+  <line x1="126" y1="180" x2="126" y2="218" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="14" y="222" width="130" height="50" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="79.0" y="251.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">clone</text>
+  <line x1="146" y1="247" x2="162" y2="247" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="166" y="222" width="220" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="276.0" y="242.6" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">/speckit-specify</text>
+  <text x="276.0" y="261.6" text-anchor="middle" font-size="12" fill="#4a5766">インストールせずに使う</text>
+</svg>

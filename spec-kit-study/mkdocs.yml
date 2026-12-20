@@ -53,5 +53,6 @@ nav:
   - 7. tasks、implement、converge: 07-implement.md
   - 8. clarify、checklist、analyze: 08-quality.md
   - 9. 品質ゲート: 09-quality-gates.md
-  - 10. チームでの運用: 10-team.md
-  - 11. 使いどころ: 11-usage.md
+  - 10. 拡張機能: 10-extensions.md
+  - 11. チームでの運用: 11-team.md
+  - 12. 使いどころ: 12-usage.md
