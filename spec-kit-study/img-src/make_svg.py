@@ -1433,6 +1433,39 @@ def gate_support(n):
     done(s)
 
 
+# plan で決めたテストの種類と、tasks.md に作成されたテストのタスク（US1）。1行目は資料の例、2行目は結合テストも求めた実行
+TEST_KINDS = [
+    ("単体テスト", "tcp_port.h のスタブを使う", [("単体テスト", "T009、T010")]),
+    ("単体テストと結合テスト", "結合テストは、模擬サーバーと実際に通信する", [("単体テスト", "T006、T007"), ("結合テスト", "T008")]),
+    ("単体テストと E2E テスト", "E2E テストは、実行ファイルを起動して確認する", [("単体テスト", "T009、T010"), ("E2E テスト", "T011")]),
+]
+
+
+def test_kinds(n):
+    # テストの種類は Spec Kit では決まっておらず、plan で決めた種類のテストがタスクになる
+    if not n:
+        s = new("test-kinds", n, (720, 250), None)
+        s.text(10, 18, "plan で決めたテスト", 12.5, True, MUTED, "start")
+        s.text(364, 18, "tasks.md に作成されたテストのタスク（US1）", 12.5, True, MUTED, "start")
+        for r, (name, sub, tasks) in enumerate(TEST_KINDS):
+            y = 34 + r * 72
+            s.label(10, y, 310, 60, name, "gray", 14.5, sub=sub, subsize=12)
+            s.arrow(322, y + 30, 358, y + 30, TEAL, 2)
+            for i, (kind, ids) in enumerate(tasks):
+                s.label(364 + i * 176, y, 166, 60, kind, "aiwhite", 14, sub=ids, subsize=12.5)
+    else:
+        s = new("test-kinds", n, None, (400, 474))
+        for r, (name, sub, tasks) in enumerate(TEST_KINDS):
+            y = 8 + r * 156
+            s.text(10, y + 10, "plan で決めたテスト", 12, True, MUTED, "start")
+            s.label(10, y + 22, 380, 52, name, "gray", 14, sub=sub, subsize=12)
+            s.arrow(40, y + 76, 40, y + 92, TEAL, 2)
+            s.text(56, y + 84, "tasks.md に作成されたテストのタスク（US1）", 12, True, MUTED, "start")
+            for i, (kind, ids) in enumerate(tasks):
+                s.label(10 + i * 195, y + 96, 185, 50, kind, "aiwhite", 13.5, sub=ids, subsize=12)
+    done(s)
+
+
 GATE_CHAIN = [("constitution.md", "f", ["原則 VI「テストを先に書く」と、VII「変更を終える前に", "make test と make lint」を追加した"]),
               ("plan.md", "f", ["Constitution Check に、VI と VII をタスクで守ると書かれた"]),
               ("tasks.md", "f", ["テストのタスクが実装のタスクの前に置かれ、最後に", "make test（T024）と make lint（T025）のタスクが入った"]),
@@ -1581,6 +1614,72 @@ def pr_review(n):
     done(s)
 
 
+# 仕様の変更の2つの進め方と、例のプロジェクトで実行した結果（待ち時間を、500 ms の固定値から、指定できる値に変更）
+CHANGE = [
+    ("新しい機能のフォルダに書く", "Flow-forward spec", "specify", "ai",
+     [("specs/001-em300-modbus-client/", None, ["変更されない"]),
+      ("specs/002-configurable-response-timeout/", "new", ["新しく作成される（8ファイル、タスク16件）"])],
+     "001 と 002 の spec.md に分かれる"),
+    ("既存の文書を直す", "Living spec", "spec.md を直す", "amber",
+     [("specs/001-em300-modbus-client/", "new",
+       ["spec.md の要件を変更し、FR-019 を追加", "plan.md など5ファイルを更新", "tasks.md に T029〜T035 を追記"])],
+     "001 の spec.md にまとまる"),
+]
+
+
+def spec_change(n):
+    # リリース後に仕様を変更するときの2つの進め方。変更を書く場所が違い、その後のコマンドの順は同じ
+    rest = ["plan", "tasks", "implement", "converge"]
+    if not n:
+        s = new("spec-change", n, (720, 370), None)
+        y = 8
+        for title, model, first, fstyle, rows, note in CHANGE:
+            h = 84 + sum(20 * len(r[2]) + 8 for r in rows) + 26
+            s.box(10, y, 700, h, "outline")
+            s.text(24, y + 20, title, 14.5, True, INK, "start")
+            chip(s, 24 + tw(title, 14.5, True) + 12, y + 20, model, "gray")
+            for i, c in enumerate([first] + rest):
+                x = 24 + i * 122
+                s.label(x, y + 36, 108, 36, c, fstyle if i == 0 else "ai", 12.5 if fstyle == "amber" and i == 0 else 13.5)
+                if i < 4:
+                    s.arrow(x + 109, y + 54, x + 120, y + 54, TEAL, 2)
+            yy = y + 84
+            for path, look, lines in rows:
+                col, ic, fill = (TEAL_TX, TEAL, TEAL_BG) if look == "new" else (INK, MUTED, "#ffffff")
+                icon(s, 24, yy + 10, "d", ic, fill)
+                s.text(45, yy + 10, path, 13, look == "new", col, "start")
+                s.left(360, yy + 10, lines, 12.5, lh=20, maxw=340)
+                yy += 20 * len(lines) + 8
+            w = chip(s, 24, yy + 12, "変更後の仕様", "navy")
+            s.text(24 + w + 10, yy + 12, note, 13, True, INK, "start")
+            y += h + 10
+    else:
+        s = new("spec-change", n, None, (400, 424))
+        y = 8
+        for title, model, first, fstyle, rows, note in CHANGE:
+            h = 86 + sum(20 + 18 * len(r[2]) + 8 for r in rows) + 26
+            s.box(10, y, 380, h, "outline")
+            s.text(22, y + 20, title, 14, True, INK, "start")
+            chip(s, 22 + tw(title, 14, True) + 10, y + 20, model, "gray", 11)
+            for i, c in enumerate([first] + rest):
+                x = 14 + i * 76
+                lab = ["spec.md", "を直す"] if c == "spec.md を直す" else c
+                s.label(x, y + 36, 68, 38, lab, fstyle if i == 0 else "ai", 11)
+                if i < 4:
+                    s.arrow(x + 69, y + 55, x + 75, y + 55, TEAL, 1.6)
+            yy = y + 86
+            for path, look, lines in rows:
+                col, ic, fill = (TEAL_TX, TEAL, TEAL_BG) if look == "new" else (INK, MUTED, "#ffffff")
+                icon(s, 22, yy + 10, "d", ic, fill)
+                s.text(43, yy + 10, path, 12, look == "new", col, "start", maxw=340)
+                s.left(43, yy + 30, lines, 12, lh=18, maxw=340)
+                yy += 20 + 18 * len(lines) + 8
+            w = chip(s, 22, yy + 12, "変更後の仕様", "navy", 11)
+            s.text(22 + w + 8, yy + 12, note, 12.5, True, INK, "start")
+            y += h + 10
+    done(s)
+
+
 # ---------- 11章 ----------
 
 BARS = [("文書（Markdown、9ファイル）", 840, True), ("ソースコード（src/）", 496, False), ("テストコード（tests/）", 926, False)]
@@ -1646,8 +1745,8 @@ FIGS = [sdd_compare, speckit_parts, artifacts, existing_docs,
         plan_io, plan_files, plan_review,
         tasks_phases, implement_result, converge_loop, rework,
         gates, clarify_qa, checklist_target, analyze_scope,
-        gate_support, test_first, gate_constitution, gate_pr,
-        commits, pr_review,
+        gate_support, test_kinds, test_first, gate_constitution, gate_pr,
+        commits, pr_review, spec_change,
         volume, fit]
 
 if __name__ == "__main__":

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 474" width="400" height="474" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="474" fill="#ffffff"/>
+  <text x="10" y="22.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">plan で決めたテスト</text>
+  <rect x="10" y="30" width="380" height="52" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="51.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">単体テスト</text>
+  <text x="200.0" y="70.6" text-anchor="middle" font-size="12" fill="#4a5766">tcp_port.h のスタブを使う</text>
+  <line x1="40" y1="84" x2="40" y2="100" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="56" y="96.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">tasks.md に作成されたテストのタスク（US1）</text>
+  <rect x="10" y="104" width="185" height="50" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="102.5" y="124.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">単体テスト</text>
+  <text x="102.5" y="143.3" text-anchor="middle" font-size="12" fill="#4a5766">T009、T010</text>
+  <text x="10" y="178.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">plan で決めたテスト</text>
+  <rect x="10" y="186" width="380" height="52" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="207.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">単体テストと結合テスト</text>
+  <text x="200.0" y="226.7" text-anchor="middle" font-size="12" fill="#4a5766">結合テストは、模擬サーバーと実際に通信する</text>
+  <line x1="40" y1="240" x2="40" y2="256" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="56" y="252.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">tasks.md に作成されたテストのタスク（US1）</text>
+  <rect x="10" y="260" width="185" height="50" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="102.5" y="280.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">単体テスト</text>
+  <text x="102.5" y="299.3" text-anchor="middle" font-size="12" fill="#4a5766">T006、T007</text>
+  <rect x="205" y="260" width="185" height="50" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="297.5" y="280.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">結合テスト</text>
+  <text x="297.5" y="299.3" text-anchor="middle" font-size="12" fill="#4a5766">T008</text>
+  <text x="10" y="334.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">plan で決めたテスト</text>
+  <rect x="10" y="342" width="380" height="52" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="363.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">単体テストと E2E テスト</text>
+  <text x="200.0" y="382.6" text-anchor="middle" font-size="12" fill="#4a5766">E2E テストは、実行ファイルを起動して確認する</text>
+  <line x1="40" y1="396" x2="40" y2="412" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="56" y="408.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">tasks.md に作成されたテストのタスク（US1）</text>
+  <rect x="10" y="416" width="185" height="50" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="102.5" y="436.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">単体テスト</text>
+  <text x="102.5" y="455.3" text-anchor="middle" font-size="12" fill="#4a5766">T009、T010</text>
+  <rect x="205" y="416" width="185" height="50" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="297.5" y="436.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">E2E テスト</text>
+  <text x="297.5" y="455.3" text-anchor="middle" font-size="12" fill="#4a5766">T011</text>
+</svg>

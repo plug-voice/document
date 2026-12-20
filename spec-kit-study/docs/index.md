@@ -23,8 +23,8 @@ hide:
 | [6. plan](06-plan.md) | 入力と出力、作成される文書、Constitution Check、確認 |
 | [7. tasks、implement、converge](07-implement.md) | tasks、implement、converge、意図と違う結果 |
 | [8. clarify、checklist、analyze](08-quality.md) | 実行する位置、clarify、checklist、analyze |
-| [9. 品質ゲート](09-quality-gates.md) | 標準の確認、テスト、constitution の原則、CI とコードレビュー |
-| [10. チームでの運用](10-team.md) | リポジトリでの管理、プルリクエストでのレビュー、完了後の扱い |
+| [9. 品質ゲート](09-quality-gates.md) | 標準の確認、テストのタスク、テストの順序、constitution の原則、CI とコードレビュー |
+| [10. チームでの運用](10-team.md) | リポジトリでの管理、プルリクエストでのレビュー、完了後の扱い、仕様の変更 |
 | [11. 使いどころ](11-usage.md) | 文書の量、向く変更 |
 
 </div>
