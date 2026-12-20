@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 304" width="400" height="304" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="304" fill="#ffffff"/>
+  <text x="10" y="23.1" text-anchor="start" font-size="14.5" font-weight="700" fill="#1c2733">機能 1</text>
+  <text x="66" y="22.0" text-anchor="start" font-size="11.5" fill="#4a5766">specs/001-…/</text>
+  <rect x="10" y="32" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="45.0" y="53.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">specify</text>
+  <line x1="80.5" y1="50" x2="86" y2="50" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="87" y="32" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="122.0" y="53.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">plan</text>
+  <line x1="157.5" y1="50" x2="163" y2="50" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="164" y="32" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="199.0" y="53.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">tasks</text>
+  <line x1="234.5" y1="50" x2="240" y2="50" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="241" y="32" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="276.0" y="53.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">implement</text>
+  <line x1="311.5" y1="50" x2="317" y2="50" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="318" y="32" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="353.0" y="53.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">converge</text>
+  <line x1="40" y1="72" x2="40" y2="112" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="54" y="88.2" text-anchor="start" font-size="12" fill="#1c2733">converge まで終えてから、</text>
+  <text x="54" y="104.2" text-anchor="start" font-size="12" fill="#1c2733">次の機能を specify で始める</text>
+  <text x="10" y="137.1" text-anchor="start" font-size="14.5" font-weight="700" fill="#1c2733">機能 2</text>
+  <text x="66" y="136.0" text-anchor="start" font-size="11.5" fill="#4a5766">specs/002-…/</text>
+  <rect x="10" y="146" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="45.0" y="167.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">specify</text>
+  <line x1="80.5" y1="164" x2="86" y2="164" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="87" y="146" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="122.0" y="167.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">plan</text>
+  <line x1="157.5" y1="164" x2="163" y2="164" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="164" y="146" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="199.0" y="167.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">tasks</text>
+  <line x1="234.5" y1="164" x2="240" y2="164" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="241" y="146" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="276.0" y="167.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">implement</text>
+  <line x1="311.5" y1="164" x2="317" y2="164" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="318" y="146" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="353.0" y="167.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">converge</text>
+  <line x1="40" y1="186" x2="40" y2="226" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="54" y="202.2" text-anchor="start" font-size="12" fill="#1c2733">converge まで終えてから、</text>
+  <text x="54" y="218.2" text-anchor="start" font-size="12" fill="#1c2733">次の機能を specify で始める</text>
+  <text x="10" y="251.1" text-anchor="start" font-size="14.5" font-weight="700" fill="#1c2733">機能 3</text>
+  <text x="66" y="250.0" text-anchor="start" font-size="11.5" fill="#4a5766">specs/003-…/</text>
+  <rect x="10" y="260" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="45.0" y="281.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">specify</text>
+  <line x1="80.5" y1="278" x2="86" y2="278" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="87" y="260" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="122.0" y="281.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">plan</text>
+  <line x1="157.5" y1="278" x2="163" y2="278" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="164" y="260" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="199.0" y="281.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">tasks</text>
+  <line x1="234.5" y1="278" x2="240" y2="278" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="241" y="260" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="276.0" y="281.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">implement</text>
+  <line x1="311.5" y1="278" x2="317" y2="278" stroke="#0b7a75" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="318" y="260" width="70" height="36" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="353.0" y="281.9" text-anchor="middle" font-size="11" font-weight="700" fill="#0b5f5b">converge</text>
+</svg>

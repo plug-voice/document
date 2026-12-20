@@ -33,10 +33,20 @@ constitution.md はプロジェクトに1つで、そのほかの文書は機能
   <img src="img/feature-tree.png" alt="プロジェクトのルートの .specify/memory/ に constitution.md があり、プロジェクトに1つである。specs/ の下に、001-機能の名前、002-機能の名前のように、機能ごとに1フォルダが作成され、その中に spec.md、plan.md、tasks.md がある。コードは、src/、tests/ などにある">
 </picture>
 
+## 2.4 機能の追加
+
+機能は1つずつ追加し、1つの機能を converge まで終えてから、次の機能を `/speckit-specify` で始める[^2]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/increments-narrow.png 2x">
+  <img src="img/increments.png" alt="機能 1（specs/001-…/）について、specify、plan、tasks、implement、converge を順に実行する。converge まで終えてから、次の機能を specify で始め、機能 2（specs/002-…/）について、同じ5つのコマンドを順に実行する。機能 3（specs/003-…/）も同じように進める">
+</picture>
+
 <div class="key-message" markdown>
 
-**constitution** を最初に1回作成し、機能ごとに specify から converge までを順に実行する。文書は機能ごとのフォルダに作成され、コマンドごとに**人が確認**する。
+**constitution** を最初に1回作成し、機能は**1つずつ**、specify から converge までを順に実行して追加する。文書は機能ごとのフォルダに作成され、コマンドごとに**人が確認**する。
 
 </div>
 
 [^1]: [Spec-Driven Development Quickstart（Spec Kit Documentation）](https://github.github.io/spec-kit/quickstart.html)
+[^2]: [github/spec-kit（GitHub）](https://github.com/github/spec-kit)

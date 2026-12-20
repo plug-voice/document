@@ -36,7 +36,7 @@ implement もこの順に実行するので、テスト駆動開発で進めら�
   <img src="img/implement-result.png" alt="tasks.md を、AI エージェントが /speckit-implement で読み込み、コードを作成・変更する。src/modbus_client.h と src/modbus_client.c は新規、src/tcp_port.h ほか1ファイルは変更、tests/ の4ファイルは新規、Makefile は変更で、make test は成功した。tasks.md では、T001 から T027 までの完了したタスクに [X] が付く">
 </picture>
 
-大きな機能は、実行するフェーズを指定して、数回に分けて実装する[^4]。
+タスクが多い機能は、実行するフェーズを指定して、数回に分けて実装する[^4]。
 
 ## 7.3 converge
 

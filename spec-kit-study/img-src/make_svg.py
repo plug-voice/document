@@ -478,6 +478,41 @@ def feature_tree(n):
     done(s)
 
 
+def increments(n):
+    # 機能は1つずつ追加する。1つの機能を converge まで終えてから、次の機能を specify で始める
+    names = [f[0] for f in FLOW]
+    feats = [("機能 1", "specs/001-…/"), ("機能 2", "specs/002-…/"), ("機能 3", "specs/003-…/")]
+    if not n:
+        s = new("increments", n, (720, 236), None)
+        for r, (name, d) in enumerate(feats):
+            y = 8 + r * 82
+            s.label(10, y, 118, 54, name, "gray", 15, sub=d, subsize=11.5)
+            s.arrow(130, y + 27, 144, y + 27, MUTED, 2)
+            for i, c in enumerate(names):
+                x = 148 + i * 115
+                s.label(x, y + 6, 100, 42, c, "ai", 13.5)
+                if i < 4:
+                    s.arrow(x + 101, y + 27, x + 113, y + 27, TEAL, 2)
+            if r < 2:
+                s.arrow(69, y + 56, 69, y + 80, NAVY)
+                s.text(82, y + 68, "converge まで終えてから、次の機能を specify で始める", 12, False, INK, "start")
+    else:
+        s = new("increments", n, None, (400, 304))
+        for r, (name, d) in enumerate(feats):
+            y = 8 + r * 114
+            s.text(10, y + 10, name, 14.5, True, INK, "start")
+            s.text(66, y + 10, d, 11.5, False, MUTED, "start")
+            for i, c in enumerate(names):
+                x = 10 + i * 77
+                s.label(x, y + 24, 70, 36, c, "ai", 11)
+                if i < 4:
+                    s.arrow(x + 70.5, y + 42, x + 76, y + 42, TEAL, 1.6)
+            if r < 2:
+                s.arrow(40, y + 64, 40, y + 104, NAVY)
+                s.text(54, y + 84, ["converge まで終えてから、", "次の機能を specify で始める"], 12, False, INK, "start", lh=16)
+    done(s)
+
+
 # ---------- 3章 ----------
 
 def example(n):
@@ -1506,7 +1541,7 @@ def fit(n):
 
 
 FIGS = [sdd_compare, speckit_parts, artifacts, existing_docs,
-        flow, review, feature_tree,
+        flow, review, feature_tree, increments,
         example, init_tree,
         constitution_use, constitution_agents, constitution_example,
         specify_io, spec_structure, spec_review, draft_file, roadmap,
