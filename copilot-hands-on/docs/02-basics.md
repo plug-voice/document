@@ -164,26 +164,22 @@ GitHub Copilot には、質問、計画、自律の3つのモードがあり、V
 
 ## 2.5 権限
 
-GitHub Copilot がファイルの編集やコマンドの実行の前に、人に承認を求めるかどうかは、権限で選ぶ。
-
-<div class="fit-narrow" markdown>
-
-| VS Code | Copilot CLI | 承認 |
-| --- | --- | --- |
-| Manual permissions | Manual Approval | 許可されていない操作は、人が承認する |
-| Assisted permissions | Assisted Permissions | AI が安全と判断した操作は、自動で承認される |
-| Allow all | Allow All | すべての操作が、自動で承認される |
-
-</div>
-
-Allow all は承認を省くので、AI の誤りで、意図しない変更が起こることがある[^8]。ハンズオンでは、GitHub Copilot の操作を1つずつ確認するために、Manual permissions と Manual Approval で進める。この権限では、VS Code はコマンドの実行の前に[^9]、Copilot CLI はファイルの編集とコマンドの実行の前に承認を求める[^10]。
-
-<picture>
-  <source media="(max-width: 600px)" srcset="img/approval-narrow.png 2x">
-  <img src="img/approval.png" alt="承認を求められる操作と選択肢。VS Code は、コマンドを実行する前に承認を求め、Allow Once を選ぶとこの1回だけ実行し、Skip を選ぶと実行しない。Copilot CLI は、ファイルを編集する前とコマンドを実行する前に承認を求め、Yes を選ぶとこの1回だけ許可し、No を選ぶと別の方法を伝える">
-</picture>
+GitHub Copilot がファイルの編集やコマンドの実行の前に、人に承認を求めるかどうかは、権限で選ぶ。すべての操作を自動で承認する権限は、承認を省くので、AI の誤りで、意図しない変更が起こることがある[^8]。ハンズオンでは、GitHub Copilot の操作を1つずつ確認するために、人が承認する権限で進める。
 
 === "VS Code"
+
+    | 権限 | 承認 |
+    | --- | --- |
+    | Manual permissions | 許可されていない操作は、人が承認する |
+    | Assisted permissions | AI が安全と判断した操作は、自動で承認される |
+    | Allow all | すべての操作が、自動で承認される |
+
+    Manual permissions では、コマンドの実行の前に承認を求める[^9]。
+
+    <picture>
+      <source media="(max-width: 600px)" srcset="img/approval-vscode-narrow.png 2x">
+      <img src="img/approval-vscode.png" alt="VS Code で承認を求められる操作と選択肢。コマンドを実行する前に承認を求め、Allow Once を選ぶとこの1回だけ実行し、Skip を選ぶと実行しない">
+    </picture>
 
     1. 入力欄のピッカーの Permissions が Manual permissions になっていることを確認する。違うときは、Manual permissions を選ぶ[^8]
 
@@ -198,6 +194,19 @@ Allow all は承認を省くので、AI の誤りで、意図しない変更が�
     3. コマンドの実行の承認を求められたら、「Skip」を選ぶ
 
 === "Copilot CLI"
+
+    | 権限 | 承認 |
+    | --- | --- |
+    | Manual Approval | 許可されていない操作は、人が承認する |
+    | Assisted Permissions | AI が安全と判断した操作は、自動で承認される |
+    | Allow All | すべての操作が、自動で承認される |
+
+    Manual Approval では、ファイルの編集とコマンドの実行の前に承認を求める[^10]。
+
+    <picture>
+      <source media="(max-width: 600px)" srcset="img/approval-cli-narrow.png 2x">
+      <img src="img/approval-cli.png" alt="Copilot CLI で承認を求められる操作と選択肢。ファイルを編集する前とコマンドを実行する前に承認を求め、Yes を選ぶとこの1回だけ許可し、No を選ぶと別の方法を伝える">
+    </picture>
 
     1. 画面の下の表示が Manual Approval になっていることを確認する。違うときは、`/permissions` で Manual Approval を選ぶ[^11]
 
