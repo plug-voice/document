@@ -54,11 +54,40 @@ spec.md には、機能を利用者の視点で書いたユーザーストーリ
 - 自動再試行は本機能に含めない。再試行するかどうかは、失敗の原因を見てアプリケーションが判断する。
 ```
 
+## 5.4 仕様案のファイル
+
+何を、なぜ作るかの説明が長くなるときは、仕様案としてファイルにまとめ、プロンプトにはファイルのパスを書く。
+
+```text
+/speckit-specify docs/em300-client-draft.md の仕様案をもとに、仕様を作成する。
+```
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/draft-file-narrow.png 2x">
+  <img src="img/draft-file.png" alt="仕様案のファイル docs/em300-client-draft.md と、/speckit-specify で作成された spec.md の対応。仕様案の「やりたいこと」の3項目（電圧、電流、有効電力などを読み出す。計測周期を読み出し、変更する。例外応答と無応答を区別できる）は、ユーザーストーリーの US1 計測値の読み出し、US2 計測周期の読み出しと変更、US3 失敗原因の区別になった。「対象外」の2項目（複数台の EM-300 との同時通信、失敗したときの自動再試行）は、機能要件の FR-012 通信する EM-300 は1台、FR-011 自動で再試行しない、になった">
+</picture>
+
+## 5.5 機能の分割
+
+大きな機能は、全体の仕様を最初に作成せず、単独で動作を確認できる機能に分けて、1つずつ specify から converge まで進める[^3]。例のドライバも、3つの機能に分けて追加できた。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/split-narrow.png 2x">
+  <img src="img/split.png" alt="例のドライバを3つの機能に分けて、1つずつ追加した結果。機能 1 は接続と切断（specs/001-em300-connect/、タスク20件）で、追加後のドライバにできることは、接続と切断。テストは9件で、すべて成功した。機能 2 は計測値の読み出し（specs/002-em300-read-measurements/、タスク26件）で、追加後は、接続と切断、計測値の読み出しができる。テストは33件で、すべて成功した。機能 3 は計測周期の読み書き（specs/003-em300-measurement-period/、タスク28件）で、追加後は、接続と切断、計測値の読み出し、計測周期の読み書きができる。テストは52件で、すべて成功した">
+</picture>
+
+2つ目以降の機能のプロンプトには、追加済みの範囲と、後の機能で追加する範囲を書く。
+
+```text
+/speckit-specify EM-300 から計測値を読み出せるようにしたい。EM-300 への接続と切断は、追加済みである。ゲートウェイのアプリケーションが、電圧、電流、有効電力、積算電力量を読み出せるようにする。EM-300 が例外応答を返したときと、応答がないときは、アプリケーションが原因を区別できるようにする。通信仕様は docs/em300-modbus-tcp.md にある。計測周期の読み書きは、この機能には含めず、後の機能で追加する。
+```
+
 <div class="key-message" markdown>
 
-specify に**何を、なぜ**作るかを伝えると、ユーザーストーリーと受け入れシナリオを書いた spec.md が作成される。確認は、AI エージェントが置いた**前提**から行う。
+specify に、**何を、なぜ**作るかをプロンプトか仕様案のファイルで伝えると、ユーザーストーリーと受け入れシナリオを書いた spec.md が作成される。確認は AI エージェントが置いた**前提**から行い、大きな機能は、分けて**1つずつ**追加する。
 
 </div>
 
 [^1]: [Spec-Driven Development Quickstart（Spec Kit Documentation）](https://github.github.io/spec-kit/quickstart.html)
 [^2]: [specify のコマンドの定義（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/commands/specify.md)
+[^3]: [How to break a large feature into smaller specifications（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/spec-of-specs.html)

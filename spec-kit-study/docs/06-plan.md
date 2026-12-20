@@ -44,7 +44,7 @@ plan の確認では、設計が、既存のアーキテクチャ、依存ライ
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/plan-review-narrow.png 2x">
-  <img src="img/plan-review.png" alt="AI エージェントが報告した3点と、人の判断。無応答の後に遅れて届く応答を、読み捨てるか、接続を閉じるか、に対しては、接続を閉じる。接続の待ち時間（仮に 3000 ms とした）に対しては、仮の値のまま進める。仕様に分類のない送受信エラーの扱い（切断に含めた）に対しては、切断に含める">
+  <img src="img/plan-review.png" alt="AI エージェントが報告した3点と、人の判断。無応答の後に遅れて届く応答の扱い（読み捨てるか、接続を閉じるか）は、接続を閉じる。接続の待ち時間（仮に 3000 ms とした）は、仮の値のまま進める。仕様に分類のない送受信エラーの扱い（切断に含めた）は、切断に含める">
 </picture>
 
 <div class="key-message" markdown>

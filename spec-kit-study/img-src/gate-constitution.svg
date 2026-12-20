@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="300" fill="#ffffff"/>
+  <path d="M10 8 H168 L180 20 V52 H10 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M168 8 V20 H180" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="95.0" y="34.9" text-anchor="middle" font-size="14" fill="#1c2733">constitution.md</text>
+  <text x="200" y="24.6" text-anchor="start" font-size="13" fill="#1c2733">原則 VI「テストを先に書く」と、VII「変更を終える前に</text>
+  <text x="200" y="44.5" text-anchor="start" font-size="13" fill="#1c2733">make test と make lint」を追加した</text>
+  <line x1="95" y1="54" x2="95" y2="66" stroke="#4a5766" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <path d="M10 68 H168 L180 80 V112 H10 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M168 68 V80 H180" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="95.0" y="94.9" text-anchor="middle" font-size="14" fill="#1c2733">plan.md</text>
+  <text x="200" y="94.5" text-anchor="start" font-size="13" fill="#1c2733">Constitution Check に、VI と VII をタスクで守ると書かれた</text>
+  <line x1="95" y1="114" x2="95" y2="126" stroke="#4a5766" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <path d="M10 128 H168 L180 140 V172 H10 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M168 128 V140 H180" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="95.0" y="154.9" text-anchor="middle" font-size="14" fill="#1c2733">tasks.md</text>
+  <text x="200" y="144.6" text-anchor="start" font-size="13" fill="#1c2733">テストのタスクが実装のタスクの前に置かれ、最後に</text>
+  <text x="200" y="164.6" text-anchor="start" font-size="13" fill="#1c2733">make test（T024）と make lint（T025）のタスクが入った</text>
+  <line x1="95" y1="174" x2="95" y2="186" stroke="#4a5766" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <rect x="10" y="188" width="170" height="44" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="95.0" y="214.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">implement</text>
+  <text x="200" y="204.6" text-anchor="start" font-size="13" fill="#1c2733">テストを先に作成し、92件の失敗を確認してから実装した。</text>
+  <text x="200" y="224.6" text-anchor="start" font-size="13" fill="#1c2733">make test と make lint は成功した</text>
+  <line x1="95" y1="234" x2="95" y2="246" stroke="#4a5766" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <rect x="10" y="248" width="170" height="44" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="95.0" y="274.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">converge</text>
+  <text x="200" y="274.6" text-anchor="start" font-size="13" fill="#1c2733">原則 I〜VII への適合を確認した</text>
+</svg>

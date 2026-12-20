@@ -11,7 +11,7 @@ compatibility: Python 3 と mkdocs-material が必要
 1. `mkdocs build --strict -f <フォルダ名>/mkdocs.yml` を実行し、警告を指摘に加える
 2. `python scripts/check_links.py <フォルダ名>` を実行し、資料のすべてのリンクを検証する。`NG` と `REDIRECT` のリンクを指摘に加える。`OK` のリンクも開き、リンクの文字がページの題名と合っているかどうかを確認する
 3. `python scripts/count_ratio.py <フォルダ名>` を実行する。図1枚あたりの字数が約200字を大きく超える章を、指摘に加える
-4. 本文を[レビューの観点](references/review-points.md)で1項目ずつ確認する
+4. 本文、表のセル、図の語、画像の alt を、[レビューの観点](references/review-points.md)で1項目ずつ確認する
 5. 指摘を、次の形式の表で出力する。指摘がないときは「指摘なし」と出力する
 
 | ファイル:行 | 観点 | 指摘 | 修正案 |

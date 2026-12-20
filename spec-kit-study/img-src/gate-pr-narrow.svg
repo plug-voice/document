@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 274" width="400" height="274" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="274" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="96" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="200" y="30.4" text-anchor="middle" font-size="12.5" fill="#4a5766">Spec Kit のコマンド</text>
+  <rect x="30" y="44" width="150" height="46" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="105.0" y="71.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">implement</text>
+  <line x1="182" y1="67" x2="216" y2="67" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="220" y="44" width="150" height="46" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="295.0" y="71.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">converge</text>
+  <line x1="200" y1="106" x2="200" y2="128" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="10" y="132" width="380" height="134" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="156.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">プルリクエスト</text>
+  <rect x="24" y="172" width="170" height="80" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="109.0" y="199.3" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">CI</text>
+  <text x="109.0" y="218.6" text-anchor="middle" font-size="12" fill="#4a5766">ビルド、テスト、</text>
+  <text x="109.0" y="235.4" text-anchor="middle" font-size="12" fill="#4a5766">静的解析</text>
+  <rect x="206" y="172" width="170" height="80" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="291.0" y="207.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">コードレビュー</text>
+  <text x="291.0" y="227.0" text-anchor="middle" font-size="12" fill="#4a5766">人、AI</text>
+</svg>

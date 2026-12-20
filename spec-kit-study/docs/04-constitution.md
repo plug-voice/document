@@ -11,7 +11,18 @@ constitution.md は、コードの書き方やテストの方針など、プロ�
   <img src="img/constitution-use.png" alt="プロジェクトの原則を書いた constitution.md を、specify、plan、tasks、implement、converge の5つのコマンドが、実行時に読み込む">
 </picture>
 
-## 4.2 作成
+## 4.2 AGENTS.md との違い
+
+AGENTS.md などのカスタム指示も、プロジェクトの決まりを書いたものだが、Spec Kit のコマンドを使わない依頼でも読み込まれる[^2]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/constitution-agents-narrow.png 2x">
+  <img src="img/constitution-agents.png" alt="AI エージェントが読み込むファイルを、依頼ごとに比べた図。Spec Kit のコマンド（/speckit-plan など）を実行する依頼では、AGENTS.md と constitution.md を読み込む。そのほかの依頼（質問、小さな修正など）では、AGENTS.md を読み込み、constitution.md は読み込まれない">
+</picture>
+
+Spec Kit のコマンドは、AGENTS.md を作成も変更もしない[^3]。
+
+## 4.3 作成
 
 `/speckit-constitution` に何を原則にするかを伝えると、constitution.md が作成される。
 
@@ -19,14 +30,14 @@ constitution.md は、コードの書き方やテストの方針など、プロ�
 /speckit-constitution README.md の「開発の決まり」に書かれている、このプロジェクトですでに守っている決まりだけを原則にする。新しい決まりは足さない。文書は日本語で書く。
 ```
 
-守れていない決まりは、以降の計画と分析でノイズになるので、原則にするのは、すでに守っている決まりか、チームで採用を決めた決まりだけにする[^2]。
+守れていない決まりを原則にすると、以降の計画と分析で役に立たない指摘が増えるので、原則にするのは、すでに守っている決まりか、チームで採用を決めた決まりだけにする[^4]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/constitution-example-narrow.png 2x">
   <img src="img/constitution-example.png" alt="README.md の「開発の決まり」の7項目と、constitution.md の対応。コードで守られている5項目（C11 で書き、警告はエラーとして扱う。動的メモリは使わない。エラーは戻り値で返す。OS に依存する処理は抽象層の裏に置く。コメントと文書は日本語で書く）は、原則 I〜V になった。コードで守られていない2項目（整数は固定幅の型を使う。公開関数に単体テストを書く）は、int の変数が残っている、テストのない公開関数がある、という理由で、原則にならなかった">
 </picture>
 
-文書の言語を指定する設定はないので、spec.md などを日本語で作成したいときは、例の原則 V のように、日本語で書くことを原則にする[^3]。
+文書の言語を指定する設定はないので、spec.md などを日本語で作成したいときは、例の原則 V のように、日本語で書くことを原則にする[^5]。
 
 原則は、MUST などの語を使った、言い切りの文で書かれる。
 
@@ -38,10 +49,12 @@ constitution.md は、コードの書き方やテストの方針など、プロ�
 
 <div class="key-message" markdown>
 
-constitution には、プロジェクトで**すでに守っている原則**だけを書く。機能ごとのコマンドは、実行のたびにこれを読み込む。
+constitution には、**すでに守っている原則**か、採用を決めた原則だけを書く。AGENTS.md と違い、読み込まれるのは **Spec Kit のコマンド**を実行したときである。
 
 </div>
 
 [^1]: [Spec-Driven Development Quickstart（Spec Kit Documentation）](https://github.github.io/spec-kit/quickstart.html)
-[^2]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html)
-[^3]: 公式ドキュメントが、文書の言語を変える手段として挙げているのは、テンプレートとコマンドを差し替えるプリセットである。[How to adapt Spec Kit to your way of working（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/customization.html)
+[^2]: [Use custom instructions in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/custom-instructions)
+[^3]: カスタム指示のファイルを更新するのは、追加で導入する拡張機能 agent-context だけである（10.2）。[Coding Agent Context Extension（github/spec-kit）](https://github.com/github/spec-kit/blob/main/extensions/agent-context/README.md)
+[^4]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html)
+[^5]: 公式ドキュメントが、文書の言語を変える手段として挙げているのは、テンプレートとコマンドを差し替えるプリセットである。[How to adapt Spec Kit to your way of working（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/customization.html)

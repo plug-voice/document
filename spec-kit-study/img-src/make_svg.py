@@ -315,6 +315,47 @@ def artifacts(n):
     done(s)
 
 
+def existing_docs(n):
+    # 既存の文書はインプットになり、Spec Kit の文書は機能追加ごとに作成する
+    old = ["仕様書・設計書", "プロトコル仕様書", "README"]
+    new_ = ["spec.md", "plan.md", "tasks.md"]
+    if not n:
+        s = new("existing-docs", n, (720, 216), None)
+        s.box(10, 8, 220, 178, "outline", dash=True)
+        s.text(120, 26, "既存の文書", 13.5, True, NAVY)
+        for y, name in zip([40, 86, 132], old):
+            s.file(22, y, 196, 40, name, 14)
+        s.text(120, 202, "置き換えない", 12.5, False, INK)
+        s.arrow(234, 97, 286, 97, MUTED)
+        s.text(260, 84, "読み込む", 12, False, INK)
+        s.label(290, 62, 150, 70, "AI エージェント", "ai", 15, sub="Spec Kit のコマンド", subsize=12.5)
+        s.arrow(444, 97, 486, 97, TEAL)
+        s.text(465, 84, "作成", 12, False, TEAL_TX)
+        s.box(490, 8, 220, 178, "outline", dash=True)
+        s.text(600, 26, "Spec Kit の文書", 13.5, True, NAVY)
+        for y, name in zip([40, 86, 132], new_):
+            s.file(502, y, 196, 40, name, 14)
+        s.text(600, 202, "機能追加ごとに、変更する内容だけを書く", 12, False, INK)
+    else:
+        s = new("existing-docs", n, None, (400, 362))
+        s.box(10, 8, 380, 104, "outline", dash=True)
+        s.text(200, 25, "既存の文書", 13.5, True, NAVY)
+        for x, name in zip([22, 143, 264], old):
+            s.file(x, 38, 114, 40, name, 12.5)
+        s.text(200, 95, "置き換えない", 12.5, False, INK)
+        s.arrow(200, 116, 200, 146, MUTED)
+        s.text(210, 131, "読み込む", 12, False, INK, "start")
+        s.label(110, 150, 180, 60, "AI エージェント", "ai", 15, sub="Spec Kit のコマンド", subsize=12.5)
+        s.arrow(200, 214, 200, 244, TEAL)
+        s.text(210, 229, "作成", 12, False, TEAL_TX, "start")
+        s.box(10, 248, 380, 104, "outline", dash=True)
+        s.text(200, 265, "Spec Kit の文書", 13.5, True, NAVY)
+        for x, name in zip([22, 143, 264], new_):
+            s.file(x, 278, 114, 40, name, 13.5)
+        s.text(200, 335, "機能追加ごとに、変更する内容だけを書く", 12, False, INK)
+    done(s)
+
+
 # ---------- 2章 ----------
 
 FLOW = [("specify", "何を、なぜ", "spec.md"), ("plan", "実現方法", "plan.md"), ("tasks", "タスクに分解", "tasks.md"),
@@ -437,6 +478,41 @@ def feature_tree(n):
     done(s)
 
 
+def increments(n):
+    # 機能は1つずつ追加する。1つの機能を converge まで終えてから、次の機能を specify で始める
+    names = [f[0] for f in FLOW]
+    feats = [("機能 1", "specs/001-…/"), ("機能 2", "specs/002-…/"), ("機能 3", "specs/003-…/")]
+    if not n:
+        s = new("increments", n, (720, 236), None)
+        for r, (name, d) in enumerate(feats):
+            y = 8 + r * 82
+            s.label(10, y, 118, 54, name, "gray", 15, sub=d, subsize=11.5)
+            s.arrow(130, y + 27, 144, y + 27, MUTED, 2)
+            for i, c in enumerate(names):
+                x = 148 + i * 115
+                s.label(x, y + 6, 100, 42, c, "ai", 13.5)
+                if i < 4:
+                    s.arrow(x + 101, y + 27, x + 113, y + 27, TEAL, 2)
+            if r < 2:
+                s.arrow(69, y + 56, 69, y + 80, NAVY)
+                s.text(82, y + 68, "converge まで終えてから、次の機能を specify で始める", 12, False, INK, "start")
+    else:
+        s = new("increments", n, None, (400, 304))
+        for r, (name, d) in enumerate(feats):
+            y = 8 + r * 114
+            s.text(10, y + 10, name, 14.5, True, INK, "start")
+            s.text(66, y + 10, d, 11.5, False, MUTED, "start")
+            for i, c in enumerate(names):
+                x = 10 + i * 77
+                s.label(x, y + 24, 70, 36, c, "ai", 11)
+                if i < 4:
+                    s.arrow(x + 70.5, y + 42, x + 76, y + 42, TEAL, 1.6)
+            if r < 2:
+                s.arrow(40, y + 64, 40, y + 104, NAVY)
+                s.text(54, y + 84, ["converge まで終えてから、", "次の機能を specify で始める"], 12, False, INK, "start", lh=16)
+    done(s)
+
+
 # ---------- 3章 ----------
 
 def example(n):
@@ -511,6 +587,74 @@ def init_tree(n):
     done(s)
 
 
+def share_clone(n):
+    # 初期化で追加されたファイルをコミットして共有すると、clone した人は、インストールも初期化もせずにコマンドを使える
+    lanes = ["導入する人の PC", "GitHub のリポジトリ", "ほかの人の PC"]
+    W = 720 if not n else 400
+    s = new("share-clone", n, (720, 286), (400, 286))
+    for i, name in enumerate(lanes):
+        y = 6 + i * 94
+        s.box(6, y, W - 12, 86, "outline")
+        s.text(20, y + 16, name, 12.5, True, MUTED, "start")
+    if not n:
+        s.label(20, 34, 180, 50, "specify init", "ai", 14.5, sub="スキルなどが追加される", subsize=12)
+        s.arrow(202, 59, 226, 59)
+        s.label(230, 34, 160, 50, "コミット、push", "gray", 14.5)
+        s.arrow(310, 86, 310, 124)
+        s.label(230, 128, 300, 50, "初期化で追加されたファイル", "gray", 14, sub=".github/skills/、.specify/", subsize=12)
+        s.arrow(470, 180, 470, 218)
+        s.label(410, 222, 120, 50, "clone", "gray", 14.5)
+        s.arrow(532, 247, 556, 247)
+        s.label(560, 222, 146, 50, "/speckit-specify", "ai", 14, sub="インストールせずに使う", subsize=12)
+    else:
+        s.label(14, 34, 176, 50, "specify init", "ai", 14, sub="スキルなどが追加される", subsize=12)
+        s.arrow(192, 59, 206, 59)
+        s.label(210, 34, 176, 50, "コミット、push", "gray", 14)
+        s.arrow(298, 86, 298, 124)
+        s.label(14, 128, 372, 50, "初期化で追加されたファイル", "gray", 14, sub=".github/skills/、.specify/", subsize=12)
+        s.arrow(126, 180, 126, 218)
+        s.label(14, 222, 130, 50, "clone", "gray", 14)
+        s.arrow(146, 247, 162, 247)
+        s.label(166, 222, 220, 50, "/speckit-specify", "ai", 14, sub="インストールせずに使う", subsize=12)
+    done(s)
+
+
+def share_branch(n):
+    # コマンドは、チェックアウトしたブランチのスキルを読み込むので、ブランチだけに導入しても使える。マージするまで main では使えない
+    def dot(x, y, col):
+        s.add(f'<circle cx="{x}" cy="{y}" r="7" fill="{col}"/>')
+
+    def centered_chip(cx, y, text, style):
+        w = tw(text, 11.5, True) + 16
+        chip(s, cx - w / 2, y, text, style)
+    ym, yb = 62, 146
+    if not n:
+        s = new("share-branch", n, (720, 192), None)
+        c1, b1, b2, m1, x0, x1, lx = 160, 300, 470, 550, 130, 706, 14
+        cm, cb, ca = 355, 400, 628
+        k = 40
+    else:
+        s = new("share-branch", n, None, (400, 192))
+        c1, b1, b2, m1, x0, x1, lx = 104, 150, 250, 284, 96, 394, 8
+        cm, cb, ca = 194, 205, 337
+        k = 20
+    s.text(lx, ym, "main", 14, True, NAVY, "start")
+    s.text(lx, yb, "try-speckit", 13 if n else 14, True, TEAL_TX, "start")
+    s.line(x0, ym, x1, ym, LIGHT, 3)
+    s.path(f"M{c1} {ym} C {c1 + k} {ym}, {c1 + k} {yb}, {c1 + 2 * k} {yb} H {b2} "
+           f"C {b2 + (m1 - b2) / 2} {yb}, {b2 + (m1 - b2) / 2} {ym}, {m1} {ym}", LIGHT, 3, arrow=False)
+    dot(c1, ym, NAVY)
+    s.text(c1, ym - 26, "既存のコード", 13, False, INK)
+    dot(b1, yb, TEAL)
+    s.text(b1, yb + 26, "初期化してコミット", 13 if not n else 12.5, False, INK)
+    dot(m1, ym, NAVY)
+    s.text(m1, ym - 26, "マージ", 13, False, INK)
+    centered_chip(cm, ym, "コマンドなし", "gray")
+    centered_chip(cb, yb, "コマンド 9個", "ai")
+    centered_chip(ca, ym, "コマンド 9個", "ai")
+    done(s)
+
+
 # ---------- 4章 ----------
 
 def constitution_use(n):
@@ -536,6 +680,39 @@ def constitution_use(n):
             y = 8 + i * 47
             s.arrow(196, y + 20, 232, y + 20, MUTED)
             s.label(236, y, 154, 40, name, "ai", 15)
+    done(s)
+
+
+def constitution_agents(n):
+    # AGENTS.md は依頼の内容を問わず読み込まれ、constitution.md は Spec Kit のコマンドの実行時に読み込まれる
+    rows = [("Spec Kit のコマンド", "/speckit-plan など", True), ("そのほかの依頼", "質問、小さな修正など", False)]
+    if not n:
+        s = new("constitution-agents", n, (720, 184), None)
+        s.text(135, 16, "依頼", 13, True, NAVY)
+        s.text(505, 16, "AI エージェントが読み込むファイル", 13, True, NAVY)
+        for y, (name, sub, on) in zip([32, 112], rows):
+            s.label(10, y, 250, 60, name, "gray", 15, sub=sub, subsize=12.5)
+            s.arrow(264, y + 30, 296, y + 30, MUTED)
+            s.file(300, y + 6, 195, 48, "AGENTS.md", 14.5)
+            if on:
+                s.file(515, y + 6, 195, 48, "constitution.md", 14.5, style="ai")
+            else:
+                s.box(515, y + 6, 195, 48, "outline", dash=True)
+                s.text(612, y + 30, "読み込まれない", 13, False, MUTED)
+        s.line(10, 102, 710, 102, GRAY_LN, 1.2, dash=True)
+    else:
+        s = new("constitution-agents", n, None, (400, 286))
+        for y, (name, sub, on) in zip([8, 152], rows):
+            s.label(10, y, 380, 50, name, "gray", 15, sub=sub, subsize=12.5)
+            s.arrow(200, y + 53, 200, y + 76, MUTED)
+            s.text(210, y + 64, "読み込むファイル", 11.5, False, INK, "start")
+            s.file(10, y + 80, 185, 46, "AGENTS.md", 14)
+            if on:
+                s.file(205, y + 80, 185, 46, "constitution.md", 14, style="ai")
+            else:
+                s.box(205, y + 80, 185, 46, "outline", dash=True)
+                s.text(297, y + 103, "読み込まれない", 13, False, MUTED)
+        s.line(10, 143, 390, 143, GRAY_LN, 1.2, dash=True)
     done(s)
 
 
@@ -691,10 +868,93 @@ def spec_review(n):
     done(s)
 
 
-# ---------- 6章 ----------
 
 PLAN_FILES = ["plan.md", "research.md", "data-model.md", "contracts/", "quickstart.md"]
 
+
+DRAFT_L = [("h", "やりたいこと"), ("i", "・電圧、電流、有効電力などを読み出す"), ("i", "・計測周期を読み出し、変更する"),
+           ("i", "・例外応答と無応答を区別できる"), ("h", "対象外"), ("i", "・複数台の EM-300 との同時通信"),
+           ("i", "・失敗したときの自動再試行")]
+DRAFT_R = [("h", "ユーザーストーリー"), ("i", "US1 計測値の読み出し"), ("i", "US2 計測周期の読み出しと変更"),
+           ("i", "US3 失敗原因の区別"), ("h", "機能要件（12件から抜粋）"), ("i", "FR-012 通信する EM-300 は1台"),
+           ("i", "FR-011 自動で再試行しない")]
+
+
+def draft_file(n):
+    # 仕様案のファイルの項目が、spec.md のユーザーストーリーと機能要件になる
+    def rows(s, x, ys, data, maxw):
+        for y, (k, t) in zip(ys, data):
+            if k == "h":
+                s.text(x, y, t, 13.5, True, NAVY, "start", maxw=maxw)
+            else:
+                s.text(x, y, t, 13, False, INK, "start", maxw=maxw)
+    if not n:
+        s = new("draft-file", n, (720, 252), None)
+        ys = [50, 78, 106, 134, 168, 196, 224]
+        s.text(155, 14, "docs/em300-client-draft.md（仕様案）", 12.5, False, MUTED)
+        page(s, 10, 28, 290, 216)
+        rows(s, 26, ys, DRAFT_L, 262)
+        s.text(565, 14, "spec.md", 12.5, False, MUTED)
+        page(s, 420, 28, 290, 216)
+        rows(s, 436, ys, DRAFT_R, 262)
+        s.text(360, 50, "/speckit-specify", 12, True, TEAL_TX)
+        for y, (k, _) in zip(ys, DRAFT_L):
+            if k == "i":
+                s.arrow(306, y, 414, y, TEAL, 1.8)
+    else:
+        s = new("draft-file", n, None, (400, 492))
+        s.text(200, 14, "docs/em300-client-draft.md（仕様案）", 12.5, False, MUTED)
+        page(s, 10, 28, 380, 196)
+        rows(s, 26, [48, 74, 100, 126, 156, 182, 208], DRAFT_L, 350)
+        s.arrow(200, 228, 200, 260, TEAL)
+        s.text(210, 244, "/speckit-specify", 12, True, TEAL_TX, "start")
+        s.text(200, 276, "spec.md", 12.5, False, MUTED)
+        page(s, 10, 288, 380, 196)
+        rows(s, 26, [308, 334, 360, 386, 416, 442, 468], DRAFT_R, 350)
+    done(s)
+
+
+SPLIT = [("機能 1", "接続と切断", "specs/001-em300-connect/", 20, 9),
+         ("機能 2", "計測値の読み出し", "specs/002-em300-read-measurements/", 26, 33),
+         ("機能 3", "計測周期の読み書き", "specs/003-em300-measurement-period/", 28, 52)]
+
+
+def split(n):
+    # 例のドライバを3つの機能に分け、1つずつ追加した結果。機能を追加するたびに、ドライバにできることが増える
+    if not n:
+        s = new("split", n, (720, 250), None)
+        for i, (no, name, d, tasks, tests) in enumerate(SPLIT):
+            x = 10 + i * 240
+            s.box(x, 8, 220, 76, "gray")
+            s.text(x + 110, 26, f"{no}　{name}", 14, True, INK, maxw=210)
+            s.text(x + 110, 47, d, 10.5, False, MUTED, maxw=214)
+            s.text(x + 110, 68, f"タスク {tasks}件", 12, False, INK)
+            if i < 2:
+                s.arrow(x + 222, 46, x + 238, 46, NAVY, 2)
+            s.line(x + 110, 84, x + 110, 100, LIGHT, 1.5)
+            s.text(x + 110, 110, "追加後のドライバ", 11.5, False, MUTED)
+            for j in range(i + 1):
+                y = 126 + j * 32
+                s.label(x + 14, y, 192, 26, SPLIT[j][1], "ai" if j == i else "plain", 12.5, bold=(j == i), rx=6)
+            s.text(x + 110, 236, f"テスト {tests}件、すべて成功", 12, False, INK)
+    else:
+        s = new("split", n, None, (400, 404))
+        for i, (no, name, d, tasks, tests) in enumerate(SPLIT):
+            y = 8 + i * 136
+            s.box(10, y, 380, 50, "gray")
+            s.text(22, y + 17, f"{no}　{name}", 14, True, INK, "start")
+            s.text(378, y + 17, f"タスク {tasks}件", 12, False, INK, "end")
+            s.text(22, y + 37, d, 10.5, False, MUTED, "start")
+            s.text(10, y + 64, "追加後のドライバ", 11.5, False, MUTED, "start")
+            for j in range(i + 1):
+                s.label(10 + j * 128, y + 76, 124, 26, SPLIT[j][1], "ai" if j == i else "plain", 11.5, bold=(j == i), rx=6)
+            s.text(10, y + 116, f"テスト {tests}件、すべて成功", 12, False, INK, "start")
+            if i < 2:
+                s.arrow(360, y + 106, 360, y + 132, NAVY, 2)
+    done(s)
+
+
+# ---------- 6章 ----------
 
 def plan_io(n):
     # plan の入力（プロンプト、spec.md、constitution.md、既存のコード）と出力
@@ -1205,6 +1465,146 @@ def analyze_scope(n):
 
 # ---------- 9章 ----------
 
+GATE_STD = [("文書のあいまいな点、抜け、矛盾", "clarify、checklist、analyze"),
+            ("計画が原則に合っているか", "plan（Constitution Check）"),
+            ("コードが文書どおりか", "converge")]
+GATE_ADD = [("テスト", "求めたときだけ、タスクになる"),
+            ("ビルド確認、lint、静的解析", "実行するコマンドがない"),
+            ("コードレビュー", "実行するコマンドがない")]
+
+
+def gate_support(n):
+    # 品質ゲートのうち、Spec Kit の標準のコマンドが確認するものと、追加が必要なもの
+    groups = [("標準のコマンドが確認する", GATE_STD, "ai", TEAL_TX), ("追加が必要", GATE_ADD, "amber", "#7a4d0f")]
+    if not n:
+        s = new("gate-support", n, (720, 276), None)
+        for g, (title, rows, style, col) in enumerate(groups):
+            y = 8 + g * 136
+            s.box(10, y, 700, 126, style)
+            s.text(26, y + 20, title, 13.5, True, col, "start")
+            for i, (what, how) in enumerate(rows):
+                yy = y + 36 + i * 29
+                s.box(22, yy, 676, 25, "plain", rx=5)
+                s.text(36, yy + 12.5, what, 13, False, INK, "start", maxw=300)
+                s.text(370, yy + 12.5, how, 13, g == 0, INK, "start", maxw=320)
+    else:
+        s = new("gate-support", n, None, (400, 392))
+        for g, (title, rows, style, col) in enumerate(groups):
+            y = 8 + g * 194
+            s.box(10, y, 380, 184, style)
+            s.text(24, y + 20, title, 13.5, True, col, "start")
+            for i, (what, how) in enumerate(rows):
+                yy = y + 36 + i * 48
+                s.box(20, yy, 360, 44, "plain", rx=5)
+                s.text(32, yy + 14, what, 13, False, INK, "start", maxw=340)
+                s.text(32, yy + 32, how, 12, g == 0, MUTED if g else TEAL_TX, "start", maxw=340)
+    done(s)
+
+
+# plan で決めたテストの種類と、tasks.md に作成されたテストのタスク（US1）。1行目は資料の例、2行目は結合テストも求めた実行
+TEST_KINDS = [
+    ("単体テスト", "tcp_port.h のスタブを使う", [("単体テスト", "T009、T010")]),
+    ("単体テストと結合テスト", "結合テストは、模擬サーバーと実際に通信する", [("単体テスト", "T006、T007"), ("結合テスト", "T008")]),
+    ("単体テストと E2E テスト", "E2E テストは、実行ファイルを起動して確認する", [("単体テスト", "T009、T010"), ("E2E テスト", "T011")]),
+]
+
+
+def test_kinds(n):
+    # テストの種類は Spec Kit では決まっておらず、plan で決めた種類のテストがタスクになる
+    if not n:
+        s = new("test-kinds", n, (720, 250), None)
+        s.text(10, 18, "plan で決めたテスト", 12.5, True, MUTED, "start")
+        s.text(364, 18, "tasks.md に作成されたテストのタスク（US1）", 12.5, True, MUTED, "start")
+        for r, (name, sub, tasks) in enumerate(TEST_KINDS):
+            y = 34 + r * 72
+            s.label(10, y, 310, 60, name, "gray", 14.5, sub=sub, subsize=12)
+            s.arrow(322, y + 30, 358, y + 30, TEAL, 2)
+            for i, (kind, ids) in enumerate(tasks):
+                s.label(364 + i * 176, y, 166, 60, kind, "aiwhite", 14, sub=ids, subsize=12.5)
+    else:
+        s = new("test-kinds", n, None, (400, 474))
+        for r, (name, sub, tasks) in enumerate(TEST_KINDS):
+            y = 8 + r * 156
+            s.text(10, y + 10, "plan で決めたテスト", 12, True, MUTED, "start")
+            s.label(10, y + 22, 380, 52, name, "gray", 14, sub=sub, subsize=12)
+            s.arrow(40, y + 76, 40, y + 92, TEAL, 2)
+            s.text(56, y + 84, "tasks.md に作成されたテストのタスク（US1）", 12, True, MUTED, "start")
+            for i, (kind, ids) in enumerate(tasks):
+                s.label(10 + i * 195, y + 96, 185, 50, kind, "aiwhite", 13.5, sub=ids, subsize=12)
+    done(s)
+
+
+GATE_CHAIN = [("constitution.md", "f", ["原則 VI「テストを先に書く」と、VII「変更を終える前に", "make test と make lint」を追加した"]),
+              ("plan.md", "f", ["Constitution Check に、VI と VII をタスクで守ると書かれた"]),
+              ("tasks.md", "f", ["テストのタスクが実装のタスクの前に置かれ、最後に", "make test（T024）と make lint（T025）のタスクが入った"]),
+              ("implement", "c", ["テストを先に作成し、92件の失敗を確認してから実装した。", "make test と make lint は成功した"]),
+              ("converge", "c", ["原則 I〜VII への適合を確認した"])]
+GATE_CHAIN_N = [["原則 VI「テストを先に書く」と、", "VII「変更を終える前に make test と", "make lint」を追加した"],
+                ["Constitution Check に、VI と VII を", "タスクで守ると書かれた"],
+                ["テストのタスクが実装のタスクの前に", "置かれ、最後に make test（T024）と", "make lint（T025）のタスクが入った"],
+                ["テストを先に作成し、92件の失敗を", "確認してから実装した。make test と", "make lint は成功した"],
+                ["原則 I〜VII への適合を確認した"]]
+
+
+def gate_constitution(n):
+    # テストの先行と、make test・make lint の実行を constitution の原則にした例。原則が、plan、tasks、implement、converge に引き継がれる
+    if not n:
+        s = new("gate-constitution", n, (720, 300), None)
+        for i, (name, kind, lines) in enumerate(GATE_CHAIN):
+            y = 8 + i * 60
+            if kind == "f":
+                s.file(10, y, 170, 44, name, 14)
+            else:
+                s.label(10, y, 170, 44, name, "ai", 14)
+            s.left(200, y + 22 - (len(lines) - 1) * 10, lines, 13, lh=20, maxw=510)
+            if i < 4:
+                s.arrow(95, y + 46, 95, y + 58, MUTED, 1.8)
+    else:
+        s = new("gate-constitution", n, None, (400, 430))
+        for i, (name, kind, _) in enumerate(GATE_CHAIN):
+            y = 8 + i * 86
+            lines = GATE_CHAIN_N[i]
+            if kind == "f":
+                s.file(10, y + 14, 132, 40, name, 12.5)
+            else:
+                s.label(10, y + 14, 132, 40, name, "ai", 13)
+            s.left(154, y + 34 - (len(lines) - 1) * 9.5, lines, 12.5, lh=19, maxw=240)
+            if i < 4:
+                s.arrow(76, y + 58, 76, y + 96, MUTED, 1.8)
+    done(s)
+
+
+def gate_pr(n):
+    # converge の後はプルリクエストを作成する。CI とコードレビューは、Spec Kit のコマンドの外で、プルリクエストで行う
+    if not n:
+        s = new("gate-pr", n, (720, 150), None)
+        s.box(10, 8, 300, 134, "outline", dash=True)
+        s.text(160, 28, "Spec Kit のコマンド", 12.5, False, MUTED)
+        s.label(26, 58, 122, 50, "implement", "ai", 14)
+        s.arrow(150, 83, 170, 83, TEAL, 2)
+        s.label(174, 58, 122, 50, "converge", "ai", 14)
+        s.arrow(312, 83, 346, 83, NAVY)
+        s.box(350, 8, 360, 134, "gray")
+        s.text(530, 28, "プルリクエスト", 14, True, NAVY)
+        s.label(366, 48, 160, 80, "CI", "white", 14.5, sub=["ビルド、テスト、", "静的解析"], subsize=12)
+        s.label(536, 48, 160, 80, "コードレビュー", "white", 14.5, sub=["人、AI"], subsize=12)
+    else:
+        s = new("gate-pr", n, None, (400, 274))
+        s.box(10, 8, 380, 96, "outline", dash=True)
+        s.text(200, 26, "Spec Kit のコマンド", 12.5, False, MUTED)
+        s.label(30, 44, 150, 46, "implement", "ai", 14)
+        s.arrow(182, 67, 216, 67, TEAL, 2)
+        s.label(220, 44, 150, 46, "converge", "ai", 14)
+        s.arrow(200, 106, 200, 128, NAVY)
+        s.box(10, 132, 380, 134, "gray")
+        s.text(200, 152, "プルリクエスト", 14, True, NAVY)
+        s.label(24, 172, 170, 80, "CI", "white", 14.5, sub=["ビルド、テスト、", "静的解析"], subsize=12)
+        s.label(206, 172, 170, 80, "コードレビュー", "white", 14.5, sub=["人、AI"], subsize=12)
+    done(s)
+
+
+# ---------- 10章 ----------
+
 COMMITS = [("Spec Kit を導入", ".github/skills/、.specify/", "d"),
            ("constitution を作成", "constitution.md", "d"),
            ("spec を作成", "spec.md、checklists/requirements.md", "d"),
@@ -1217,6 +1617,114 @@ COMMITS = [("Spec Kit を導入", ".github/skills/、.specify/", "d"),
            ("Modbus TCP クライアントを実装", "src/、tests/、Makefile、tasks.md", "c"),
            ("converge が T028 を追記", "tasks.md", "d"),
            ("T028 を実装", "src/、tests/、tasks.md", "c")]
+
+
+EXT_ROWS = [(0, "meter-gateway/", "d", "bold"),
+            (1, ".github/skills/", "d", None),
+            (2, "speckit-git-feature/", "d", "new"),
+            (2, "speckit-git-commit/", "d", "new"),
+            (2, "…（ほか3個）", "-", "new"),
+            (2, "speckit-specify/ など", "d", "dim"),
+            (1, ".specify/", "d", None),
+            (2, "extensions/git/", "d", "new"),
+            (2, "extensions.yml", "f", "new")]
+
+
+def ext_install(n):
+    # 拡張機能をインストールすると、コマンドはスキルとして、フックは extensions.yml に追加される。git の拡張機能の例
+    if not n:
+        s = new("ext-install", n, (720, 300), None)
+        s.label(10, 112, 190, 60, ["specify extension", "add git"], "gray", 14.5, bold=False)
+        s.arrow(204, 142, 236, 142)
+        ys = tree(s, 246, 22, EXT_ROWS, 29, 14)
+        brace(s, 450, ys[2] - 10, ys[4] + 10, color=TEAL)
+        s.line(458, ys[3], 486, ys[3], TEAL, 1.3)
+        s.label(490, ys[3] - 26, 220, 52, "追加：コマンド 5個", "ai", 14, sub="/speckit-git-feature など", subsize=12)
+        s.line(438, ys[7], 486, ys[7], TEAL, 1.3)
+        s.label(490, ys[7] - 30, 220, 36, "追加：拡張機能のファイル", "ai", 13.5)
+        s.line(430, ys[8], 486, ys[8], TEAL, 1.3)
+        s.label(490, ys[8] - 14, 220, 52, "追加：フックの登録", "ai", 13.5, sub="specify の前にブランチを作成、など", subsize=11.5)
+    else:
+        s = new("ext-install", n, None, (400, 340))
+        s.label(10, 8, 380, 40, "specify extension add git", "gray", 14, bold=False)
+        s.arrow(200, 50, 200, 66)
+        ys = tree(s, 10, 86, EXT_ROWS, 28, 13.5, 20)
+        chip(s, 232, ys[3], "追加：コマンド 5個", "ai")
+        chip(s, 196, ys[7], "追加：拡張機能のファイル", "ai")
+        chip(s, 196, ys[8], "追加：フックの登録", "ai")
+        s.h = ys[8] + 22
+    done(s)
+
+
+def ext_catalogs(n):
+    # 公式のカタログの拡張機能は名前でインストールでき、コミュニティのカタログの拡張機能は、コードを確認してから URL でインストールする
+    rows = [("公式のカタログ", "5件。specify CLI に同梱", None, ["specify extension add git"]),
+            ("コミュニティのカタログ", "219件。コードは審査されていない", "コードを確認する",
+             ["specify extension add v-model", "--from アーカイブの URL"])]
+    if not n:
+        s = new("ext-catalogs", n, (720, 162), None)
+        for i, (name, sub, check, cmd) in enumerate(rows):
+            y = 10 + i * 82
+            s.label(10, y, 210, 62, name, "gray", 14.5, sub=sub, subsize=12)
+            if check:
+                s.arrow(222, y + 31, 248, y + 31)
+                s.label(252, y + 6, 130, 50, check, "human", 14)
+                s.arrow(384, y + 31, 410, y + 31)
+            else:
+                s.arrow(222, y + 31, 410, y + 31)
+            s.label(414, y, 296, 62, cmd, "aiwhite", 13.5, bold=False, color=INK)
+    else:
+        s = new("ext-catalogs", n, None, (400, 400))
+        y = 8
+        for name, sub, check, cmd in rows:
+            s.label(10, y, 380, 56, name, "gray", 14, sub=sub, subsize=12)
+            y += 58
+            if check:
+                s.arrow(200, y, 200, y + 18)
+                y += 22
+                s.label(110, y, 180, 44, check, "human", 14)
+                y += 46
+            s.arrow(200, y, 200, y + 18)
+            y += 22
+            h = 40 if len(cmd) == 1 else 58
+            s.label(10, y, 380, h, cmd, "aiwhite", 13.5, bold=False, color=INK)
+            y += h + 26
+        s.h = y - 18
+    done(s)
+
+
+def ext_own(n):
+    # extension.yml とコマンドのファイルで、implement の後にコードレビューを実行する拡張機能を作成した。実行した結果
+    rows = [(0, "review/", "d", "bold"), (1, "extension.yml", "f", None), (1, "commands/", "d", None), (2, "run.md", "f", None)]
+    notes = {1: "コマンドとフックを定義", 3: "レビューの手順"}
+    if not n:
+        s = new("ext-own", n, (720, 256), None)
+        s.text(10, 16, "作成した拡張機能", 12.5, True, MUTED, "start")
+        ys = tree(s, 14, 50, rows, 32, 14)
+        for i, t in notes.items():
+            s.line(166 if i == 1 else 134, ys[i], 186, ys[i], LIGHT, 1.3)
+            s.text(192, ys[i], t, 13, False, MUTED, "start")
+        s.arrow(336, 132, 388, 132)
+        x0, y0 = 400, 0
+        s.text(x0, 16, "--dev でインストールし、implement を実行した結果", 12.5, True, MUTED, "start")
+    else:
+        s = new("ext-own", n, None, (400, 420))
+        s.text(10, 16, "作成した拡張機能", 12.5, True, MUTED, "start")
+        ys = tree(s, 14, 48, rows, 30, 13.5, 20)
+        for i, t in notes.items():
+            s.line(160 if i == 1 else 128, ys[i], 178, ys[i], LIGHT, 1.3)
+            s.text(184, ys[i], t, 12.5, False, MUTED, "start")
+        x0, y0 = 50, 168
+        s.text(10, y0 + 16, "--dev でインストールし、implement を実行した結果", 12.5, True, MUTED, "start")
+    w = 300
+    cx = x0 + w / 2
+    s.label(x0, y0 + 32, w, 44, "/speckit-implement", "ai", 14)
+    s.arrow(cx, y0 + 78, cx, y0 + 110)
+    s.text(cx + 12, y0 + 94, "after_implement のフック", 12.5, False, MUTED, "start")
+    s.label(x0, y0 + 114, w, 52, "/speckit-review-run", "ai", 14, sub="拡張機能のコマンド", subsize=12)
+    s.arrow(cx, y0 + 168, cx, y0 + 196)
+    s.file(cx - 80, y0 + 200, 160, 48, "review.md", 14, sub="指摘 LOW 2件")
+    done(s)
 
 
 def commits(n):
@@ -1282,7 +1790,73 @@ def pr_review(n):
     done(s)
 
 
-# ---------- 10章 ----------
+# 仕様の変更の2つの進め方と、例のプロジェクトで実行した結果（待ち時間を、500 ms の固定値から、指定できる値に変更）
+CHANGE = [
+    ("新しい機能のフォルダに書く", "Flow-forward spec", "specify", "ai",
+     [("specs/001-em300-modbus-client/", None, ["変更されない"]),
+      ("specs/002-configurable-response-timeout/", "new", ["新しく作成される（8ファイル、タスク16件）"])],
+     "001 と 002 の spec.md に分かれる"),
+    ("既存の文書を直す", "Living spec", "spec.md を直す", "amber",
+     [("specs/001-em300-modbus-client/", "new",
+       ["spec.md の要件を変更し、FR-019 を追加", "plan.md など5ファイルを更新", "tasks.md に T029〜T035 を追記"])],
+     "001 の spec.md にまとまる"),
+]
+
+
+def spec_change(n):
+    # リリース後に仕様を変更するときの2つの進め方。変更を書く場所が違い、その後のコマンドの順は同じ
+    rest = ["plan", "tasks", "implement", "converge"]
+    if not n:
+        s = new("spec-change", n, (720, 370), None)
+        y = 8
+        for title, model, first, fstyle, rows, note in CHANGE:
+            h = 84 + sum(20 * len(r[2]) + 8 for r in rows) + 26
+            s.box(10, y, 700, h, "outline")
+            s.text(24, y + 20, title, 14.5, True, INK, "start")
+            chip(s, 24 + tw(title, 14.5, True) + 12, y + 20, model, "gray")
+            for i, c in enumerate([first] + rest):
+                x = 24 + i * 122
+                s.label(x, y + 36, 108, 36, c, fstyle if i == 0 else "ai", 12.5 if fstyle == "amber" and i == 0 else 13.5)
+                if i < 4:
+                    s.arrow(x + 109, y + 54, x + 120, y + 54, TEAL, 2)
+            yy = y + 84
+            for path, look, lines in rows:
+                col, ic, fill = (TEAL_TX, TEAL, TEAL_BG) if look == "new" else (INK, MUTED, "#ffffff")
+                icon(s, 24, yy + 10, "d", ic, fill)
+                s.text(45, yy + 10, path, 13, look == "new", col, "start")
+                s.left(360, yy + 10, lines, 12.5, lh=20, maxw=340)
+                yy += 20 * len(lines) + 8
+            w = chip(s, 24, yy + 12, "変更後の仕様", "navy")
+            s.text(24 + w + 10, yy + 12, note, 13, True, INK, "start")
+            y += h + 10
+    else:
+        s = new("spec-change", n, None, (400, 424))
+        y = 8
+        for title, model, first, fstyle, rows, note in CHANGE:
+            h = 86 + sum(20 + 18 * len(r[2]) + 8 for r in rows) + 26
+            s.box(10, y, 380, h, "outline")
+            s.text(22, y + 20, title, 14, True, INK, "start")
+            chip(s, 22 + tw(title, 14, True) + 10, y + 20, model, "gray", 11)
+            for i, c in enumerate([first] + rest):
+                x = 14 + i * 76
+                lab = ["spec.md", "を直す"] if c == "spec.md を直す" else c
+                s.label(x, y + 36, 68, 38, lab, fstyle if i == 0 else "ai", 11)
+                if i < 4:
+                    s.arrow(x + 69, y + 55, x + 75, y + 55, TEAL, 1.6)
+            yy = y + 86
+            for path, look, lines in rows:
+                col, ic, fill = (TEAL_TX, TEAL, TEAL_BG) if look == "new" else (INK, MUTED, "#ffffff")
+                icon(s, 22, yy + 10, "d", ic, fill)
+                s.text(43, yy + 10, path, 12, look == "new", col, "start", maxw=340)
+                s.left(43, yy + 30, lines, 12, lh=18, maxw=340)
+                yy += 20 + 18 * len(lines) + 8
+            w = chip(s, 22, yy + 12, "変更後の仕様", "navy", 11)
+            s.text(22 + w + 8, yy + 12, note, 12.5, True, INK, "start")
+            y += h + 10
+    done(s)
+
+
+# ---------- 11章 ----------
 
 BARS = [("文書（Markdown、9ファイル）", 840, True), ("ソースコード（src/）", 496, False), ("テストコード（tests/）", 926, False)]
 
@@ -1339,15 +1913,17 @@ def fit(n):
     done(s)
 
 
-FIGS = [sdd_compare, speckit_parts, artifacts,
-        flow, review, feature_tree,
-        example, init_tree,
-        constitution_use, constitution_example,
-        specify_io, spec_structure, spec_review,
+FIGS = [sdd_compare, speckit_parts, artifacts, existing_docs,
+        flow, review, feature_tree, increments,
+        example, init_tree, share_clone, share_branch,
+        constitution_use, constitution_agents, constitution_example,
+        specify_io, spec_structure, spec_review, draft_file, split,
         plan_io, plan_files, plan_review,
-        tasks_phases, test_first, implement_result, converge_loop, rework,
+        tasks_phases, implement_result, converge_loop, rework,
         gates, clarify_qa, checklist_target, analyze_scope,
-        commits, pr_review,
+        gate_support, test_kinds, test_first, gate_constitution, gate_pr,
+        ext_install, ext_catalogs, ext_own,
+        commits, pr_review, spec_change,
         volume, fit]
 
 if __name__ == "__main__":

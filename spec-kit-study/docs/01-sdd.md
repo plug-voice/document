@@ -15,7 +15,7 @@ Spec Kit は、AI エージェントに実装を任せる前に、何をどう�
 
 ## 1.2 Spec Kit
 
-Spec Kit は、仕様駆動開発の手順を AI エージェントのコマンドとテンプレートにまとめた、GitHub のオープンソースのツールキットである[^2]。
+Spec Kit は、GitHub が公開しているオープンソースのツールキットで、仕様駆動開発の手順を、AI エージェントが実行するコマンドとテンプレートにまとめている[^2]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/speckit-parts-narrow.png 2x">
@@ -33,11 +33,21 @@ Spec Kit で作成する spec.md、plan.md、tasks.md は、従来の開発で�
   <img src="img/artifacts.png" alt="従来の開発の要件は spec.md（何を、なぜ作るか）に、設計は plan.md（どう実現するか）に、実装タスクは tasks.md（どの順に作業するか）に対応する。Spec Kit では、機能追加ごとに、この1組を作成する">
 </picture>
 
+## 1.4 既存の文書
+
+spec.md、plan.md、tasks.md に書かれるのは、機能追加で変更する内容だけである。プロジェクトにすでにある仕様書や設計書は、置き換えずに、コマンドのインプットとして使う[^3]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/existing-docs-narrow.png 2x">
+  <img src="img/existing-docs.png" alt="既存の文書（仕様書・設計書、プロトコル仕様書、README）は、置き換えない。AI エージェントは、Spec Kit のコマンドで既存の文書を読み込み、Spec Kit の文書（spec.md、plan.md、tasks.md）を作成する。Spec Kit の文書には、機能追加ごとに、変更する内容だけを書く">
+</picture>
+
 <div class="key-message" markdown>
 
-**仕様駆動開発**では、従来の要件、設計、実装タスクに当たる文書を実装の前に作成し、人が確認する。**Spec Kit** は、その手順を AI エージェントのコマンドとテンプレートにまとめたツールである。
+**仕様駆動開発**では、従来の要件、設計、実装タスクに当たる文書を、機能追加ごとに実装の前に作成し、人が確認する。**Spec Kit** は、その手順を AI エージェントのコマンドとテンプレートにまとめたツールで、既存の文書を置き換えるものではない。
 
 </div>
 
 [^1]: [How to understand Spec-Driven Development（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/sdd.html)
 [^2]: [github/spec-kit（GitHub）](https://github.com/github/spec-kit)。この資料は、2026年12月時点の v1.5.1 による
+[^3]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html)
