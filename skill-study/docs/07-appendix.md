@@ -31,7 +31,7 @@
 
 ## 使い方
 
-スキルのファイルは、[skill-study/skills](https://github.com/xclang-brain/document/tree/main/skill-study/skills) にある。3つのフォルダを 1.2 の置き場所にコピーし、依頼に `/study-material` を書いて指定する。
+スキルのファイルは、[skill-study/skills](https://github.com/plug-voice/document/tree/main/skill-study/skills) にある。3つのフォルダを 1.2 の置き場所にコピーし、依頼に `/study-material` を書いて指定する。
 
 ``` { .text .no-copy title="依頼の例" }
 /study-material Git のブランチ運用の勉強会資料を作成して。
