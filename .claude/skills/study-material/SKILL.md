@@ -6,7 +6,7 @@ compatibility: Python 3 と mkdocs-material が必要
 
 # 勉強会資料の作成
 
-わかりやすく自然な日本語で書くことを、最優先にする。
+わかりやすく自然な日本語で書くことを、最優先にする。不自然な文と無駄な文は、読み返すだけでは見つからないので、手順 7 と 8 で1文ずつ確かめる。
 
 1. 依頼者と、勉強会の目的、ゴール、読む人を擦り合わせる。依頼に書かれていない項目は質問し、次の形式で提示する。合意を得てから 2 に進む
 
@@ -26,7 +26,17 @@ compatibility: Python 3 と mkdocs-material が必要
 | 2. SVN との違い | commit は手元への記録で、push して初めて共有される |
 
 5. `python scripts/new_material.py <フォルダ名> "<資料の題名>"` を実行し、資料のフォルダを作成する
-6. 章ごとに、`docs/01-git.md` のように章番号を付けた Markdown のファイルを作成し、`mkdocs.yml` の `nav` と `docs/index.md` の目次に追加する。本文は[資料の書き方](references/writing-rules.md)に従って書き、図は Mermaid か SVG で作成する。SVG の図は、手本の `img-src/` の SVG と同じ作りにする
-7. 英語の出典から書いた文を、表のセル、図の語、画像の alt まで含めて抜き出し、[資料の書き方](references/writing-rules.md)の「英語の出典から書く文」の表で1文ずつ確かめる。英語の形が残っている文は、何をするものかを考えて日本語で書き直す
-8. `mkdocs build --strict -f <フォルダ名>/mkdocs.yml` を実行し、警告がなくなるまで修正する
-9. `study-material-review` スキルで資料をレビューし、手本と読み比べる。指摘がなくなるまで、修正とレビューを繰り返す
+6. 章ごとに、`docs/01-git.md` のように章番号を付けた Markdown のファイルを作成し、`mkdocs.yml` の `nav` と `docs/index.md` の目次に追加する。[資料の書き方](references/writing-rules.md)と[日本語の型](references/japanese-patterns.md)に従い、節ごとに次の順で書く
+    1. 出典を閉じ、勉強会で読む人に口頭で説明するつもりで、節で伝えたいことを1文で書く。出典の文を見ながら書かない
+    2. その1文を示す図か表を置く。図は Mermaid か SVG で作成し、SVG の図は、手本の `img-src/` の SVG と同じ作りにする
+    3. 図や表で示せないことだけを、文で足す
+    4. 書いた事実を、出典の原文と照合する
+7. 1章を書くたびに、`python scripts/check_japanese.py <フォルダ名>` を実行する。本文、表のセル、図の語、画像の alt から、不自然な文と無駄な文の候補が出力される
+    - 「直す」の候補は、0件になるまで直す
+    - 「確かめる」の候補は、[日本語の型](references/japanese-patterns.md)の同じ記号の例と比べ、1件ずつ、直すか残すかを決める
+8. `python scripts/check_japanese.py <フォルダ名> --sentences` を実行し、1文1行で出力された本文を、[日本語の型](references/japanese-patterns.md)の検出が「目」の型で1文ずつ確かめる。表のセル、図の語、画像の alt も同じ型で確かめる
+    - 主語と述語を抜き出し、つながらない文を直す
+    - 文ごとに、主張、理由、例、手順のどれであるかを言う。どれでもない文は消す
+    - 勉強会で声に出して言わない語と言い回しを、普段の言葉に直す
+9. `mkdocs build --strict -f <フォルダ名>/mkdocs.yml` を実行し、警告がなくなるまで修正する
+10. `study-material-review` スキルで資料をレビューし、手本と読み比べる。指摘がなくなるまで、修正とレビューを繰り返す
