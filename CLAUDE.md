@@ -283,7 +283,7 @@
 - 作成のスキルの `assets/example/markdown-study/` は、手本の資料（依頼者の指定。Markdown 勉強会の資料を丸ごと入れる）。`markdown-study/` の `mkdocs.yml`、`docs/`、`img-src/` の複製で、Markdown 勉強会の資料を変更したら複製し直す
 - 3つのスキルは、Claude 用に `.claude/skills/` にも置く（依頼者の指定）。正本は `skill-study/skills/`。スキルを変更したら、`evals/` を除いて `.claude/skills/` に複製し、`diff -r -x evals skill-study/skills .claude/skills` で差がないことを確かめる
 - 不自然な文と無駄な文を防ぐ仕組みを、作成とレビューのスキルに入れた（依頼者の指示。2026年12月21日。全コミット履歴の指摘を分析した結果による）。`references/japanese-patterns.md` は、過去に指摘された文を型（A 読点と語順、B 英語の形、C 誤読と主語述語、D 硬い書き方、E 無駄な文、F 用語、G 形式）にまとめた一覧。`scripts/check_japanese.py` は、本文、表のセル、図の語、alt から候補を「直す」と「確かめる」に分けて出力し、`--sentences` で本文を1文1行（行番号と字数つき）で出力する。この2つのファイルは、作成とレビューのスキルで同じ内容にする。作成のスキルは、節ごとに出典を閉じて書き、1章ごとにスクリプトを実行する手順にした。付録の図 `study-material-tree` にも、この2つのファイルがある
-- 同じ日に、`check_japanese.py` を全資料に実行し、「直す」の候補20件を修正した（copilot-hands-on、copilot-customization-guide、quality-metrics-study、mcp-study、quality-gate-study、skill-study、spec-kit-study）。git-github-study の2件は、「一旦フィックス」なので修正していない。AI 駆動開発勉強会のほかは、「確かめる」の候補の判断と、1文ずつの確認を行っていない
+- 同じ日に、`check_japanese.py` を全資料に実行し、「直す」の候補20件を修正した（copilot-hands-on、copilot-customization-guide、quality-metrics-study、mcp-study、quality-gate-study、skill-study、spec-kit-study）。git-github-study の2件は、「一旦フィックス」なので修正していない。1文ずつの確認まで行ったのは、AI 駆動開発勉強会、LLM 勉強会、Copilot ハンズオンの3つ（後の2つは依頼者の指示）。ほかの資料は、「確かめる」の候補の判断と、1文ずつの確認を行っていない
 - レビューのスキルの eval の2ケースを、この手順で実行し、仕込んだ欠陥をすべて指摘できることを確かめた（2026年12月21日）。作成と更新のスキルの eval は、実行し直していない
 - 3つのスキルの eval のテストケースは、各スキルの `evals/` に置いた（依頼者の指示で eval を実施）。`files/` の資料は、わざと欠陥や古い記述を入れたもの。直さない
 - eval は、形式（ビルド、リンク、図の有無）だけでなく、資料の質を採点する（依頼者の指摘。形式だけの採点で、質の低い MCP の資料が合格した）。作成のケースの質の項目は、資料だけを読んだ人が `reader-questions.md` の質問に答えられるか、手本（skill-study の 1〜5章）と同じ水準か、など。レビューのケース `reviews-thin-material` は、ビルドもリンクも通るが質の低い資料を、質の面で指摘できるかを確かめる
@@ -442,6 +442,7 @@
 - 6.1 の表は、1列目が文の3列の表なので、`<div class="wrap-first" markdown>` で囲む（`docs/stylesheets/extra.css` の20）
 - 図の元データは `llm-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render_all.sh` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す。1章は `next-token`、`tokens`、`parameters`、`knowledge`、`history`。2章は `tiers`、`effort`、`choose`。3章は `context-window`、`context-contents`、`context-growth`。4章は `session-switch`、`compaction`、`subagent`。5章は `harness`、`agent-loop`、`copilot-harness`、`model-harness`
 - 公開の後に、依頼者の依頼で、日本語の自然さを検証した（2026年12月20日）。直した種類：同格の修飾（「接続ごとの数値である「パラメータ」」）、並列の「と」の後の読点、1文の途中での主語の変化（2章の冒頭）、1文の中での同じ語の重複（2.5 の「モデルは〜モデルの順に」）、用途の列に性質を書いたセル（Sonnet の行）、「の」の連続（2.4 の alt）。依頼者の指摘で、英語の語順も検証し直した（分裂文「LLM が返すのは」、比較級「より大きなモデル」、名詞を並べて「ハーネスが行っている」で受ける文、「〜から作業の一部を任される別の AI エージェント」、2.2 の表のセル）
+- 2026年12月21日に、依頼者の指示で、新しい手順（`check_japanese.py` と `--sentences`）で1文ずつ検証し直した。直した種類：途中で主語が変わる文と分裂文（1章の冒頭、3.2、5章の結論）、用語の揺れ（1.1 の「予測するモデル」を、章の冒頭と同じ「生成するモデル」に）、語順（1.3）、つなぎの語（3.4 の「また、」）、文中の括弧書き（2.3 の補足の枠）、4文の段落（4.2）、資料の構成を説明する文（5.1 の補足の枠の「この資料では、〜の定義に合わせる」）。1.5 は、AI ツールを主語にして、送り直しの2文を1文にまとめた。図は変えていない
 - 事前調査は `reports/LLM 勉強会 事前調査.md` と `research_notes/LLM 勉強会 事前調査/`
 
 ### GitHub Copilot ハンズオン（copilot-hands-on）
@@ -468,7 +469,8 @@
 - 画面は、Copilot にサインインしていないデスクトップ版の VS Code 1.151 と Copilot CLI 1.0.129 で撮影した。Copilot CLI の画面は、tmux の画面を HTML に変換して撮影した。サインインが必要な画面（モデルの一覧、応答、承認、差分、チェックポイント）は撮影できないので、VS Code のモデルのピッカー、モデルの設定、コンテキストウィンドウの表示、Chat ビューの入力欄は VS Code Docs の画像（CC BY 3.0 US。脚注に書いた）を使い、ほかは SVG の図で示した
 - `AGENTS.md` は `ring-buffer` の直下に、スキルは `ring-buffer/.github/skills/` の下に、サンプルをコピーする手順にした。VS Code の Customizations で、Instructions に `AGENTS.md`、Skills に `code-review` が表示されることを、実際の画面で確かめた。Copilot CLI は、`/instructions` と `/skills list` で確かめる
 - 図の元データは `copilot-hands-on/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render_all.sh` で `docs/img/` に PNG を書き出す。図を直すときは `make_svg.py` を直す。2章は `context-size`、`modes`、`approval-vscode`、`approval-cli`。3章は `prompt-compare`、`keep-undo`、`checkpoint`。4章は `review-flow`、`rb-full`。5章は `agents-md`。6章は `instructions-skill`、`skill-output`
-- 公開されているのは、最初の版（8章、VS Code だけ）だけである（2026年12月20日に確認）。6章に組み直した版は開発ブランチに push したが、このセッションからは plug-voice/document のプルリクエストを作成できないので、main にマージされていない
+- 6章に組み直した版が公開されている（2026年12月21日に確認）
+- 公開の後に、依頼者の指示で、日本語と無駄な文を1文ずつ検証した（2026年12月21日。`check_japanese.py` と `--sentences`）。直した種類：「確かめる」「見る」を「確認する」に、「〜かを」を「〜かどうかを」に、語順（3.2、3.4、6.2）、「であり、」「があり、」で2つのことをつないだ文（2.2、2.4）、列名と合わないセル（1.1 の GitHub アカウントの行）、導入文と手順で同じことを言う箇所（4.2）。図と教材は変えていない
 - 事前調査は `reports/Copilot ハンズオン勉強会 事前調査.md` と `research_notes/Copilot ハンズオン勉強会 事前調査/`
 
 ### GitHub Spec Kit 勉強会資料（spec-kit-study）

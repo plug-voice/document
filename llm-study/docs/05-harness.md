@@ -13,7 +13,7 @@ LLM をコンテキストとツールにつなぎ、AI エージェントとし�
 
 <div class="supplement" markdown>
 
-ハーネスという語が指す範囲は、話し手によって異なる[^3]。この資料では、Visual Studio Code Docs の定義に合わせる。
+ハーネスという語が指す範囲は、話し手によって異なる[^3]。
 
 </div>
 
@@ -50,7 +50,7 @@ GitHub Copilot は、VS Code でも、Visual Studio でも、GitHub Copilot CLI 
 
 <div class="key-message" markdown>
 
-人が操作しているのは、GitHub Copilot などの**ハーネス**で、ツールの実行も、履歴の送り直しも、圧縮も、LLM ではなくハーネスが行う。モデルを切り替えても、ハーネスは変わらない。
+人は、LLM ではなく、GitHub Copilot などの**ハーネス**を操作している。ツールの実行、履歴の送り直し、圧縮はハーネスが行い、モデルを切り替えてもハーネスは変わらない。
 
 </div>
 

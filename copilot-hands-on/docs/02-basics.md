@@ -1,6 +1,6 @@
 # 2. 基本操作
 
-GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡し、どこまで任せるかを選ぶ。VS Code と Copilot CLI は、操作は違うが、同じものを選べる。
+GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡し、どこまで任せるかを選ぶ。VS Code と Copilot CLI では、操作は違うが、同じものを選べる。
 
 この章の演習は、VS Code と Copilot CLI の両方で行う。
 
@@ -38,18 +38,18 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
 
 !!! success "確認すること"
 
-    - 回答が返るまでの時間と、説明の詳しさが、モデルによって違う
+    - 回答が返るまでの時間と説明の詳しさが、モデルによって違う
 
 ## 2.2 コンテキストサイズ
 
-コンテキストサイズは、1回の依頼でモデルが扱える情報の量の上限であり、指示、会話の履歴、ファイルの内容、ツールの出力、依頼が、この中に入る[^1]。
+コンテキストサイズは、1回の依頼でモデルが扱える情報の量の上限である。指示、会話の履歴、ファイルの内容、ツールの出力、依頼がこの量に含まれる[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/context-size-narrow.png 2x">
   <img src="img/context-size.png" alt="通常のコンテキストサイズと長いコンテキストの比較。どちらも、指示、会話の履歴、ファイル、ツールの出力、依頼が入り、残りが空きになる。長いコンテキストは上限が大きく空きが多いが、料金が増えることがある">
 </picture>
 
-一部のモデルは、通常より大きいコンテキストサイズを選べる。大きくすると一度に扱える情報は増えるが、料金が増えることがあるので、まず通常のサイズで依頼する[^4]。
+一部のモデルでは、通常より大きいコンテキストサイズを選べる。大きくすると一度に扱える情報は増えるが、料金が増えることがあるので、まず通常のサイズで依頼する[^4]。
 
 === "VS Code"
 
@@ -76,7 +76,7 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
         rb_get() の動作を説明して。
         ```
 
-    3. `/model` の一覧でモデルを選んで ++tab++ を押し、Context の列が、通常と長いコンテキストで切り替わることを見る。サイズは変えずに ++esc++ で閉じる[^3]
+    3. `/model` の一覧でモデルを選んで ++tab++ を押し、Context の列が、通常と長いコンテキストで切り替わることを確認する。サイズは変えずに ++esc++ で閉じる[^3]
 
 !!! success "確認すること"
 
@@ -118,7 +118,7 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
 
 ## 2.4 モード
 
-GitHub Copilot には、質問、計画、自律の3つのモードがあり、VS Code[^7] と Copilot CLI[^3] は、同じ名前の Interactive、Plan、Autopilot で表示する。
+GitHub Copilot には、質問、計画、自律の3つのモードがある。VS Code[^7] でも Copilot CLI[^3] でも、Interactive、Plan、Autopilot と表示される。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/modes-narrow.png 2x">
@@ -164,7 +164,7 @@ GitHub Copilot には、質問、計画、自律の3つのモードがあり、V
 
 ## 2.5 権限
 
-GitHub Copilot がファイルの編集やコマンドの実行の前に、人に承認を求めるかどうかは、権限で選ぶ。すべての操作を自動で承認する権限は、承認を省くので、AI の誤りで、意図しない変更が起こることがある[^8]。ハンズオンでは、GitHub Copilot の操作を1つずつ確認するために、人が承認する権限で進める。
+GitHub Copilot がファイルの編集やコマンドの実行の前に、人に承認を求めるかどうかは、権限で選ぶ。すべての操作を自動で承認する権限では、人が確認しないので、AI の誤りで意図しない変更が起こることがある[^8]。ハンズオンでは、GitHub Copilot の操作を1つずつ確認するために、人が承認する権限で進める。
 
 === "VS Code"
 
@@ -174,7 +174,7 @@ GitHub Copilot がファイルの編集やコマンドの実行の前に、人�
     | Assisted permissions | AI が安全と判断した操作は、自動で承認される |
     | Allow all | すべての操作が、自動で承認される |
 
-    Manual permissions では、コマンドの実行の前に承認を求める[^9]。
+    Manual permissions では、コマンドの実行の前に承認を求められる[^9]。
 
     <picture>
       <source media="(max-width: 600px)" srcset="img/approval-vscode-narrow.png 2x">
@@ -201,7 +201,7 @@ GitHub Copilot がファイルの編集やコマンドの実行の前に、人�
     | Assisted Permissions | AI が安全と判断した操作は、自動で承認される |
     | Allow All | すべての操作が、自動で承認される |
 
-    Manual Approval では、ファイルの編集とコマンドの実行の前に承認を求める[^10]。
+    Manual Approval では、ファイルの編集とコマンドの実行の前に承認を求められる[^10]。
 
     <picture>
       <source media="(max-width: 600px)" srcset="img/approval-cli-narrow.png 2x">
