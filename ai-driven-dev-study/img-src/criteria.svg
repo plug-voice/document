@@ -13,8 +13,8 @@
   <rect x="152.5" y="62" width="130" height="112" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
   <text x="217.5" y="84.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">② 人</text>
   <text x="217.5" y="108.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">期待結果を、</text>
-  <text x="217.5" y="126.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">要求・仕様と</text>
-  <text x="217.5" y="144.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">照合して確定する</text>
+  <text x="217.5" y="126.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">要求と仕様に</text>
+  <text x="217.5" y="144.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">照らして確定する</text>
   <path d="M284.0 113 L294.0 118 L284.0 123 Z" fill="#4a5766"/>
   <rect x="295.0" y="62" width="130" height="112" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="360.0" y="84.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">③ AI</text>

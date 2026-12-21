@@ -11,7 +11,7 @@
   <rect x="20" y="124.5" width="430" height="21" fill="#e6f3f2"/>
   <text x="28" y="139.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">## テスト・品質</text>
   <rect x="20" y="145.5" width="430" height="21" fill="#e6f3f2"/>
-  <text x="44" y="160.4" text-anchor="start" font-size="12.5" fill="#1c2733">- 先にテストを書き、失敗を確かめてから実装する</text>
+  <text x="44" y="160.4" text-anchor="start" font-size="12.5" fill="#1c2733">- 先にテストを書き、失敗を確認してから実装する</text>
   <text x="28" y="181.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">## セキュリティ</text>
   <text x="44" y="202.4" text-anchor="start" font-size="12.5" fill="#1c2733">- 認証情報を、コード、ログ、出力に含めない</text>
   <text x="28" y="223.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">## してはならないこと</text>

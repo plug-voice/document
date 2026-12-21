@@ -19,11 +19,11 @@
   <rect x="10" y="120" width="150" height="76" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="85.0" y="163.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">生成 AI</text>
   <rect x="170" y="120" width="540" height="76" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="184" y="147.6" text-anchor="start" font-size="13" fill="#1c2733">意味的なレビューと、人が確認すべき事項の整理に使う</text>
+  <text x="184" y="147.6" text-anchor="start" font-size="13" fill="#1c2733">意味的なレビューと、人が確認する事項の整理に使う</text>
   <path d="M185.52 166.52 L198.48 179.48 M198.48 166.52 L185.52 179.48" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
   <text x="208" y="177.6" text-anchor="start" font-size="13" font-weight="700" fill="#b83232">生成 AI による評価だけを、通過条件にしない</text>
   <rect x="10" y="206" width="150" height="46" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
   <text x="85.0" y="234.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">人</text>
   <rect x="170" y="206" width="540" height="46" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="184" y="233.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">最終的な採否と、リスクの受容を判断する</text>
+  <text x="184" y="233.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">最終的な採否とリスクの受容を判断する</text>
 </svg>

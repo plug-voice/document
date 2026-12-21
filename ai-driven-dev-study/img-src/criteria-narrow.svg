@@ -11,7 +11,7 @@
   <path d="M195 125 L205 125 L200 135 Z" fill="#4a5766"/>
   <rect x="10" y="138" width="380" height="36" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
   <text x="22" y="160.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">② 人</text>
-  <text x="70" y="160.2" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">期待結果を、要求・仕様と照合して確定する</text>
+  <text x="70" y="160.2" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">期待結果を、要求と仕様に照らして確定する</text>
   <line x1="40" y1="174" x2="40" y2="182" stroke="#14304d" stroke-width="2"/>
   <rect x="10" y="182" width="380" height="72" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
   <text x="22" y="202.2" text-anchor="start" font-size="12" font-weight="700" fill="#14304d">期待結果の例</text>

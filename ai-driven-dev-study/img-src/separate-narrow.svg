@@ -15,10 +15,10 @@
   <rect x="20" y="204" width="360" height="68" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="32" y="225.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#1c2733">ミューテーションテスト</text>
   <text x="32" y="246.0" text-anchor="start" font-size="11.5" fill="#4a5766">プログラムに意図的に小さな誤りを加え、</text>
-  <text x="32" y="263.0" text-anchor="start" font-size="11.5" fill="#4a5766">テストがそれを検出できるかどうかを確かめる</text>
+  <text x="32" y="263.0" text-anchor="start" font-size="11.5" fill="#4a5766">テストがそれを検出できるかどうかを確認する</text>
   <rect x="20" y="278" width="360" height="68" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="32" y="299.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b5f5b">検証専用の AI</text>
-  <text x="32" y="320.0" text-anchor="start" font-size="11.5" fill="#4a5766">人が仕様から定めた期待結果をもとに、</text>
+  <text x="32" y="320.0" text-anchor="start" font-size="11.5" fill="#4a5766">人が仕様から決めた期待結果をもとに、</text>
   <text x="32" y="337.0" text-anchor="start" font-size="11.5" fill="#4a5766">テストを設計する</text>
   <text x="200" y="386.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14304d">検証専用の AI の結果も、人による確認の対象である</text>
 </svg>

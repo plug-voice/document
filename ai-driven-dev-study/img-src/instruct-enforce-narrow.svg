@@ -16,7 +16,7 @@
   <rect x="22" y="228" width="356" height="76" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
   <text x="34" y="250.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">権限ルール</text>
   <text x="34" y="272.0" text-anchor="start" font-size="11.5" fill="#1c2733">ファイルの読み書きやコマンドの実行などの、</text>
-  <text x="34" y="289.0" text-anchor="start" font-size="11.5" fill="#1c2733">ツールの呼び出しごとに、拒否、確認、許可を定める</text>
+  <text x="34" y="289.0" text-anchor="start" font-size="11.5" fill="#1c2733">ツールの呼び出しごとに、拒否、確認、許可を決める</text>
   <rect x="22" y="310" width="356" height="76" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
   <text x="34" y="332.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">サンドボックス</text>
   <text x="34" y="354.0" text-anchor="start" font-size="11.5" fill="#1c2733">AI が実行するコマンドのファイルアクセスと通信を、</text>
