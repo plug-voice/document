@@ -34,7 +34,7 @@ copilot-hands-on/
 
 ## 1.3 インストールとサインイン
 
-VS Code と Copilot CLI の両方のタブの手順で、GitHub Copilot にサインインし、回答が返ることを確認する。
+VS Code と Copilot CLI のタブの手順を両方とも行い、GitHub Copilot にサインインして、回答が返ることを確認する。
 
 === "VS Code"
 
@@ -68,7 +68,7 @@ VS Code と Copilot CLI の両方のタブの手順で、GitHub Copilot にサ�
 
         ![Copilot CLI の Confirm folder trust の画面。Do you trust the files in this folder? の下に、1. Yes、2. Yes, and remember this folder for future sessions、3. No (Esc) が表示されている](img/cli-trust.png)
 
-    4. `/login` を入力し、画面の指示に従って GitHub アカウントでサインインする。質問や依頼は、画面の下の `❯` の入力欄に入力する[^5]
+    4. `/login` を入力し、画面の指示に従って GitHub アカウントでサインインする。質問や依頼は、画面の下にある `❯` の入力欄に入力する[^5]
 
         ![Copilot CLI を起動した画面。Please use /login to sign in to use Copilot と表示され、画面の下に入力欄と、Interactive、Manual Approval の表示がある](img/cli-start.png)
 

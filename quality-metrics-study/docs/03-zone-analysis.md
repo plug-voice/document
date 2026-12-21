@@ -32,12 +32,12 @@ AI エージェントを導入したオープンソースのリポジトリで�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/zone-shift-review-narrow.png 2x">
-  <img src="img/zone-shift-review.png" alt="レビュー密度とレビュー指摘率のゾーンの図の例。これまでは中央のゾーンにあった点が、人のレビュー工数だけを数えると、レビュー密度が下限を下回って左へ動く。AI のレビューの指摘も数えると、レビュー指摘率が上限を超えて上へ動く">
+  <img src="img/zone-shift-review.png" alt="レビュー密度とレビュー指摘率で分けたゾーンの例。これまでは中央のゾーンにあった点が、人のレビュー工数だけを数えると、レビュー密度が下限を下回って左へ動く。AI のレビューの指摘も数えると、レビュー指摘率が上限を超えて上へ動く">
 </picture>
 
 <div class="supplement" markdown>
 
-Anthropic の社内では、レビューで実質的な指摘が付いたコードの変更の割合が、AI のレビューの導入前の **16%** から、導入後は **54%** になった[^3]。
+Anthropic の社内では、レビューで実質的な指摘が付いたコードの変更の割合が、AI のレビューを導入する前の **16%** から、導入後は **54%** になった[^3]。
 
 </div>
 
@@ -47,7 +47,7 @@ Anthropic の社内では、レビューで実質的な指摘が付いたコー�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/zone-shift-test-narrow.png 2x">
-  <img src="img/zone-shift-test.png" alt="試験密度と試験誤り検出率のゾーンの図の例。これまでは中央のゾーンにあった点が、AI エージェントが試験項目を作成すると、試験密度が上限を超えて右へ動く">
+  <img src="img/zone-shift-test.png" alt="試験密度と試験誤り検出率で分けたゾーンの例。これまでは中央のゾーンにあった点が、AI エージェントが試験項目を作成すると、試験密度が上限を超えて右へ動く">
 </picture>
 
 <div class="supplement" markdown>

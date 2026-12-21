@@ -32,7 +32,7 @@ description: リリースノートを作成する。リリースの準備を依�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/prompt-files-narrow.png 2x">
-  <img src="img/prompt-files.png" alt="SKILL.md と *.prompt.md を読み込むツール。SKILL.md は、新しいセッションの既定である VS Code の Copilot ハーネス、Copilot CLI、2027年2月に削除予定の VS Code の Local ハーネスのすべてが読み込む。*.prompt.md は、VS Code の Local ハーネスだけが読み込む">
+  <img src="img/prompt-files.png" alt="SKILL.md と *.prompt.md を読み込むツール。SKILL.md は、VS Code の Copilot ハーネス、Copilot CLI、VS Code の Local ハーネスのすべてが読み込む。Copilot ハーネスは新しいセッションの既定で、Local ハーネスは2027年2月に削除される予定である。*.prompt.md は、VS Code の Local ハーネスだけが読み込む">
 </picture>
 
 既存の `*.prompt.md` は、VS Code でスキルに変換できる[^9]。

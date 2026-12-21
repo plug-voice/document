@@ -8,7 +8,7 @@ clarify、checklist、analyze は任意のコマンドで、文書の問題を�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/gates-narrow.png 2x">
-  <img src="img/gates.png" alt="コマンドの順序と、任意の確認のコマンドの位置。specify の後に clarify（仕様のあいまいな点）、plan の後に checklist（要件の抜け）、tasks の後に analyze（文書間の矛盾）を実行し、その後に implement、converge と進む">
+  <img src="img/gates.png" alt="コマンドの順序と、任意のコマンドを実行する位置。specify の後に clarify（仕様のあいまいな点）、plan の後に checklist（要件の抜け）、tasks の後に analyze（文書間の矛盾）を実行し、その後に implement、converge と進む">
 </picture>
 
 ## 8.2 clarify
