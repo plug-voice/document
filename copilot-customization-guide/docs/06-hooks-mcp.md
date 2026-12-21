@@ -32,7 +32,7 @@ MCP は、AI を外部のツールやデータに接続するための共通の�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/mcp-connection-narrow.png 2x">
-  <img src="img/mcp-connection.png" alt="MCP による接続。Copilot は、.mcp.json に書いた MCP サーバー issue-tracker を介して、外部のツールであるチケット管理システムに接続する">
+  <img src="img/mcp-connection.png" alt="MCP による接続。Copilot は、.mcp.json に書いた MCP サーバー issue-tracker を介して、外部のチケット管理システムに接続する">
 </picture>
 
 ```json title=".mcp.json"

@@ -53,9 +53,9 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
 
 === "VS Code"
 
-    1. 2.1 の会話のまま、入力欄の右のコンテキストウィンドウの表示にカーソルを合わせ、使った量を見る[^5]
+    1. 2.1 の会話のまま、入力欄の右にあるコンテキストウィンドウの表示にカーソルを合わせ、使った量を見る[^5]
 
-        ![VS Code の入力欄の右のコンテキストウィンドウの表示にカーソルを合わせた画面。Context Window に 81.8K / 1M tokens と、使った割合の 8% が表示されている](img/vscode-context.png){ width="480" }
+        ![VS Code で、入力欄の右にあるコンテキストウィンドウの表示にカーソルを合わせた画面。Context Window に 81.8K / 1M tokens と、使った割合の 8% が表示されている](img/vscode-context.png){ width="480" }
 
     2. 同じ会話で次の質問を送信し、もう一度、使った量を見る
 
@@ -63,7 +63,7 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
         rb_get() の動作を説明して。
         ```
 
-    3. モデルのピッカーで、モデルの名前の横の「>」を選び、Context Size で選べるサイズを見る。サイズは変えない[^2]
+    3. モデルのピッカーで、モデルの名前の横にある「>」を選び、Context Size で選べるサイズを見る。サイズは変えない[^2]
 
         ![VS Code のモデルの設定。GPT-6.1 Sol の Effort Level に Low から Max、Context Size に 272K と 1M が表示されている](img/vscode-model-config.png){ width="380" }
 
@@ -146,7 +146,7 @@ GitHub Copilot には、質問、計画、自律の3つのモードがあり、V
 
     1. 画面の下の表示が Plan になるまで ++shift+tab++ を押す[^3]
 
-        ![Copilot CLI の画面の下の表示が、Plan · Manual Approval に変わっている](img/cli-mode.png)
+        ![Copilot CLI で、画面の下の表示が Plan · Manual Approval に変わっている](img/cli-mode.png)
 
     2. 次の依頼を送信する。GitHub Copilot から質問されたら回答する
 

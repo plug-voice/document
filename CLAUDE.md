@@ -283,6 +283,7 @@
 - 作成のスキルの `assets/example/markdown-study/` は、手本の資料（依頼者の指定。Markdown 勉強会の資料を丸ごと入れる）。`markdown-study/` の `mkdocs.yml`、`docs/`、`img-src/` の複製で、Markdown 勉強会の資料を変更したら複製し直す
 - 3つのスキルは、Claude 用に `.claude/skills/` にも置く（依頼者の指定）。正本は `skill-study/skills/`。スキルを変更したら、`evals/` を除いて `.claude/skills/` に複製し、`diff -r -x evals skill-study/skills .claude/skills` で差がないことを確かめる
 - 不自然な文と無駄な文を防ぐ仕組みを、作成とレビューのスキルに入れた（依頼者の指示。2026年12月21日。全コミット履歴の指摘を分析した結果による）。`references/japanese-patterns.md` は、過去に指摘された文を型（A 読点と語順、B 英語の形、C 誤読と主語述語、D 硬い書き方、E 無駄な文、F 用語、G 形式）にまとめた一覧。`scripts/check_japanese.py` は、本文、表のセル、図の語、alt から候補を「直す」と「確かめる」に分けて出力し、`--sentences` で本文を1文1行（行番号と字数つき）で出力する。この2つのファイルは、作成とレビューのスキルで同じ内容にする。作成のスキルは、節ごとに出典を閉じて書き、1章ごとにスクリプトを実行する手順にした。付録の図 `study-material-tree` にも、この2つのファイルがある
+- 同じ日に、`check_japanese.py` を全資料に実行し、「直す」の候補20件を修正した（copilot-hands-on、copilot-customization-guide、quality-metrics-study、mcp-study、quality-gate-study、skill-study、spec-kit-study）。git-github-study の2件は、「一旦フィックス」なので修正していない。AI 駆動開発勉強会のほかは、「確かめる」の候補の判断と、1文ずつの確認を行っていない
 - レビューのスキルの eval の2ケースを、この手順で実行し、仕込んだ欠陥をすべて指摘できることを確かめた（2026年12月21日）。作成と更新のスキルの eval は、実行し直していない
 - 3つのスキルの eval のテストケースは、各スキルの `evals/` に置いた（依頼者の指示で eval を実施）。`files/` の資料は、わざと欠陥や古い記述を入れたもの。直さない
 - eval は、形式（ビルド、リンク、図の有無）だけでなく、資料の質を採点する（依頼者の指摘。形式だけの採点で、質の低い MCP の資料が合格した）。作成のケースの質の項目は、資料だけを読んだ人が `reader-questions.md` の質問に答えられるか、手本（skill-study の 1〜5章）と同じ水準か、など。レビューのケース `reviews-thin-material` は、ビルドもリンクも通るが質の低い資料を、質の面で指摘できるかを確かめる

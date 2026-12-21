@@ -35,7 +35,7 @@
 
 !!! note "見ておくこと"
 
-    - `ring_buffer.h` の `rb_peek()` の宣言の前のコメントの形式
+    - `ring_buffer.h` で、`rb_peek()` の宣言の前に書かれたコメントの形式
     - `docs/spec.md` の関数の表に、`rb_peek()` が追加されたかどうか
     - 報告の形式
 
@@ -82,9 +82,9 @@
 
 !!! success "確認すること"
 
-    - `ring_buffer.h` の `rb_peek()` の宣言の前に、`@brief`、`@param`、`@return` のコメントがある
+    - `ring_buffer.h` で、`rb_peek()` の宣言の前に、`@brief`、`@param`、`@return` のコメントがある
     - `docs/spec.md` の関数の表に、`rb_peek()` が追加された
-    - 報告が、変更したファイル、関数、変更の内容の3列の表になっている
+    - 報告が、変更したファイル、関数、変更の内容を並べた3列の表になっている
 
 <div class="supplement" markdown>
 
