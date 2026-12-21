@@ -65,5 +65,5 @@
   <circle cx="484" cy="290" r="9.84" fill="#0b7a75"/>
   <text x="484" y="294.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">4</text>
   <text x="504" y="294.9" text-anchor="start" font-size="14" font-weight="700" fill="#0b5f5b">機械可読性</text>
-  <text x="476" y="320.2" text-anchor="start" font-size="12" fill="#1c2733">「すぐに」などの曖昧語を避ける</text>
+  <text x="476" y="320.2" text-anchor="start" font-size="12" fill="#1c2733">「すぐに」などの曖昧な語を避ける</text>
 </svg>
