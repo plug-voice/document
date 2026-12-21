@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="380" fill="#ffffff"/>
+  <rect x="10" y="10" width="440" height="34" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="230.0" y="32.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI が担う領域</text>
+  <rect x="470" y="10" width="240" height="34" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="590.0" y="32.2" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">人が担う領域</text>
+  <rect x="10" y="52" width="440" height="60" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="75.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">調査・整理</text>
+  <text x="24" y="97.0" text-anchor="start" font-size="11.5" fill="#1c2733">類似事例の調査、要件の曖昧さの洗い出し、既存コードと影響範囲の調査</text>
+  <rect x="10" y="118" width="440" height="60" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="137.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">生成</text>
+  <text x="24" y="156.0" text-anchor="start" font-size="11.5" fill="#1c2733">反復的・定型的なコーディング、テスト・ドキュメント・仕様書の草案、</text>
+  <text x="24" y="171.5" text-anchor="start" font-size="11.5" fill="#1c2733">リファクタリング</text>
+  <rect x="10" y="184" width="440" height="60" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="207.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">比較・提案</text>
+  <text x="24" y="229.0" text-anchor="start" font-size="11.5" fill="#1c2733">複数の設計案の比較、トレードオフの整理</text>
+  <rect x="10" y="250" width="440" height="60" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="269.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">検証の支援</text>
+  <text x="24" y="288.0" text-anchor="start" font-size="11.5" fill="#1c2733">コードレビュー、テストケースとエッジケースの洗い出し、</text>
+  <text x="24" y="303.5" text-anchor="start" font-size="11.5" fill="#1c2733">実装とは別の立場での検証</text>
+  <rect x="10" y="316" width="440" height="60" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="339.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">運用・保守の支援</text>
+  <text x="24" y="361.0" text-anchor="start" font-size="11.5" fill="#1c2733">変更の影響の要約、障害や問い合わせへの対応案の作成</text>
+  <rect x="470" y="52" width="240" height="60" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="590" y="86.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">利用者・ステークホルダーとの対話</text>
+  <rect x="470" y="118" width="240" height="60" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="590" y="143.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">セキュリティ・法令遵守・</text>
+  <text x="590" y="161.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">倫理的判断の責任</text>
+  <rect x="470" y="184" width="240" height="60" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="590" y="218.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">アーキテクチャ設計の最終判断</text>
+  <rect x="470" y="250" width="240" height="60" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="590" y="284.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">成果物の品質に対する説明責任</text>
+  <rect x="470" y="316" width="240" height="60" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="590" y="341.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">AI が担った作業の成果の</text>
+  <text x="590" y="359.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">確認と採否の判断</text>
+</svg>

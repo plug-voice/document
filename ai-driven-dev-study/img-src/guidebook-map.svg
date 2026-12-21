@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 432" width="720" height="432" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="432" fill="#ffffff"/>
+  <text x="20" y="18.6" text-anchor="start" font-size="13" font-weight="700" fill="#4a5766">ガイドブックの構成</text>
+  <text x="600" y="18.6" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5766">この資料の章</text>
+  <text x="20" y="48.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">1. 考え方とルール</text>
+  <rect x="36" y="58" width="404" height="24" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48" y="74.5" text-anchor="start" font-size="13" fill="#0b5f5b">1.1 はじめに</text>
+  <line x1="444" y1="70" x2="506" y2="70" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="510" y="58" width="180" height="24" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="600.0" y="74.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">1章</text>
+  <rect x="36" y="87" width="404" height="24" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48" y="103.5" text-anchor="start" font-size="13" fill="#0b5f5b">1.2 目的と基本原則</text>
+  <line x1="444" y1="99" x2="506" y2="99" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="510" y="87" width="180" height="24" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="600.0" y="103.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">1章、2章</text>
+  <rect x="36" y="116" width="404" height="24" rx="5" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="48" y="132.6" text-anchor="start" font-size="13" fill="#4a5766">1.3 利用できる AI ツールと入力する情報</text>
+  <text x="600" y="132.2" text-anchor="middle" font-size="12" fill="#4a5766">扱わない</text>
+  <rect x="36" y="145" width="404" height="24" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48" y="161.6" text-anchor="start" font-size="13" fill="#0b5f5b">1.4 責任体制とガバナンス</text>
+  <line x1="444" y1="157" x2="506" y2="157" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="510" y="145" width="180" height="24" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="600.0" y="161.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">2章</text>
+  <rect x="36" y="174" width="404" height="24" rx="5" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="48" y="190.6" text-anchor="start" font-size="13" fill="#4a5766">1.5 成果物管理</text>
+  <text x="600" y="190.2" text-anchor="middle" font-size="12" fill="#4a5766">扱わない</text>
+  <rect x="36" y="203" width="404" height="24" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48" y="219.6" text-anchor="start" font-size="13" fill="#0b5f5b">1.6 セキュリティ・品質・倫理の考え方</text>
+  <line x1="444" y1="215" x2="506" y2="215" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="510" y="203" width="180" height="24" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="600.0" y="219.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">4章、5章、6章</text>
+  <rect x="36" y="232" width="404" height="24" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48" y="248.6" text-anchor="start" font-size="13" fill="#0b5f5b">1.7 開発工程と AI 活用の考え方</text>
+  <line x1="444" y1="244" x2="506" y2="244" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="510" y="232" width="180" height="24" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="600.0" y="248.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">2章、3章、4章</text>
+  <rect x="36" y="261" width="404" height="24" rx="5" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="48" y="277.6" text-anchor="start" font-size="13" fill="#4a5766">1.8 ツールの選定・調達の考え方</text>
+  <text x="600" y="277.2" text-anchor="middle" font-size="12" fill="#4a5766">扱わない</text>
+  <text x="20" y="308.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">2. 実践のための参考例とチェックリスト</text>
+  <rect x="36" y="318" width="404" height="24" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48" y="334.6" text-anchor="start" font-size="13" fill="#0b5f5b">2.1 AI エージェント設定ファイルの考え方</text>
+  <line x1="444" y1="330" x2="506" y2="330" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="510" y="318" width="180" height="24" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="600.0" y="334.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">7章</text>
+  <rect x="36" y="347" width="404" height="24" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48" y="363.6" text-anchor="start" font-size="13" fill="#0b5f5b">2.2 工程別 AI 活用とプロンプト例</text>
+  <line x1="444" y1="359" x2="506" y2="359" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="510" y="347" width="180" height="24" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="600.0" y="363.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">5章</text>
+  <rect x="36" y="376" width="404" height="24" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48" y="392.6" text-anchor="start" font-size="13" fill="#0b5f5b">2.3 セキュリティ・CI/CD の設定の考え方</text>
+  <line x1="444" y1="388" x2="506" y2="388" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="510" y="376" width="180" height="24" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="600.0" y="392.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">5章、7章</text>
+  <rect x="36" y="405" width="404" height="24" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="48" y="421.6" text-anchor="start" font-size="13" fill="#0b5f5b">2.4 チェックリスト</text>
+  <line x1="444" y1="417" x2="506" y2="417" stroke="#0b7a75" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="510" y="405" width="180" height="24" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="600.0" y="421.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">3章、6章</text>
+</svg>

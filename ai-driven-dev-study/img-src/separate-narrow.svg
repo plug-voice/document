@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="400" fill="#ffffff"/>
+  <rect x="10" y="10" width="380" height="84" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="32.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">作る手段</text>
+  <rect x="100" y="42" width="200" height="42" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="67.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">実装を担う AI</text>
+  <line x1="10" y1="112" x2="160" y2="112" stroke="#4a5766" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="240" y1="112" x2="390" y2="112" stroke="#4a5766" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="200" y="116.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">分ける</text>
+  <rect x="10" y="130" width="380" height="232" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="152.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">確かめる手段（実装とは独立した検証）</text>
+  <rect x="20" y="164" width="360" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="32" y="185.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#1c2733">実装のときに提示しないテストケース</text>
+  <rect x="20" y="204" width="360" height="68" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="32" y="225.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#1c2733">ミューテーションテスト</text>
+  <text x="32" y="246.0" text-anchor="start" font-size="11.5" fill="#4a5766">プログラムに意図的に小さな誤りを加え、</text>
+  <text x="32" y="263.0" text-anchor="start" font-size="11.5" fill="#4a5766">テストがそれを検出できるかどうかを確かめる</text>
+  <rect x="20" y="278" width="360" height="68" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="32" y="299.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b5f5b">検証専用の AI</text>
+  <text x="32" y="320.0" text-anchor="start" font-size="11.5" fill="#4a5766">人が仕様から定めた期待結果をもとに、</text>
+  <text x="32" y="337.0" text-anchor="start" font-size="11.5" fill="#4a5766">テストを設計する</text>
+  <text x="200" y="386.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14304d">検証専用の AI の結果も、人による確認の対象である</text>
+</svg>

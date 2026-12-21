@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 334" width="400" height="334" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="334" fill="#ffffff"/>
+  <rect x="40" y="10" width="320" height="66" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="38.9" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">第三者</text>
+  <text x="200.0" y="58.3" text-anchor="middle" font-size="12" fill="#dbe4ee">開発担当者以外で、想定利用者に近い人</text>
+  <line x1="200" y1="80" x2="200" y2="116" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="214" y="102.2" text-anchor="start" font-size="12" font-weight="700" fill="#14304d">説明なしで操作する</text>
+  <rect x="40" y="120" width="320" height="78" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200.0" y="146.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">主要な操作を最後まで行う</text>
+  <text x="200.0" y="165.2" text-anchor="middle" font-size="12" fill="#4a5766">例：警告の内容を確認し、</text>
+  <text x="200.0" y="182.1" text-anchor="middle" font-size="12" fill="#4a5766">対処の手順を表示する</text>
+  <line x1="170" y1="202" x2="104" y2="244" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="230" y1="202" x2="296" y2="244" stroke="#b83232" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <rect x="10" y="248" width="185" height="76" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="102.5" y="281.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">完了できる</text>
+  <text x="102.5" y="300.3" text-anchor="middle" font-size="12" fill="#4a5766">リリースする</text>
+  <rect x="205" y="248" width="185" height="76" rx="8" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>
+  <text x="297.5" y="273.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b83232">完了できない</text>
+  <text x="297.5" y="291.9" text-anchor="middle" font-size="12" fill="#4a5766">リリースを差し止めて</text>
+  <text x="297.5" y="308.7" text-anchor="middle" font-size="12" fill="#4a5766">対処する</text>
+</svg>

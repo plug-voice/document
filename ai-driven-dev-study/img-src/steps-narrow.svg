@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 510" width="400" height="510" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="510" fill="#ffffff"/>
+  <text x="10" y="22.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">① 調査</text>
+  <rect x="10" y="32" width="380" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200" y="56.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">AI が、変更対象と影響範囲を調査する</text>
+  <text x="12" y="88.0" text-anchor="start" font-size="11.5" fill="#1c2733">目的：手戻りの原因になる見落としを、着手前に洗い出す</text>
+  <path d="M195 99 L205 99 L200 109 Z" fill="#4a5766"/>
+  <text x="10" y="134.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">② 方針確認</text>
+  <rect x="10" y="144" width="380" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200" y="168.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">AI が、どう実装し、どう検証するかを提示する</text>
+  <line x1="200" y1="185" x2="200" y2="199" stroke="#14304d" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+  <rect x="10" y="202" width="380" height="36" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="224.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">人が、方針を承認する</text>
+  <text x="12" y="254.0" text-anchor="start" font-size="11.5" fill="#1c2733">目的：想定と違う方向へ進むのを防ぐ</text>
+  <path d="M195 265 L205 265 L200 275 Z" fill="#4a5766"/>
+  <text x="10" y="300.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">③ 実装</text>
+  <rect x="10" y="310" width="380" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200" y="334.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">AI が、承認された方針に沿って実装する</text>
+  <text x="12" y="366.0" text-anchor="start" font-size="11.5" fill="#1c2733">目的：合意済みの範囲に作業を限定する</text>
+  <path d="M195 377 L205 377 L200 387 Z" fill="#4a5766"/>
+  <text x="10" y="412.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">④ 検証</text>
+  <rect x="10" y="422" width="380" height="56" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200" y="445.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">別の AI エージェントなどが、</text>
+  <text x="200" y="463.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">①〜③の出力が指示どおりかどうかを検証する</text>
+  <text x="12" y="494.0" text-anchor="start" font-size="11.5" fill="#1c2733">目的：意図しない文脈の混入、省略、偽陽性などを検知する</text>
+</svg>
