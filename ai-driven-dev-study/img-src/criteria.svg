@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="262" fill="#ffffff"/>
+  <rect x="10" y="10" width="700" height="38" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="24" y="33.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#4a5766">仕様の例</text>
+  <text x="94" y="33.5" text-anchor="start" font-size="13" fill="#1c2733">複数の警告が同時に発生したときは、優先度が最も高い警告を表示する</text>
+  <rect x="10.0" y="62" width="130" height="112" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="75.0" y="84.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">① AI</text>
+  <text x="75.0" y="109.3" text-anchor="middle" font-size="12.5" fill="#1c2733">仕様からテストを</text>
+  <text x="75.0" y="127.4" text-anchor="middle" font-size="12.5" fill="#1c2733">作成する</text>
+  <text x="75.0" y="160.0" text-anchor="middle" font-size="11.5" fill="#4a5766">実装はまだしない</text>
+  <path d="M141.5 113 L151.5 118 L141.5 123 Z" fill="#4a5766"/>
+  <rect x="152.5" y="62" width="130" height="112" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="217.5" y="84.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">② 人</text>
+  <text x="217.5" y="108.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">期待結果を、</text>
+  <text x="217.5" y="126.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">要求・仕様と</text>
+  <text x="217.5" y="144.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">照合して確定する</text>
+  <path d="M284.0 113 L294.0 118 L284.0 123 Z" fill="#4a5766"/>
+  <rect x="295.0" y="62" width="130" height="112" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360.0" y="84.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">③ AI</text>
+  <text x="360.0" y="108.2" text-anchor="middle" font-size="12.5" fill="#1c2733">テストを実行し、</text>
+  <text x="360.0" y="126.4" text-anchor="middle" font-size="12.5" fill="#1c2733">失敗することを</text>
+  <text x="360.0" y="144.5" text-anchor="middle" font-size="12.5" fill="#1c2733">確認する</text>
+  <path d="M426.5 113 L436.5 118 L426.5 123 Z" fill="#4a5766"/>
+  <rect x="437.5" y="62" width="130" height="112" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="502.5" y="84.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">④ AI</text>
+  <text x="502.5" y="108.2" text-anchor="middle" font-size="12.5" fill="#1c2733">テストは変更せず、</text>
+  <text x="502.5" y="126.4" text-anchor="middle" font-size="12.5" fill="#1c2733">最小限の実装を</text>
+  <text x="502.5" y="144.5" text-anchor="middle" font-size="12.5" fill="#1c2733">作成する</text>
+  <path d="M569.0 113 L579.0 118 L569.0 123 Z" fill="#4a5766"/>
+  <rect x="580.0" y="62" width="130" height="112" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="645.0" y="84.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">⑤ AI</text>
+  <text x="645.0" y="108.2" text-anchor="middle" font-size="12.5" fill="#1c2733">テストが成功する</text>
+  <text x="645.0" y="126.4" text-anchor="middle" font-size="12.5" fill="#1c2733">状態を保ったまま、</text>
+  <text x="645.0" y="144.5" text-anchor="middle" font-size="12.5" fill="#1c2733">コードを整理する</text>
+  <line x1="217.5" y1="174" x2="217.5" y2="196" stroke="#14304d" stroke-width="2"/>
+  <rect x="10" y="196" width="700" height="56" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="24" y="218.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#14304d">期待結果の例</text>
+  <text x="24" y="240.6" text-anchor="start" font-size="13" fill="#1c2733">センサー異常（優先度 1）と通信異常（優先度 2）が同時に発生 → センサー異常を表示する</text>
+</svg>

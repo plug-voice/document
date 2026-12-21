@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 354" width="720" height="354" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="354" fill="#ffffff"/>
+  <path d="M10 10 H418 L430 22 V344 H10 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M418 10 V22 H430" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="220.0" y="181.4" text-anchor="middle" font-size="12.5" fill="#1c2733"></text>
+  <text x="50" y="38.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733"># 警告表示 設計書</text>
+  <circle cx="30" cy="34" r="9.84" fill="#0b7a75"/>
+  <text x="30" y="38.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+  <text x="50" y="60.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#1c2733">## 目的</text>
+  <text x="50" y="82.4" text-anchor="start" font-size="12.5" fill="#1c2733">複数の警告が同時に発生したときに、</text>
+  <text x="50" y="104.4" text-anchor="start" font-size="12.5" fill="#1c2733">対応を急ぐ警告を見落とさないようにする。</text>
+  <text x="50" y="126.4" text-anchor="start" font-size="12.5" fill="#1c2733">対象外：警告の履歴の表示</text>
+  <circle cx="30" cy="100" r="9.84" fill="#0b7a75"/>
+  <text x="30" y="104.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+  <text x="50" y="152.8" text-anchor="start" font-size="12.5" font-weight="700" fill="#1c2733">## 優先順位</text>
+  <text x="50" y="174.8" text-anchor="start" font-size="12.5" fill="#1c2733">要件：REQ-021　テスト：TC-021</text>
+  <circle cx="30" cy="170.4" r="9.84" fill="#0b7a75"/>
+  <text x="30" y="174.6" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+  <rect x="50" y="188" width="56" height="24" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="78.0" y="204.2" text-anchor="middle" font-size="12.0" font-weight="700" fill="#1c2733">ID</text>
+  <rect x="106" y="188" width="150" height="24" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="181.0" y="204.2" text-anchor="middle" font-size="12.0" font-weight="700" fill="#1c2733">警告</text>
+  <rect x="256" y="188" width="60" height="24" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="286.0" y="204.2" text-anchor="middle" font-size="12.0" font-weight="700" fill="#1c2733">優先度</text>
+  <rect x="50" y="212" width="56" height="24" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="78.0" y="228.2" text-anchor="middle" font-size="12.0" fill="#1c2733">W-01</text>
+  <rect x="106" y="212" width="150" height="24" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="181.0" y="228.2" text-anchor="middle" font-size="12.0" fill="#1c2733">センサー異常</text>
+  <rect x="256" y="212" width="60" height="24" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="286.0" y="228.2" text-anchor="middle" font-size="12.0" fill="#1c2733">1</text>
+  <rect x="50" y="236" width="56" height="24" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="78.0" y="252.2" text-anchor="middle" font-size="12.0" fill="#1c2733">W-02</text>
+  <rect x="106" y="236" width="150" height="24" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="181.0" y="252.2" text-anchor="middle" font-size="12.0" fill="#1c2733">通信異常</text>
+  <rect x="256" y="236" width="60" height="24" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="286.0" y="252.2" text-anchor="middle" font-size="12.0" fill="#1c2733">2</text>
+  <rect x="50" y="260" width="56" height="24" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="78.0" y="276.2" text-anchor="middle" font-size="12.0" fill="#1c2733">W-03</text>
+  <rect x="106" y="260" width="150" height="24" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="181.0" y="276.2" text-anchor="middle" font-size="12.0" fill="#1c2733">フィルター交換時期</text>
+  <rect x="256" y="260" width="60" height="24" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
+  <text x="286.0" y="276.2" text-anchor="middle" font-size="12.0" fill="#1c2733">3</text>
+  <circle cx="30" cy="236" r="9.84" fill="#0b7a75"/>
+  <text x="30" y="240.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+  <text x="50" y="308.2" text-anchor="start" font-size="12.5" fill="#1c2733">優先度 1 の警告は、発生から 200 ms 以内に表示する。</text>
+  <circle cx="30" cy="303.8" r="9.84" fill="#0b7a75"/>
+  <text x="30" y="308.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">4</text>
+  <rect x="460" y="14" width="250" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <circle cx="484" cy="38" r="9.84" fill="#0b7a75"/>
+  <text x="484" y="42.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+  <text x="504" y="42.9" text-anchor="start" font-size="14" font-weight="700" fill="#0b5f5b">構造化</text>
+  <text x="476" y="68.2" text-anchor="start" font-size="12" fill="#1c2733">見出しと表で書く</text>
+  <rect x="460" y="98" width="250" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <circle cx="484" cy="122" r="9.84" fill="#0b7a75"/>
+  <text x="484" y="126.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+  <text x="504" y="126.9" text-anchor="start" font-size="14" font-weight="700" fill="#0b5f5b">文脈の明示</text>
+  <text x="476" y="152.2" text-anchor="start" font-size="12" fill="#1c2733">何を、なぜ、何でないかを書く</text>
+  <rect x="460" y="182" width="250" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <circle cx="484" cy="206" r="9.84" fill="#0b7a75"/>
+  <text x="484" y="210.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+  <text x="504" y="210.9" text-anchor="start" font-size="14" font-weight="700" fill="#0b5f5b">トレーサビリティ</text>
+  <text x="476" y="236.2" text-anchor="start" font-size="12" fill="#1c2733">要件とテストの ID で、相互に参照する</text>
+  <rect x="460" y="266" width="250" height="72" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <circle cx="484" cy="290" r="9.84" fill="#0b7a75"/>
+  <text x="484" y="294.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">4</text>
+  <text x="504" y="294.9" text-anchor="start" font-size="14" font-weight="700" fill="#0b5f5b">機械可読性</text>
+  <text x="476" y="320.2" text-anchor="start" font-size="12" fill="#1c2733">「すぐに」などの曖昧語を避ける</text>
+</svg>

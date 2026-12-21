@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 326" width="400" height="326" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="326" fill="#ffffff"/>
+  <path d="M90 10 H298 L310 22 V86 H90 Z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M298 10 V22 H310" fill="none" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="45.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">AGENTS.md</text>
+  <text x="200.0" y="63.8" text-anchor="middle" font-size="13" fill="#4a5766">指示の正本</text>
+  <line x1="200" y1="132" x2="200" y2="92" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="214" y="116.2" text-anchor="start" font-size="12" font-weight="700" fill="#0b5f5b">読み込みの機能で参照する</text>
+  <rect x="10" y="136" width="380" height="144" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="160.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">ツール固有のファイル</text>
+  <path d="M26 172 H362 L374 184 V216 H26 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M362 172 V184 H374" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="200.0" y="198.7" text-anchor="middle" font-size="13.5" fill="#1c2733">CLAUDE.md</text>
+  <path d="M26 224 H362 L374 236 V268 H26 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M362 224 V236 H374" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="200.0" y="250.7" text-anchor="middle" font-size="13.5" fill="#1c2733">GEMINI.md</text>
+  <path d="M47.52 299.52 L60.48 312.48 M60.48 299.52 L47.52 312.48" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <text x="70" y="310.6" text-anchor="start" font-size="13" font-weight="700" fill="#b83232">同じ内容を、複数のファイルに書き写さない</text>
+</svg>
