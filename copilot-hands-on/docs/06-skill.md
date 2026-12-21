@@ -13,9 +13,9 @@
 
 ## 6.2 作成
 
-4章の依頼に書いたレビューの観点と報告の形式に、確認した仕様、指摘の ID と重要度、件数を加えた手順を、スキル `code-review` として教材の `samples` に用意した。プロジェクトの `.github/skills` に置いたスキルは、VS Code[^1] でも Copilot CLI[^2] でも使える。
+教材の `samples` に、スキル `code-review` を用意した。4章の依頼に書いたレビューの観点と報告の形式に、確認した仕様、指摘の ID と重要度、件数を加えた手順を書いてある。プロジェクトの `.github/skills` に置いたスキルは、VS Code[^1] でも Copilot CLI[^2] でも使える。
 
-1. `ring-buffer` フォルダの中に `.github/skills` フォルダを作成し、`samples/code-review` フォルダをコピーする。`SKILL.md` の内容は次のとおり
+1. `ring-buffer` フォルダの中に `.github/skills` フォルダを作成し、その中に `samples/code-review` フォルダをコピーする。`SKILL.md` の内容は次のとおり
 
     ```markdown
     ---
@@ -54,11 +54,11 @@
 
 ## 6.3 実行
 
-スキルを実行し、`SKILL.md` に書いた手順のとおりにレビューされたかを、回答で確かめる。
+スキルを実行し、`SKILL.md` に書いた手順のとおりにレビューされたかどうかを、回答で確認する。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/skill-output-narrow.png 2x">
-  <img src="img/skill-output.png" alt="SKILL.md の手順と、回答で確かめる箇所の対応。手順1は回答の最初の「確認した仕様」、手順3は ID、関数、観点、重要度、問題、修正案の表、手順4は「指摘なし」の行、手順5は重要度ごとの件数に対応する">
+  <img src="img/skill-output.png" alt="SKILL.md の手順と、回答で確認する箇所の対応。手順1は回答の最初の「確認した仕様」、手順3は ID、関数、観点、重要度、問題、修正案の表、手順4は「指摘なし」の行、手順5は重要度ごとの件数に対応する">
 </picture>
 
 === "VS Code"
@@ -90,7 +90,7 @@
     - 回答の最初に「確認した仕様」がある
     - 指摘が、ID、関数、観点、重要度、問題、修正案の表で報告される
     - 指摘のない観点に「指摘なし」と書かれている
-    - 最後に、重要度ごとの指摘の件数が書かれている
+    - 回答の最後に、重要度ごとの指摘の件数が書かれている
     - ファイルは変更されていない
 
 `/code-review` を付けずに依頼したときも、GitHub Copilot が `description` から判断して、スキルを使うことがある[^1]。
@@ -101,7 +101,7 @@
     ring_buffer.c をレビューして。
     ```
 
-2. 回答が、上の「確認すること」と同じ形式になっているかを見る。同じ形式なら、GitHub Copilot が `description` からスキルを選んでいる
+2. 回答が、上の「確認すること」と同じ形式になっているかどうかを確認する。同じ形式なら、GitHub Copilot が `description` からスキルを選んでいる
 
 <div class="key-message" markdown>
 
