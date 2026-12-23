@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="330" fill="#ffffff"/>
+  <rect x="10" y="13" width="32" height="32" rx="16" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="26.0" y="33.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <rect x="50" y="6" width="340" height="46" rx="5" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="62" y="25.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">解析する</text>
+  <text x="62" y="43.2" text-anchor="start" font-size="12" fill="#1c2733">scripts/analyze.py</text>
+  <text x="380" y="34.4" text-anchor="end" font-size="12.5" font-weight="700" fill="#1c2733">→ 指摘の一覧</text>
+  <rect x="10" y="67" width="32" height="32" rx="16" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="26.0" y="87.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+  <rect x="50" y="60" width="340" height="46" rx="5" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="62" y="79.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">計画を書く</text>
+  <text x="62" y="97.2" text-anchor="start" font-size="12" fill="#4a5766">使うファイルなし</text>
+  <text x="380" y="88.4" text-anchor="end" font-size="12.5" font-weight="700" fill="#1c2733">→ plan.json</text>
+  <rect x="10" y="121" width="32" height="32" rx="16" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="26.0" y="141.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+  <rect x="50" y="114" width="340" height="46" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="62" y="133.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">計画を検証する</text>
+  <text x="62" y="151.2" text-anchor="start" font-size="12" fill="#1c2733">scripts/check_plan.py</text>
+  <text x="380" y="142.4" text-anchor="end" font-size="12.5" font-weight="700" fill="#0b5f5b">→ 計画に問題なし</text>
+  <rect x="10" y="175" width="32" height="32" rx="16" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="26.0" y="195.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text>
+  <rect x="50" y="168" width="340" height="46" rx="5" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="62" y="187.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">修正するか記録する</text>
+  <text x="62" y="205.2" text-anchor="start" font-size="12" fill="#1c2733">references/</text>
+  <text x="380" y="196.4" text-anchor="end" font-size="12.5" font-weight="700" fill="#1c2733">→ コードか、逸脱の記録</text>
+  <rect x="10" y="229" width="32" height="32" rx="16" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="26.0" y="249.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text>
+  <rect x="50" y="222" width="340" height="46" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="62" y="241.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">もう一度解析する</text>
+  <text x="62" y="259.2" text-anchor="start" font-size="12" fill="#1c2733">scripts/analyze.py</text>
+  <text x="380" y="250.4" text-anchor="end" font-size="12.5" font-weight="700" fill="#0b5f5b">→ 指摘 0 件</text>
+  <rect x="10" y="283" width="32" height="32" rx="16" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="26.0" y="303.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">6</text>
+  <rect x="50" y="276" width="340" height="46" rx="5" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="62" y="295.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">結果を報告する</text>
+  <text x="62" y="313.2" text-anchor="start" font-size="12" fill="#4a5766">使うファイルなし</text>
+  <text x="380" y="304.4" text-anchor="end" font-size="12.5" font-weight="700" fill="#1c2733">→ 対応の一覧の表</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 266" width="720" height="266" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="266" fill="#ffffff"/>
+  <text x="10" y="18.6" text-anchor="start" font-size="13" font-weight="700" fill="#4a5766">分ける前</text>
+  <rect x="10" y="28" width="210" height="228" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="115" y="52.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">SKILL.md</text>
+  <rect x="24" y="66" width="182" height="30" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="115.0" y="85.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f5b">作業の手順</text>
+  <rect x="24" y="102" width="182" height="30" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="115.0" y="121.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f5b">間違えやすい点</text>
+  <rect x="24" y="138" width="182" height="30" rx="5" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="115.0" y="157.6" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4d0f">ADC の制約</text>
+  <rect x="24" y="176" width="182" height="30" rx="5" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="115.0" y="195.6" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4d0f">ログの制約</text>
+  <rect x="24" y="214" width="182" height="30" rx="5" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="115.0" y="233.6" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4d0f">逸脱の記録の手順</text>
+  <line x1="226" y1="142" x2="284" y2="142" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="292" y="18.6" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">分けた後</text>
+  <rect x="292" y="28" width="418" height="84" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="306" y="52.9" text-anchor="start" font-size="14" font-weight="700" fill="#0b5f5b">SKILL.md</text>
+  <text x="696" y="52.4" text-anchor="end" font-size="12.5" font-weight="700" fill="#0b5f5b">毎回読み込む</text>
+  <rect x="306" y="66" width="192" height="34" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="402.0" y="87.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f5b">作業の手順</text>
+  <rect x="504" y="66" width="192" height="34" rx="5" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="600.0" y="87.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f5b">間違えやすい点</text>
+  <rect x="292" y="134" width="418" height="122" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="306" y="158.9" text-anchor="start" font-size="14" font-weight="700" fill="#1c2733">references/</text>
+  <text x="696" y="158.4" text-anchor="end" font-size="12.5" font-weight="700" fill="#7a4d0f">必要なときだけ読み込む</text>
+  <rect x="304" y="172" width="128" height="72" rx="5" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="368.0" y="203.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">battery-adc.md</text>
+  <text x="368.0" y="221.6" text-anchor="middle" font-size="12" fill="#4a5766">ADC の制約</text>
+  <rect x="437" y="172" width="128" height="72" rx="5" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="501.0" y="203.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">battery-log.md</text>
+  <text x="501.0" y="221.6" text-anchor="middle" font-size="12" fill="#4a5766">ログの制約</text>
+  <rect x="570" y="172" width="128" height="72" rx="5" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="634.0" y="203.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">deviation.md</text>
+  <text x="634.0" y="221.6" text-anchor="middle" font-size="12" fill="#4a5766">逸脱の記録の手順</text>
+</svg>

@@ -581,6 +581,28 @@
 - 同じ日に、`check_structure.py` で構成と図を確かめた。骨組みに直す箇所はなく、図の語を本文に合わせた（`principles-example` の「曖昧な語」、`pr-checks` の「直接のプッシュは禁止」）
 - 事前調査は `reports/AI 駆動開発ガイドブック勉強会 事前調査.md` と `research_notes/AI 駆動開発ガイドブック勉強会 事前調査/`
 
+### スキル作成ベストプラクティス（skill-best-practices-study）
+
+- 目的は、スキル勉強会を終えた開発者が、期待どおりに動くスキルを作成し、改善できるようになること。スキル勉強会（skill-study）が入門編で、この資料が応用編（依頼者の指定）
+- 読む人は、GitHub Copilot を VS Code と Copilot CLI で使う、組み込み機器のソフトウェア開発部門の開発者。スキル勉強会の内容（name と description、置き場所、`references/` と `scripts/`、共有）は知っている前提で、説明し直さない
+- Anthropic の「スキル作成のベストプラクティス」をもとにする（依頼者の指定）。2026年12月時点で古くなった記述は、最新の公式情報に合わせて書く（依頼者が承認）。Agent Skills（agentskills.io）、claude.dev のブログ、Visual Studio Code Docs、GitHub Copilot Evals で補った
+- タイトルと章の構成は、依頼者の指定と承認済み。変えない。1章＝作成の進め方、2章＝本文、3章＝ファイルの分割、4章＝手順と検証、5章＝スクリプト、6章＝description、7章＝評価と改善、8章＝チェックリスト
+- 各章の役割：1章＝先にスキルなしで依頼し、AI が間違えたことだけを書く。2章＝AI が知っていることは書かず、失敗しやすい作業ほど細かく指示する。3章＝SKILL.md を目次にし、詳細は必要なときだけ読み込ませる。4章＝検証に合格するまで、修正を繰り返させる。5章＝毎回同じ結果が必要な処理は、スクリプトにする。6章＝何をするかといつ使うかを、依頼で使う語で書く。7章＝スキルありとなしの結果を比べて直す。8章＝共有する前に確認する項目
+- 話は「1章（AI の間違いを見つける）→ 2〜5章（間違いを防ぐ内容を、本文、別のファイル、手順、スクリプトに書く）→ 6章（スキルが選ばれるようにする）→ 7章（効果を比べて直す）→ 8章（共有の前に確認する）」と進める。「スキルなしで AI が間違えたことだけを書く」で全章を通す
+- 例は、C の静的解析の指摘を修正するスキル `fix-static-analysis` で、全章を通す（依頼者が承認）。題材は、電池の残量を計測するプロジェクト `battery-monitor`。`skill-best-practices-study/sample/battery-monitor/` に置き、1.3 からリンクする。`src/` の不具合と指摘は、わざと入れたもの。直さない。ほかの資料の題材は使わない
+- 「逸脱」は、修正しない指摘のこと。1.2 で定義してから使う
+- 図の数値は、2026年12月に、Claude Code で例のスキルを実行した結果（1.2、3.2、6.5、7.1、7.4）。脚注に Claude Code での結果と書く。GitHub Copilot ではサインインしていないので実行しておらず、GitHub Copilot の結果のように書かない。トークン数は、tiktoken の `o200k_base` で数えた値
+    - スキルありとなしの比較は、3つの依頼を3回ずつ。スキルなしでは、4つの間違い（解析の条件、ログの長さ、共用のヘッダー、逸脱の記録）が3回とも起きた
+    - description の比較は、name を `code-helper` にし、`code-review` と `release-notes` のスキルも置いて、3回ずつ。name を `fix-static-analysis` にすると、悪い description でも、選ばれてほしい4つの依頼で毎回選ばれた
+    - AI が `scripts/` をプロジェクトのルートで探す動きは、SKILL.md に場所を書いた後も、9回中2回残った。「解決した」とは書かない
+- 例のスキルを変更したら、評価をやり直し、図の数値を確かめる
+- Anthropic のページと違う内容にした点：評価を実行する方法がないという記述は古いので、GitHub Copilot Evals（2026年11月17日にプレビュー版を公開）を 7.2 に書いた。「絶対に」などの強い語を避けることは、claude.dev の「Rethinking Claude Code best practices」（2026年12月）による。Claude についての説明なので、脚注にそう書いた
+- 検証の繰り返しや計画の検証は、公式が推奨する書き方として書く。効果が実証されたとは書かない。1.4 の補足の枠の研究（SkillsBench）は、作業の前に AI が作成したスキルの結果で、会話をもとに作成したスキルの結果ではない
+- 書いていないこと：MCP のツール名の書き方、`/create-skill`、claude.ai と Claude API だけの制約、元に戻せない操作の扱い、他者が作成したスキルの安全性の確認。後の2つは、依頼者の承認を得ていない
+- 画面の画像は入れていない。Copilot にサインインしていないので、Copilot Evals と Agent Debug Logs の画面は撮影できない
+- 図の元データは `skill-best-practices-study/img-src/` の SVG（横長と、狭い画面用の `-narrow`）。`img-src/make_svg.py` で SVG を生成し、`img-src/render_all.sh` で `docs/img/` に PNG を書き出す（図の名前を付けると、その図だけを書き出す）。図を直すときは `make_svg.py` を直す。1章は `process`、`baseline`、`what-to-write`、`from-session`。2章は `concise`、`freedom`、`reason`、`gotcha`。3章は `split`、`by-part`、`when-to-read`、`depth`、`toc`。4章は `steps`、`branch`、`loop`、`plan-check`。5章は `script-or-ai`、`error-message`、`output-size`。6章は `desc-parts`、`desc-words`、`boundary`、`trigger`。7章は `eval-result`、`evals-flow`、`improve-loop`、`retire`
+- 事前調査は `reports/スキル作成ベストプラクティス 事前調査.md` と `research_notes/スキル作成ベストプラクティス 事前調査/`
+
 ## 作業の進め方
 
 1. 変更したら `mkdocs build --strict` を通し、見た目に関わる変更はスクリーンショットで確認する

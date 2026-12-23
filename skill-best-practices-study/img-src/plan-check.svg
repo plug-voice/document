@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 266" width="720" height="266" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="266" fill="#ffffff"/>
+  <rect x="10" y="10" width="330" height="116" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <path d="M10 36 V16 a6 6 0 0 1 6 -6 H334 a6 6 0 0 1 6 6 V36 Z" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.2"/>
+  <text x="22" y="27.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">plan.json の内容</text>
+  <text x="22" y="56.4" text-anchor="start" font-size="12" fill="#1c2733">…</text>
+  <text x="22" y="75.6" text-anchor="start" font-size="12" fill="#1c2733">battery.c:32 unreadVariable → 修正</text>
+  <text x="22" y="94.8" text-anchor="start" font-size="12" fill="#1c2733">battery.c:43 legacyUninitvar → 修正</text>
+  <text x="22" y="114.0" text-anchor="start" font-size="12" fill="#1c2733">battery_log.c:11 constParameterPointer → 逸脱</text>
+  <line x1="344" y1="68" x2="384" y2="68" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="388" y="10" width="322" height="116" rx="6" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>
+  <path d="M388 36 V16 a6 6 0 0 1 6 -6 H704 a6 6 0 0 1 6 6 V36 Z" fill="#f6d9d9" stroke="#b83232" stroke-width="1.2"/>
+  <text x="400" y="27.2" text-anchor="start" font-size="12" font-weight="700" fill="#b83232">check_plan.py の出力</text>
+  <text x="400" y="56.4" text-anchor="start" font-size="12" fill="#1c2733">計画にない指摘:</text>
+  <text x="400" y="75.6" text-anchor="start" font-size="12" fill="#1c2733">　battery_log.c:23 bufferAccessOutOfBounds</text>
+  <text x="400" y="94.8" text-anchor="start" font-size="12" fill="#1c2733">逸脱の理由がない:</text>
+  <text x="400" y="114.0" text-anchor="start" font-size="12" fill="#1c2733">　battery_log.c:11 constParameterPointer</text>
+  <path d="M 549 130 V 164 H 175 V 130" fill="none" stroke="#b83232" stroke-width="2.2" marker-end="url(#arrow-red)"/>
+  <text x="362" y="152.6" text-anchor="middle" font-size="13" font-weight="700" fill="#b83232">計画を直す</text>
+  <line x1="620" y1="130" x2="620" y2="186" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="530" y="190" width="180" height="66" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="620.0" y="218.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">計画に問題なし</text>
+  <text x="620.0" y="238.3" text-anchor="middle" font-size="13" fill="#4a5766">check_plan.py の出力</text>
+  <line x1="526" y1="223" x2="346" y2="223" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="10" y="190" width="332" height="66" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="176.0" y="218.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">コードを変更する</text>
+  <text x="176.0" y="238.7" text-anchor="middle" font-size="13" fill="#4a5766">計画に合格するまで、変更しない</text>
+</svg>

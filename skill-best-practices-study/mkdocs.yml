@@ -1,0 +1,54 @@
+site_name: スキル作成ベストプラクティス
+use_directory_urls: false
+theme:
+  name: material
+  language: ja
+  font:
+    text: Noto Sans JP
+    code: Roboto Mono
+  icon:
+    logo: material/file-check-outline
+  palette:
+    # 色は docs/stylesheets/extra.css で指定する
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+plugins: []
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.keys
+  - footnotes
+nav:
+  - 概要: index.md
+  - 1. 作成の進め方: 01-process.md
+  - 2. 本文: 02-body.md
+  - 3. ファイルの分割: 03-files.md
+  - 4. 手順と検証: 04-workflow.md
+  - 5. スクリプト: 05-scripts.md
+  - 6. description: 06-description.md
+  - 7. 評価と改善: 07-evaluation.md
+  - 8. チェックリスト: 08-checklist.md

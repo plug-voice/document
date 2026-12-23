@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" width="720" height="170" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="170" fill="#ffffff"/>
+  <rect x="10" y="54" width="150" height="62" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="85.0" y="80.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">使うモデルを</text>
+  <text x="85.0" y="99.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">変えた</text>
+  <line x1="164" y1="85" x2="202" y2="85" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="206" y="54" width="190" height="62" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="301.0" y="80.1" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">スキルありとなしで</text>
+  <text x="301.0" y="99.7" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">もう一度比べる</text>
+  <path d="M 400 72 L 450 42" fill="none" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <path d="M 400 98 L 450 128" fill="none" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="456" y="10" width="254" height="62" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="583.0" y="35.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">スキルなしでも合格した</text>
+  <text x="583.0" y="56.0" text-anchor="middle" font-size="13" fill="#4a5766">その内容をスキルから消す</text>
+  <rect x="456" y="98" width="254" height="62" rx="8" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>
+  <text x="583.0" y="123.9" text-anchor="middle" font-size="14" font-weight="700" fill="#b83232">スキルありで間違えた</text>
+  <text x="583.0" y="144.0" text-anchor="middle" font-size="13" fill="#4a5766">足りない指示を書き足す</text>
+</svg>
