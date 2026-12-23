@@ -24,5 +24,5 @@
   <rect x="582" y="144" width="122" height="44" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
   <text x="643.0" y="170.4" text-anchor="middle" font-size="12.5" fill="#a3b1bf">依頼2の変更</text>
   <line x1="368" y1="104" x2="368" y2="126" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
-  <text x="380" y="119.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#14304d">依頼2 の前に戻す（Restore Checkpoint、/undo）</text>
+  <text x="380" y="119.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#14304d">依頼2 の前に戻す</text>
 </svg>

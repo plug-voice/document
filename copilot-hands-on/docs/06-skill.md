@@ -15,7 +15,8 @@
 
 教材の `samples` に、スキル `code-review` を用意した。4章の依頼に書いたレビューの観点と報告の形式に、確認した仕様、指摘の ID と重要度、件数を加えた手順を書いてある。プロジェクトの `.github/skills` に置いたスキルは、VS Code[^1] でも Copilot CLI[^2] でも使える。
 
-1. `ring-buffer` フォルダの中に `.github/skills` フォルダを作成し、その中に `samples/code-review` フォルダをコピーする。`SKILL.md` の内容は次のとおり
+1. VS Code の Explorer の「New Folder」に `.github/skills` と入力し、`ring-buffer` の中にフォルダを作成する
+2. 教材の `samples/code-review` フォルダを、作成した `skills` フォルダにコピーする。`SKILL.md` の内容は次のとおり
 
     ```markdown
     ---
@@ -38,7 +39,7 @@
     6. ファイルは変更しない
     ```
 
-2. スキルが認識されたことを確認する
+3. スキルが認識されたことを確認する
 
     === "VS Code"
 
@@ -49,8 +50,6 @@
     === "Copilot CLI"
 
         `/skills reload` でスキルを読み込み直し、`/skills list` に `code-review` が表示されることを確認する[^2]
-
-`description` には、スキルが何をするかと、いつ使うかを書く。GitHub Copilot は、`description` を読んで、依頼に合うスキルを選ぶ[^1]。
 
 ## 6.3 実行
 
@@ -93,7 +92,7 @@
     - 回答の最後に、重要度ごとの指摘の件数が書かれている
     - ファイルは変更されていない
 
-`/code-review` を付けずに依頼したときも、GitHub Copilot が `description` から判断して、スキルを使うことがある[^1]。
+`/code-review` を付けずに依頼したときも、GitHub Copilot は `description` を読み、依頼に合うと判断すればスキルを使う[^1]。
 
 1. 新しい会話を始め、次の依頼を送信する
 
