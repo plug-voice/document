@@ -15,8 +15,21 @@
 
 教材の `samples` に、スキル `code-review` を用意した。4章の依頼に書いたレビューの観点と報告の形式に、確認した仕様、指摘の ID と重要度、件数を加えた手順を書いてある。プロジェクトの `.github/skills` に置いたスキルは、VS Code[^1] でも Copilot CLI[^2] でも使える。
 
-1. VS Code の Explorer の「New Folder」に `.github/skills` と入力し、`ring-buffer` の中にフォルダを作成する
-2. 教材の `samples/code-review` フォルダを、作成した `skills` フォルダにコピーする。`SKILL.md` の内容は次のとおり
+1. 教材の `samples/code-review` フォルダを、`ring-buffer` フォルダの `.github/skills` の中にコピーする
+
+    === "VS Code"
+
+        Explorer の「New Folder」に `.github/skills` と入力してフォルダを作成し、そこに `samples/code-review` フォルダをドラッグする
+
+    === "Copilot CLI"
+
+        次のコマンドを実行する[^3]
+
+        ```text
+        /skills add --project ../samples/code-review/SKILL.md
+        ```
+
+    `SKILL.md` の内容は次のとおり
 
     ```markdown
     ---
@@ -39,7 +52,7 @@
     6. ファイルは変更しない
     ```
 
-3. スキルが認識されたことを確認する
+2. スキルが認識されたことを確認する
 
     === "VS Code"
 
@@ -49,7 +62,7 @@
 
     === "Copilot CLI"
 
-        `/skills reload` でスキルを読み込み直し、`/skills list` に `code-review` が表示されることを確認する[^2]
+        `/skills list` に `code-review` が表示されることを確認する[^2]
 
 ## 6.3 実行
 
@@ -110,3 +123,4 @@
 
 [^1]: [Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)
 [^2]: [Adding agent skills for GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills)
+[^3]: [GitHub Copilot CLI command reference（GitHub Docs）](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference)

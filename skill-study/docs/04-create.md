@@ -1,6 +1,6 @@
 # 4. 作成と確認
 
-作成したスキルは、VS Code と Copilot CLI で実際に依頼して動作を確認し、Copilot が手順どおりに作業しないときは SKILL.md を修正する。
+作成したスキルは、VS Code か Copilot CLI で実際に依頼して動作を確認し、Copilot が手順どおりに作業しないときは SKILL.md を修正する。
 
 ## 4.1 作成
 
