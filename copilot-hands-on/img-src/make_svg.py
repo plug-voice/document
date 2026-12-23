@@ -199,40 +199,30 @@ def panel(s, x, y, w, h, title):
 # ================================================================ 2章 基本操作
 def context_size(n):
     # コンテキストサイズは、1回の依頼でモデルが扱える情報の上限。指示、会話の履歴、ファイル、ツールの出力、依頼が入る
-    parts = [("指示", "fixed", 70), ("会話の履歴", "msg", 110), ("ファイル", "msg", 90), ("ツールの出力", "msg", 110), ("依頼", "prompt", 60)]
+    parts = [("指示", "fixed", 90), ("会話の履歴", "msg", 140), ("ファイル", "msg", 115), ("ツールの出力", "msg", 140), ("依頼", "prompt", 80)]
     if not n:
-        s = new("context-size", n, (720, 196), None)
-        rows = [("通常", 520, None), ("長いコンテキスト", 690, "料金が増えることがある")]
-        for i, (name, total, note) in enumerate(rows):
-            y = 36 + i * 86
-            s.text(10, y - 16, name, 14, True, NAVY, "start")
-            x = 10
-            for t, kind, w in parts:
-                seg(s, x, y, w - 4, 40, t, kind, 12.5)
-                x += w
-            seg(s, x, y, 10 + total - x, 40, "空き", "free", 12.5)
-            s.line(10 + total, y - 8, 10 + total, y + 48, AMBER, 2)
-            if note:
-                s.text(10 + total, y + 62, note, 12.5, True, "#7a4d0f", "end")
-        s.text(530, 20, "上限（コンテキストサイズ）", 12.5, True, "#7a4d0f", "end")
+        s = new("context-size", n, (720, 84), None)
+        y, total = 34, 700
+        x = 10
+        for t, kind, w in parts:
+            seg(s, x, y, w - 4, 40, t, kind, 12.5)
+            x += w
+        seg(s, x, y, 10 + total - x, 40, "空き", "free", 12.5)
+        s.line(10 + total, y - 8, 10 + total, y + 48, AMBER, 2)
+        s.text(10 + total, 14, "上限（コンテキストサイズ）", 12.5, True, "#7a4d0f", "end")
     else:
-        s = new("context-size", n, None, (400, 300))
-        rows = [("通常", 250, None), ("長いコンテキスト", 384, "料金が増えることがある")]
-        for i, (name, total, note) in enumerate(rows):
-            y = 34 + i * 92
-            s.text(8, y - 16, name, 13.5, True, NAVY, "start")
-            x = 8
-            for t, kind, w in parts:
-                seg(s, x, y, w * 0.42 - 3, 34, "", kind, 11)
-                x += w * 0.42
-            seg(s, x, y, 8 + total - x, 34, "空き", "free", 11.5)
-            s.line(8 + total, y - 6, 8 + total, y + 40, AMBER, 2)
-            if note:
-                s.text(392, y + 54, note, 12, True, "#7a4d0f", "end")
-        s.text(392, 26, "上限", 12, True, "#7a4d0f", "end")
+        s = new("context-size", n, None, (400, 146))
+        y, total = 34, 384
+        x = 8
+        for t, kind, w in parts:
+            seg(s, x, y, w * 0.5 - 3, 34, "", kind, 11)
+            x += w * 0.5
+        seg(s, x, y, 8 + total - x, 34, "空き", "free", 11.5)
+        s.line(8 + total, y - 6, 8 + total, y + 40, AMBER, 2)
+        s.text(392, 14, "上限（コンテキストサイズ）", 12, True, "#7a4d0f", "end")
         # 凡例
         for i, (t, kind, w) in enumerate(parts):
-            x, y = 8 + (i % 3) * 130, 228 + (i // 3) * 30
+            x, y = 8 + (i % 3) * 130, 86 + (i // 3) * 30
             seg(s, x, y, 24, 20, "", kind)
             s.text(x + 32, y + 10, t, 12.5, False, INK, "start")
     done(s)
