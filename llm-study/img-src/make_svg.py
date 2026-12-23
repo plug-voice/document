@@ -394,6 +394,83 @@ def history(n):
 
 
 # ================================================================ 2章 各社の LLM
+def multimodal(n):
+    # マルチモーダル LLM は、テキストと画像をどちらもトークンに変換して入力にし、テキストを出力する
+    prompt = ["この図の受信フィルタの", "動作を説明して"]
+
+    def picture(s, x, y, w, h):
+        # 仕様書の図（ブロック図）と、小さな領域に分ける線
+        s.add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#ffffff" stroke="{LIGHT}" stroke-width="1.5"/>')
+        bw, bh = w * 0.26, h * 0.34
+        for i in range(2):
+            bx = x + w * 0.12 + i * w * 0.5
+            s.add(f'<rect x="{bx:.1f}" y="{y + h * 0.33:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="2" fill="{GRAY_BG}" stroke="{MUTED}" stroke-width="1.5"/>')
+        s.add(f'<line x1="{x + w * 0.38:.1f}" y1="{y + h * 0.5:.1f}" x2="{x + w * 0.62:.1f}" y2="{y + h * 0.5:.1f}" stroke="{MUTED}" stroke-width="1.5"/>')
+        for i in range(1, 4):
+            gx = x + w * i / 4
+            s.add(f'<line x1="{gx:.1f}" y1="{y}" x2="{gx:.1f}" y2="{y + h}" stroke="{TEAL}" stroke-width="1" stroke-dasharray="3 3"/>')
+        for i in range(1, 3):
+            gy = y + h * i / 3
+            s.add(f'<line x1="{x}" y1="{gy:.1f}" x2="{x + w}" y2="{gy:.1f}" stroke="{TEAL}" stroke-width="1" stroke-dasharray="3 3"/>')
+
+    def toks(s, x, y, cols, rows, size=18, gap=4):
+        for r in range(rows):
+            for c in range(cols):
+                seg(s, x + c * (size + gap), y + r * (size + gap), size, size, "", "msg")
+
+    if not n:
+        s = new("multimodal", n, (720, 236), None)
+        s.label(8, 88, 76, 60, "ユーザー", "human", 13.5)
+        s.path("M84 118 H112 V46 H124", MUTED)
+        s.path("M84 118 H112 V166 H124", MUTED)
+        s.text(97, 106, "渡す", 12, False, MUTED)
+        # テキスト
+        s.label(128, 12, 186, 68, "テキスト", "white", 15, sub=prompt, subsize=12)
+        s.arrow(318, 46, 346, 46)
+        toks(s, 352, 37, 6, 1)
+        s.text(416, 70, "テキストのトークン", 12, False, MUTED)
+        # 画像
+        s.box(128, 100, 186, 128, "white")
+        s.text(221, 116, "画像", 15, True, INK)
+        picture(s, 173, 130, 96, 66)
+        s.text(221, 212, "仕様書の図", 12, False, MUTED)
+        s.arrow(318, 166, 346, 166)
+        toks(s, 374, 135, 4, 3)
+        s.text(416, 212, "画像のトークン", 12, False, MUTED)
+        # LLM と出力
+        s.arrow(486, 46, 506, 46, TEAL)
+        s.arrow(486, 166, 506, 166, TEAL)
+        s.label(510, 12, 124, 216, ["マルチモーダル", "LLM"], "ai", 15)
+        s.arrow(638, 120, 652, 120, TEAL)
+        s.label(656, 86, 56, 68, "出力", "aiwhite", 14, sub="テキスト", subsize=11.5)
+    else:
+        s = new("multimodal", n, None, (400, 462))
+        s.label(140, 6, 120, 40, "ユーザー", "human", 14)
+        s.path("M200 46 V66 H100 V82", MUTED)
+        s.path("M200 46 V66 H300 V82", MUTED)
+        s.text(212, 55, "渡す", 12, False, MUTED, "start")
+        # テキスト
+        s.label(8, 86, 186, 128, "テキスト", "white", 15, sub=prompt, subsize=12)
+        s.arrow(100, 218, 100, 238)
+        toks(s, 36, 244, 6, 1)
+        s.text(100, 278, "テキストのトークン", 12, False, MUTED)
+        # 画像
+        s.box(206, 86, 186, 128, "white")
+        s.text(299, 102, "画像", 15, True, INK)
+        picture(s, 251, 116, 96, 66)
+        s.text(299, 198, "仕様書の図", 12, False, MUTED)
+        s.arrow(300, 218, 300, 238)
+        toks(s, 258, 244, 4, 3)
+        s.text(300, 322, "画像のトークン", 12, False, MUTED)
+        # LLM と出力
+        s.arrow(100, 292, 100, 354, TEAL)
+        s.arrow(300, 336, 300, 354, TEAL)
+        s.label(8, 358, 384, 44, "マルチモーダル LLM", "ai", 15)
+        s.arrow(200, 404, 200, 418, TEAL)
+        s.label(120, 422, 160, 32, "出力（テキスト）", "aiwhite", 14)
+    done(s)
+
+
 def tiers(n):
     # Anthropic と OpenAI の4段階
     a = [("Fable", "Claude Fable 5.2"), ("Opus", "Claude Opus 5.5"), ("Sonnet", "Claude Sonnet 5.5"), ("Haiku", "Claude Haiku 5.5")]
@@ -882,7 +959,7 @@ def model_harness(n):
     done(s)
 
 
-FIGS = [next_token, tokens, parameters, knowledge, history,
+FIGS = [next_token, tokens, parameters, knowledge, history, multimodal,
         tiers, effort, choose,
         context_window, context_contents, context_growth,
         session_switch, compaction, subagent,
