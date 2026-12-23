@@ -46,14 +46,12 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/context-size-narrow.png 2x">
-  <img src="img/context-size.png" alt="通常のコンテキストサイズと長いコンテキストの比較。どちらも、指示、会話の履歴、ファイル、ツールの出力、依頼が入り、残りが空きになる。長いコンテキストは上限が大きく空きが多いが、料金が増えることがある">
+  <img src="img/context-size.png" alt="コンテキストサイズの上限までに、指示、会話の履歴、ファイル、ツールの出力、依頼が入り、残りが空きになる">
 </picture>
-
-一部のモデルでは、通常より大きいコンテキストサイズを選べる。大きくすると一度に扱える情報は増えるが、料金が増えることがあるので、まず通常のサイズで依頼する[^4]。
 
 === "VS Code"
 
-    1. 2.1 の会話のまま、入力欄の右にある使用量の表示にカーソルを合わせ、使った量を見る[^5]
+    1. 2.1 の会話のまま、入力欄の右にある使用量の表示にカーソルを合わせ、使った量を見る[^4]
 
         ![VS Code で、入力欄の右にある使用量の表示にカーソルを合わせた画面。Context Window に 81.8K / 1M tokens と、使った割合の 8% が表示されている](img/vscode-context.png){ width="480" }
 
@@ -62,10 +60,6 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
         ```text
         rb_get() の動作を説明して。
         ```
-
-    3. モデルのピッカーで、GPT-6.1 Sol など、長いコンテキストに対応したモデルの名前の横にある「>」を選び、Context Size で選べるサイズを見る。サイズは変えない[^2]
-
-        ![VS Code のモデルの設定。GPT-6.1 Sol の Effort Level に Low から Max、Context Size に 272K と 1M が表示されている](img/vscode-model-config.png){ width="380" }
 
 === "Copilot CLI"
 
@@ -76,20 +70,18 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
         rb_get() の動作を説明して。
         ```
 
-    3. `/model` の一覧で、GPT-6.1 Sol など、長いコンテキストに対応したモデルにカーソルを合わせて ++tab++ を押す。Context の列が、通常と長いコンテキストで切り替わることを確認し、サイズは変えずに ++esc++ で閉じる[^3]
-
 !!! success "確認すること"
 
     - 同じ会話で質問を続けると、使った量が増える
 
 ## 2.3 ファイルの指定
 
-依頼の対象のファイルは、名前を指定して依頼に加える[^6]。
+依頼の対象のファイルは、名前を指定して依頼に加える[^5]。
 
 === "VS Code"
 
     1. 「New Chat」（+）で新しい会話を始める
-    2. 入力欄に `#ring` まで入力し、候補から `ring_buffer.c` を選ぶ[^6]
+    2. 入力欄に `#ring` まで入力し、候補から `ring_buffer.c` を選ぶ[^5]
 
         ![VS Code の入力欄に「#ring」と入力し、候補に ring_buffer.c と ring_buffer.h が表示されている](img/vscode-hash.png){ width="455" }
 
@@ -118,7 +110,7 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
 
 ## 2.4 モード
 
-GitHub Copilot には、質問、計画、自律の3つのモードがある。VS Code[^7] でも Copilot CLI[^3] でも、Interactive、Plan、Autopilot と表示される。
+GitHub Copilot には、質問、計画、自律の3つのモードがある。VS Code[^6] でも Copilot CLI[^3] でも、Interactive、Plan、Autopilot と表示される。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/modes-narrow.png 2x">
@@ -129,7 +121,7 @@ GitHub Copilot には、質問、計画、自律の3つのモードがある。V
 
 === "VS Code"
 
-    1. 入力欄のピッカーの Agent mode で、Plan を選ぶ[^7]
+    1. 入力欄のピッカーの Agent mode で、Plan を選ぶ[^6]
 
         ![VS Code のピッカーの Agent mode。Interactive、Plan、Autopilot と、それぞれの説明が表示されている](img/vscode-mode.png){ width="410" }
 
@@ -164,7 +156,7 @@ GitHub Copilot には、質問、計画、自律の3つのモードがある。V
 
 ## 2.5 権限
 
-GitHub Copilot がファイルの編集やコマンドの実行の前に、人に承認を求めるかどうかは、権限で選ぶ。すべての操作を自動で承認する権限では、人が確認しないので、AI の誤りで意図しない変更が起こることがある[^8]。ハンズオンでは、GitHub Copilot の操作を1つずつ確認するために、人が承認する権限で進める。
+GitHub Copilot がファイルの編集やコマンドの実行の前に、人に承認を求めるかどうかは、権限で選ぶ。すべての操作を自動で承認する権限では、人が確認しないので、AI の誤りで意図しない変更が起こることがある[^7]。ハンズオンでは、GitHub Copilot の操作を1つずつ確認するために、人が承認する権限で進める。
 
 === "VS Code"
 
@@ -174,9 +166,9 @@ GitHub Copilot がファイルの編集やコマンドの実行の前に、人�
     | Assisted permissions | AI が安全と判断した操作は、自動で承認される |
     | Allow all | すべての操作が、自動で承認される |
 
-    Manual permissions では、承認されていないコマンドは、実行の前に承認を求められる[^8]。
+    Manual permissions では、承認されていないコマンドは、実行の前に承認を求められる[^7]。
 
-    1. 入力欄のピッカーの Permissions が Manual permissions になっていることを確認する。違うときは、Manual permissions を選ぶ[^8]
+    1. 入力欄のピッカーの Permissions が Manual permissions になっていることを確認する。違うときは、Manual permissions を選ぶ[^7]
 
         ![VS Code のピッカーの Permissions。Manual permissions、Assisted permissions、Allow all と、それぞれの説明が表示されている](img/vscode-permissions.png){ width="410" }
 
@@ -196,9 +188,9 @@ GitHub Copilot がファイルの編集やコマンドの実行の前に、人�
     | Assisted Permissions | AI が安全と判断した操作は、自動で承認される |
     | Allow All | すべての操作が、自動で承認される |
 
-    Manual Approval では、ファイルの編集とコマンドの実行の前に承認を求められる[^9]。
+    Manual Approval では、ファイルの編集とコマンドの実行の前に承認を求められる[^8]。
 
-    1. 画面の下の表示が Manual Approval になっていることを確認する。違うときは、`/permissions` で Manual Approval を選ぶ[^10]
+    1. 画面の下の表示が Manual Approval になっていることを確認する。違うときは、`/permissions` で Manual Approval を選ぶ[^9]
 
         ![Copilot CLI の Select Permission Mode の画面。1. Manual Approval、2. Assisted Permissions、3. Allow All と、それぞれの説明が表示されている](img/cli-permissions.png)
 
@@ -217,17 +209,16 @@ GitHub Copilot がファイルの編集やコマンドの実行の前に、人�
 
 <div class="key-message" markdown>
 
-依頼の前に、**モデル**とコンテキストサイズ、渡す**ファイル**、任せる範囲を決める**モード**と**権限**を選ぶ。
+依頼の前に、**モデル**、渡す**ファイル**、任せる範囲を決める**モード**と**権限**を選び、会話が長くなったら**コンテキスト**の使用量を確認する。
 
 </div>
 
 [^1]: [Language models（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/concepts/language-models)
 [^2]: [Configure and use language models in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/language-models)。画像は、このページのもの（CC BY 3.0 US）
 [^3]: [GitHub Copilot CLI command reference（GitHub Docs）](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference)
-[^4]: [Choose a model（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/guides/choose-a-model)
-[^5]: [Manage agent sessions in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/sessions/manage-sessions)。画像は、このページのもの（CC BY 3.0 US）
-[^6]: [Add context to chat（Visual Studio Code Docs）](https://code.visualstudio.com/docs/chat/copilot-chat-context)
-[^7]: [Plan work with agents in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/planning)
-[^8]: [Manage approvals and permissions（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/approvals)
-[^9]: [GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli)
-[^10]: [Configuring GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/configure-copilot-cli)
+[^4]: [Manage agent sessions in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/sessions/manage-sessions)。画像は、このページのもの（CC BY 3.0 US）
+[^5]: [Add context to chat（Visual Studio Code Docs）](https://code.visualstudio.com/docs/chat/copilot-chat-context)
+[^6]: [Plan work with agents in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/planning)
+[^7]: [Manage approvals and permissions（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/approvals)
+[^8]: [GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli)
+[^9]: [Configuring GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/configure-copilot-cli)

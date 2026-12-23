@@ -55,13 +55,12 @@ copilot-hands-on/
 
     Copilot CLI は、ターミナルから GitHub Copilot を使うツールである[^4]。
 
-    | 方法 | コマンド |
-    | --- | --- |
-    | WinGet（Windows） | `winget install GitHub.Copilot` |
-    | Homebrew（macOS、Linux） | `brew install --cask copilot-cli` |
-    | npm（Node.js 22 以上） | `npm install -g @github/copilot` |
+    1. 次のコマンドで、Copilot CLI をインストールする
 
-    1. 表のどれかのコマンドで、Copilot CLI をインストールする
+        ```text
+        winget install GitHub.Copilot
+        ```
+
     2. ターミナルで、展開した `copilot-hands-on` の中の `ring-buffer` フォルダに移動し、`copilot` を実行する
     3. フォルダのファイルを信頼するかどうかを尋ねられたら、「1. Yes」を選ぶ[^5]
 
