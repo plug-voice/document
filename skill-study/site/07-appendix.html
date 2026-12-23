@@ -1,0 +1,790 @@
+
+<!doctype html>
+<html lang="ja" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="06-advanced.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>付録 勉強会資料のスキル - スキル勉強会</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+JP:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans JP";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/extra.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          コンテンツにスキップ
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href="index.html" title="スキル勉強会" class="md-header__button md-logo" aria-label="スキル勉強会" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 8h-3V6c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v10h20V10c0-1.1-.9-2-2-2M9 6h6v2H9zm11 12H4v-3h2v1h2v-1h8v1h2v-1h2zm-2-5v-1h-2v1H8v-1H6v1H4v-3h16v3z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            スキル勉強会
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              付録 勉強会資料のスキル
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="ダークモードに切り替える"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="ダークモードに切り替える" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="ライトモードに切り替える"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="ライトモードに切り替える" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="ナビゲーション" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="スキル勉強会" class="md-nav__button md-logo" aria-label="スキル勉強会" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 8h-3V6c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v10h20V10c0-1.1-.9-2-2-2M9 6h6v2H9zm11 12H4v-3h2v1h2v-1h8v1h2v-1h2zm-2-5v-1h-2v1H8v-1H6v1H4v-3h16v3z"/></svg>
+
+    </a>
+    スキル勉強会
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概要
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="01-skill.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. スキルとは
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="02-mechanism.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. 仕組み
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="03-skill-md.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. SKILL.md の書き方
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="04-create.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. 作成と確認
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="05-share.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. 共有
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="06-advanced.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. 応用編
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    付録 勉強会資料のスキル
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="07-appendix.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    付録 勉強会資料のスキル
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        作成のスキル
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        レビューのスキル
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        更新のスキル
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        使い方
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        作成のスキル
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        レビューのスキル
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        更新のスキル
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        使い方
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">付録 勉強会資料のスキル</h1>
+<p>この資料を含む勉強会資料の作成手順と書き方を、作成のスキル <code>study-material</code>、レビューのスキル <code>study-material-review</code>、更新のスキル <code>study-material-update</code> にまとめた。</p>
+<p><picture>
+  <source media="(max-width: 600px)" srcset="img/study-material-tree-narrow.png 2x">
+  <img src="img/study-material-tree.png" alt="3つのスキルのフォルダツリー。study-material は、手順の SKILL.md、資料のフォルダを作成する scripts/new_material.py、構成と図の不備を探す scripts/check_structure.py、不自然な文と無駄な文を探す scripts/check_japanese.py、調査の進め方の references/research.md、資料の書き方の references/writing-rules.md、構成と図の型の references/structure-patterns.md、日本語の型の references/japanese-patterns.md、資料のひな形の assets/template/、手本の資料の assets/example/、調査エージェントのひな形の assets/researcher.agent.md。study-material-review は、手順の SKILL.md、リンクを検証する scripts/check_links.py、図と文章の比率を数える scripts/count_ratio.py、構成と図の不備を探す scripts/check_structure.py、不自然な文と無駄な文を探す scripts/check_japanese.py、レビューの観点の references/review-points.md、構成と図の型の references/structure-patterns.md、日本語の型の references/japanese-patterns.md。study-material-update は、手順の SKILL.md、出典と本文の行を一覧にする scripts/list_claims.py、調査の進め方の references/research.md">
+</picture></p>
+<h2 id="_2">作成のスキル</h2>
+<div class="highlight"><span class="filename">study-material/SKILL.md</span><pre><span></span><code>---
+name: study-material
+description: 技術勉強会の資料を、MkDocs の Web サイトとして作成する。勉強会の資料や、技術の説明資料の作成を依頼されたときに使う。
+<span class="gu">compatibility: Python 3 と mkdocs-material が必要</span>
+<span class="gu">---</span>
+
+<span class="gh"># 勉強会資料の作成</span>
+
+わかりやすく自然な日本語で書くことを、最優先にする。構成と図の不備、不自然な文、無駄な文は、読み返すだけでは見つからないので、手順 7〜9 で、スクリプトの出力と過去に指摘された型を使って確かめる。
+
+<span class="k">1.</span> 依頼者と、勉強会の目的、ゴール、読む人を擦り合わせる。依頼に書かれていない項目は質問し、次の形式で提示する。合意を得てから 2 に進む
+
+| 項目 | 内容 |
+| --- | --- |
+| 目的 | SVN を使ってきた開発者に、Git・GitHub での作業の流れを理解してもらう |
+| ゴール | 読んだ人が、ブランチの作成からマージまでを自分で操作できる |
+| 読む人 | 組み込み機器のソフトウェア開発者。SVN を使ってきた |
+
+<span class="k">2.</span> [<span class="nt">調査の進め方</span>](<span class="na">references/research.md</span>)に従い、題材を複数の調査エージェントで調査し、調査結果を <span class="sb">`research_notes/`</span> に保存する
+<span class="k">3.</span> 手本の資料 <span class="sb">`assets/example/markdown-study/`</span> の <span class="sb">`docs/`</span> を、1章から順に読む。章から章への話の進め方、節の書き方（伝えたいことの1文と図）、図の内容、操作の節の画面、日本語を、作成する資料の水準にする。題材と内容は写さない
+<span class="k">4.</span> [<span class="nt">資料の書き方</span>](<span class="na">references/writing-rules.md</span>)の「構成」に従って構成を決める。[構成と図の型](references/structure-patterns.md)の S1〜S4 と N の型に当たらないことを確かめてから、次の形式で提示する。承認を得てから 5 に進む
+
+| 章 | 伝えたいこと |
+| --- | --- |
+| 1. Git と GitHub | Git は履歴を管理するツールで、GitHub はそのリポジトリを共有するサービスである |
+| 2. SVN との違い | commit は手元への記録で、push して初めて共有される |
+
+<span class="k">5.</span> <span class="sb">`python scripts/new_material.py &lt;フォルダ名&gt; "&lt;資料の題名&gt;"`</span> を実行し、資料のフォルダを作成する
+<span class="k">6.</span> 章ごとに、`docs/01-git.md` のように章番号を付けた Markdown のファイルを作成し、`mkdocs.yml` の <span class="sb">`nav`</span> と <span class="sb">`docs/index.md`</span> の目次に追加する。[資料の書き方](references/writing-rules.md)と[日本語の型](references/japanese-patterns.md)に従い、節ごとに次の順で書く
+<span class="w">    </span><span class="k">1.</span> 出典を閉じ、勉強会で読む人に口頭で説明するつもりで、節で伝えたいことを1文で書く。出典の文を見ながら書かない
+<span class="w">    </span><span class="k">2.</span> その1文を示す図か表を置く。図は Mermaid か SVG で作成し、SVG の図は、手本の <span class="sb">`img-src/`</span> の SVG と同じ作りにする
+<span class="w">    </span><span class="k">3.</span> 図や表で示せないことだけを、文で足す
+<span class="w">    </span><span class="k">4.</span> 書いた事実を、出典の原文と照合する
+<span class="k">7.</span> 1章を書くたびに、`python scripts/check_structure.py &lt;フォルダ名&gt;` を実行する。章の骨組み（冒頭の文、節ごとの1文目、章末の結論）と、構成、図、正確さの候補が出力される
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>骨組みだけを続けて読み、[構成と図の型](references/structure-patterns.md)の S の型で確かめる。図は1枚ずつ、Z の型で確かめる
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>「直す」の候補は、0件になるまで直す。「確かめる」の候補は、同じ記号の型と比べ、1件ずつ、直すか残すかを決める
+<span class="k">8.</span> <span class="sb">`python scripts/check_japanese.py &lt;フォルダ名&gt;`</span> を実行する。本文、表のセル、図の語、画像の alt から、不自然な文と無駄な文の候補が出力される
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>「直す」の候補は、0件になるまで直す
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>「確かめる」の候補は、[日本語の型](references/japanese-patterns.md)の同じ記号の例と比べ、1件ずつ、直すか残すかを決める
+<span class="k">9.</span> <span class="sb">`python scripts/check_japanese.py &lt;フォルダ名&gt; --sentences`</span> を実行し、1文1行で出力された本文を、[日本語の型](references/japanese-patterns.md)の検出が「目」の型で1文ずつ確かめる。表のセル、図の語、画像の alt も同じ型で確かめる
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>主語と述語を抜き出し、つながらない文を直す
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>文ごとに、主張、理由、例、手順のどれであるかを言う。どれでもない文は消す
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>勉強会で声に出して言わない語と言い回しを、普段の言葉に直す
+<span class="k">10.</span> <span class="sb">`mkdocs build --strict -f &lt;フォルダ名&gt;/mkdocs.yml`</span> を実行し、警告がなくなるまで修正する
+<span class="k">11.</span> <span class="sb">`study-material-review`</span> スキルで資料をレビューし、手本と読み比べる。指摘がなくなるまで、修正とレビューを繰り返す
+<span class="k">12.</span> 依頼者の指摘を受けて直すときは、[資料の書き方](references/writing-rules.md)の「指摘を受けて直すとき」に従い、直した章で 7〜11 をやり直す
+</code></pre></div>
+<h2 id="_3">レビューのスキル</h2>
+<p>作成のスキルは、手順の最後でレビューのスキルを使う。レビューのスキルは資料を修正せず、指摘だけを報告する。</p>
+<div class="highlight"><span class="filename">study-material-review/SKILL.md</span><pre><span></span><code>---
+name: study-material-review
+description: MkDocs で作成した技術勉強会の資料をレビューし、指摘を表で報告する。勉強会の資料のレビューや、公開前の確認を依頼されたときに使う。
+<span class="gu">compatibility: Python 3 と mkdocs-material が必要</span>
+<span class="gu">---</span>
+
+<span class="gh"># 勉強会資料のレビュー</span>
+
+資料は修正せず、指摘だけを報告する。
+
+<span class="k">1.</span> <span class="sb">`mkdocs build --strict -f &lt;フォルダ名&gt;/mkdocs.yml`</span> を実行し、警告を指摘に加える
+<span class="k">2.</span> <span class="sb">`python scripts/check_links.py &lt;フォルダ名&gt;`</span> を実行し、資料のすべてのリンクを検証する。`NG` と <span class="sb">`REDIRECT`</span> のリンクを指摘に加える。`OK` のリンクも開き、リンクの文字がページの題名と合っているかどうかを確認する
+<span class="k">3.</span> <span class="sb">`python scripts/count_ratio.py &lt;フォルダ名&gt;`</span> を実行する。図1枚あたりの字数が約200字を大きく超える章を、指摘に加える
+<span class="k">4.</span> <span class="sb">`python scripts/check_structure.py &lt;フォルダ名&gt;`</span> を実行する。章の骨組み（冒頭の文、節ごとの1文目、章末の結論）と、構成、図、正確さの候補が出力される
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>骨組みだけを章の順に続けて読み、[構成と図の型](references/structure-patterns.md)の S の型に当たる箇所を指摘に加える
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>図を1枚ずつ見て、図で言いたいことを1文で言えない図と、Z の型に当たる図を指摘に加える
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>「直す」の候補は、すべて指摘に加える。「確かめる」の候補は、同じ記号の型と比べ、当てはまるものを指摘に加える
+<span class="k">5.</span> <span class="sb">`python scripts/check_japanese.py &lt;フォルダ名&gt;`</span> を実行する。本文、表のセル、図の語、画像の alt から、不自然な文と無駄な文の候補が出力される
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>「直す」の候補は、すべて指摘に加える
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>「確かめる」の候補は、[日本語の型](references/japanese-patterns.md)の同じ記号の例と比べ、当てはまるものを指摘に加える
+<span class="k">6.</span> <span class="sb">`python scripts/check_japanese.py &lt;フォルダ名&gt; --sentences`</span> を実行し、1文1行で出力された本文を、[日本語の型](references/japanese-patterns.md)の検出が「目」の型で1文ずつ確認する。表のセル、図の語、画像の alt も同じ型で確認する
+<span class="k">7.</span> 資料を先頭から読み、[レビューの観点](references/review-points.md)で1項目ずつ確認する
+<span class="k">8.</span> 指摘を、次の形式の表で出力する。行番号は、手順 4〜6 の出力にあるファイルごとの行番号を使う。指摘がないときは「指摘なし」と出力する
+
+| ファイル:行 | 観点 | 指摘 | 修正案 |
+| --- | --- | --- | --- |
+| 02-svn.md:12 | 日本語（C3） | 「AI が自分で修正する」が直訳調である | 「AI が自律的に修正する」と書く |
+| 02-svn.md:20 | 無駄（E1） | 「フォルダ構成の例を示す。」は前置きである | 消す |
+| 03-flow.md:1 | 構成（S10） | 章の冒頭で、3.1 で説明する「ブランチ」を使っている | 冒頭の文を、2章までに説明した語で書く |
+| 03-flow.md:8 | 無駄（E8） | 表の直前の文が、表と同じことを述べている | 表から読み取ってほしい結論の1文に置き換える |
+</code></pre></div>
+<h2 id="_4">更新のスキル</h2>
+<p>更新のスキルは、作成済みの資料の記述が今も成り立つかどうかを調査し、古くなった記述を修正する。</p>
+<div class="highlight"><span class="filename">study-material-update/SKILL.md</span><pre><span></span><code>---
+name: study-material-update
+description: 作成済みの技術勉強会の資料を、最新の情報に更新する。資料の内容が古くなっていないかどうかの確認や、最新情報への更新を依頼されたときに使う。
+<span class="gu">compatibility: Python 3 と mkdocs-material が必要</span>
+<span class="gu">---</span>
+
+<span class="gh"># 勉強会資料の更新</span>
+
+AI に関わる情報は鮮度が落ちやすい。出典のリンクが開けても、記述が古くなっていることがある。出典を差し替えるだけで終わらせず、記述そのものが今も成り立つかどうかを確認する。
+
+資料の目的、構成、章タイトルは変えない。
+
+<span class="k">1.</span> <span class="sb">`python scripts/list_claims.py &lt;フォルダ名&gt;`</span> を実行し、出典と、その出典を使っている本文の行を一覧にする
+<span class="k">2.</span> 一覧の行と、出典のない行から、時間とともに変わる記述を洗い出す。対象は、製品の機能、名称、操作、設定、数値、動向である
+<span class="k">3.</span> [<span class="nt">調査の進め方</span>](<span class="na">references/research.md</span>)に従い、洗い出した記述が今も成り立つかどうかを、複数の調査エージェントで調査する
+<span class="k">4.</span> 古くなった記述を、次の形式で提示する。承認を得てから 5 に進む。古くなった記述がないときは「更新なし」と報告して終える
+
+| ファイル:行 | 今の記述 | 最新の情報 | 出典（公表日） | 対応 |
+| --- | --- | --- | --- | --- |
+| 05-share.md:3 | スキルは、リポジトリに置いて共有する | プラグインにまとめ、マーケットプレースで配布する | About plugins（GitHub Docs、2026-11-20） | 書き換える |
+| 02-mechanism.md:40 | 脚注の URL が転送される | 転送先の URL と題名 | Agent Skills（VS Code Docs、2026-12-09） | 出典を直す |
+
+<span class="k">5.</span> 承認された箇所を修正する。出典の文を見ながら書かず、何をするものかを理解してから、読む人に口頭で説明するつもりで書く。章の追加や削除が必要なときは、修正せずに提案する
+<span class="k">6.</span> <span class="sb">`mkdocs build --strict -f &lt;フォルダ名&gt;/mkdocs.yml`</span> を実行し、警告がなくなるまで修正する
+<span class="k">7.</span> <span class="sb">`study-material-review`</span> スキルで、修正した章をレビューする。修正した章も、レビューのスキルの <span class="sb">`check_structure.py`</span>、<span class="sb">`check_japanese.py`</span>、1文ずつの確認の対象である。指摘がなくなるまで、修正とレビューを繰り返す
+</code></pre></div>
+<h2 id="_5">使い方</h2>
+<p>スキルのファイルは、<a href="https://github.com/plug-voice/document/tree/main/skill-study/skills">skill-study/skills</a> にある。3つのフォルダを 1.2 の置き場所にコピーし、依頼に <code>/study-material</code> を書いて指定する。</p>
+<div class="no-copy highlight"><span class="filename">依頼の例</span><pre><span></span><code>/study-material Git のブランチ運用の勉強会資料を作成して。
+読む人は、SVN を使ってきた開発者。
+</code></pre></div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  ページトップへ戻る
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="フッター" >
+        
+          
+          <a href="06-advanced.html" class="md-footer__link md-footer__link--prev" aria-label="前: 6. 応用編">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                前
+              </span>
+              <div class="md-ellipsis">
+                6. 応用編
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="javascripts/extra.js"></script>
+      
+    
+  </body>
+</html>

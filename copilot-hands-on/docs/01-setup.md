@@ -1,17 +1,16 @@
 # 1. 準備
 
-ハンズオンは、当日までに準備を済ませ、教材のフォルダを VS Code と Copilot CLI で開いた状態から始める。
+ハンズオンは、当日までに準備を済ませ、教材のフォルダを VS Code か Copilot CLI で開いた状態から始める。
 
 ## 1.1 準備物
 
-当日に準備を始めると演習の時間が足りなくなるので、次の4つは当日までに済ませておく。
+演習は、VS Code か Copilot CLI のどちらか一方で行う。当日に準備を始めると演習の時間が足りなくなるので、次の3つは当日までに済ませておく。
 
 | 準備物 | 当日までに済ませること |
 | --- | --- |
 | GitHub アカウント | GitHub Copilot Enterprise が割り当てられていることを確認する |
 | 教材 | copilot-hands-on.zip をダウンロードして展開する（1.2） |
-| VS Code | 最新版にし、GitHub Copilot にサインインする（1.3） |
-| Copilot CLI | インストールし、GitHub Copilot にサインインする（1.3） |
+| VS Code か Copilot CLI | 演習で使うほうを準備し、GitHub Copilot にサインインする（1.3） |
 
 ## 1.2 教材
 
@@ -34,7 +33,7 @@ copilot-hands-on/
 
 ## 1.3 インストールとサインイン
 
-VS Code と Copilot CLI のタブの手順を両方とも行い、GitHub Copilot にサインインして、回答が返ることを確認する。
+演習で使うほうのタブの手順で、GitHub Copilot にサインインし、回答が返ることを確認する。
 
 === "VS Code"
 
@@ -50,9 +49,11 @@ VS Code と Copilot CLI のタブの手順を両方とも行い、GitHub Copilot
 
     5. 入力欄に「こんにちは」と入力して送信し、回答が返ることを確認する
 
+    Session Target の「Copilot」は、VS Code で GitHub Copilot にサインインすれば選べる。Copilot CLI などを別にインストールする必要はない[^3]。
+
 === "Copilot CLI"
 
-    Copilot CLI は、ターミナルから GitHub Copilot を使うツールで、VS Code とは別にインストールする[^3]。
+    Copilot CLI は、ターミナルから GitHub Copilot を使うツールである[^4]。
 
     | 方法 | コマンド |
     | --- | --- |
@@ -61,26 +62,27 @@ VS Code と Copilot CLI のタブの手順を両方とも行い、GitHub Copilot
     | npm（Node.js 22 以上） | `npm install -g @github/copilot` |
 
     1. 表のどれかのコマンドで、Copilot CLI をインストールする
-    2. VS Code のタブの手順2で `ring-buffer` を開いたウィンドウで、「Terminal」>「New Terminal」を選んでターミナルを開き、`copilot` を実行する
-    3. フォルダのファイルを信頼するかどうかを尋ねられたら、「1. Yes」を選ぶ[^4]
+    2. ターミナルで、展開した `copilot-hands-on` の中の `ring-buffer` フォルダに移動し、`copilot` を実行する
+    3. フォルダのファイルを信頼するかどうかを尋ねられたら、「1. Yes」を選ぶ[^5]
 
         ![Copilot CLI の Confirm folder trust の画面。Do you trust the files in this folder? の下に、1. Yes、2. Yes, and remember this folder for future sessions、3. No (Esc) が表示されている](img/cli-trust.png)
 
-    4. `/login` を入力し、画面の指示に従って GitHub アカウントでサインインする。質問や依頼は、画面の下にある `❯` の後に入力する[^4]
+    4. `/login` を入力し、画面の指示に従って GitHub アカウントでサインインする。質問や依頼は、画面の下にある `❯` の後に入力する[^5]
 
         ![Copilot CLI を起動した画面。Please use /login to sign in to use Copilot と表示され、画面の下に入力欄と Interactive、Manual Approval の表示がある](img/cli-start.png)
 
     5. 「こんにちは」と送信し、回答が返ることを確認する
 
-    サインインできても Copilot CLI が使えないときは、組織の設定で Copilot CLI が無効になっていないかを、管理者に確認する[^3]。
+    サインインできても Copilot CLI が使えないときは、組織の設定で Copilot CLI が無効になっていないかを、管理者に確認する[^4]。
 
 <div class="key-message" markdown>
 
-当日までに、教材を展開し、**VS Code** と **Copilot CLI** で GitHub Copilot にサインインして、回答が返ることを確認しておく。
+当日までに、教材を展開し、**VS Code** か **Copilot CLI** で GitHub Copilot にサインインして、回答が返ることを確認しておく。
 
 </div>
 
 [^1]: [Quickstart: Complete your first task with an agent（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/quickstart)。入力欄の画像は、このページのもの（CC BY 3.0 US）
 [^2]: [Set up GitHub Copilot in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/setup/copilot)
-[^3]: [Installing GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli)
-[^4]: [GitHub Copilot CLI の使い方を始める（GitHub Docs）](https://docs.github.com/ja/copilot/get-started/cli-quickstart)
+[^3]: [Choose an agent harness（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/agent-harnesses)。Copilot の要件として、Copilot の設定ガイドに従うことと、VS Code のチャットと同じ GitHub の認証を使うことを挙げている
+[^4]: [Installing GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli)
+[^5]: [GitHub Copilot CLI の使い方を始める（GitHub Docs）](https://docs.github.com/ja/copilot/get-started/cli-quickstart)
