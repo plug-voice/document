@@ -10,7 +10,7 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
 
 === "VS Code"
 
-    1. 入力欄のモデルのピッカーで、Auto を選ぶ[^2]
+    1. 入力欄のモデルのピッカーで、Claude Haiku 5.5 などの軽量なモデルを選ぶ[^2]
 
         ![VS Code のモデルのピッカー。一覧に Copilot Fusion、Claude Haiku 5.5、Claude Opus 5.5、GPT-6.1 Sol などのモデルが表示されている](img/vscode-model.png){ width="420" }
 
@@ -20,11 +20,12 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
         このプロジェクトの構成と、リングバッファの動作を説明して。
         ```
 
-    3. 「New Chat」（+）で新しい会話を始め、ピッカーで一覧から別のモデルを選んで、同じ質問を送信する
+    3. 「New Chat」（+）で新しい会話を始め、ピッカーで Claude Opus 5.5 などの上位のモデルを選んで、同じ質問を送信する
+    4. ピッカーで Copilot Fusion を選ぶ。Copilot Fusion がなく Auto が表示されているときは、Auto を選ぶ
 
 === "Copilot CLI"
 
-    1. `/model` を入力して ++enter++ を押し、一覧から Auto を選ぶ[^3]
+    1. `/model` を入力して ++enter++ を押し、一覧から Claude Haiku 5.5 などの軽量なモデルを選ぶ[^3]
 
         ![Copilot CLI の入力欄に「/model」と入力し、候補の先頭に /model と、その説明 Select the AI model for this session が表示されている](img/cli-model.png)
 
@@ -34,7 +35,8 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
         このプロジェクトの構成と、リングバッファの動作を説明して。
         ```
 
-    3. `/new` で新しい会話を始め、`/model` で一覧から別のモデルを選んで、同じ質問を送信する
+    3. `/new` で新しい会話を始め、`/model` で Claude Opus 5.5 などの上位のモデルを選んで、同じ質問を送信する
+    4. `/model` で Auto を選ぶ
 
 !!! success "確認すること"
 
@@ -53,9 +55,9 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
 
 === "VS Code"
 
-    1. 2.1 の会話のまま、入力欄の右にあるコンテキストウィンドウの表示にカーソルを合わせ、使った量を見る[^5]
+    1. 2.1 の会話のまま、入力欄の右にある使用量の表示にカーソルを合わせ、使った量を見る[^5]
 
-        ![VS Code で、入力欄の右にあるコンテキストウィンドウの表示にカーソルを合わせた画面。Context Window に 81.8K / 1M tokens と、使った割合の 8% が表示されている](img/vscode-context.png){ width="480" }
+        ![VS Code で、入力欄の右にある使用量の表示にカーソルを合わせた画面。Context Window に 81.8K / 1M tokens と、使った割合の 8% が表示されている](img/vscode-context.png){ width="480" }
 
     2. 同じ会話で次の質問を送信し、もう一度、使った量を見る
 
@@ -63,7 +65,7 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
         rb_get() の動作を説明して。
         ```
 
-    3. モデルのピッカーで、モデルの名前の横にある「>」を選び、Context Size で選べるサイズを見る。サイズは変えない[^2]
+    3. モデルのピッカーで、GPT-6.1 Sol など、長いコンテキストに対応したモデルの名前の横にある「>」を選び、Context Size で選べるサイズを見る。サイズは変えない[^2]
 
         ![VS Code のモデルの設定。GPT-6.1 Sol の Effort Level に Low から Max、Context Size に 272K と 1M が表示されている](img/vscode-model-config.png){ width="380" }
 
@@ -76,7 +78,7 @@ GitHub Copilot に依頼する前に、どのモデルに、どの情報を渡�
         rb_get() の動作を説明して。
         ```
 
-    3. `/model` の一覧でモデルを選んで ++tab++ を押し、Context の列が、通常と長いコンテキストで切り替わることを確認する。サイズは変えずに ++esc++ で閉じる[^3]
+    3. `/model` の一覧で、GPT-6.1 Sol など、長いコンテキストに対応したモデルにカーソルを合わせて ++tab++ を押す。Context の列が、通常と長いコンテキストで切り替わることを確認し、サイズは変えずに ++esc++ で閉じる[^3]
 
 !!! success "確認すること"
 
@@ -140,7 +142,7 @@ GitHub Copilot には、質問、計画、自律の3つのモードがある。V
         変更するのは ring_buffer.h、ring_buffer.c、docs/spec.md の3つにする。
         ```
 
-    3. 計画が表示されたら、実装はせずに、Agent mode を Interactive に戻す
+    3. 計画が表示されたら、実装はせずに、Review Plan のカードで「Reject」を選び、Agent mode を Interactive に戻す
 
 === "Copilot CLI"
 
@@ -155,7 +157,7 @@ GitHub Copilot には、質問、計画、自律の3つのモードがある。V
         変更するのは ring_buffer.h、ring_buffer.c、docs/spec.md の3つにする。
         ```
 
-    3. 計画が表示されたら、実装はせずに、表示が Interactive になるまで ++shift+tab++ を押す
+    3. 計画が表示され、承認を求められたら、承認せずに ++esc++ で閉じ、表示が Interactive になるまで ++shift+tab++ を押す
 
 !!! success "確認すること"
 
@@ -174,12 +176,7 @@ GitHub Copilot がファイルの編集やコマンドの実行の前に、人�
     | Assisted permissions | AI が安全と判断した操作は、自動で承認される |
     | Allow all | すべての操作が、自動で承認される |
 
-    Manual permissions では、コマンドの実行の前に承認を求められる[^9]。
-
-    <picture>
-      <source media="(max-width: 600px)" srcset="img/approval-vscode-narrow.png 2x">
-      <img src="img/approval-vscode.png" alt="VS Code で承認を求められる操作と選択肢。コマンドを実行する前に承認を求め、Allow Once を選ぶとこの1回だけ実行し、Skip を選ぶと実行しない">
-    </picture>
+    Manual permissions では、承認されていないコマンドは、実行の前に承認を求められる[^8]。
 
     1. 入力欄のピッカーの Permissions が Manual permissions になっていることを確認する。違うときは、Manual permissions を選ぶ[^8]
 
@@ -201,14 +198,9 @@ GitHub Copilot がファイルの編集やコマンドの実行の前に、人�
     | Assisted Permissions | AI が安全と判断した操作は、自動で承認される |
     | Allow All | すべての操作が、自動で承認される |
 
-    Manual Approval では、ファイルの編集とコマンドの実行の前に承認を求められる[^10]。
+    Manual Approval では、ファイルの編集とコマンドの実行の前に承認を求められる[^9]。
 
-    <picture>
-      <source media="(max-width: 600px)" srcset="img/approval-cli-narrow.png 2x">
-      <img src="img/approval-cli.png" alt="Copilot CLI で承認を求められる操作と選択肢。ファイルを編集する前とコマンドを実行する前に承認を求め、Yes を選ぶとこの1回だけ許可し、No を選ぶと別の方法を伝える">
-    </picture>
-
-    1. 画面の下の表示が Manual Approval になっていることを確認する。違うときは、`/permissions` で Manual Approval を選ぶ[^11]
+    1. 画面の下の表示が Manual Approval になっていることを確認する。違うときは、`/permissions` で Manual Approval を選ぶ[^10]
 
         ![Copilot CLI の Select Permission Mode の画面。1. Manual Approval、2. Assisted Permissions、3. Allow All と、それぞれの説明が表示されている](img/cli-permissions.png)
 
@@ -239,6 +231,5 @@ GitHub Copilot がファイルの編集やコマンドの実行の前に、人�
 [^6]: [Add context to chat（Visual Studio Code Docs）](https://code.visualstudio.com/docs/chat/copilot-chat-context)
 [^7]: [Plan work with agents in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/planning)
 [^8]: [Manage approvals and permissions（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/run/approvals)
-[^9]: [Quickstart: Complete your first task with an agent（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/quickstart)
-[^10]: [GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli)
-[^11]: [Configuring GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/configure-copilot-cli)
+[^9]: [GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli)
+[^10]: [Configuring GitHub Copilot CLI（GitHub Docs）](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/configure-copilot-cli)

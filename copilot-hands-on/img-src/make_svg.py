@@ -282,29 +282,6 @@ def modes(n):
 
 
 # ================================================================ 3章 コード実装
-def approval(n):
-    # 承認を求められる操作と選択肢。2.5 のタブごとに1枚。VS Code はコマンドの実行、Copilot CLI はファイルの編集とコマンドの実行
-    rows = [("approval-vscode", ["コマンドを", "実行する前"], ("Allow Once", "この1回だけ実行する"), ("Skip", "実行しない")),
-            ("approval-cli", ["ファイルを編集する前、", "コマンドを実行する前"], ("Yes", "この1回だけ許可する"), ("No", "別の方法を伝える"))]
-    for name, when, ok, ng in rows:
-        if not n:
-            s = new(name, n, (720, 122), None)
-            s.text(506, 14, "人が内容を読み、選ぶ", 13, True, MUTED)
-            s.box(8, 30, 704, 84, "outline", rx=10)
-            s.label(20, 44, 240, 56, when, "ai", 13.5, bold=False)
-            s.arrow(264, 72, 296, 72, TEAL)
-            s.label(300, 44, 200, 56, ok[0], "aiwhite", 14.5, sub=ok[1], subsize=12)
-            s.label(508, 44, 196, 56, ng[0], "outline", 14.5, color=INK, sub=ng[1], subsize=12)
-        else:
-            s = new(name, n, None, (400, 148))
-            s.box(8, 8, 384, 132, "outline", rx=10)
-            s.label(20, 20, 360, 40, "".join(when), "ai", 12.5, bold=False)
-            s.arrow(200, 62, 200, 76, TEAL)
-            s.label(20, 78, 176, 50, ok[0], "aiwhite", 14, sub=ok[1], subsize=11.5)
-            s.label(204, 78, 176, 50, ng[0], "outline", 14, color=INK, sub=ng[1], subsize=11.5)
-        done(s)
-
-
 def keep_undo(n):
     # 変更されたファイルを開くと差分が表示され、Keep で残すか、Undo で戻すかを選ぶ
     before = ["bool rb_get(ring_buffer_t *rb, uint8_t *data)", "{"]
@@ -344,7 +321,7 @@ def keep_undo(n):
 
 
 def checkpoint(n):
-    # Restore Checkpoint と /undo は、選んだ依頼より前の状態に、会話とファイルを戻す
+    # 取り消すと、選んだ依頼より前の状態に、会話とファイルが戻る
     def chip(s, x, y, w, h, t, kind, size=13):
         if kind == "gone":
             s.label(x, y, w, h, t, "outline", size, bold=False, color=LIGHT, dash=True)
@@ -365,7 +342,7 @@ def checkpoint(n):
             chip(s, 452, y + 14, 122, 44, "依頼1の変更", "file", 12.5)
             chip(s, 582, y + 14, 122, 44, "依頼2の変更", "gone" if gone else "file", 12.5)
         s.arrow(368, 104, 368, 126, NAVY)
-        s.text(380, 115, "依頼2 の前に戻す（Restore Checkpoint、/undo）", 12.5, True, NAVY, "start")
+        s.text(380, 115, "依頼2 の前に戻す", 12.5, True, NAVY, "start")
     else:
         s = new("checkpoint", n, None, (400, 268))
         for i, (name, gone) in enumerate([("戻す前", False), ("戻した後", True)]):
@@ -379,7 +356,7 @@ def checkpoint(n):
             chip(s, 204, y + 58, 88, 40, "依頼1の変更", "file", 11.5)
             chip(s, 298, y + 58, 88, 40, "依頼2の変更", "gone" if gone else "file", 11.5)
         s.arrow(60, 122, 60, 144, NAVY)
-        s.text(72, 134, "依頼2 の前に戻す（Restore Checkpoint、/undo）", 11.5, True, NAVY, "start")
+        s.text(72, 134, "依頼2 の前に戻す", 11.5, True, NAVY, "start")
     done(s)
 
 
@@ -563,7 +540,7 @@ def rb_full(n):
     done(s)
 
 
-FIGS = [context_size, modes, approval, keep_undo, checkpoint, prompt_compare, review_flow, agents_md, instructions_skill, skill_output, rb_full]
+FIGS = [context_size, modes, keep_undo, checkpoint, prompt_compare, review_flow, agents_md, instructions_skill, skill_output, rb_full]
 
 if __name__ == "__main__":
     import sys
