@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="260" fill="#ffffff"/>
+  <text x="10" y="18.9" text-anchor="start" font-size="14" font-weight="700" fill="#0b5f5b">スクリプトにする</text>
+  <rect x="10" y="28" width="340" height="58" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="180.0" y="52.2" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">解析を実行する</text>
+  <text x="180.0" y="71.8" text-anchor="middle" font-size="12.5" fill="#4a5766">条件は決まっている</text>
+  <rect x="10" y="94" width="340" height="58" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="180.0" y="118.2" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">計画と指摘を照らし合わせる</text>
+  <text x="180.0" y="137.8" text-anchor="middle" font-size="12.5" fill="#4a5766">抜けの有無は1つに決まる</text>
+  <text x="370" y="18.9" text-anchor="start" font-size="14" font-weight="700" fill="#1c2733">AI に任せる</text>
+  <rect x="370" y="28" width="340" height="58" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="540.0" y="52.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">修正するか、逸脱にするかを決める</text>
+  <text x="540.0" y="71.8" text-anchor="middle" font-size="12.5" fill="#4a5766">コードとヘッダーの関係を読む</text>
+  <rect x="370" y="94" width="340" height="58" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="540.0" y="118.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">コードを修正する</text>
+  <text x="540.0" y="137.8" text-anchor="middle" font-size="12.5" fill="#4a5766">直し方はいくつもある</text>
+  <line x1="10" y1="170" x2="710" y2="170" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="10" y="194.6" text-anchor="start" font-size="13" font-weight="700" fill="#4a5766">コンテキストに入るもの</text>
+  <rect x="10" y="204" width="190" height="48" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="105.0" y="223.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a5766">analyze.py のコード</text>
+  <text x="105.0" y="242.3" text-anchor="middle" font-size="12" fill="#4a5766">実行するだけなら入らない</text>
+  <line x1="204" y1="228" x2="252" y2="228" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="228" y="218.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">実行</text>
+  <rect x="256" y="204" width="204" height="48" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="358.0" y="222.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">出力（指摘の一覧）</text>
+  <text x="358.0" y="242.7" text-anchor="middle" font-size="13" fill="#4a5766">入る</text>
+  <line x1="464" y1="228" x2="512" y2="228" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="516" y="204" width="194" height="48" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="613.0" y="233.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">AI</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 268" width="720" height="268" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="268" fill="#ffffff"/>
+  <rect x="10" y="28" width="420" height="230" rx="10" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="10" y="18.6" text-anchor="start" font-size="13" font-weight="700" fill="#4a5766">1つのセッション</text>
+  <text x="26" y="52.5" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">① スキルなしで作業し、間違いをその場で直してもらう</text>
+  <rect x="26" y="62" width="388" height="44" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="220.0" y="88.5" text-anchor="middle" font-size="13" fill="#1c2733">ログは、検査装置の都合で16バイト以内にして。</text>
+  <rect x="26" y="112" width="388" height="44" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="220.0" y="138.6" text-anchor="middle" font-size="13" fill="#1c2733">ヘッダーは、ほかの製品も使うので変えないで。</text>
+  <text x="26" y="188.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">② 作業が終わったら、スキルの作成を依頼する</text>
+  <rect x="26" y="198" width="388" height="48" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="220.0" y="226.6" text-anchor="middle" font-size="13" fill="#1c2733">この作業で伝えた決まりをもとに、スキルを作成して。</text>
+  <line x1="434" y1="222" x2="482" y2="222" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="486" y="176" width="224" height="82" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="598.0" y="212.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">SKILL.md</text>
+  <text x="598.0" y="233.3" text-anchor="middle" font-size="13" fill="#4a5766">伝えた決まりが書かれる</text>
+  <line x1="598" y1="172" x2="598" y2="126" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="486" y="48" width="224" height="74" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="598.0" y="79.9" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">③ 人が確認する</text>
+  <text x="598.0" y="100.0" text-anchor="middle" font-size="13" fill="#dbe4ee">不要な説明を消す</text>
+</svg>

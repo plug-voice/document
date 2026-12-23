@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="720" height="232" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="232" fill="#ffffff"/>
+  <rect x="10" y="28" width="320" height="194" rx="10" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="10" y="18.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">スキルを直すセッション</text>
+  <rect x="24" y="42" width="292" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="170.0" y="71.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">SKILL.md とスクリプトを直す</text>
+  <line x1="170" y1="118" x2="170" y2="95" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="24" y="122" width="292" height="88" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="170.0" y="152.4" text-anchor="middle" font-size="13" fill="#1c2733">1ファイルだけの依頼で、計画の検証が</text>
+  <text x="170.0" y="170.6" text-anchor="middle" font-size="13" fill="#1c2733">ほかのファイルの指摘もエラーにした。</text>
+  <text x="170.0" y="188.8" text-anchor="middle" font-size="13" fill="#1c2733">対象のファイルを指定できるようにして。</text>
+  <rect x="390" y="28" width="320" height="194" rx="10" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="390" y="18.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#14304d">試すセッション（毎回、新しく始める）</text>
+  <rect x="404" y="42" width="292" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="550.0" y="74.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">スキルを使って作業する</text>
+  <line x1="550" y1="102" x2="550" y2="122" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="404" y="126" width="292" height="84" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="550.0" y="154.5" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">AI の動きを確認する</text>
+  <text x="550.0" y="174.1" text-anchor="middle" font-size="12.5" fill="#dbe4ee">計画の検証に合格しないまま、</text>
+  <text x="550.0" y="191.6" text-anchor="middle" font-size="12.5" fill="#dbe4ee">コードを変更していた</text>
+  <line x1="334" y1="70" x2="386" y2="70" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="400" y1="168" x2="322" y2="168" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+</svg>

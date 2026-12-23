@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 370" width="400" height="370" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="370" fill="#ffffff"/>
+  <rect x="50" y="6" width="300" height="36" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200.0" y="28.6" text-anchor="middle" font-size="13" fill="#1c2733">cppcheck の警告を消して。</text>
+  <line x1="200" y1="46" x2="200" y2="66" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="10" y="70" width="380" height="106" rx="6" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200" y="95.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">fix-static-analysis</text>
+  <rect x="22" y="106" width="356" height="60" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="129.6" text-anchor="middle" font-size="13" fill="#1c2733">静的解析の指摘を修正する。</text>
+  <text x="200" y="151.6" text-anchor="middle" font-size="13" fill="#1c2733">修正しない指摘は逸脱として記録する。</text>
+  <rect x="50" y="190" width="300" height="36" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200.0" y="212.6" text-anchor="middle" font-size="13" fill="#1c2733">battery.c をレビューして。</text>
+  <line x1="200" y1="230" x2="200" y2="250" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="10" y="254" width="380" height="106" rx="6" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="279.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">code-review</text>
+  <rect x="22" y="290" width="356" height="60" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200" y="313.6" text-anchor="middle" font-size="13" fill="#1c2733">C のコードをレビューし、</text>
+  <text x="200" y="335.6" text-anchor="middle" font-size="13" fill="#1c2733">指摘を表で報告する。</text>
+</svg>

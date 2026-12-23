@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 322" width="400" height="322" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="322" fill="#ffffff"/>
+  <rect x="10" y="10" width="380" height="42" rx="14" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="200.0" y="35.5" text-anchor="middle" font-size="13" fill="#1c2733">battery_log.c の指摘を直して。</text>
+  <line x1="200" y1="56" x2="200" y2="74" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <rect x="10" y="78" width="380" height="40" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="103.2" text-anchor="middle" font-size="15" font-weight="700" fill="#0b5f5b">SKILL.md</text>
+  <path d="M 24 120 V 150 H 44" fill="none" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M 24 120 V 282 H 44" fill="none" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="48" y="128" width="342" height="54" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="219.0" y="149.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">battery-log.md</text>
+  <text x="219.0" y="170.0" text-anchor="middle" font-size="13" fill="#4a5766">battery_log.c の制約</text>
+  <rect x="48" y="192" width="342" height="54" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="219.0" y="213.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4a5766">battery-adc.md</text>
+  <text x="219.0" y="234.0" text-anchor="middle" font-size="13" fill="#4a5766">battery.c の制約。読み込まない</text>
+  <rect x="48" y="256" width="342" height="54" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="219.0" y="277.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">deviation.md</text>
+  <text x="219.0" y="298.0" text-anchor="middle" font-size="13" fill="#4a5766">逸脱の記録の手順</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 296" width="720" height="296" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="296" fill="#ffffff"/>
+  <text x="10" y="18.6" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">細かく指示する</text>
+  <text x="710" y="18.6" text-anchor="end" font-size="13" font-weight="700" fill="#4a5766">AI に任せる</text>
+  <line x1="118" y1="14" x2="628" y2="14" stroke="#4a5766" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <rect x="10" y="34" width="224" height="40" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="122.0" y="59.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">解析の実行</text>
+  <text x="122" y="96.5" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">条件が1つ違うと失敗する</text>
+  <text x="122" y="116.2" text-anchor="middle" font-size="12" fill="#4a5766">指摘の一覧が変わってしまう</text>
+  <path d="M117 127 L127 127 L122 137 Z" fill="#4a5766"/>
+  <rect x="10" y="144" width="224" height="142" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="122" y="172.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">コマンドを固定する</text>
+  <text x="24" y="198.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#4a5766">書き方の例</text>
+  <rect x="20" y="206" width="204" height="68" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="122" y="235.5" text-anchor="middle" font-size="12" fill="#1c2733">python scripts/analyze.py</text>
+  <text x="122" y="252.9" text-anchor="middle" font-size="12" fill="#1c2733">を実行する</text>
+  <rect x="248" y="34" width="224" height="40" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="360.0" y="59.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">逸脱の記録</text>
+  <text x="360" y="96.5" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">形式がそろえばよい</text>
+  <text x="360" y="116.2" text-anchor="middle" font-size="12" fill="#4a5766">理由は、指摘ごとに違う</text>
+  <path d="M355 127 L365 127 L360 137 Z" fill="#4a5766"/>
+  <rect x="248" y="144" width="224" height="142" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="360" y="172.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">例を示す</text>
+  <text x="262" y="198.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#4a5766">書き方の例</text>
+  <rect x="258" y="206" width="204" height="68" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="360" y="235.5" text-anchor="middle" font-size="12" fill="#1c2733">| D-001 | … | 変数は関数の</text>
+  <text x="360" y="252.9" text-anchor="middle" font-size="12" fill="#1c2733">先頭で宣言する決まりのため | … |</text>
+  <rect x="486" y="34" width="224" height="40" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="598.0" y="59.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">コードの修正</text>
+  <text x="598" y="96.5" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">直し方はいくつもある</text>
+  <text x="598" y="116.2" text-anchor="middle" font-size="12" fill="#4a5766">コードを読んで選ぶ</text>
+  <path d="M593 127 L603 127 L598 137 Z" fill="#4a5766"/>
+  <rect x="486" y="144" width="224" height="142" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="598" y="172.9" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f5b">守る条件だけを書く</text>
+  <text x="500" y="198.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#4a5766">書き方の例</text>
+  <rect x="496" y="206" width="204" height="68" rx="5" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="598" y="244.2" text-anchor="middle" font-size="12" fill="#1c2733">ログの1行は、16バイト以内にする</text>
+</svg>
