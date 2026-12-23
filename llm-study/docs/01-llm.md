@@ -51,9 +51,20 @@ LLM は、開発元の企業がリリース前に行う学習で、大量のテ�
   <img src="img/history.png" alt="1回目のリクエストではプロンプト1を、2回目ではプロンプト1、回答1、プロンプト2を、3回目ではプロンプト1、回答1、プロンプト2、回答2、プロンプト3を、LLM に送る。リクエストのたびに、それまでのプロンプトと回答をまとめて送り直す">
 </picture>
 
+## 1.6 マルチモーダル LLM
+
+テキストに加えて、画像などの別の種類のデータも入力にできる LLM を、マルチモーダル LLM と呼ぶ[^10]。Anthropic と OpenAI の現行のモデルはマルチモーダル LLM なので、AI ツールに画面のスクリーンショットや仕様書の図を渡して質問できる[^11]。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/multimodal-narrow.png 2x">
+  <img src="img/multimodal.png" alt="マルチモーダル LLM への入力。ユーザーが、テキスト「この図の受信フィルタの動作を説明して」と仕様書の図の画像を渡す。テキストはテキストのトークンに、画像は小さな領域に分けて画像のトークンに変換され、どちらもマルチモーダル LLM に入力される。出力はテキストである">
+</picture>
+
+画像は小さな領域に分けてトークンに変換されるので、画像の分も、料金（2章）と入力できる量の上限（3章）に数えられる[^12]。
+
 <div class="key-message" markdown>
 
-LLM は、リリース前の学習でパラメータに蓄えた**知識**と、渡された**入力**から、続きをトークン単位で生成する。会話の履歴も、社内の情報も、入力として渡さなければ使えない。
+LLM は、リリース前の学習でパラメータに蓄えた**知識**と、渡された**入力**から、続きをトークン単位で生成する。入力にはテキストに加えて**画像**も渡せるが、会話の履歴も社内の情報も、渡さなければ使えない。
 
 </div>
 
@@ -66,3 +77,6 @@ LLM は、リリース前の学習でパラメータに蓄えた**知識**と、
 [^7]: [Model IDs and versioning（Claude Platform Docs）](https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions)。Anthropic は、リリースしたモデルの重み（パラメータ）を更新せず、更新したモデルは新しいモデル ID でリリースする、としている ／ [Machine Learning Glossary の「inference」（Google for Developers）](https://developers.google.com/machine-learning/glossary#inference)
 [^8]: モデルごとの学習の時点は、[Models overview（Claude Platform Docs）](https://platform.claude.com/docs/en/models/overview)の「Training data cutoff」と、[Models（OpenAI API）](https://developers.openai.com/api/docs/models)の「Knowledge cutoff」に書かれている
 [^9]: [Using the Messages API（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) ／ [Conversation state（OpenAI API）](https://developers.openai.com/api/docs/guides/conversation-state)
+[^10]: [Machine Learning Glossary の「multimodal model」（Google for Developers）](https://developers.google.com/machine-learning/glossary#multimodal-model)、[同「modality」](https://developers.google.com/machine-learning/glossary#modality)。モダリティは、テキスト、画像、音声などのデータの種類のこと
+[^11]: [Models overview（Claude Platform Docs）](https://platform.claude.com/docs/en/models/overview) ／ [Models（OpenAI API）](https://developers.openai.com/api/docs/models)。どちらも、現行のモデルはテキストと画像の入力、テキストの出力に対応する、としている ／ [Add context to chat（Visual Studio Code Docs）](https://code.visualstudio.com/docs/chat/copilot-chat-context)の「Vision」
+[^12]: [Vision（Claude Platform Docs）](https://platform.claude.com/docs/en/build-with-claude/vision)の「Resolution and token cost」。画像を 28×28 ピクセルの領域に分け、1つの領域を1トークンとして数える ／ [Images and vision（OpenAI API）](https://developers.openai.com/api/docs/guides/images-vision)
