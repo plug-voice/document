@@ -1,44 +1,45 @@
 # 1. AI 駆動開発実践ガイドブック
 
-政府は、作業の多くを AI に任せる開発を AI 駆動開発と定義し、その基本方針を示している。
+デジタル庁は、AI を使った開発の考え方を、ガイドブックにまとめている。
 
 ## 1.1 ガイドブック
 
-「AI 駆動開発実践ガイドブック」は、デジタル庁が2026年12月に公開した文書で、政府職員がソフトウェア開発に AI を活用するための考え方と参考例をまとめている[^1]。守ることを求める基準ではなく、参考にするための文書である[^2]。
+「AI 駆動開発実践ガイドブック」は、デジタル庁が2026年12月に公開した文書である。政府の職員がソフトウェア開発で AI を使うときの、考え方と例が書かれている[^1]。
 
-<picture>
-  <source media="(max-width: 600px)" srcset="img/guidebook-map-narrow.png 2x">
-  <img src="img/guidebook-map.png" alt="ガイドブックの構成とこの資料の章の対応。ガイドブックの1章「考え方とルール」のうち、1.1 はじめには、この資料の1章。1.2 目的と基本原則は、1章と2章。1.4 責任体制とガバナンスは、2章。1.6 セキュリティ・品質・倫理の考え方は、4章、5章、6章。1.7 開発工程と AI 活用の考え方は、2章、3章、4章。ガイドブックの2章「実践のための参考例とチェックリスト」のうち、2.1 AI エージェント設定ファイルの考え方は、7章。2.2 工程別 AI 活用とプロンプト例は、5章。2.3 セキュリティ・CI/CD の設定の考え方は、5章と7章。2.4 チェックリストは、3章と6章。1.3 利用できる AI ツールと入力する情報、1.5 成果物管理、1.8 ツールの選定・調達の考え方は、この資料では扱わない">
-</picture>
+必ず守る規則ではなく、参考にするための文書である[^2]。
 
 ## 1.2 AI 駆動開発
 
-AI コーディングエージェントは、開発者の指示を受けて作業の手順を計画し、ファイルの読み書きやコマンドの実行を自律的に行う[^3]。ガイドブックは、作業の多くを AI コーディングエージェントなどの AI に任せ、人がその成果を確認して判断しながら進める開発を、AI 駆動開発と定義している[^4]。
+AI 駆動開発とは、作業の多くを AI に任せ、人が結果を確認しながら進める開発である[^3]。
 
-<picture>
-  <source media="(max-width: 600px)" srcset="img/definition-narrow.png 2x">
-  <img src="img/definition.png" alt="コード補完やチャットを部分的に使うだけの開発では、人が作業を実行し、AI は補完や質問への回答で補助する。ガイドブックは、これを AI 駆動開発の中心ではないとしている。AI 駆動開発では、AI コーディングエージェントが作業の多くを実行し、人はその成果を確認して、採用、修正、却下を判断する">
-</picture>
+<div class="fit-narrow" markdown>
 
-## 1.3 4つの基本方針
-
-ガイドブックの基本方針は、安全第一、人間中心、品質志向、継続改善の4つである[^5]。
-
-| 方針 | 内容 |
-| --- | --- |
-| 安全第一 | セキュリティとプライバシーの確保、法令の遵守を最優先にする |
-| 人間中心 | 作業は AI が担い、検証の結果と重要な事項は人が確認する。最終判断と責任は、常に人が負う |
-| 品質志向 | AI を活用しても、求められる品質を維持する |
-| 継続改善 | 知見と事例を組織で蓄積して共有し、改善を続ける |
-
-<div class="key-message" markdown>
-
-ガイドブックは、作業の多くを AI に任せ、人が成果を**確認して判断**する開発を AI 駆動開発と定義し、**安全第一、人間中心、品質志向、継続改善**を基本方針としている。
+| | 補完やチャットを使う開発 | AI 駆動開発 |
+| --- | --- | --- |
+| 作業の主体 | 人 | AI |
+| AI の役割 | 人の作業を手伝う | 調査、実装、テストを行う |
+| 人の役割 | コードを書く | AI の作業の結果を確認する |
 
 </div>
 
-[^1]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf)。2026年12月17日に、初版が公開された
-[^2]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.1.2「本書の位置付け」
-[^3]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.1.1「背景と目的」
-[^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.2.1「AI 駆動開発とは」
-[^5]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.2.2「4 つの基本方針」
+## 1.3 4つの基本方針
+
+ガイドブックは、AI 駆動開発で大切にすることを、4つの方針にまとめている[^4]。
+
+| 方針 | 内容 |
+| --- | --- |
+| 安全第一 | セキュリティを確保し、法令を守ることを最優先にする |
+| 人間中心 | AI が作業しても、最後は人が判断し、責任も人が負う |
+| 品質志向 | AI を使っても、品質を下げない |
+| 継続改善 | わかったことや事例を共有して、改善を続ける |
+
+<div class="key-message" markdown>
+
+AI 駆動開発は、作業の多くを**AI に任せ**、結果を**人が確認する**開発である。
+
+</div>
+
+[^1]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.1.1「背景と目的」。2026年12月17日に、初版が公開された
+[^2]: 同 1.1.2「本書の位置付け」
+[^3]: 同 1.2.1「AI 駆動開発とは」
+[^4]: 同 1.2.2「4 つの基本方針」

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 540" width="380" height="540" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="380" height="540" fill="#ffffff"/>
+  <rect x="70" y="10" width="300" height="80" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="220" y="42.6" text-anchor="middle" font-size="19" font-weight="700" fill="#0b5f5b">AI</text>
+  <text x="220" y="72.0" text-anchor="middle" font-size="17" fill="#1c2733">コードを生成する</text>
+  <line x1="220" y1="94" x2="220" y2="136" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="70" y="140" width="300" height="216" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="220" y="172.3" text-anchor="middle" font-size="18" font-weight="700" fill="#14304d">品質ゲート（自動）</text>
+  <rect x="90" y="190" width="260" height="44" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="220.0" y="217.9" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">静的解析</text>
+  <rect x="90" y="243" width="260" height="44" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="220.0" y="270.9" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">テスト</text>
+  <rect x="90" y="296" width="260" height="44" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="220.0" y="323.9" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">AI レビュー</text>
+  <line x1="220" y1="360" x2="220" y2="434" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="240" y="402.9" text-anchor="start" font-size="17" font-weight="700" fill="#0b5f5b">合格</text>
+  <rect x="70" y="438" width="300" height="80" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="220" y="470.6" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">人</text>
+  <text x="220" y="499.9" text-anchor="middle" font-size="17" fill="#ffffff">レビューする</text>
+  <path d="M68 250L30 250L30 50L66 50" fill="none" stroke="#b83232" stroke-width="2.2" marker-end="url(#arrow-red)"/>
+  <text x="8" y="380.8" text-anchor="start" font-size="15" font-weight="700" fill="#b83232">不合格なら、</text>
+  <text x="8" y="401.8" text-anchor="start" font-size="15" font-weight="700" fill="#b83232">AI が修正する</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 480" width="380" height="480" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="380" height="480" fill="#ffffff"/>
+  <rect x="60" y="10" width="260" height="66" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="190.0" y="50.0" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">人</text>
+  <line x1="190" y1="80" x2="190" y2="126" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="212" y="108.0" text-anchor="start" font-size="17" font-weight="700" fill="#1c2733">直す</text>
+  <rect x="60" y="130" width="260" height="86" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="190.0" y="167.6" text-anchor="middle" font-size="21" font-weight="700" fill="#1c2733">Excel</text>
+  <text x="190.0" y="194.1" text-anchor="middle" font-size="17" fill="#4a5766">正本</text>
+  <line x1="190" y1="220" x2="190" y2="266" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="212" y="247.9" text-anchor="start" font-size="17" font-weight="700" fill="#1c2733">変換する</text>
+  <rect x="60" y="270" width="260" height="66" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="190.0" y="310.4" text-anchor="middle" font-size="21" font-weight="700" fill="#1c2733">Markdown</text>
+  <line x1="190" y1="384" x2="190" y2="340" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="212" y="369.9" text-anchor="start" font-size="17" font-weight="700" fill="#1c2733">読む</text>
+  <rect x="60" y="388" width="260" height="66" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="190.0" y="428.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0b5f5b">AI</text>
+</svg>

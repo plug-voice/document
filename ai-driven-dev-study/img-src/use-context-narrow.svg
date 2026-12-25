@@ -1,29 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" width="400" height="450" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 960" width="380" height="960" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
-  <rect width="400" height="450" fill="#ffffff"/>
-  <rect x="10" y="10" width="380" height="234" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="26" y="34.5" text-anchor="start" font-size="13" font-weight="700" fill="#4a5766">実装の前</text>
-  <text x="96" y="34.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">人が決める</text>
-  <rect x="22" y="46" width="356" height="136" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
-  <text x="36" y="68.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#14304d">利用像</text>
-  <text x="36" y="94.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">利用者</text>
-  <text x="110" y="94.4" text-anchor="start" font-size="12.5" fill="#1c2733">機器を操作する人</text>
-  <text x="36" y="118.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">利用状況</text>
-  <text x="110" y="118.4" text-anchor="start" font-size="12.5" fill="#1c2733">ほかの作業をしながら画面を見る</text>
-  <text x="36" y="142.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">制約</text>
-  <text x="110" y="142.4" text-anchor="start" font-size="12.5" fill="#1c2733">画面から離れた位置で見ることがある</text>
-  <text x="36" y="166.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">利用目的</text>
-  <text x="110" y="166.4" text-anchor="start" font-size="12.5" fill="#1c2733">対応を急ぐ警告に気づいて対処する</text>
-  <rect x="22" y="190" width="356" height="42" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
-  <text x="200.0" y="215.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">利用時品質の目標</text>
-  <line x1="200" y1="248" x2="200" y2="284" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
-  <text x="214" y="270.2" text-anchor="start" font-size="12" font-weight="700" fill="#14304d">前提として渡す</text>
-  <text x="26" y="310.6" text-anchor="start" font-size="13" font-weight="700" fill="#4a5766">実装</text>
-  <rect x="70" y="288" width="320" height="60" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="230.0" y="313.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">AI</text>
-  <text x="230.0" y="334.4" text-anchor="middle" font-size="13" fill="#4a5766">利用像を前提に、実装する</text>
-  <line x1="200" y1="352" x2="200" y2="384" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
-  <rect x="10" y="388" width="380" height="52" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="200" y="409.4" text-anchor="middle" font-size="12.5" fill="#1c2733">リリースの後も、利用時品質を</text>
-  <text x="200" y="427.4" text-anchor="middle" font-size="12.5" fill="#1c2733">計測して改善に反映する</text>
+  <rect width="380" height="960" fill="#ffffff"/>
+  <rect x="10" y="10" width="360" height="460" rx="8" fill="#ffffff" stroke="#b83232" stroke-width="1.5"/>
+  <path d="M10 52V18a8 8 0 0 1 8 -8H362a8 8 0 0 1 8 8V52z" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>
+  <text x="190.0" y="37.0" text-anchor="middle" font-size="17" font-weight="700" fill="#b83232">利用者を伝えない</text>
+  <rect x="22" y="66" width="336" height="72" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="190" y="108.0" text-anchor="middle" font-size="17" fill="#1c2733">暗証番号の画面を作成して</text>
+  <line x1="190" y1="142" x2="190" y2="168" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="72.0" y="174" width="236" height="236" rx="10" fill="#ffffff" stroke="#4a5766" stroke-width="2.5"/>
+  <text x="190" y="200.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">暗証番号</text>
+  <rect x="140.0" y="256.0" width="24" height="24" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="152.0" y="272.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">1</text>
+  <rect x="178.0" y="256.0" width="24" height="24" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="190.0" y="272.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">2</text>
+  <rect x="216.0" y="256.0" width="24" height="24" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="228.0" y="272.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">3</text>
+  <rect x="140.0" y="294.0" width="24" height="24" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="152.0" y="310.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">4</text>
+  <rect x="178.0" y="294.0" width="24" height="24" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="190.0" y="310.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">5</text>
+  <rect x="216.0" y="294.0" width="24" height="24" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="228.0" y="310.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">6</text>
+  <rect x="140.0" y="332.0" width="24" height="24" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="152.0" y="348.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">7</text>
+  <rect x="178.0" y="332.0" width="24" height="24" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="190.0" y="348.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">8</text>
+  <rect x="216.0" y="332.0" width="24" height="24" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="228.0" y="348.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">9</text>
+  <path d="M85.36 431.36 L102.64 448.64 M102.64 431.36 L85.36 448.64" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <text x="114" y="446.6" text-anchor="start" font-size="19" font-weight="700" fill="#b83232">手袋では押しにくい</text>
+  <rect x="10" y="490" width="360" height="460" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <path d="M10 532V498a8 8 0 0 1 8 -8H362a8 8 0 0 1 8 8V532z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="190.0" y="517.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">利用者を伝える</text>
+  <rect x="22" y="546" width="336" height="72" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="190" y="576.1" text-anchor="middle" font-size="17" fill="#1c2733">暗証番号の画面を作成して。</text>
+  <text x="190" y="599.9" text-anchor="middle" font-size="17" fill="#1c2733">工場の作業者が、手袋をしたまま使う</text>
+  <line x1="190" y1="622" x2="190" y2="648" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="72.0" y="654" width="236" height="236" rx="10" fill="#ffffff" stroke="#4a5766" stroke-width="2.5"/>
+  <text x="190" y="680.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">暗証番号</text>
+  <rect x="104.0" y="700.0" width="52" height="52" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="130.0" y="735.1" text-anchor="middle" font-size="26" font-weight="700" fill="#14304d">1</text>
+  <rect x="164.0" y="700.0" width="52" height="52" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="190.0" y="735.1" text-anchor="middle" font-size="26" font-weight="700" fill="#14304d">2</text>
+  <rect x="224.0" y="700.0" width="52" height="52" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="250.0" y="735.1" text-anchor="middle" font-size="26" font-weight="700" fill="#14304d">3</text>
+  <rect x="104.0" y="760.0" width="52" height="52" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="130.0" y="795.1" text-anchor="middle" font-size="26" font-weight="700" fill="#14304d">4</text>
+  <rect x="164.0" y="760.0" width="52" height="52" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="190.0" y="795.1" text-anchor="middle" font-size="26" font-weight="700" fill="#14304d">5</text>
+  <rect x="224.0" y="760.0" width="52" height="52" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="250.0" y="795.1" text-anchor="middle" font-size="26" font-weight="700" fill="#14304d">6</text>
+  <rect x="104.0" y="820.0" width="52" height="52" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="130.0" y="855.1" text-anchor="middle" font-size="26" font-weight="700" fill="#14304d">7</text>
+  <rect x="164.0" y="820.0" width="52" height="52" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="190.0" y="855.1" text-anchor="middle" font-size="26" font-weight="700" fill="#14304d">8</text>
+  <rect x="224.0" y="820.0" width="52" height="52" rx="5" fill="#e8eef5" stroke="#14304d" stroke-width="1.5"/>
+  <text x="250.0" y="855.1" text-anchor="middle" font-size="26" font-weight="700" fill="#14304d">9</text>
+  <circle cx="94" cy="920" r="10.08" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <text x="114" y="926.6" text-anchor="start" font-size="19" font-weight="700" fill="#0b5f5b">手袋でも押しやすい</text>
 </svg>

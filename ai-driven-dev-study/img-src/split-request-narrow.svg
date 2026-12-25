@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 570" width="380" height="570" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="380" height="570" fill="#ffffff"/>
+  <rect x="10" y="10" width="360" height="230" rx="8" fill="#ffffff" stroke="#b83232" stroke-width="1.5"/>
+  <path d="M10 52V18a8 8 0 0 1 8 -8H362a8 8 0 0 1 8 8V52z" fill="#fbeaea" stroke="#b83232" stroke-width="1.5"/>
+  <text x="190.0" y="37.0" text-anchor="middle" font-size="17" font-weight="700" fill="#b83232">まとめて依頼する</text>
+  <rect x="30" y="66" width="320" height="50" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="190.0" y="97.3" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">ロック機能を全部作成して</text>
+  <line x1="190" y1="120" x2="190" y2="146" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="190" y="172.3" text-anchor="middle" font-size="18" fill="#1c2733">コードが大量にできる</text>
+  <path d="M85.36 201.36 L102.64 218.64 M102.64 201.36 L85.36 218.64" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <text x="114" y="216.7" text-anchor="start" font-size="19" font-weight="700" fill="#b83232">人が確認しきれない</text>
+  <rect x="10" y="270" width="360" height="280" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <path d="M10 312V278a8 8 0 0 1 8 -8H362a8 8 0 0 1 8 8V312z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="190.0" y="296.9" text-anchor="middle" font-size="17" font-weight="700" fill="#0b5f5b">分けて依頼する</text>
+  <rect x="20" y="326" width="204" height="44" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="122.0" y="353.9" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">間違えた回数を数える</text>
+  <line x1="228" y1="348" x2="258" y2="348" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="262" y="326" width="98" height="44" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="311.0" y="353.9" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">人が確認</text>
+  <rect x="20" y="384" width="204" height="44" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="122.0" y="411.9" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">画面をロックする</text>
+  <line x1="228" y1="406" x2="258" y2="406" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="262" y="384" width="98" height="44" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="311.0" y="411.9" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">人が確認</text>
+  <rect x="20" y="442" width="204" height="44" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="122.0" y="469.9" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">ロックを解除する</text>
+  <line x1="228" y1="464" x2="258" y2="464" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="262" y="442" width="98" height="44" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="311.0" y="469.9" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">人が確認</text>
+  <circle cx="98" cy="522" r="10.08" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <text x="118" y="528.6" text-anchor="start" font-size="19" font-weight="700" fill="#0b5f5b">1つずつ確認できる</text>
+</svg>

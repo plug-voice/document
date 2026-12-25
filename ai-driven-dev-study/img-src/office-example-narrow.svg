@@ -1,61 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 452" width="400" height="452" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 590" width="380" height="590" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
-  <rect width="400" height="452" fill="#ffffff"/>
-  <text x="10" y="21.2" text-anchor="start" font-size="15" font-weight="700" fill="#b83232">悪い例</text>
-  <rect x="10" y="34" width="84" height="28" fill="#f4f7fa" stroke="#a3b1bf"/>
-  <text x="52.0" y="52.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">区分</text>
-  <rect x="94" y="34" width="296" height="28" fill="#f4f7fa" stroke="#a3b1bf"/>
-  <text x="242.0" y="52.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">警告</text>
-  <rect x="10" y="62" width="84" height="56" fill="#ffffff" stroke="#a3b1bf"/>
-  <text x="52.0" y="94.4" text-anchor="middle" font-size="12.5" fill="#1c2733">重要</text>
-  <rect x="10" y="118" width="84" height="28" fill="#ffffff" stroke="#a3b1bf"/>
-  <text x="52.0" y="136.4" text-anchor="middle" font-size="12.5" fill="#1c2733">通常</text>
-  <rect x="94" y="62" width="296" height="28" fill="#f6cfcf" stroke="#a3b1bf"/>
-  <text x="106" y="80.4" text-anchor="start" font-size="12.5" fill="#1c2733">センサー異常</text>
-  <rect x="94" y="90" width="296" height="28" fill="#fbe7b0" stroke="#a3b1bf"/>
-  <text x="106" y="108.4" text-anchor="start" font-size="12.5" fill="#1c2733">通信異常</text>
-  <rect x="94" y="118" width="296" height="28" fill="#ffffff" stroke="#a3b1bf"/>
-  <text x="106" y="136.4" text-anchor="start" font-size="12.5" fill="#1c2733">フィルター交換時期</text>
-  <path d="M11.52 161.52 L24.48 174.48 M24.48 161.52 L11.52 174.48" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
-  <text x="34" y="172.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#b83232">区分のセルを結合している</text>
-  <path d="M11.52 189.52 L24.48 202.48 M24.48 189.52 L11.52 202.48" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
-  <text x="34" y="200.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#b83232">優先度を、セルの色だけで表している</text>
-  <line x1="10" y1="220" x2="390" y2="220" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="10" y="249.2" text-anchor="start" font-size="15" font-weight="700" fill="#0b5f5b">良い例</text>
-  <rect x="10" y="262" width="56" height="28" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="38.0" y="280.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">ID</text>
-  <rect x="66" y="262" width="196" height="28" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="164.0" y="280.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">警告</text>
-  <rect x="262" y="262" width="64" height="28" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="294.0" y="280.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">優先度</text>
-  <rect x="326" y="262" width="64" height="28" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="358.0" y="280.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1c2733">表示色</text>
-  <rect x="10" y="290" width="56" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="38.0" y="308.4" text-anchor="middle" font-size="12.5" fill="#1c2733">W-01</text>
-  <rect x="66" y="290" width="196" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="164.0" y="308.4" text-anchor="middle" font-size="12.5" fill="#1c2733">センサー異常</text>
-  <rect x="262" y="290" width="64" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="294.0" y="308.4" text-anchor="middle" font-size="12.5" fill="#1c2733">1</text>
-  <rect x="326" y="290" width="64" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="358.0" y="308.4" text-anchor="middle" font-size="12.5" fill="#1c2733">赤</text>
-  <rect x="10" y="318" width="56" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="38.0" y="336.4" text-anchor="middle" font-size="12.5" fill="#1c2733">W-02</text>
-  <rect x="66" y="318" width="196" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="164.0" y="336.4" text-anchor="middle" font-size="12.5" fill="#1c2733">通信異常</text>
-  <rect x="262" y="318" width="64" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="294.0" y="336.4" text-anchor="middle" font-size="12.5" fill="#1c2733">2</text>
-  <rect x="326" y="318" width="64" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="358.0" y="336.4" text-anchor="middle" font-size="12.5" fill="#1c2733">黄</text>
-  <rect x="10" y="346" width="56" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="38.0" y="364.4" text-anchor="middle" font-size="12.5" fill="#1c2733">W-03</text>
-  <rect x="66" y="346" width="196" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="164.0" y="364.4" text-anchor="middle" font-size="12.5" fill="#1c2733">フィルター交換時期</text>
-  <rect x="262" y="346" width="64" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="294.0" y="364.4" text-anchor="middle" font-size="12.5" fill="#1c2733">3</text>
-  <rect x="326" y="346" width="64" height="28" fill="#ffffff" stroke="#a3b1bf" stroke-width="1"/>
-  <text x="358.0" y="364.4" text-anchor="middle" font-size="12.5" fill="#1c2733">白</text>
-  <circle cx="18" cy="396" r="7.56" fill="none" stroke="#0b7a75" stroke-width="3"/>
-  <text x="34" y="400.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b5f5b">1行に1件を書いている</text>
-  <circle cx="18" cy="424" r="7.56" fill="none" stroke="#0b7a75" stroke-width="3"/>
-  <text x="34" y="428.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b5f5b">優先度を、列の値で書いている</text>
+  <rect width="380" height="590" fill="#ffffff"/>
+  <text x="10" y="27.0" text-anchor="start" font-size="20" font-weight="700" fill="#b83232">悪い例</text>
+  <rect x="10" y="42" width="360" height="40" fill="#eef2f6"/>
+  <text x="65.0" y="67.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">区分</text>
+  <rect x="10" y="82" width="110" height="80" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="65.0" y="127.6" text-anchor="middle" font-size="16" fill="#1c2733">操作</text>
+  <rect x="10" y="162" width="110" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="65.0" y="187.6" text-anchor="middle" font-size="16" fill="#1c2733">管理</text>
+  <rect x="10" y="42" width="110" height="40" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="245.0" y="67.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">画面</text>
+  <rect x="120" y="82" width="250" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="245.0" y="107.6" text-anchor="middle" font-size="16" fill="#1c2733">暗証番号の入力</text>
+  <rect x="120" y="122" width="250" height="40" fill="#fbe7a8" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="245.0" y="147.6" text-anchor="middle" font-size="16" fill="#1c2733">ロック中</text>
+  <rect x="120" y="162" width="250" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="245.0" y="187.6" text-anchor="middle" font-size="16" fill="#1c2733">設定</text>
+  <rect x="120" y="42" width="250" height="40" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <path d="M9.36 219.36 L26.64 236.64 M26.64 219.36 L9.36 236.64" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <text x="38" y="233.9" text-anchor="start" font-size="17" font-weight="700" fill="#b83232">「操作」のセルを結合している</text>
+  <path d="M9.36 253.36 L26.64 270.64 M26.64 253.36 L9.36 270.64" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
+  <text x="38" y="267.9" text-anchor="start" font-size="17" font-weight="700" fill="#b83232">未確定の画面を、色だけで表している</text>
+  <text x="10" y="327.0" text-anchor="start" font-size="20" font-weight="700" fill="#0b5f5b">良い例</text>
+  <rect x="10" y="342" width="360" height="40" fill="#eef2f6"/>
+  <text x="42.0" y="367.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">ID</text>
+  <rect x="10" y="382" width="64" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="42.0" y="407.6" text-anchor="middle" font-size="16" fill="#1c2733">S-01</text>
+  <rect x="10" y="422" width="64" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="42.0" y="447.6" text-anchor="middle" font-size="16" fill="#1c2733">S-02</text>
+  <rect x="10" y="462" width="64" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="42.0" y="487.6" text-anchor="middle" font-size="16" fill="#1c2733">S-03</text>
+  <rect x="10" y="342" width="64" height="40" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="106.0" y="367.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">区分</text>
+  <rect x="74" y="382" width="64" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="106.0" y="407.6" text-anchor="middle" font-size="16" fill="#1c2733">操作</text>
+  <rect x="74" y="422" width="64" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="106.0" y="447.6" text-anchor="middle" font-size="16" fill="#1c2733">操作</text>
+  <rect x="74" y="462" width="64" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="106.0" y="487.6" text-anchor="middle" font-size="16" fill="#1c2733">管理</text>
+  <rect x="74" y="342" width="64" height="40" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="213.0" y="367.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">画面</text>
+  <rect x="138" y="382" width="150" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="213.0" y="407.6" text-anchor="middle" font-size="16" fill="#1c2733">暗証番号の入力</text>
+  <rect x="138" y="422" width="150" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="213.0" y="447.6" text-anchor="middle" font-size="16" fill="#1c2733">ロック中</text>
+  <rect x="138" y="462" width="150" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="213.0" y="487.6" text-anchor="middle" font-size="16" fill="#1c2733">設定</text>
+  <rect x="138" y="342" width="150" height="40" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="329.0" y="367.6" text-anchor="middle" font-size="16" font-weight="700" fill="#1c2733">状態</text>
+  <rect x="288" y="382" width="82" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="329.0" y="407.6" text-anchor="middle" font-size="16" fill="#1c2733">確定</text>
+  <rect x="288" y="422" width="82" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="329.0" y="447.6" text-anchor="middle" font-size="16" fill="#1c2733">未確定</text>
+  <rect x="288" y="462" width="82" height="40" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="329.0" y="487.6" text-anchor="middle" font-size="16" fill="#1c2733">確定</text>
+  <rect x="288" y="342" width="82" height="40" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <circle cx="18" cy="528" r="10.08" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <text x="38" y="534.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b5f5b">1行に1件ずつ書いている</text>
+  <circle cx="18" cy="562" r="10.08" fill="none" stroke="#0b7a75" stroke-width="3"/>
+  <text x="38" y="568.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b5f5b">未確定の画面を、文字で書いている</text>
 </svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380" width="380" height="380" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="380" height="380" fill="#ffffff"/>
+  <rect x="10" y="10" width="360" height="100" rx="8" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/>
+  <path d="M10 52V18a8 8 0 0 1 8 -8H362a8 8 0 0 1 8 8V52z" fill="#eef2f6" stroke="#4a5766" stroke-width="1.5"/>
+  <text x="190.0" y="37.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">依頼（毎回書く）</text>
+  <text x="190" y="88.3" text-anchor="middle" font-size="18" fill="#1c2733">ロック機能を追加して</text>
+  <rect x="10" y="126" width="360" height="100" rx="8" fill="#ffffff" stroke="#4a5766" stroke-width="1.5"/>
+  <path d="M10 168V134a8 8 0 0 1 8 -8H362a8 8 0 0 1 8 8V168z" fill="#eef2f6" stroke="#4a5766" stroke-width="1.5"/>
+  <text x="190.0" y="152.9" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">AGENTS.md（一度だけ書く）</text>
+  <text x="190" y="204.3" text-anchor="middle" font-size="18" fill="#1c2733">人が確認したテストは変更しない</text>
+  <line x1="190" y1="230" x2="190" y2="270" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="10" y="274" width="360" height="90" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="190" y="309.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0b5f5b">AI</text>
+  <text x="190" y="340.3" text-anchor="middle" font-size="18" fill="#1c2733">両方を読んで作業する</text>
+</svg>
