@@ -4,7 +4,7 @@
 
 ## 2.1 文書の種類
 
-GitHub Spec Kit と Kiro は、先に仕様を文書にし、その文書をもとに AI に実装させるツールである。どちらも、文書を種類ごとに別のファイルに分けている[^1][^2]。
+文書は、種類ごとに別のファイルに分ける。GitHub Spec Kit と Kiro は、先に仕様を文書にして AI に実装させるツールで、どちらも次の4種類に分けている[^1][^2]。
 
 <div class="fit-narrow" markdown>
 
@@ -17,7 +17,7 @@ GitHub Spec Kit と Kiro は、先に仕様を文書にし、その文書をも�
 
 </div>
 
-実装タスクは、実装の作業を進める順に並べたものである。設計で何をなぜ選んだかは、決定記録に書く。決定記録は ADR とも呼び、決定1件を1ファイルにする[^3][^4]。
+実装タスクは、実装の作業を進める順に並べたものである。表の4種類のほかに、設計で何をなぜ選んだかを書く決定記録がある。決定記録は ADR とも呼び、決定1件を1ファイルにする[^3][^4]。
 
 ## 2.2 機能ごとのフォルダ
 
@@ -32,7 +32,7 @@ Kiro は、コードベース全体を1つの仕様にまとめず、機能ご�
 
 ## 2.3 目次と正本
 
-AI ツールは、作業の最初に、プロジェクトの決まりを書いたファイルを読み込む。このファイルを指示ファイルと呼ぶ。
+指示ファイルは目次にし、詳しい内容は別の文書に書く。指示ファイルは、AI ツールが作業の最初に読み込む、プロジェクトの決まりを書いたファイルである。
 
 OpenAI は、指示ファイルの `AGENTS.md` を約100行の目次にし、詳しい内容を `docs/` の文書に分けた[^6]。
 
@@ -41,18 +41,16 @@ OpenAI は、指示ファイルの `AGENTS.md` を約100行の目次にし、詳
   <img src="img/openai-docs.png" alt="OpenAI の例。AGENTS.md は約100行の目次で、AI が毎回読み込む。詳しい内容は docs フォルダに分け、AI は必要な文書だけを読む。docs フォルダには、design-docs（設計の文書）、exec-plans（実行計画）、generated（生成した文書）、product-specs（製品の仕様）、references（参考資料）のフォルダと、DESIGN.md、FRONTEND.md、PLANS.md、PRODUCT_SENSE.md、QUALITY_SCORE.md、RELIABILITY.md、SECURITY.md がある">
 </picture>
 
-内容を変更するときに直すただ1つの文書を、正本と呼ぶ。OpenAI の正本は、`docs/` の文書である。
+内容を変更するときに直すただ1つの文書を、正本と呼ぶ。OpenAI の例では、`docs/` の文書が正本である。
 
 ## 2.4 本資料の整理
 
-例のプロジェクト `pump-controller` は、給水ポンプ制御装置のファームウェアである[^7]。機能ごとの文書を `specs/` に、機能をまたぐ文書を `docs/` に置く。
+例のプロジェクトは、機能ごとの文書を `specs/` に、機能をまたぐ文書を `docs/` に置いている。例のプロジェクト `pump-controller` は、給水ポンプ制御装置のファームウェアである[^7]。この資料では、機能「空運転防止」を例にする。空運転防止は、水位が下がったままポンプが運転を続けないように、ポンプを自動で停止する機能である。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/example-tree-narrow.png 2x">
   <img src="img/example-tree.png" alt="pump-controller のフォルダ構成。AGENTS.md は指示ファイルで、目次の役割を持つ。specs フォルダの 001-dry-run-protection フォルダに、空運転防止の機能の spec.md（要件）、plan.md（設計）、tasks.md（実装タスク）を置く。docs フォルダに、機能をまたぐ文書として、task-messaging.md（タスク間通信仕様）、coding-rules.md（コーディング規約）、test-policy.md（試験方針）、glossary.md（用語集）と、decisions フォルダ（決定記録）を置く。src と tests は、コードとテストである">
 </picture>
-
-空運転防止は、水位が下がったままポンプが運転を続けないように、ポンプを自動で停止する機能である。
 
 <div class="key-message" markdown>
 
