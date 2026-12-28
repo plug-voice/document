@@ -36,8 +36,6 @@ AI エージェント設定ファイルは、プロジェクトのルールを A
 | Gemini CLI | `GEMINI.md` | 設定で読み込める。`GEMINI.md` に `@AGENTS.md` と書いて読み込むこともできる |
 | Codex CLI | `AGENTS.md` | 標準で読み込む |
 
-ファイル名や読み込みの方法はツールの版によって変わるので、公式ドキュメントで確認する[^4]。
-
 ## 7.4 書き方と管理
 
 設定ファイルは短く具体的に書き、リポジトリで管理する[^3]。
@@ -52,7 +50,7 @@ AI エージェント設定ファイルは、プロジェクトのルールを A
 
 ## 7.5 指示と強制
 
-実行させたくない操作は、ツールの設定で技術的に制限する。設定ファイルは AI への指示で、AI が従わないことがあるためである[^5]。
+実行させたくない操作は、ツールの設定で技術的に制限する。設定ファイルは AI への指示で、AI が従わないことがあるためである[^4]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/instruct-enforce-narrow.png 2x">
@@ -63,7 +61,7 @@ AI エージェント設定ファイルは、プロジェクトのルールを A
 
 ## 7.6 許可する操作
 
-AI が確認なしで実行できる操作は、範囲を限って許可する。確認と制限をすべて省略する設定は使わない[^6]。
+AI が確認なしで実行できる操作は、範囲を限って許可する。確認と制限をすべて省略する設定は使わない[^5]。
 
 <div class="fit-narrow" markdown>
 
@@ -77,7 +75,7 @@ AI が確認なしで実行できる操作は、範囲を限って許可する�
 
 </div>
 
-権限ルールで操作を「拒否」「確認」「許可」のどれにするかは、その操作を取り消せるかどうかで決める[^7]。
+権限ルールで操作を「拒否」「確認」「許可」のどれにするかは、その操作を取り消せるかどうかで決める[^6]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/deny-ask-allow-narrow.png 2x">
@@ -93,7 +91,6 @@ AI が確認なしで実行できる操作は、範囲を限って許可する�
 [^1]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.1「なぜ設定ファイルが重要か」
 [^2]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.3「ツール別の設定ファイル」①「最低限含めるべき内容」
 [^3]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.2「運用上の原則」
-[^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.3「ツール別の設定ファイル」
-[^5]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.1「なぜ設定ファイルが重要か」、2.3.2「権限・サンドボックスの設定（Claude Code の例）」
-[^6]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.3.1「AI コーディングエージェント（自律実行モード）のリスクと制約」
-[^7]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.3.2「権限・サンドボックスの設定（Claude Code の例）」④「設定の考え方（共通）」
+[^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.1「なぜ設定ファイルが重要か」、2.3.2「権限・サンドボックスの設定（Claude Code の例）」
+[^5]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.3.1「AI コーディングエージェント（自律実行モード）のリスクと制約」
+[^6]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.3.2「権限・サンドボックスの設定（Claude Code の例）」④「設定の考え方（共通）」

@@ -50,23 +50,9 @@ AI の出力には、次の4つの問題が起きやすい。出力は、検証�
 
 </div>
 
-## 4.4 完了の定義
-
-作業は、検証を終えたときに完了になる。AI がコードを生成しただけ、テストが通っただけでは完了にしない[^5]。
-
-<div class="fit-narrow" markdown>
-
-| 誤った定義 | 正しい定義 |
-| --- | --- |
-| AI がコードを生成した | 生成されたコードを人がレビューし、動作を確認した |
-| 「デプロイしました」と報告して終える | 実際に動かし、意図どおりに動くことを確認してから報告する |
-| テストが通った | テストにアサーションがあり、期待結果が要求と仕様に合っていることを確認したうえで、テストが通った |
-
-</div>
-
 <div class="key-message" markdown>
 
-AI が速く大量に実装すると、検証が追いつかなくなり、人が内容を把握しないまま開発が進む。**人が判断する範囲**を決めてほかは**自動化**し、AI の出力は**検証**を終えて初めて完了にする。
+AI が速く大量に実装すると、検証が追いつかなくなり、人が内容を把握しないまま開発が進む。**人が判断する範囲**を決めてほかは**自動化**し、AI の出力は**検証**してから成果として使う。
 
 </div>
 
@@ -74,4 +60,3 @@ AI が速く大量に実装すると、検証が追いつかなくなり、人�
 [^2]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.6.3「品質保証の方法」
 [^3]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.4「導入時に整理すべき懸念とその考え方」。表は、品質に関わる行を抜粋した
 [^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.3.1「AI コーディングエージェント（自律実行モード）のリスクと制約」
-[^5]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.6「AI との作業の進め方の原則」
