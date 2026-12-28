@@ -3,24 +3,24 @@
   <rect width="720" height="230" fill="#ffffff"/>
   <rect x="10" y="10" width="226" height="50" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
   <text x="123.0" y="30.3" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">確認の方法</text>
-  <text x="123.0" y="49.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">（対象に応じて選ぶ）</text>
+  <text x="123.0" y="49.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">（対象に合わせて選ぶ）</text>
   <rect x="10" y="68" width="226" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="123.0" y="89.4" text-anchor="middle" font-size="12.5" fill="#1c2733">個々の内容を直接確認する</text>
+  <text x="123.0" y="89.4" text-anchor="middle" font-size="12.5" fill="#1c2733">内容を直接確認する</text>
   <rect x="10" y="108" width="226" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="123.0" y="129.4" text-anchor="middle" font-size="12.5" fill="#1c2733">生成する方法の妥当性を確認する</text>
+  <text x="123.0" y="129.4" text-anchor="middle" font-size="12.5" fill="#1c2733">生成の方法を確認する</text>
   <rect x="10" y="148" width="226" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="123.0" y="169.4" text-anchor="middle" font-size="12.5" fill="#1c2733">検証する仕組みの妥当性を確認する</text>
+  <text x="123.0" y="169.4" text-anchor="middle" font-size="12.5" fill="#1c2733">検証の仕組みを確認する</text>
   <rect x="247" y="10" width="226" height="50" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
-  <text x="360.0" y="39.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">人が判断する事項</text>
+  <text x="360.0" y="39.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">人が判断すること</text>
   <rect x="247" y="68" width="226" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="360.0" y="89.4" text-anchor="middle" font-size="12.5" fill="#1c2733">重要な設計判断</text>
   <rect x="247" y="108" width="226" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="360.0" y="129.4" text-anchor="middle" font-size="12.5" fill="#1c2733">未解決のリスクの受容</text>
+  <text x="360.0" y="129.4" text-anchor="middle" font-size="12.5" fill="#1c2733">残ったリスクを受け入れるかどうか</text>
   <rect x="247" y="148" width="226" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="360.0" y="169.4" text-anchor="middle" font-size="12.5" fill="#1c2733">成果物の受入れ判断</text>
+  <text x="360.0" y="169.4" text-anchor="middle" font-size="12.5" fill="#1c2733">成果物を受け入れるかどうか</text>
   <rect x="484" y="10" width="226" height="50" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
   <text x="597.0" y="30.3" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">担当者が説明できることを</text>
-  <text x="597.0" y="49.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">条件にする事項</text>
+  <text x="597.0" y="49.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">条件にするもの</text>
   <rect x="484" y="68" width="226" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="597.0" y="89.4" text-anchor="middle" font-size="12.5" fill="#1c2733">依存関係の変更</text>
   <rect x="484" y="108" width="226" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>

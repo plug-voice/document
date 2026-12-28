@@ -9,20 +9,20 @@
   <text x="106.0" y="100.3" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">設定ファイル</text>
   <text x="106.0" y="117.2" text-anchor="middle" font-size="11.5" fill="#4a5766">AGENTS.md など</text>
   <rect x="200" y="76" width="174" height="54" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
-  <text x="287.0" y="107.5" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4d0f">必ず従う保証はない</text>
+  <text x="287.0" y="107.5" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4d0f">必ず従うとは限らない</text>
   <rect x="10" y="172" width="380" height="308" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="200" y="197.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14304d">強制</text>
   <text x="200" y="216.4" text-anchor="middle" font-size="12.5" fill="#4a5766">ツールが強制する</text>
   <rect x="22" y="228" width="356" height="76" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
   <text x="34" y="250.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">権限ルール</text>
-  <text x="34" y="272.0" text-anchor="start" font-size="11.5" fill="#1c2733">ファイルの読み書きやコマンドの実行などの、</text>
-  <text x="34" y="289.0" text-anchor="start" font-size="11.5" fill="#1c2733">ツールの呼び出しごとに、拒否、確認、許可を決める</text>
+  <text x="34" y="272.0" text-anchor="start" font-size="11.5" fill="#1c2733">ファイルの読み書きやコマンドの実行を、</text>
+  <text x="34" y="289.0" text-anchor="start" font-size="11.5" fill="#1c2733">操作ごとに拒否、確認、許可に分ける</text>
   <rect x="22" y="310" width="356" height="76" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
   <text x="34" y="332.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">サンドボックス</text>
-  <text x="34" y="354.0" text-anchor="start" font-size="11.5" fill="#1c2733">AI が実行するコマンドのファイルアクセスと通信を、</text>
-  <text x="34" y="371.0" text-anchor="start" font-size="11.5" fill="#1c2733">限られた範囲に閉じ込める</text>
+  <text x="34" y="354.0" text-anchor="start" font-size="11.5" fill="#1c2733">AI が実行するコマンドが使えるファイルと</text>
+  <text x="34" y="371.0" text-anchor="start" font-size="11.5" fill="#1c2733">通信先を、決めた範囲に限る</text>
   <rect x="22" y="392" width="356" height="76" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
   <text x="34" y="414.6" text-anchor="start" font-size="13" font-weight="700" fill="#14304d">フック</text>
-  <text x="34" y="436.0" text-anchor="start" font-size="11.5" fill="#1c2733">ツールの実行の前後に確認の処理を実行し、</text>
+  <text x="34" y="436.0" text-anchor="start" font-size="11.5" fill="#1c2733">操作の前後にチェックの処理を実行し、</text>
   <text x="34" y="453.0" text-anchor="start" font-size="11.5" fill="#1c2733">条件に合わない操作を止める</text>
 </svg>

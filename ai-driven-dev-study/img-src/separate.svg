@@ -4,20 +4,20 @@
   <rect x="10" y="10" width="210" height="216" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="115" y="34.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">作る手段</text>
   <rect x="28" y="88" width="174" height="64" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="115.0" y="125.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">実装を担う AI</text>
+  <text x="115.0" y="125.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">実装する AI</text>
   <line x1="250" y1="10" x2="250" y2="96" stroke="#4a5766" stroke-width="2" stroke-dasharray="5 4"/>
   <line x1="250" y1="140" x2="250" y2="226" stroke="#4a5766" stroke-width="2" stroke-dasharray="5 4"/>
   <text x="250" y="122.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14304d">分ける</text>
   <rect x="280" y="10" width="430" height="216" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="495" y="34.9" text-anchor="middle" font-size="14" font-weight="700" fill="#14304d">確かめる手段（実装とは独立した検証）</text>
   <rect x="292" y="48" width="406" height="34" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <text x="306" y="69.5" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">実装のときに提示しないテストケース</text>
+  <text x="306" y="69.5" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">実装のときに AI に見せないテストケース</text>
   <rect x="292" y="88" width="406" height="68" rx="8" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="306" y="109.5" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">ミューテーションテスト</text>
-  <text x="306" y="130.0" text-anchor="start" font-size="11.5" fill="#4a5766">プログラムに意図的に小さな誤りを加え、</text>
-  <text x="306" y="147.0" text-anchor="start" font-size="11.5" fill="#4a5766">テストがそれを検出できるかどうかを確認する</text>
+  <text x="306" y="130.0" text-anchor="start" font-size="11.5" fill="#4a5766">プログラムにわざと小さな誤りを入れ、</text>
+  <text x="306" y="147.0" text-anchor="start" font-size="11.5" fill="#4a5766">テストが検出できるかどうかを確認する</text>
   <rect x="292" y="162" width="406" height="50" rx="8" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
   <text x="306" y="183.6" text-anchor="start" font-size="13" font-weight="700" fill="#0b5f5b">検証専用の AI</text>
   <text x="306" y="204.0" text-anchor="start" font-size="11.5" fill="#4a5766">人が仕様から決めた期待結果をもとに、テストを設計する</text>
-  <text x="495" y="250.6" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">検証専用の AI の結果も、人による確認の対象である</text>
+  <text x="495" y="250.6" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">検証専用の AI の結果も、人が確認する</text>
 </svg>

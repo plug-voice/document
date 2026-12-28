@@ -20,8 +20,8 @@
   <line x1="200" y1="284" x2="200" y2="316" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
   <rect x="110" y="320" width="180" height="44" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
   <text x="200.0" y="346.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">main ブランチ</text>
-  <text x="200" y="383.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14304d">自動チェックの合格とレビューを経たときだけ、</text>
-  <text x="200" y="401.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14304d">main ブランチを更新できる</text>
+  <text x="200" y="383.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14304d">自動チェックに合格し、レビューを通った</text>
+  <text x="200" y="401.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14304d">変更だけが、main ブランチに入る</text>
   <path d="M63.52 421.52 L76.48 434.48 M76.48 421.52 L63.52 434.48" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
   <text x="86" y="432.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#b83232">直接のプッシュは禁止</text>
 </svg>
