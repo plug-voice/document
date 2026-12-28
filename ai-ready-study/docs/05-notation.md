@@ -1,10 +1,10 @@
 # 5. 記法
 
-要件は条件と動作を1文に書き、図はテキストで書き、不明な点は印を付けて残す。
+記法は、文や図の書き方の決まりである。要件は条件と動作を1文に書き、図はテキストで書き、不明な点は印を付けて残す。
 
 ## 5.1 要件の文
 
-Kiro は、要件を EARS で書く。EARS は、条件とシステムの動作を決まった語順で書く記法である[^1]。
+要件は、条件とシステムの動作を決まった語順で1文に書く。Kiro は、この語順を決めた記法の EARS で要件を書く[^1]。
 
 ```text
 WHEN [condition/event]
@@ -34,9 +34,9 @@ Kiro の公式リポジトリの要件は、用語集で定義した語を主語
 
 ## 5.3 曖昧な語
 
-要件は、誰が読んでも同じ意味になる語で書く。IPA は、文脈によって解釈が変わる表現として「速やかに」「必要に応じて」「適切に」を挙げている[^5]。
+曖昧な語は、誰が読んでも同じ意味になるように、具体的な条件と動作に書き直す。IPA は、文脈によって解釈が変わる表現として「速やかに」「必要に応じて」「適切に」を挙げている[^5]。
 
-曖昧な語は、具体的な条件と動作に書き直す[^6]。
+表は、IPA の書き直しの例である[^6]。
 
 | 例 | 要件の文 |
 | --- | --- |
@@ -52,7 +52,7 @@ Kiro の公式リポジトリの要件は、用語集で定義した語を主語
   <img src="img/drawio-mermaid.png" alt="同じ遷移を書いた、draw.io のファイルと Mermaid の例。draw.io のファイルは XML で、座標とスタイルの情報が多い。Mermaid は「正常 --> 空運転異常」のように、要素のつながりを書く">
 </picture>
 
-JCB は、AI が draw.io の図のつながりを正しく読み取れないことがあったので、設計の図を Mermaid に移した[^7]。全体のアーキテクチャ図だけは、人が draw.io で管理している。
+JCB は、AI が draw.io の図のつながりを正しく読み取れないことがあったので、設計の図を Mermaid に移した[^7]。
 
 ## 5.5 不明な点
 
@@ -102,6 +102,6 @@ stateDiagram-v2
 [^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.2.3「要件定義フェーズ」の「受入基準の作成」のプロンプト例
 [^5]: [AI 時代の要求管理ハンドブック（IPA）](https://www.ipa.go.jp/digital/kaihatsu/rqr7mi000000f5up-att/req-mgmt-hb.pdf) 4.6「言語の違いを吸収する要求定義」。2026年12月の Version 1.0.1
 [^6]: [AI 時代の要求管理ハンドブック（IPA）](https://www.ipa.go.jp/digital/kaihatsu/rqr7mi000000f5up-att/req-mgmt-hb.pdf) 2.4「要求仕様化」
-[^7]: [AI駆動開発に向けた作図ツールの見直し〜draw.ioからMermaidへの移行検証と実践〜（JCB Tech Blog）](https://tech.jcblab.jp/entry/2026/12/11/090000)。2026年12月
+[^7]: [AI駆動開発に向けた作図ツールの見直し〜draw.ioからMermaidへの移行検証と実践〜（JCB Tech Blog）](https://tech.jcblab.jp/entry/2026/12/11/090000)。2026年12月。全体のアーキテクチャ図だけは、人が draw.io で管理している。
 [^8]: [脱Excel！生成AI(Github Copilot)を活用した詳細設計の効率化術（アジアクエスト Tech Blog）](https://techblog.asia-quest.jp/202605/excel-to-markdown-detailed-design-with-githubcopilot)。2026年6月。AI に詳細設計書を作成させるフォーマットの「作成ルール」
 [^9]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.3「成果物が AI-Ready（AI 可読）であること」。Office 文書の留意点として書かれている

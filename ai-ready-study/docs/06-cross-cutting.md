@@ -37,14 +37,12 @@ fileMatchPattern: "components/**/*.tsx"
 ---
 ```
 
+GitHub Copilot は、`*.instructions.md` の先頭の `applyTo` に対象のファイルのパターンを書く[^10]。
+
 <picture>
   <source media="(max-width: 600px)" srcset="img/load-conditions-narrow.png 2x">
   <img src="img/load-conditions.png" alt="共通の文書の例と読み込む条件。AI が components/Button.tsx を編集するとき、always の product.md と、fileMatch で components/**/*.tsx を指定した ui-components.md は読み込まれる。manual の troubleshooting.md は、人が指定していないので読み込まれない">
 </picture>
-
-GitHub Copilot は、`*.instructions.md` の先頭の `applyTo` に対象のファイルのパターンを書く[^11]。
-
-VS Code のドキュメントは、指示ファイルにリンクを書いてもリンク先の内容が AI に渡るとは限らないとしている[^5]。
 
 ## 6.3 参照
 
@@ -54,13 +52,13 @@ VS Code のドキュメントは、指示ファイルにリンクを書いても
 
 | 出典 | 参照のしかた |
 | --- | --- |
-| Spec Kit[^6] | `plan.md` に `## Constitution Check` の章があり、設計が共通の決まりに合っているかを確認する |
+| Spec Kit[^5] | `plan.md` に `## Constitution Check` の章があり、設計が共通の決まりに合っているかを確認する |
 | Kiro[^2] | `#[[file:api/openapi.yaml]]` と書いて、ほかのファイルを参照する |
-| フューチャー[^7] | API は `openapi.yaml` に定義し、設計書には、重複する項目を書かない |
+| フューチャー[^6] | API は `openapi.yaml` に定義し、設計書には、重複する項目を書かない |
 
 </div>
 
-DS-930 は、同じ内容を複数の文書に手作業で重ねて書かないとしている[^8]。
+DS-930 は、同じ内容を複数の文書に手作業で重ねて書かないとしている[^7]。
 
 ## 6.4 データ構造の正本
 
@@ -70,10 +68,10 @@ DS-930 は、同じ内容を複数の文書に手作業で重ねて書かない�
 
 | 正本 | 実例 |
 | --- | --- |
-| 専用の定義ファイル | ROS 2 は、`.msg` ファイルにメッセージの項目を書き、各言語のコードを生成する[^9] |
-| C のコード | Zephyr の zbus は、チャネルの名前やメッセージの型を C のマクロで定義する[^10] |
-| API の定義ファイル | フューチャーの規約は、API を `openapi.yaml` に定義する[^7] |
-| Markdown の表 | フューチャーの規約は、ファイル連携の項目を、名前や型の列を持つ表で定義する[^7] |
+| 専用の定義ファイル | ROS 2 は、`.msg` ファイルにメッセージの項目を書き、各言語のコードを生成する[^8] |
+| C のコード | Zephyr の zbus は、チャネルの名前やメッセージの型を C のマクロで定義する[^9] |
+| API の定義ファイル | フューチャーの規約は、API を `openapi.yaml` に定義する[^6] |
+| Markdown の表 | フューチャーの規約は、ファイル連携の項目を、名前や型の列を持つ表で定義する[^6] |
 
 </div>
 
@@ -126,10 +124,9 @@ typedef struct {
 [^2]: [Steering（Kiro Docs）](https://kiro.dev/docs/steering/)
 [^3]: [Harness engineering: leveraging Codex in an agent-first world（OpenAI）](https://openai.com/index/harness-engineering/)。2026年2月
 [^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.6.3「品質保証の方法」。DS-930 は、指示ファイルを「AI エージェント設定ファイル」と呼んでいる
-[^5]: [Use custom instructions in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/custom-instructions)。「A link doesn't guarantee that the document's contents reach the model.」
-[^6]: [plan-template.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/plan-template.md)
-[^7]: [Markdown設計ドキュメント規約（フューチャー株式会社）](https://future-architect.github.io/arch-guidelines/documents/forMarkdown/markdown_design_document.html)
-[^8]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.3「成果物が AI-Ready（AI 可読）であること」
-[^9]: [Interface specifications（ROS 2 Documentation）](https://docs.ros.org/en/lyrical/ROS-Framework/interfaces/Working-with-interfaces/Interface-specifications.html)
-[^10]: [Zephyr bus (zbus)（Zephyr Project Documentation）](https://docs.zephyrproject.org/latest/services/zbus/index.html)
-[^11]: [GitHub Copilot用のリポジトリカスタム命令の追加（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions)
+[^5]: [plan-template.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/plan-template.md)
+[^6]: [Markdown設計ドキュメント規約（フューチャー株式会社）](https://future-architect.github.io/arch-guidelines/documents/forMarkdown/markdown_design_document.html)
+[^7]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.3「成果物が AI-Ready（AI 可読）であること」
+[^8]: [Interface specifications（ROS 2 Documentation）](https://docs.ros.org/en/lyrical/ROS-Framework/interfaces/Working-with-interfaces/Interface-specifications.html)
+[^9]: [Zephyr bus (zbus)（Zephyr Project Documentation）](https://docs.zephyrproject.org/latest/services/zbus/index.html)
+[^10]: [GitHub Copilot用のリポジトリカスタム命令の追加（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions)
