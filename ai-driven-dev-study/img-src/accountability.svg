@@ -19,5 +19,5 @@
   <rect x="380" y="118" width="270" height="40" rx="20" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="515" y="142.6" text-anchor="middle" font-size="13" fill="#1c2733">「AI が正しいと言ったから」</text>
   <path d="M662.08 130.08 L677.92 145.92 M677.92 130.08 L662.08 145.92" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
-  <text x="360" y="188.9" text-anchor="middle" font-size="14" font-weight="700" fill="#b83232">免責の理由にならない</text>
+  <text x="360" y="188.9" text-anchor="middle" font-size="14" font-weight="700" fill="#b83232">責任を免れる理由にならない</text>
 </svg>

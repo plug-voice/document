@@ -16,5 +16,5 @@
   <line x1="10" y1="294" x2="390" y2="294" stroke="#d5dde6" stroke-width="1.5"/>
   <text x="200" y="320.2" text-anchor="middle" font-size="12" fill="#1c2733">派生物は、変換元、版、確認者、原本との対応関係を管理する</text>
   <path d="M51.52 341.52 L64.48 354.48 M64.48 341.52 L51.52 354.48" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
-  <text x="74" y="352.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#b83232">手作業で修正して、正本と食い違わせない</text>
+  <text x="74" y="352.4" text-anchor="start" font-size="12.5" font-weight="700" fill="#b83232">派生物を手作業で修正しない（正本と食い違う）</text>
 </svg>
