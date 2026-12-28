@@ -25,5 +25,5 @@
   <rect x="272" y="212" width="184" height="28" fill="#ffffff"/>
   <path d="M285.52 219.52 L298.48 232.48 M298.48 219.52 L285.52 232.48" stroke="#b83232" stroke-width="3" stroke-linecap="round"/>
   <text x="308" y="230.6" text-anchor="start" font-size="13" font-weight="700" fill="#b83232">直接のプッシュは禁止</text>
-  <text x="360" y="268.6" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">自動チェックの合格とレビューを経たときだけ、main ブランチを更新できる</text>
+  <text x="360" y="268.6" text-anchor="middle" font-size="13" font-weight="700" fill="#14304d">自動チェックに合格し、レビューを通った変更だけが、main ブランチに入る</text>
 </svg>
