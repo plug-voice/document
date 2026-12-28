@@ -4,7 +4,7 @@
 
 ## 3.1 AI-Ready
 
-AI が成果物を正確に理解できる状態を、ガイドブックは AI-Ready と呼んでいる[^1]。
+AI-Ready は、AI が成果物を正確に理解できる状態である[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/ai-ready-narrow.png 2x">
@@ -38,7 +38,7 @@ AI が成果物を正確に理解できる状態を、ガイドブックは AI-R
 
 ## 3.4 正本
 
-同じ情報の正本は1つにし、Office 文書を正本にするなら、AI 用に変換したファイルは派生物として管理する[^1]。
+同じ情報の正本は1つにする。Office 文書を正本にするなら、AI 用に変換したファイルは派生物として管理する[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/ssot-narrow.png 2x">
