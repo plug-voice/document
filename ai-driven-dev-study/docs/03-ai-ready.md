@@ -31,7 +31,7 @@ AI が成果物を正確に理解できる状態を、ガイドブックは AI-R
 
 ## 3.3 ファイル形式
 
-AI-Ready は、特定のファイル形式のことではない。Office 文書と Markdown などのテキスト形式を、文書の用途に合わせて使い分ける[^1]。
+成果物は、Office 文書か Markdown などのテキスト形式で書く。どちらも AI-Ready にできるので、文書の用途に合わせて使い分ける[^1]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/formats-narrow.png 2x">
@@ -49,7 +49,7 @@ AI-Ready は、特定のファイル形式のことではない。Office 文書�
 
 ## 3.5 Office 文書
 
-Office 文書も、書き方しだいで AI-Ready になる[^1]。
+Office 文書は、次のように書くと AI-Ready になる[^1]。
 
 - 標準の見出しスタイルを使う
 - 表は1行に1件のデータを書き、不要なセルの結合をしない
