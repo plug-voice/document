@@ -168,6 +168,13 @@ def main():
             shared = set(re.findall(WORD, "".join(lead))) & set(re.findall(WORD, "".join(key)))
             if not shared:
                 add(path, len(lines), "確かめる", "S7 冒頭と結論に同じ語がない", "".join(key)[:60], "章の冒頭と章末の結論を対応させる")
+        # S13 章と節の1文目は、そこで一番伝えたいことを書く。打ち消しや補足から始めない
+        firsts = ([(1, "章の冒頭", lead[0])] if lead else []) + [(ln, h, ss[0]) for h, ln, ss, *_ in sections if ss]
+        for ln, where, first in firsts:
+            if re.search(r"(?:ではない|ていない|[しせ]ない|限らない|ならない|せず)。?$|のではなく|ではなく、|だけではない", first):
+                add(path, ln, "直す", "S13 1文目が打ち消し", f"{where}：{first[:70]}", "1文目には、見出しを受けて、その節で一番伝えたいことを肯定の文で書く。打ち消しは補足なので、後に回すか消す")
+            elif re.search(r"^[^、。]{2,30}(?:ても|でも)、|でもよ[いく]|^[^、。]{2,20}も、", first):
+                add(path, ln, "確かめる", "S13 1文目が補足", f"{where}：{first[:70]}", "「〜ても」「〜でもよい」「〜も」は補足の形である。1文目は、何の話か、何を一番伝えたいかから書く")
         for n, (head, lineno, sents, f, t, o, depth) in enumerate(sections):
             parent = n + 1 < len(sections) and sections[n + 1][6] > depth
             if not sents and not (f or t or o) and not parent:

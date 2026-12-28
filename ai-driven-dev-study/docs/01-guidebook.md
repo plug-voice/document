@@ -13,7 +13,7 @@
 
 ## 1.2 AI 駆動開発
 
-AI コーディングエージェントは、開発者の指示を受けて作業の手順を計画し、ファイルの読み書きやコマンドの実行を自律的に行う[^3]。AI 駆動開発は、作業の多くをこうした AI に任せる開発である。人は AI の成果を確認し、採用するかどうかを判断する[^4]。
+AI 駆動開発は、作業の多くを AI コーディングエージェントに任せる開発である。人は AI の成果を確認し、採用するかどうかを判断する[^3]。AI コーディングエージェントは、開発者の指示を受けて作業の手順を計画し、ファイルの読み書きやコマンドの実行を自律的に行う[^4]。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/definition-narrow.png 2x">
@@ -39,6 +39,6 @@ AI 駆動開発は、作業の多くを AI に任せ、人が成果を**確認�
 
 [^1]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf)。2026年12月17日に、初版が公開された
 [^2]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.1.2「本書の位置付け」
-[^3]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.1.1「背景と目的」
-[^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.2.1「AI 駆動開発とは」
+[^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.1.1「背景と目的」
+[^3]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.2.1「AI 駆動開発とは」
 [^5]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.2.2「4 つの基本方針」
