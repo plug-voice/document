@@ -20,6 +20,7 @@ on:
       - "spec-kit-study/**"
       - "ai-driven-dev-study/**"
       - "skill-best-practices-study/**"
+      - "ai-ready-study/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -58,6 +59,7 @@ jobs:
       - run: mkdocs build --strict -f spec-kit-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/spec-kit-study"
       - run: mkdocs build --strict -f ai-driven-dev-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/ai-driven-dev-study"
       - run: mkdocs build --strict -f skill-best-practices-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/skill-best-practices-study"
+      - run: mkdocs build --strict -f ai-ready-study/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/ai-ready-study"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v5
         with:

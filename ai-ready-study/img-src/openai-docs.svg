@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 296" width="720" height="296" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="296" fill="#ffffff"/>
+  <rect x="30" y="74" width="123" height="20" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="91.64240000000001" y="88.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">AI が毎回読み込む</text>
+  <path d="M20 102 H218 L230 114 V178 H20 Z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M218 102 V114 H230" fill="none" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="125.0" y="137.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">AGENTS.md</text>
+  <text x="125.0" y="155.8" text-anchor="middle" font-size="13" fill="#4a5766">約100行の目次</text>
+  <line x1="236" y1="140" x2="296" y2="140" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="266" y="128.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">場所を書く</text>
+  <rect x="302" y="10" width="408" height="276" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <rect x="513" y="20" width="185" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
+  <text x="605.4576000000001" y="34.2" text-anchor="middle" font-size="12" font-weight="700" fill="#4a5766">AI は、必要な文書だけを読む</text>
+  <path d="M318 24 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="339" y="34.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#1c2733">docs/</text>
+  <line x1="325" y1="39" x2="325" y2="58" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="325" y1="58" x2="337" y2="58" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M340 52 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="361" y="62.7" text-anchor="start" font-size="13.5" fill="#1c2733">design-docs/</text>
+  <line x1="325" y1="39" x2="325" y2="86" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="325" y1="86" x2="337" y2="86" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M340 80 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="361" y="90.7" text-anchor="start" font-size="13.5" fill="#1c2733">exec-plans/</text>
+  <line x1="325" y1="39" x2="325" y2="114" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="325" y1="114" x2="337" y2="114" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M340 108 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="361" y="118.7" text-anchor="start" font-size="13.5" fill="#1c2733">generated/</text>
+  <line x1="325" y1="39" x2="325" y2="142" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="325" y1="142" x2="337" y2="142" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M340 136 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="361" y="146.7" text-anchor="start" font-size="13.5" fill="#1c2733">product-specs/</text>
+  <line x1="325" y1="39" x2="325" y2="170" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="325" y1="170" x2="337" y2="170" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M340 164 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="361" y="174.7" text-anchor="start" font-size="13.5" fill="#1c2733">references/</text>
+  <line x1="325" y1="39" x2="325" y2="198" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="325" y1="198" x2="337" y2="198" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M342 191 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="361" y="202.7" text-anchor="start" font-size="13.5" fill="#1c2733">DESIGN.md、FRONTEND.md、PLANS.md</text>
+  <line x1="325" y1="39" x2="325" y2="226" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="325" y1="226" x2="337" y2="226" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M342 219 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="361" y="230.7" text-anchor="start" font-size="13.5" fill="#1c2733">PRODUCT_SENSE.md、QUALITY_SCORE.md</text>
+  <line x1="325" y1="39" x2="325" y2="254" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="325" y1="254" x2="337" y2="254" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M342 247 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="361" y="258.7" text-anchor="start" font-size="13.5" fill="#1c2733">RELIABILITY.md、SECURITY.md</text>
+  <text x="500" y="62.4" text-anchor="start" font-size="12.5" fill="#4a5766">設計の文書</text>
+  <text x="500" y="90.4" text-anchor="start" font-size="12.5" fill="#4a5766">実行計画</text>
+  <text x="500" y="118.4" text-anchor="start" font-size="12.5" fill="#4a5766">生成した文書</text>
+  <text x="500" y="146.4" text-anchor="start" font-size="12.5" fill="#4a5766">製品の仕様</text>
+  <text x="500" y="174.4" text-anchor="start" font-size="12.5" fill="#4a5766">参考資料</text>
+</svg>

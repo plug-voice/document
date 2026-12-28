@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 296" width="720" height="296" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="296" fill="#ffffff"/>
+  <rect x="10" y="10" width="200" height="40" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="110.0" y="35.2" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">make docs-check</text>
+  <path d="M110 50 V60" fill="none" stroke="#0b7a75" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="10" y="64" width="700" height="46" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="91.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">見出しの並び</text>
+  <text x="176" y="91.5" text-anchor="start" font-size="13" fill="#1c2733">spec.md の見出しが、決めた並びと一致するか</text>
+  <rect x="602" y="77.0" width="96" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
+  <text x="650.2008000000001" y="91.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">markdownlint</text>
+  <rect x="10" y="116" width="700" height="46" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="143.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">データ構造の一致</text>
+  <text x="176" y="143.6" text-anchor="start" font-size="13" fill="#1c2733">msg.h が、タスク間通信仕様の表と一致するか</text>
+  <rect x="602" y="129.0" width="96" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
+  <text x="650.2008000000001" y="143.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">gen_msg_h.py</text>
+  <rect x="10" y="168" width="700" height="66" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="205.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">番号のつながり</text>
+  <text x="176" y="195.6" text-anchor="start" font-size="13" fill="#1c2733">参照する番号が spec.md にあるか。</text>
+  <text x="176" y="215.6" text-anchor="start" font-size="13" fill="#1c2733">要件ごとに実装タスクが、受け入れ基準ごとにテストがあるか</text>
+  <rect x="596" y="191.0" width="102" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
+  <text x="646.8842000000001" y="205.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">check_docs.py</text>
+  <rect x="10" y="240" width="700" height="46" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="24" y="267.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">未確定の印</text>
+  <text x="176" y="267.6" text-anchor="start" font-size="13" fill="#1c2733">[要確認：] の残っている要件を、一覧にする</text>
+  <rect x="596" y="253.0" width="102" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
+  <text x="646.8842000000001" y="267.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">check_docs.py</text>
+</svg>

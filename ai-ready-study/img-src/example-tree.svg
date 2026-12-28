@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 396" width="720" height="396" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="396" fill="#ffffff"/>
+  <path d="M30 18 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="51" y="29.1" text-anchor="start" font-size="14.5" font-weight="700" fill="#1c2733">pump-controller/</text>
+  <line x1="37" y1="33" x2="37" y2="51" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="37" y1="51" x2="51" y2="51" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M56 44 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="75" y="56.1" text-anchor="start" font-size="14.5" fill="#1c2733">AGENTS.md</text>
+  <line x1="37" y1="33" x2="37" y2="78" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="37" y1="78" x2="51" y2="78" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M54 72 h5 l2 2 h8 v10 h-15 z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="75" y="83.1" text-anchor="start" font-size="14.5" font-weight="700" fill="#0b5f5b">specs/</text>
+  <line x1="61" y1="87" x2="61" y2="105" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="61" y1="105" x2="75" y2="105" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M78 99 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="99" y="110.1" text-anchor="start" font-size="14.5" fill="#1c2733">001-dry-run-protection/</text>
+  <line x1="85" y1="114" x2="85" y2="132" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="85" y1="132" x2="99" y2="132" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M104 125 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="123" y="137.1" text-anchor="start" font-size="14.5" fill="#1c2733">spec.md</text>
+  <line x1="85" y1="114" x2="85" y2="159" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="85" y1="159" x2="99" y2="159" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M104 152 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="123" y="164.1" text-anchor="start" font-size="14.5" fill="#1c2733">plan.md</text>
+  <line x1="85" y1="114" x2="85" y2="186" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="85" y1="186" x2="99" y2="186" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M104 179 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="123" y="191.1" text-anchor="start" font-size="14.5" fill="#1c2733">tasks.md</text>
+  <line x1="37" y1="33" x2="37" y2="213" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="37" y1="213" x2="51" y2="213" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M54 207 h5 l2 2 h8 v10 h-15 z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="75" y="218.1" text-anchor="start" font-size="14.5" font-weight="700" fill="#0b5f5b">docs/</text>
+  <line x1="61" y1="222" x2="61" y2="240" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="61" y1="240" x2="75" y2="240" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M80 233 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="99" y="245.1" text-anchor="start" font-size="14.5" fill="#1c2733">task-messaging.md</text>
+  <line x1="61" y1="222" x2="61" y2="267" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="61" y1="267" x2="75" y2="267" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M80 260 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="99" y="272.1" text-anchor="start" font-size="14.5" fill="#1c2733">coding-rules.md</text>
+  <line x1="61" y1="222" x2="61" y2="294" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="61" y1="294" x2="75" y2="294" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M80 287 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="99" y="299.1" text-anchor="start" font-size="14.5" fill="#1c2733">test-policy.md</text>
+  <line x1="61" y1="222" x2="61" y2="321" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="61" y1="321" x2="75" y2="321" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M80 314 h7 l3 3 v11 h-10 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="99" y="326.1" text-anchor="start" font-size="14.5" fill="#1c2733">glossary.md</text>
+  <line x1="61" y1="222" x2="61" y2="348" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="61" y1="348" x2="75" y2="348" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M78 342 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#4a5766" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="99" y="353.1" text-anchor="start" font-size="14.5" fill="#1c2733">decisions/</text>
+  <line x1="37" y1="33" x2="37" y2="375" stroke="#a3b1bf" stroke-width="1.3"/>
+  <line x1="37" y1="375" x2="51" y2="375" stroke="#a3b1bf" stroke-width="1.3"/>
+  <path d="M54 369 h5 l2 2 h8 v10 h-15 z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="75" y="380.1" text-anchor="start" font-size="14.5" fill="#4a5766">src/、tests/</text>
+  <line x1="330" y1="51" x2="372" y2="51" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="55.7" text-anchor="start" font-size="13.5" fill="#1c2733">指示ファイル。目次の役割を持つ</text>
+  <rect x="380" y="68" width="106" height="20" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="433.0625" y="82.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">機能ごとの文書</text>
+  <line x1="330" y1="105" x2="372" y2="105" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="109.7" text-anchor="start" font-size="13.5" fill="#1c2733">機能「空運転防止」</text>
+  <line x1="330" y1="132" x2="372" y2="132" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="136.7" text-anchor="start" font-size="13.5" fill="#1c2733">要件</text>
+  <line x1="330" y1="159" x2="372" y2="159" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="163.7" text-anchor="start" font-size="13.5" fill="#1c2733">設計</text>
+  <line x1="330" y1="186" x2="372" y2="186" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="190.7" text-anchor="start" font-size="13.5" fill="#1c2733">実装タスク</text>
+  <rect x="380" y="203" width="119" height="20" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="439.5" y="217.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">機能をまたぐ文書</text>
+  <line x1="330" y1="240" x2="372" y2="240" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="244.7" text-anchor="start" font-size="13.5" fill="#1c2733">タスク間通信仕様</text>
+  <line x1="330" y1="267" x2="372" y2="267" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="271.7" text-anchor="start" font-size="13.5" fill="#1c2733">コーディング規約</text>
+  <line x1="330" y1="294" x2="372" y2="294" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="298.7" text-anchor="start" font-size="13.5" fill="#1c2733">試験方針</text>
+  <line x1="330" y1="321" x2="372" y2="321" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="325.7" text-anchor="start" font-size="13.5" fill="#1c2733">用語集</text>
+  <line x1="330" y1="348" x2="372" y2="348" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="352.7" text-anchor="start" font-size="13.5" fill="#1c2733">決定記録</text>
+  <line x1="330" y1="375" x2="372" y2="375" stroke="#a3b1bf" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="379.7" text-anchor="start" font-size="13.5" fill="#4a5766">コードとテスト</text>
+</svg>

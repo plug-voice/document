@@ -20,3 +20,4 @@
 | GitHub Copilot ハンズオン | [📖 サイトを開く](https://plug-voice.github.io/document/copilot-hands-on/) | [`copilot-hands-on/`](./copilot-hands-on/) |
 | GitHub Spec Kit 勉強会 | [📖 サイトを開く](https://plug-voice.github.io/document/spec-kit-study/) | [`spec-kit-study/`](./spec-kit-study/) |
 | AI 駆動開発勉強会 | [📖 サイトを開く](https://plug-voice.github.io/document/ai-driven-dev-study/) | [`ai-driven-dev-study/`](./ai-driven-dev-study/) |
+| AI-Ready | [📖 サイトを開く](https://plug-voice.github.io/document/ai-ready-study/) | [`ai-ready-study/`](./ai-ready-study/) |

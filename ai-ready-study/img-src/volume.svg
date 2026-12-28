@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="720" height="180" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="180" fill="#ffffff"/>
+  <text x="95" y="20.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">文書</text>
+  <text x="240" y="20.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">主な読み手</text>
+  <text x="398" y="20.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">内容</text>
+  <text x="602" y="20.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">人のレビュー</text>
+  <path d="M10 32 H168 L180 44 V92 H10 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M168 32 V44 H180" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="95.0" y="59.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">design.md</text>
+  <text x="95.0" y="77.2" text-anchor="middle" font-size="12.5" fill="#4a5766">設計書</text>
+  <rect x="196" y="38" width="88" height="48" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="240.0" y="67.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">人</text>
+  <rect x="300" y="38" width="196" height="48" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="398.0" y="66.7" text-anchor="middle" font-size="13.5" fill="#1c2733">何を、なぜ作るか</text>
+  <rect x="512" y="32" width="198" height="60" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="611.0" y="57.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14304d">しっかり読んで、</text>
+  <text x="611.0" y="75.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14304d">議論する</text>
+  <path d="M10 104 H168 L180 116 V164 H10 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M168 104 V116 H180" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="95.0" y="131.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">plan.md</text>
+  <text x="95.0" y="149.2" text-anchor="middle" font-size="12.5" fill="#4a5766">実装計画</text>
+  <rect x="196" y="110" width="88" height="48" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="240.0" y="139.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">AI</text>
+  <rect x="300" y="110" width="196" height="48" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="398.0" y="138.7" text-anchor="middle" font-size="13.5" fill="#1c2733">どうやって作るか</text>
+  <rect x="512" y="104" width="198" height="60" rx="8" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="611.0" y="129.6" text-anchor="middle" font-size="12.5" fill="#1c2733">ファイルの数、実装タスクの</text>
+  <text x="611.0" y="147.1" text-anchor="middle" font-size="12.5" fill="#1c2733">順序、コミットの粒度を確認する</text>
+</svg>

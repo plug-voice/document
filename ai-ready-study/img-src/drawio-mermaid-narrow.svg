@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 366" width="400" height="366" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="366" fill="#ffffff"/>
+  <rect x="10" y="10" width="380" height="190" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <path d="M10 36 V16 a6 6 0 0 1 6 -6 H384 a6 6 0 0 1 6 6 V36 Z" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.2"/>
+  <text x="22" y="27.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">draw.io のファイル（例）</text>
+  <text x="22" y="59.0" text-anchor="start" font-size="11.5" fill="#1c2733">&lt;mxCell id="2" value="正常" vertex="1"</text>
+  <text x="22" y="80.0" text-anchor="start" font-size="11.5" fill="#1c2733">  style="rounded=1;whiteSpace=wrap;html=1;"&gt;</text>
+  <text x="22" y="101.0" text-anchor="start" font-size="11.5" fill="#1c2733">  &lt;mxGeometry x="120" y="80" width="120"</text>
+  <text x="22" y="122.0" text-anchor="start" font-size="11.5" fill="#1c2733">    height="60" as="geometry"/&gt;</text>
+  <text x="22" y="143.0" text-anchor="start" font-size="11.5" fill="#1c2733">&lt;/mxCell&gt;</text>
+  <text x="22" y="164.0" text-anchor="start" font-size="11.5" fill="#1c2733">&lt;mxCell id="4" edge="1" source="2" target="3"</text>
+  <text x="22" y="185.0" text-anchor="start" font-size="11.5" fill="#1c2733">  style="edgeStyle=orthogonalEdgeStyle;…"&gt;</text>
+  <rect x="18" y="206" width="177" height="20" rx="10" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.2"/>
+  <text x="106.34" y="220.2" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4d0f">座標とスタイルの情報が多い</text>
+  <rect x="10" y="238" width="380" height="92" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
+  <path d="M10 264 V244 a6 6 0 0 1 6 -6 H384 a6 6 0 0 1 6 6 V264 Z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="22" y="255.2" text-anchor="start" font-size="12" font-weight="700" fill="#0b5f5b">Mermaid（例）</text>
+  <text x="22" y="289.6" text-anchor="start" font-size="13" fill="#1c2733">stateDiagram-v2</text>
+  <text x="22" y="313.6" text-anchor="start" font-size="13" fill="#1c2733">    正常 --&gt; 空運転異常</text>
+  <rect x="18" y="336" width="140" height="20" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="87.80000000000001" y="350.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0b5f5b">要素のつながりを書く</text>
+</svg>

@@ -1,0 +1,22 @@
+cmake_minimum_required(VERSION 3.20)
+project(pump_controller C CXX)
+
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_STANDARD 17)
+option(COVERAGE "カバレッジを計測する" OFF)
+
+add_library(pump src/pump/dry_run.c)
+target_include_directories(pump PUBLIC src)
+target_compile_options(pump PRIVATE -Wall -Wextra -Werror)
+if(COVERAGE)
+  target_compile_options(pump PRIVATE --coverage -O0)
+  target_link_options(pump PUBLIC --coverage)
+endif()
+
+enable_testing()
+find_package(GTest REQUIRED)
+add_executable(unit_tests tests/unit/test_dry_run.cpp)
+target_link_libraries(unit_tests PRIVATE pump GTest::gtest_main)
+include(GoogleTest)
+gtest_discover_tests(unit_tests)
