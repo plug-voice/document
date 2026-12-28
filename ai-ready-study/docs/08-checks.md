@@ -1,10 +1,10 @@
 # 8. 検査
 
-見出し、番号、リンク、用語の形は機械で検査し、内容の矛盾と不足は AI と人がレビューする。
+文書の形は機械で検査し、内容の矛盾と不足は AI と人がレビューする。
 
 ## 8.1 形の検査
 
-見出しの並び、表記、リンクは、ツールで検査できる。
+見出しの並びや用語の表記は、ツールで検査できる。
 
 | 検査すること | ツール |
 | --- | --- |
@@ -12,11 +12,15 @@
 | 用語の表記 | textlint-rule-prh[^2] |
 | リンク切れ | `mkdocs build --strict`[^3] |
 
-OpenAI は、文書が最新であること、相互に参照されていること、構造が正しいことを、専用の lint と CI で検査している[^4]。
+OpenAI は、文書の次の点を専用の lint と CI で検査している[^4]。
+
+- 最新であること
+- 相互に参照されていること
+- 構造が正しいこと
 
 ## 8.2 見出しの検査
 
-markdownlint の MD043 は、文書の見出しが、設定に書いた並びと一致するかどうかを検査する[^1]。
+markdownlint の MD043 は、文書の見出しが設定に書いた並びと一致するかどうかを検査する[^1]。
 
 例の `spec.md` は、次の設定で検査している。
 
@@ -29,7 +33,7 @@ markdownlint の MD043 は、文書の見出しが、設定に書いた並びと
     "## 要件",
     "## 受け入れ基準",
     "## 前提",
-    "## 未確定事項",
+    "## 未確定箇所",
     "## 関連文書"
   ]
 }
@@ -44,11 +48,11 @@ specs/002-x/spec.md:11 error MD043/required-headings Required heading structure
 
 ## 8.3 内容の検査
 
-要件の矛盾、曖昧さ、不足は、形の検査では見つからないので、AI に検査させ、人が確認する。
+内容の矛盾や不足は、形の検査では見つからないので、AI に検査させて人が確認する。
 
 <div class="wrap-first" markdown>
 
-| 出どころ | 検査 |
+| 出典 | 検査 |
 | --- | --- |
 | Spec Kit の `/speckit-analyze`[^5] | 要件、設計、実装タスクの文書を読み、重複、曖昧さ、不足、矛盾を報告する。文書は変更しない |
 | Kiro の Analyze Requirements[^6] | 設計に進む前に要件の全体を読み、矛盾、曖昧さ、抜けを報告する |
@@ -57,7 +61,7 @@ specs/002-x/spec.md:11 error MD043/required-headings Required heading structure
 
 ## 8.4 古い記述
 
-指示ファイルの記述が古くなり、コードと食い違うと、AI は古い記述に従う。
+指示ファイルの記述が古くなってコードと食い違うと、AI は古い記述に従う。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/stale-narrow.png 2x">
@@ -66,15 +70,15 @@ specs/002-x/spec.md:11 error MD043/required-headings Required heading structure
 
 <div class="supplement" markdown>
 
-指示ファイルの決まりと既存のコードが食い違う40のプロジェクトで、Claude Code と Codex CLI に機能を追加させた研究の結果である[^7]。
+決まりとコードが食い違う40のプロジェクトで、Claude Code と Codex CLI に機能を追加させた研究の結果である[^7]。
 
 </div>
 
-OpenAI は、コードの動作と合わなくなった文書を探して、修正のプルリクエストを作成する AI エージェントを、定期的に実行している[^4]。
+OpenAI は、古い文書を探す AI エージェントを定期的に実行している[^4]。この AI エージェントは、コードの動作と合わなくなった文書を見つけて、修正のプルリクエストを作成する。
 
 ## 8.5 本資料の整理
 
-例では、`make docs-check` で、文書の4つの検査を実行する。
+例では、`make docs-check` で文書の4つの検査を実行する。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/check-flow-narrow.png 2x">
@@ -103,7 +107,7 @@ msg.h：docs/task-messaging.md の表と一致
 
 <div class="key-message" markdown>
 
-見出し、番号、データ構造の**形は機械で検査**し、内容の矛盾と不足は **AI と人**がレビューする。コードと食い違った古い記述は、見つけて直す。
+文書の**形は機械で検査**し、内容の矛盾と不足は **AI と人**がレビューする。コードと食い違った古い記述は、見つけて直す。
 
 </div>
 
