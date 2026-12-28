@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 196" width="720" height="196" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="196" fill="#ffffff"/>
+  <rect x="10" y="10" width="345" height="176" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="24" y="34.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">章を消す</text>
+  <rect x="274" y="20" width="69" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
+  <text x="308.4672" y="34.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">Spec Kit</text>
+  <rect x="24" y="48" width="317" height="100" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <path d="M24 74 V54 a6 6 0 0 1 6 -6 H335 a6 6 0 0 1 6 6 V74 Z" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.2"/>
+  <text x="36" y="65.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">spec.md</text>
+  <text x="36" y="91.5" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">## Requirements</text>
+  <text x="36" y="115.5" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">### Functional Requirements</text>
+  <text x="36" y="139.6" text-anchor="start" font-size="13" fill="#4a5766">### Key Entities</text>
+  <line x1="34" y1="135.0" x2="154.48000000000002" y2="135.0" stroke="#b83232" stroke-width="1.6"/>
+  <text x="182.5" y="171.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">データを扱わない機能では、章ごと消す</text>
+  <rect x="365" y="10" width="345" height="176" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="379" y="34.9" text-anchor="start" font-size="14" font-weight="700" fill="#14304d">「なし」と書く</text>
+  <rect x="599" y="20" width="99" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
+  <text x="648.5425" y="34.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">アジアクエスト</text>
+  <rect x="379" y="48" width="317" height="100" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <path d="M379 74 V54 a6 6 0 0 1 6 -6 H690 a6 6 0 0 1 6 6 V74 Z" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.2"/>
+  <text x="391" y="65.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">詳細設計書</text>
+  <text x="391" y="103.5" text-anchor="start" font-size="13" font-weight="700" fill="#1c2733">### 4. 備考</text>
+  <text x="391" y="127.5" text-anchor="start" font-size="13" fill="#1c2733">なし</text>
+  <text x="537.5" y="171.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">内容がなくても、見出しを残す</text>
+</svg>

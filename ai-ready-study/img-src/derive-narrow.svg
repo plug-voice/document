@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 326" width="400" height="326" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="326" fill="#ffffff"/>
+  <rect x="145" y="8" width="110" height="44" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="35.6" text-anchor="middle" font-size="16" font-weight="700" fill="#0b5f5b">AI</text>
+  <line x1="200" y1="90" x2="200" y2="56" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="212" y="77.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b5f5b">読む</text>
+  <rect x="78" y="74" width="41" height="20" rx="10" fill="#14304d" stroke="#14304d" stroke-width="1.2"/>
+  <text x="98.36" y="88.2" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">正本</text>
+  <path d="M70 94 H318 L330 106 V150 H70 Z" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M318 94 V106 H330" fill="none" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="200.0" y="119.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">Markdown</text>
+  <text x="200.0" y="137.2" text-anchor="middle" font-size="12.5" fill="#4a5766">人と AI が編集する</text>
+  <line x1="200" y1="154" x2="200" y2="182" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <text x="212" y="172.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#4a5766">生成</text>
+  <rect x="100" y="186" width="200" height="56" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="200.0" y="209.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c2733">Web サイト</text>
+  <text x="200.0" y="229.0" text-anchor="middle" font-size="12" fill="#4a5766">手で直さない</text>
+  <line x1="200" y1="246" x2="200" y2="272" stroke="#14304d" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text x="212" y="262.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#14304d">読む</text>
+  <rect x="165" y="276" width="70" height="42" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="200.0" y="302.6" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">人</text>
+</svg>

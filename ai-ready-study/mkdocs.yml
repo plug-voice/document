@@ -1,0 +1,60 @@
+site_name: AI-Ready
+use_directory_urls: false
+theme:
+  name: material
+  language: ja
+  font:
+    text: Noto Sans JP
+    code: Roboto Mono
+  icon:
+    logo: material/file-tree-outline
+  palette:
+    # 色は docs/stylesheets/extra.css で指定する
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替える
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替える
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+plugins: []
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight
+  - pymdownx.keys
+  - footnotes
+nav:
+  - 概要: index.md
+  - 1. AI-Ready: 01-ai-ready.md
+  - 2. 文書の種類と置き場所: 02-documents.md
+  - 3. 文書の型: 03-headings.md
+  - 4. 識別情報: 04-ids.md
+  - 5. 記法: 05-notation.md
+  - 6. 機能横断の文書: 06-cross-cutting.md
+  - 7. 開発プロセスの文書: 07-process.md
+  - 8. 検査: 08-checks.md
+  - 9. 人による閲覧: 09-reading.md
+  - 10. 4つの原則との対応: 10-principles.md

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="286" fill="#ffffff"/>
+  <rect x="10" y="10" width="380" height="60" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <path d="M10 36 V16 a6 6 0 0 1 6 -6 H384 a6 6 0 0 1 6 6 V36 Z" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.2"/>
+  <text x="22" y="27.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">仕様</text>
+  <text x="22" y="57.9" text-anchor="start" font-size="14" fill="#1c2733">水位が低いときは、ポンプを停止する。</text>
+  <text x="98" y="96.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">書かれていないこと</text>
+  <text x="300" y="96.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">AI の推測</text>
+  <rect x="10" y="106" width="176" height="50" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="98.0" y="126.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">何 mm 以下で</text>
+  <text x="98.0" y="144.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">停止するか</text>
+  <path d="M193 126 L203 131 L193 136 Z" fill="#0b7a75"/>
+  <rect x="210" y="106" width="180" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="300.0" y="126.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">100 mm 以下で</text>
+  <text x="300.0" y="144.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">停止する</text>
+  <rect x="10" y="164" width="176" height="50" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="98.0" y="184.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">どれだけ続いたら</text>
+  <text x="98.0" y="202.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">停止するか</text>
+  <path d="M193 184 L203 189 L193 194 Z" fill="#0b7a75"/>
+  <rect x="210" y="164" width="180" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="300.0" y="193.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">すぐに停止する</text>
+  <rect x="10" y="222" width="176" height="50" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="98.0" y="242.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">どうなれば</text>
+  <text x="98.0" y="260.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">運転に戻すか</text>
+  <path d="M193 242 L203 247 L193 252 Z" fill="#0b7a75"/>
+  <rect x="210" y="222" width="180" height="50" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="300.0" y="242.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">水位が戻ったら、</text>
+  <text x="300.0" y="260.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">自動で運転する</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="400" height="300" fill="#ffffff"/>
+  <rect x="10" y="8" width="380" height="86" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <rect x="20" y="18" width="140" height="66" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="90.0" y="55.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">指示ファイル</text>
+  <text x="275" y="36.0" text-anchor="middle" font-size="11.5" fill="#1c2733">AI が毎回読み込む</text>
+  <rect x="170" y="52" width="210" height="32" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="275.0" y="72.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">AI が必ず守るとは限らない</text>
+  <rect x="10" y="106" width="380" height="86" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <rect x="20" y="116" width="140" height="66" rx="8" fill="#ffffff" stroke="#14304d" stroke-width="2"/>
+  <text x="90.0" y="153.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c2733">スキル</text>
+  <text x="275" y="134.0" text-anchor="middle" font-size="11.5" fill="#1c2733">AI が、その作業をするときだけ読み込む</text>
+  <rect x="170" y="150" width="210" height="32" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="275.0" y="170.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4d0f">AI が必ず守るとは限らない</text>
+  <rect x="10" y="204" width="380" height="86" rx="6" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5"/>
+  <rect x="20" y="214" width="140" height="66" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>
+  <text x="90.0" y="251.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">lint、CI、フック</text>
+  <text x="275" y="232.0" text-anchor="middle" font-size="11.5" fill="#1c2733">機械が判定して実行する</text>
+  <rect x="170" y="248" width="210" height="32" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="275.0" y="268.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b5f5b">例外なく守らせる</text>
+</svg>

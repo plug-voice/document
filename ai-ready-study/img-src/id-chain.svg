@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 346" width="720" height="346" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="346" fill="#ffffff"/>
+  <rect x="10" y="10" width="150" height="44" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="85.0" y="27.2" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">spec.md</text>
+  <text x="85.0" y="46.0" text-anchor="middle" font-size="12" fill="#4a5766">要件</text>
+  <rect x="168" y="10" width="542" height="44" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="180" y="36.4" text-anchor="start" font-size="12.5" fill="#1c2733"><tspan font-weight="700" fill="#0b7a75">FR-001</tspan>：ポンプの運転中に、水位が水位下限値以下の状態が 3 秒続いたとき、…</text>
+  <rect x="10" y="66" width="150" height="44" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="85.0" y="83.2" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">spec.md</text>
+  <text x="85.0" y="102.0" text-anchor="middle" font-size="12" fill="#4a5766">受け入れ基準</text>
+  <rect x="168" y="66" width="542" height="44" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="180" y="92.4" text-anchor="start" font-size="12.5" fill="#1c2733"><tspan font-weight="700" fill="#0b7a75">AC-001</tspan>（<tspan font-weight="700" fill="#0b7a75">FR-001</tspan>）：ポンプの運転中に、水位 150 mm の通知が 30 回続いた場合、…</text>
+  <path d="M80 55 L90 55 L85 65 Z" fill="#0b7a75"/>
+  <rect x="10" y="122" width="150" height="44" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="85.0" y="139.2" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">plan.md</text>
+  <text x="85.0" y="158.0" text-anchor="middle" font-size="12" fill="#4a5766">設計</text>
+  <rect x="168" y="122" width="542" height="44" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="180" y="148.4" text-anchor="start" font-size="12.5" fill="#1c2733">正常 --> 空運転異常 : 運転中に、水位下限値以下の通知が30回続く（<tspan font-weight="700" fill="#0b7a75">FR-001</tspan>）</text>
+  <path d="M80 111 L90 111 L85 121 Z" fill="#0b7a75"/>
+  <rect x="10" y="178" width="150" height="44" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="85.0" y="195.2" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">tasks.md</text>
+  <text x="85.0" y="214.0" text-anchor="middle" font-size="12" fill="#4a5766">実装タスク</text>
+  <rect x="168" y="178" width="542" height="44" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="180" y="204.4" text-anchor="start" font-size="12.5" fill="#1c2733">T002 [<tspan font-weight="700" fill="#0b7a75">FR-001</tspan>] src/pump/dry_run.c に、水位下限値以下の通知を数えて…</text>
+  <path d="M80 167 L90 167 L85 177 Z" fill="#0b7a75"/>
+  <rect x="10" y="234" width="150" height="44" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="85.0" y="251.2" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">test_dry_run.cpp</text>
+  <text x="85.0" y="270.0" text-anchor="middle" font-size="12" fill="#4a5766">テスト</text>
+  <rect x="168" y="234" width="542" height="44" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="180" y="260.4" text-anchor="start" font-size="12.5" fill="#1c2733">TEST_F(DryRun, <tspan font-weight="700" fill="#0b7a75">AC001</tspan>_StopsAfter30LowLevels)</text>
+  <path d="M80 223 L90 223 L85 233 Z" fill="#0b7a75"/>
+  <rect x="10" y="290" width="150" height="44" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="85.0" y="307.2" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">dry_run.h</text>
+  <text x="85.0" y="326.0" text-anchor="middle" font-size="12" fill="#4a5766">コード</text>
+  <rect x="168" y="290" width="542" height="44" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="180" y="316.4" text-anchor="start" font-size="12.5" fill="#1c2733">#define LEVEL_LOW_MM 150 /* 水位下限値（<tspan font-weight="700" fill="#0b7a75">FR-001</tspan>） */</text>
+  <path d="M80 279 L90 279 L85 289 Z" fill="#0b7a75"/>
+</svg>
