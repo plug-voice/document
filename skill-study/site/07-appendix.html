@@ -583,7 +583,7 @@
 <p>この資料を含む勉強会資料の作成手順と書き方を、作成のスキル <code>study-material</code>、レビューのスキル <code>study-material-review</code>、更新のスキル <code>study-material-update</code> にまとめた。</p>
 <p><picture>
   <source media="(max-width: 600px)" srcset="img/study-material-tree-narrow.png 2x">
-  <img src="img/study-material-tree.png" alt="3つのスキルのフォルダツリー。study-material は、手順の SKILL.md、資料のフォルダを作成する scripts/new_material.py、構成と図の不備を探す scripts/check_structure.py、不自然な文と無駄な文を探す scripts/check_japanese.py、調査の進め方の references/research.md、資料の書き方の references/writing-rules.md、構成と図の型の references/structure-patterns.md、日本語の型の references/japanese-patterns.md、資料のひな形の assets/template/、手本の資料の assets/example/、調査エージェントのひな形の assets/researcher.agent.md。study-material-review は、手順の SKILL.md、リンクを検証する scripts/check_links.py、図と文章の比率を数える scripts/count_ratio.py、構成と図の不備を探す scripts/check_structure.py、不自然な文と無駄な文を探す scripts/check_japanese.py、レビューの観点の references/review-points.md、構成と図の型の references/structure-patterns.md、日本語の型の references/japanese-patterns.md。study-material-update は、手順の SKILL.md、出典と本文の行を一覧にする scripts/list_claims.py、調査の進め方の references/research.md">
+  <img src="img/study-material-tree.png" alt="3つのスキルのフォルダツリー。study-material は、手順の SKILL.md、資料のフォルダを作成する scripts/new_material.py、別の AI に読む人として読ませる scripts/read_as_reader.py、調査の進め方の references/research.md、資料の書き方の references/writing-rules.md、構成と図の型の references/structure-patterns.md、日本語の型の references/japanese-patterns.md、資料のひな形の assets/template/、手本の資料の assets/example/、調査エージェントのひな形の assets/researcher.agent.md。study-material-review は、手順の SKILL.md、リンクを検証する scripts/check_links.py、図と文章の比率を数える scripts/count_ratio.py、別の AI に読む人として読ませる scripts/read_as_reader.py、レビューの観点の references/review-points.md、構成と図の型の references/structure-patterns.md、日本語の型の references/japanese-patterns.md。study-material-update は、手順の SKILL.md、出典と本文の行を一覧にする scripts/list_claims.py、調査の進め方の references/research.md">
 </picture></p>
 <h2 id="_2">作成のスキル</h2>
 <div class="highlight"><span class="filename">study-material/SKILL.md</span><pre><span></span><code>---
@@ -594,7 +594,7 @@ description: 技術勉強会の資料を、MkDocs の Web サイトとして作�
 
 <span class="gh"># 勉強会資料の作成</span>
 
-わかりやすく自然な日本語で書くことを、最優先にする。構成と図の不備、不自然な文、無駄な文は、読み返すだけでは見つからないので、手順 7〜9 で、スクリプトの出力と過去に指摘された型を使って確かめる。
+わかりやすく自然な日本語で書くことを、最優先にする。書いた文章は、節ごとに読む人として読み直し、手本と読み比べて確かめる。
 
 <span class="k">1.</span> 依頼者と、勉強会の目的、ゴール、読む人を擦り合わせる。依頼に書かれていない項目は質問し、次の形式で提示する。合意を得てから 2 に進む
 
@@ -615,23 +615,39 @@ description: 技術勉強会の資料を、MkDocs の Web サイトとして作�
 
 <span class="k">5.</span> <span class="sb">`python scripts/new_material.py &lt;フォルダ名&gt; "&lt;資料の題名&gt;"`</span> を実行し、資料のフォルダを作成する
 <span class="k">6.</span> 章ごとに、`docs/01-git.md` のように章番号を付けた Markdown のファイルを作成し、`mkdocs.yml` の <span class="sb">`nav`</span> と <span class="sb">`docs/index.md`</span> の目次に追加する。[資料の書き方](references/writing-rules.md)と[日本語の型](references/japanese-patterns.md)に従い、節ごとに次の順で書く
-<span class="w">    </span><span class="k">1.</span> 出典を閉じ、勉強会で読む人に口頭で説明するつもりで、節で伝えたいことを1文で書く。出典の文を見ながら書かない
+<span class="w">    </span><span class="k">1.</span> 出典を閉じ、勉強会で読む人に口頭で説明するつもりで、節で伝えたいことを1文で書く。出典の文を見ながら書かない。この1文は、見出しを受けて、何の話かと一番伝えたいことを肯定の文で書く。打ち消しや補足から始めない。主語と動詞の順に書き、読点は1文に2つまでにする。3つ以上並べるものは、文に入れず、図、表、箇条書きに出す
 <span class="w">    </span><span class="k">2.</span> その1文を示す図か表を置く。図は Mermaid か SVG で作成し、SVG の図は、手本の <span class="sb">`img-src/`</span> の SVG と同じ作りにする
 <span class="w">    </span><span class="k">3.</span> 図や表で示せないことだけを、文で足す
 <span class="w">    </span><span class="k">4.</span> 書いた事実を、出典の原文と照合する
-<span class="k">7.</span> 1章を書くたびに、`python scripts/check_structure.py &lt;フォルダ名&gt;` を実行する。章の骨組み（冒頭の文、節ごとの1文目、章末の結論）と、構成、図、正確さの候補が出力される
+<span class="k">7.</span> 1章を書くたびに、全章の全節を、1節ずつ、読む人として読む。節を飛ばさず、節ごとに次の順で行い、結果を <span class="sb">`section-notes.md`</span> に、節の数だけ行のある表（節、まず知りたいこと、1文目の判定、続かない文、話し言葉での要約）で書く。章の冒頭の文も、章の題を見出しとして同じように確かめる
+<span class="w">    </span><span class="k">1.</span> 本文を読む前に、章の題と節の見出しだけを見て、「この節で、読む人がまず知りたいこと」を自分の言葉で1文に書く
+<span class="w">    </span><span class="k">2.</span> 節の1文目を読み、次の4つを1つずつ判定する。1つでも当たれば不合格にする。合格を前提にせず、迷ったら不合格にする
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>見出しの語（章の冒頭では章の題の語）を使っていない。使っていても、それが何であるか、どうするのかを言っていない
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>まだ説明していない語や、後の節で説明する語を使っている
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>「A のうち B なものは」のような細かい条件、打ち消し、補足から始まっている
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>言い換えると当たり前のことになる（「機械的に判定できるものは、自動的にチェックする」）
+<span class="w">    </span><span class="k">3.</span> 2文目以降を1文ずつ読む。文ごとに、その文で初めて出る語と話を書き出し、それより前に説明があるかを確かめる。次の文を書き出す
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>説明のない語や話を前提にした文（定義の直後に、まだ出していない「規則や期待値」「生成 AI の評価」の話をする）
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>見出しとは別の話の文、後の節の話を先に書いた文
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>図で主に見せるものを、補足の形（〜ときも、〜も）で書いた文
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>理由や結論のはずなのに、前の文とどうつながるのかが書かれていない文
+    3a. 節の1文目が、前の節や章の冒頭で述べたこととどう関係するのかが読み取れるかを確かめる。関係がわからないまま新しい語の定義から始まる節を書き出す
+<span class="w">    </span><span class="k">4.</span> 節で言いたいことを、出典の語を使わずに話し言葉で1〜2文にする。言えない節、読む人にとって当たり前の節、ほかの節と同じことを言う節を書き出す
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>不合格の1文目と、書き出した文と節は、すべて書き直す。1文目は、1 で書いた文をもとに書く
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>指摘を受けて同じ問題をほかの箇所で探すときも、同じ形の文を検索して終わりにせず、全節をこの手順で読む
 <span class="w">    </span><span class="k">-</span><span class="w"> </span>骨組みだけを続けて読み、[構成と図の型](references/structure-patterns.md)の S の型で確かめる。図は1枚ずつ、Z の型で確かめる
-<span class="w">    </span><span class="k">-</span><span class="w"> </span>「直す」の候補は、0件になるまで直す。「確かめる」の候補は、同じ記号の型と比べ、1件ずつ、直すか残すかを決める
-<span class="k">8.</span> <span class="sb">`python scripts/check_japanese.py &lt;フォルダ名&gt;`</span> を実行する。本文、表のセル、図の語、画像の alt から、不自然な文と無駄な文の候補が出力される
-<span class="w">    </span><span class="k">-</span><span class="w"> </span>「直す」の候補は、0件になるまで直す
-<span class="w">    </span><span class="k">-</span><span class="w"> </span>「確かめる」の候補は、[日本語の型](references/japanese-patterns.md)の同じ記号の例と比べ、1件ずつ、直すか残すかを決める
-<span class="k">9.</span> <span class="sb">`python scripts/check_japanese.py &lt;フォルダ名&gt; --sentences`</span> を実行し、1文1行で出力された本文を、[日本語の型](references/japanese-patterns.md)の検出が「目」の型で1文ずつ確かめる。表のセル、図の語、画像の alt も同じ型で確かめる
+<span class="k">8.</span> 本文を先頭から1文ずつ読み、[日本語の型](references/japanese-patterns.md)と比べる。表のセル、図の語、画像の alt も読む
 <span class="w">    </span><span class="k">-</span><span class="w"> </span>主語と述語を抜き出し、つながらない文を直す
 <span class="w">    </span><span class="k">-</span><span class="w"> </span>文ごとに、主張、理由、例、手順のどれであるかを言う。どれでもない文は消す
 <span class="w">    </span><span class="k">-</span><span class="w"> </span>勉強会で声に出して言わない語と言い回しを、普段の言葉に直す
-<span class="k">10.</span> <span class="sb">`mkdocs build --strict -f &lt;フォルダ名&gt;/mkdocs.yml`</span> を実行し、警告がなくなるまで修正する
-<span class="k">11.</span> <span class="sb">`study-material-review`</span> スキルで資料をレビューし、手本と読み比べる。指摘がなくなるまで、修正とレビューを繰り返す
-<span class="k">12.</span> 依頼者の指摘を受けて直すときは、[資料の書き方](references/writing-rules.md)の「指摘を受けて直すとき」に従い、直した章で 7〜11 をやり直す
+<span class="k">9.</span> <span class="sb">`mkdocs build --strict -f &lt;フォルダ名&gt;/mkdocs.yml`</span> を実行し、警告がなくなるまで修正する
+<span class="k">10.</span> <span class="sb">`study-material-review`</span> スキルで資料をレビューし、手本と読み比べる。指摘がなくなるまで、修正とレビューを繰り返す
+<span class="k">11.</span> 資料を、作成の経緯を知らない別の AI に、読む人として読ませる。書いた本人は、言いたいことを知っているので、不自然な箇所に気づきにくい。`python scripts/read_as_reader.py &lt;フォルダ名&gt;/docs "&lt;読む人の説明&gt;" &lt;リポジトリの外の出力先&gt;` を実行し、`report.md` を最後まで読む
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>全体の感想が「調べた結果の一覧に近い」「話の流れが追えない」のときは、文を直さず、4 に戻って章と節の組み立てを直す
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>引っかかった箇所は、1つずつ、直すか、直さない理由を書く。「厳しすぎる」とまとめて退けない
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>直したら、もう一度読ませる。全体の感想が変わるまで繰り返す
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>感想は厳しめに出る。手本と同じ評価の資料でも、「手本より読みにくい」と書かれることがある。合否の判定には使わず、自分では気づけなかった箇所を知るために使う
+<span class="k">12.</span> 依頼者の指摘を受けて直すときは、[資料の書き方](references/writing-rules.md)の「指摘を受けて直すとき」に従い、直した章で 7〜12 をやり直す
 </code></pre></div>
 <h2 id="_3">レビューのスキル</h2>
 <p>作成のスキルは、手順の最後でレビューのスキルを使う。レビューのスキルは資料を修正せず、指摘だけを報告する。</p>
@@ -648,16 +664,28 @@ description: MkDocs で作成した技術勉強会の資料をレビューし、
 <span class="k">1.</span> <span class="sb">`mkdocs build --strict -f &lt;フォルダ名&gt;/mkdocs.yml`</span> を実行し、警告を指摘に加える
 <span class="k">2.</span> <span class="sb">`python scripts/check_links.py &lt;フォルダ名&gt;`</span> を実行し、資料のすべてのリンクを検証する。`NG` と <span class="sb">`REDIRECT`</span> のリンクを指摘に加える。`OK` のリンクも開き、リンクの文字がページの題名と合っているかどうかを確認する
 <span class="k">3.</span> <span class="sb">`python scripts/count_ratio.py &lt;フォルダ名&gt;`</span> を実行する。図1枚あたりの字数が約200字を大きく超える章を、指摘に加える
-<span class="k">4.</span> <span class="sb">`python scripts/check_structure.py &lt;フォルダ名&gt;`</span> を実行する。章の骨組み（冒頭の文、節ごとの1文目、章末の結論）と、構成、図、正確さの候補が出力される
+<span class="k">4.</span> 全章の全節を、1節ずつ、読む人として読む。節を飛ばさず、節ごとに次の順で行い、結果を <span class="sb">`section-notes.md`</span> に、節の数だけ行のある表（節、まず知りたいこと、1文目の判定、続かない文、話し言葉での要約）で書く。章の冒頭の文も、章の題を見出しとして同じように確かめる
+<span class="w">    </span><span class="k">1.</span> 本文を読む前に、章の題と節の見出しだけを見て、「この節で、読む人がまず知りたいこと」を自分の言葉で1文に書く
+<span class="w">    </span><span class="k">2.</span> 節の1文目を読み、次の4つを1つずつ判定する。1つでも当たれば不合格にする。合格を前提にせず、迷ったら不合格にする
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>見出しの語（章の冒頭では章の題の語）を使っていない。使っていても、それが何であるか、どうするのかを言っていない
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>まだ説明していない語や、後の節で説明する語を使っている
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>「A のうち B なものは」のような細かい条件、打ち消し、補足から始まっている
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>言い換えると当たり前のことになる（「機械的に判定できるものは、自動的にチェックする」）
+<span class="w">    </span><span class="k">3.</span> 2文目以降を1文ずつ読む。文ごとに、その文で初めて出る語と話を書き出し、それより前に説明があるかを確かめる。次の文を書き出す
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>説明のない語や話を前提にした文（定義の直後に、まだ出していない「規則や期待値」「生成 AI の評価」の話をする）
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>見出しとは別の話の文、後の節の話を先に書いた文
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>図で主に見せるものを、補足の形（〜ときも、〜も）で書いた文
+<span class="w">        </span><span class="k">-</span><span class="w"> </span>理由や結論のはずなのに、前の文とどうつながるのかが書かれていない文
+    3a. 節の1文目が、前の節や章の冒頭で述べたこととどう関係するのかが読み取れるかを確かめる。関係がわからないまま新しい語の定義から始まる節を書き出す
+<span class="w">    </span><span class="k">4.</span> 節で言いたいことを、出典の語を使わずに話し言葉で1〜2文にする。言えない節、読む人にとって当たり前の節、ほかの節と同じことを言う節を書き出す
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>不合格の1文目と、書き出した文と節は、すべて指摘に加える。修正案には、1 で書いた文をもとにした1文目を書く
+<span class="w">    </span><span class="k">-</span><span class="w"> </span>指摘を受けて同じ問題をほかの箇所で探すときも、同じ形の文を検索して終わりにせず、全節をこの手順で読む
 <span class="w">    </span><span class="k">-</span><span class="w"> </span>骨組みだけを章の順に続けて読み、[構成と図の型](references/structure-patterns.md)の S の型に当たる箇所を指摘に加える
 <span class="w">    </span><span class="k">-</span><span class="w"> </span>図を1枚ずつ見て、図で言いたいことを1文で言えない図と、Z の型に当たる図を指摘に加える
-<span class="w">    </span><span class="k">-</span><span class="w"> </span>「直す」の候補は、すべて指摘に加える。「確かめる」の候補は、同じ記号の型と比べ、当てはまるものを指摘に加える
-<span class="k">5.</span> <span class="sb">`python scripts/check_japanese.py &lt;フォルダ名&gt;`</span> を実行する。本文、表のセル、図の語、画像の alt から、不自然な文と無駄な文の候補が出力される
-<span class="w">    </span><span class="k">-</span><span class="w"> </span>「直す」の候補は、すべて指摘に加える
-<span class="w">    </span><span class="k">-</span><span class="w"> </span>「確かめる」の候補は、[日本語の型](references/japanese-patterns.md)の同じ記号の例と比べ、当てはまるものを指摘に加える
-<span class="k">6.</span> <span class="sb">`python scripts/check_japanese.py &lt;フォルダ名&gt; --sentences`</span> を実行し、1文1行で出力された本文を、[日本語の型](references/japanese-patterns.md)の検出が「目」の型で1文ずつ確認する。表のセル、図の語、画像の alt も同じ型で確認する
-<span class="k">7.</span> 資料を先頭から読み、[レビューの観点](references/review-points.md)で1項目ずつ確認する
-<span class="k">8.</span> 指摘を、次の形式の表で出力する。行番号は、手順 4〜6 の出力にあるファイルごとの行番号を使う。指摘がないときは「指摘なし」と出力する
+<span class="k">5.</span> 本文を先頭から1文ずつ読み、[日本語の型](references/japanese-patterns.md)に当たる文を指摘に加える。表のセル、図の語、画像の alt も読む
+<span class="k">6.</span> 資料を先頭から読み、[レビューの観点](references/review-points.md)で1項目ずつ確認する
+<span class="k">7.</span> 資料を、決まりを知らない別の AI に、読む人として読ませる。`python scripts/read_as_reader.py &lt;フォルダ名&gt;/docs "&lt;読む人の説明&gt;" &lt;リポジトリの外の出力先&gt; [手本の docs フォルダ]` を実行し、`report.md` を最後まで読む。全体の感想を、指摘の表の前に、そのまま引用する。引っかかった箇所は、指摘に加える。全体の感想が「調べた結果の一覧に近い」「話の流れが追えない」のときは、構成（N9）の指摘として最初の行に書く
+<span class="k">8.</span> 指摘を、次の形式の表で出力する。行番号は、ファイルごとの行番号を使う。指摘がないときは「指摘なし」と出力する
 
 | ファイル:行 | 観点 | 指摘 | 修正案 |
 | --- | --- | --- | --- |
@@ -690,9 +718,9 @@ AI に関わる情報は鮮度が落ちやすい。出典のリンクが開け�
 | 05-share.md:3 | スキルは、リポジトリに置いて共有する | プラグインにまとめ、マーケットプレースで配布する | About plugins（GitHub Docs、2026-11-20） | 書き換える |
 | 02-mechanism.md:40 | 脚注の URL が転送される | 転送先の URL と題名 | Agent Skills（VS Code Docs、2026-12-09） | 出典を直す |
 
-<span class="k">5.</span> 承認された箇所を修正する。出典の文を見ながら書かず、何をするものかを理解してから、読む人に口頭で説明するつもりで書く。章の追加や削除が必要なときは、修正せずに提案する
+<span class="k">5.</span> 承認された箇所を修正する。出典の文を見ながら書かず、何をするものかを理解してから、読む人に口頭で説明するつもりで書く。主語と動詞の順に書き、読点は1文に2つまでにする。出典の語を持ち込まない。章の追加や削除が必要なときは、修正せずに提案する
 <span class="k">6.</span> <span class="sb">`mkdocs build --strict -f &lt;フォルダ名&gt;/mkdocs.yml`</span> を実行し、警告がなくなるまで修正する
-<span class="k">7.</span> <span class="sb">`study-material-review`</span> スキルで、修正した章をレビューする。修正した章も、レビューのスキルの <span class="sb">`check_structure.py`</span>、<span class="sb">`check_japanese.py`</span>、1文ずつの確認の対象である。指摘がなくなるまで、修正とレビューを繰り返す
+<span class="k">7.</span> <span class="sb">`study-material-review`</span> スキルで、修正した章をレビューする。修正した章も、レビューのスキルの、節ごとの確認と1文ずつの確認の対象である。指摘がなくなるまで、修正とレビューを繰り返す
 </code></pre></div>
 <h2 id="_5">使い方</h2>
 <p>スキルのファイルは、<a href="https://github.com/plug-voice/document/tree/main/skill-study/skills">skill-study/skills</a> にある。3つのフォルダを 1.2 の置き場所にコピーし、依頼に <code>/study-material</code> を書いて指定する。</p>
