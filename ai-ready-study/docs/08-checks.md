@@ -1,28 +1,46 @@
 # 8. 検査
 
-文書の形は機械で検査し、内容の矛盾と不足は AI と人がレビューする。
+ここまでに決めた構造が守られているかどうかを、検査する。見出しや番号などの形式は機械で検査し、内容の矛盾と不足は AI と人がレビューする。
 
-## 8.1 形の検査
+## 8.1 古い記述
 
-見出しの並びや用語の表記などの文書の形は、ツールで検査できる。
+文書は、コードが変わると古くなる。指示ファイルの記述が古くなってコードと食い違うと、AI は古い記述のほうに従うことが多い。
 
-| 検査すること | ツール |
-| --- | --- |
-| 見出しの並び | markdownlint の MD043[^1] |
-| 用語の表記 | textlint-rule-prh[^2] |
-| リンク切れ | `mkdocs build --strict`[^3] |
+<picture>
+  <source media="(max-width: 600px)" srcset="img/stale-narrow.png 2x">
+  <img src="img/stale.png" alt="指示ファイルには「出力には print を使う」と書かれているが、記述が古く、既存のコードは logging を使っている。この状態で機能の追加を依頼すると、AI の選択の 90.1% は、指示ファイルの古い記述に従った">
+</picture>
 
-OpenAI は、文書の次の点を専用の lint と CI で検査している[^4]。
+<div class="supplement" markdown>
 
-- 最新であること
-- 相互に参照されていること
-- 構造が正しいこと
+決まりとコードが食い違う40のプロジェクトで、Claude Code と Codex CLI に機能を追加させた研究の結果である[^7]。
 
-## 8.2 見出しの検査
+</div>
 
-見出しの並びは、markdownlint の MD043 で検査する。MD043 は、文書の見出しが設定に書いた並びと一致するかどうかを検査する規則である[^1]。
+例では、メッセージの定義について、文書とコードの食い違いを検査で見つけている。
 
-例の `spec.md` は、次の設定で検査している。
+## 8.2 形式の検査
+
+例では、文書の形式の検査を `make docs-check` にまとめている。検査は4つあり、見出しの並びは markdownlint で、残りの3つは例のプロジェクトのスクリプトで検査する。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/check-flow-narrow.png 2x">
+  <img src="img/check-flow.png" alt="make docs-check が実行する4つの検査。1：見出しの並び。spec.md の見出しが、決めた並びと一致するか。2：データ構造の一致。msg.h が、タスク間通信仕様の表と一致するか。3：番号のつながり。plan.md と tasks.md が参照する番号が spec.md にあるか、要件ごとに実装タスクがあるか、受け入れ基準ごとにテストがあるか。4：未確定の印。[要確認：] の残っている要件を一覧にする">
+</picture>
+
+実行すると、4つの検査の結果が、この順に1行ずつ出力される。未確定の印が残っている要件は、エラーにせず、最後の行に一覧で出力する。未確定の要件には、実装タスクがなくてもエラーにしない。
+
+```text
+$ make docs-check
+Summary: 0 issues
+msg.h：docs/task-messaging.md の表と一致
+001-dry-run-protection：要件 4 件、受け入れ基準 4 件
+未確定： 001-dry-run-protection/spec.md：FR-004
+```
+
+## 8.3 見出しの検査
+
+見出しの並びは、markdownlint の規則 MD043 で検査する。MD043 は、文書の見出しが、設定に書いた並びと一致するかどうかを検査する[^1]。例では、3章で決めた `spec.md` の7つの見出しを設定している。
 
 ```json
 "MD043": {
@@ -39,61 +57,16 @@ OpenAI は、文書の次の点を専用の lint と CI で検査している[^4
 }
 ```
 
-`## 対象外` の章を消すと、次のエラーが出力される。
+`## 対象外` の章のない `spec.md` を検査すると、次のエラーが出力される。
 
 ```text
 specs/002-x/spec.md:11 error MD043/required-headings Required heading structure
 [Expected: ## 対象外; Actual: ## 要件]
 ```
 
-## 8.3 内容の検査
+## 8.4 番号と正本の検査
 
-内容の矛盾や不足は、形の検査では見つからないので、AI に検査させて人が確認する。
-
-<div class="wrap-first" markdown>
-
-| 出典 | 検査 |
-| --- | --- |
-| Spec Kit の `/speckit-analyze`[^5] | 要件、設計、実装タスクの文書を読み、重複、曖昧さ、不足、矛盾を報告する。文書は変更しない |
-| Kiro の Analyze Requirements[^6] | 設計に進む前に要件の全体を読み、矛盾、曖昧さ、抜けを報告する |
-
-</div>
-
-## 8.4 古い記述
-
-指示ファイルの記述が古くなってコードと食い違うと、AI は古い記述に従う。
-
-<picture>
-  <source media="(max-width: 600px)" srcset="img/stale-narrow.png 2x">
-  <img src="img/stale.png" alt="指示ファイルには「出力には print を使う」と書かれているが、記述が古く、既存のコードは logging を使っている。この状態で機能の追加を依頼すると、AI の選択の 90.1% は、指示ファイルの古い記述に従った">
-</picture>
-
-<div class="supplement" markdown>
-
-決まりとコードが食い違う40のプロジェクトで、Claude Code と Codex CLI に機能を追加させた研究の結果である[^7]。
-
-</div>
-
-OpenAI は、古い文書を探す AI エージェントを定期的に実行している[^4]。この AI エージェントは、コードの動作と合わなくなった文書を見つけて、修正のプルリクエストを作成する。
-
-## 8.5 本資料の整理
-
-例では、`make docs-check` で文書の4つの検査を実行する。
-
-<picture>
-  <source media="(max-width: 600px)" srcset="img/check-flow-narrow.png 2x">
-  <img src="img/check-flow.png" alt="make docs-check が実行する4つの検査。1：見出しの並び。spec.md の見出しが、決めた並びと一致するか。2：データ構造の一致。msg.h が、タスク間通信仕様の表と一致するか。3：番号のつながり。plan.md と tasks.md が参照する番号が spec.md にあるか、要件ごとに実装タスクがあるか、受け入れ基準ごとにテストがあるか。4：未確定の印。[要確認：] の残っている要件を一覧にする">
-</picture>
-
-```text
-$ make docs-check
-Summary: 0 issues
-msg.h：docs/task-messaging.md の表と一致
-001-dry-run-protection：要件 4 件、受け入れ基準 4 件
-未確定： 001-dry-run-protection/spec.md：FR-004
-```
-
-文書とコードを食い違わせると、次のエラーが出力される。
+番号のつながりと、正本と生成物の一致も、機械で検査できる。例の文書とコードをわざと食い違わせると、次のエラーが出力される。
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -105,9 +78,33 @@ msg.h：docs/task-messaging.md の表と一致
 
 </div>
 
+## 8.5 内容の検査
+
+要件どうしの矛盾や、書くべきことの不足は、形式の検査では見つからない。内容は、AI に文書を読ませて報告させ、人が確認する。例では、AI に報告させた後に、`spec.md` と決定記録を、人が全文を読んで承認する。
+
 <div class="key-message" markdown>
 
-文書の**形は機械で検査**し、内容の矛盾と不足は **AI と人**がレビューする。コードと食い違った古い記述は、見つけて直す。
+文書の**形式は機械で検査**し、内容の矛盾と不足は **AI と人**がレビューする。コードと食い違った古い記述は、見つけて直す。
+
+</div>
+
+## 8.6 各社の実例
+
+この章で決めたことは、次の実例をもとにしている。
+
+<div class="wrap-first wrap-code" markdown>
+
+| 決めたこと | もとにした実例 |
+| --- | --- |
+| 形式を機械で検査する | OpenAI は、文書が最新であること、相互に参照されていること、構造が正しいことを、専用の lint と CI で検査している[^4] |
+| 古い記述を見つけて直す | OpenAI は、古い文書を探す AI エージェントを定期的に実行している[^4]。コードの動作と合わなくなった文書を見つけて、修正のプルリクエストを作成する |
+| 内容を AI に検査させる | Spec Kit の `/speckit-analyze` は、要件、設計、実装タスクの文書を読み、重複、曖昧さ、不足、矛盾を報告する[^5]。Kiro の Analyze Requirements は、設計に進む前に、要件の矛盾、曖昧さ、抜けを報告する[^6] |
+
+</div>
+
+<div class="supplement" markdown>
+
+例で使っていない検査のツールには、用語の表記を検査する textlint-rule-prh[^2]と、リンク切れをエラーにする `mkdocs build --strict`[^3]がある。
 
 </div>
 

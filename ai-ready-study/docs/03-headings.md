@@ -1,103 +1,154 @@
 # 3. 文書の型
 
-文書の型は、文書の種類ごとに固定した見出しの構成である。型を決めると、何をどこに書くかが決まる。
+文書を分けたら、次に、それぞれの文書の見出しを決める。文書の種類ごとに見出しの構成を固定しておくと、何をどこに書くのかが決まり、書かれていないことに気づける。
 
 ## 3.1 要件
 
-要件の文書の見出しは、Spec Kit がテンプレートで固定している。必須の章には `(mandatory)` の印が付いている[^1]。
-
-```markdown
-# Feature Specification: [FEATURE NAME]
-
-## User Scenarios & Testing *(mandatory)*
-### User Story 1 - [Brief Title] (Priority: P1)
-### Edge Cases
-
-## Requirements *(mandatory)*
-### Functional Requirements
-### Key Entities *(include if feature involves data)*
-
-## Success Criteria *(mandatory)*
-### Measurable Outcomes
-
-## Assumptions
-```
-
-## 3.2 設計
-
-設計の文書の見出しは、Kiro の公式リポジトリの例では次の7つである[^2]。
-
-```markdown
-# Design Document: GitHub Issue Automation
-
-## Overview
-## Architecture
-## Components and Interfaces
-## Data Models
-## Correctness Properties
-## Error Handling
-## Testing Strategy
-```
-
-## 3.3 決定記録
-
-決定記録の見出しは、DS-930 がテンプレートで示している[^3]。
-
-```markdown
-# ADR-[番号]: [タイトル]
-
-## ステータス
-Accepted / Deprecated / Superseded by ADR-XXX
-
-## コンテキスト
-なぜこの決定が必要だったか（背景・制約・技術的課題）
-
-## 決定
-何を選んだか（1 文）
-
-## 結果
-- 良い点: ...
-- 悪い点: ...
-- 未解決の問題: ...
-
-## AI 活用の有無
-（AI への指示・設計判断を含む場合は明記）
-```
-
-## 3.4 書く場所
-
-目的や前提などは、書く場所を型で決めておく。
-
-<div class="wrap-first" markdown>
-
-| 書くこと | 書く場所 | 出典 |
-| --- | --- | --- |
-| 目的 | ファイルの先頭に文書の目的と役割を1〜2文で書く | DS-930[^4] |
-| 対象外 | 設計書の冒頭に「スコープ外」を書き、外した論点は「残課題」の節に担当者を付けて残す | エブリー[^5] |
-| 前提 | `## Assumptions` の章に書く | Spec Kit[^1] |
-| 未確定箇所 | 設計書に「未確定事項」の節を用意し、確定していないことをそこに書く | エブリー[^5] |
-
-</div>
-
-## 3.5 内容のない章
-
-内容のない章の扱いは、章を消す方法[^6]と「なし」と書いて残す方法[^7]に分かれている。
-
-<picture>
-  <source media="(max-width: 600px)" srcset="img/empty-section-narrow.png 2x">
-  <img src="img/empty-section.png" alt="章を消す方法と「なし」と書く方法。Spec Kit は、データを扱わない機能の spec.md から、Key Entities の章を章ごと消す。アジアクエストは、詳細設計書の備考の章に内容がなくても、見出しを残して「なし」と書く">
-</picture>
-
-## 3.6 本資料の整理
-
-例の `spec.md` は、見出しを次の7つに固定している。
+例の `spec.md` は、見出しを次の7つに固定している。受け入れ基準は、要件を満たしたことを確認する条件である。要件と受け入れ基準のほかに、目的、対象外、前提、未確定箇所を書く章がある。これらが書かれていないと、AI は推測で補う。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/spec-headings-narrow.png 2x">
   <img src="img/spec-headings.png" alt="例の spec.md の見出しと、書くこと、参考にした実例。目的：なぜ必要か、何を実現するか（DS-930）。対象外：この機能で扱わないこと（エブリー）。要件：番号を付けた要件（Spec Kit）。受け入れ基準：要件ごとに確認する条件（DS-930）。前提：ほかの文書や機能で決まっていること（Spec Kit）。未確定箇所：決まっていないこと、決める人、期限（エブリー）。関連文書：用語集、共通の仕様、設計の場所">
 </picture>
 
-書き忘れと区別でき、見出しの並びを機械で検査できるので、内容のない章は消さずに「なし」と書く。
+空運転防止の `spec.md` の全文を示す。要件に付けた番号は4章で、要件の文の書き方は5章で説明する。
+
+````markdown
+# 機能仕様：空運転防止
+
+## 目的
+
+水位が下がったままポンプを運転し続けると、ポンプが過熱して故障する。水位が水位下限値以下の状態が続いたときに、ポンプを自動で停止する。
+
+## 対象外
+
+- 水位センサーの故障の検出
+- ポンプを停止した履歴の保存
+
+## 要件
+
+- **FR-001**：ポンプの運転中に、水位が水位下限値以下の状態が 3 秒続いたとき、ポンプ制御タスクは、ポンプを停止する。
+- **FR-002**：FR-001 でポンプを停止したとき、ポンプ制御タスクは、表示タスクへ空運転異常を通知する。
+- **FR-003**：空運転異常の間、ポンプ制御タスクは、運転の指令を受けてもポンプを運転しない。
+- **FR-004**：[要確認：空運転異常からの復帰を、水位の回復による自動の復帰にするか、操作パネルでの解除の操作にするか]
+
+## 受け入れ基準
+
+- **AC-001**（FR-001）：ポンプの運転中に、水位 150 mm の通知が 30 回続いた場合、ポンプが停止する。
+- **AC-002**（FR-001）：水位 150 mm の通知が 29 回続いた後に、水位 151 mm の通知があった場合、ポンプは停止しない。
+- **AC-003**（FR-002）：AC-001 でポンプが停止した場合、表示タスクへ MSG_FAULT_NOTIFY が1件送信され、その fault は 1、level_mm は 150 である。
+- **AC-004**（FR-003）：空運転異常の間に、run が true の MSG_PUMP_CMD を受信した場合、ポンプは停止したままである。
+
+## 前提
+
+- 水位は、水位監視タスクが 100 ms 周期で通知する（`docs/task-messaging.md` の MSG_LEVEL_UPDATE）。水位下限値以下の通知が 30 回続いたことを、3 秒続いたとみなす。
+- 水位が水位下限値を上回る通知を受けたときと、ポンプが停止しているときは、数えた回数を 0 に戻す。
+- sensor_ok が false の通知は、水位の判定に使わない。数えた回数は変えない。
+
+## 未確定箇所
+
+| 番号 | 内容 | 決める人 | 期限 |
+| --- | --- | --- | --- |
+| FR-004 | 空運転異常からの復帰の方法 | 製品企画の担当 | 設計レビューまで |
+
+## 関連文書
+
+- 用語：`docs/glossary.md`
+- メッセージの定義：`docs/task-messaging.md`
+- 設計：`plan.md`
+````
+
+## 3.2 設計
+
+例の `plan.md` は、見出しを次の6つにしている。
+
+| 見出し | 書くこと |
+| --- | --- |
+| 概要 | 何を追加するのか、どの要件を実現するのか |
+| 構成 | 関係するファイルと役割、対応する要件 |
+| 状態遷移 | 状態と、遷移の条件 |
+| インターフェース | 送受信するメッセージ |
+| 試験 | 試験の種類ごとに、確認する受け入れ基準 |
+| 決定 | この設計で選んだことと理由 |
+
+空運転防止の `plan.md` の全文を示す。状態遷移の図の書き方は、5章で説明する。
+
+`````markdown
+# 設計：空運転防止
+
+## 概要
+
+ポンプ制御タスクに、空運転を判定する処理 `dry_run` を追加する。`spec.md` の FR-001〜FR-003 を実現する。FR-004 は未確定なので、設計に含めない。
+
+## 構成
+
+| ファイル | 役割 | 要件 |
+| --- | --- | --- |
+| `src/pump/dry_run.c` | 水位の通知を数え、空運転異常を判定する | FR-001、FR-002、FR-003 |
+| `src/ipc/msg.h` | メッセージの定義（生成物） | FR-002 |
+
+## 状態遷移
+
+```mermaid
+stateDiagram-v2
+    [*] --> 正常
+    正常 --> 空運転異常 : 運転中に、水位下限値以下の通知が30回続く（FR-001）
+    空運転異常 --> 空運転異常 : 運転の指令を受けても運転しない（FR-003）
+```
+
+空運転異常から正常へ戻る遷移は、FR-004 が決まってから追加する。
+
+## インターフェース
+
+- 受信：MSG_LEVEL_UPDATE、MSG_PUMP_CMD
+- 送信：MSG_FAULT_NOTIFY（FR-002）
+
+項目の定義は `docs/task-messaging.md` に従う。この設計で、メッセージの追加と変更はない。
+
+## 試験
+
+- 単体試験：`tests/unit/test_dry_run.cpp`。AC-001〜AC-004 を、番号を名前に含むテストで確認する
+- 結合試験、E2E 試験：FR-004 が決まってから追加する
+
+## 決定
+
+- 継続時間は、時刻ではなく通知の回数で数える。水位の通知が 100 ms 周期と決まっており、タイマーを追加せずに実現できるため
+`````
+
+## 3.3 決定記録
+
+決定記録には、なぜ決定が必要だったのか、何を選んだのか、その結果どうなるのかを、この順に書く。例の決定記録は、タスクの間で受け渡すメッセージの定義を、どの文書で管理するのかを決めたものである。
+
+````markdown
+# ADR-0001：メッセージの定義の正本を、タスク間通信仕様の表にする
+
+## ステータス
+
+Accepted
+
+## コンテキスト
+
+メッセージの ID と項目を、タスク間通信仕様と `src/ipc/msg.h` の両方に手で書いていた。片方だけを変更し、文書とコードが食い違うことがあった。
+
+## 決定
+
+`docs/task-messaging.md` の表を正本とし、`src/ipc/msg.h` は表から生成する。
+
+## 結果
+
+- 良い点：メッセージの変更が、仕様のレビューを必ず通る
+- 悪い点：表に書けない定義（ビットフィールド、共用体の入れ子）は使えない
+- 検討したほかの案：`msg.h` を正本とし、文書を生成する。仕様のレビューで、コードを読む必要があるので選ばなかった
+- 未解決の問題：なし
+
+## AI 活用の有無
+
+なし
+````
+
+## 3.4 内容のない章
+
+見出しを固定すると、書くことのない章が出てくる。例では、内容のない章を消さずに、「なし」と書く。章を消すと、書き忘れたのか、書くことがないのかを区別できない。上の決定記録も、決定に AI を使ったかどうかを書く「AI 活用の有無」の章に、「なし」と書いている。
 
 <div class="key-message" markdown>
 
@@ -105,8 +156,26 @@ Accepted / Deprecated / Superseded by ADR-XXX
 
 </div>
 
-[^1]: [spec-template.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/spec-template.md)。2026年12月の v1.5.1。見出しを抜き出し、User Story 2 と 3 は省略した
-[^2]: [kirodotdev/Kiro の .kiro/specs/github-issue-automation/design.md（GitHub）](https://github.com/kirodotdev/Kiro/blob/main/.kiro/specs/github-issue-automation/design.md)。レベル2までの見出しを抜き出した
+## 3.5 各社の実例
+
+この章で決めたことは、次の実例をもとにしている。
+
+<div class="wrap-first wrap-code" markdown>
+
+| 決めたこと | もとにした実例 |
+| --- | --- |
+| 要件の見出しを固定する | Spec Kit は、要件のテンプレートで見出しを固定し、必須の章に `(mandatory)` の印を付けている[^1] |
+| 設計の見出しを固定する | Kiro の公式リポジトリの設計書は、概要、アーキテクチャ、インターフェース、データ、エラー処理、試験の方針の順に見出しを並べている[^2] |
+| 決定記録の見出し | DS-930 のテンプレートの見出しを、そのまま使った[^3] |
+| 目的を先頭に書く | DS-930 は、ファイルの先頭に文書の目的と役割を1〜2文で書くとしている[^4] |
+| 対象外と未確定箇所の章を用意する | エブリーは、設計書の冒頭に「スコープ外」を書き、確定していないことを「未確定事項」の節に書いている[^5] |
+| 前提の章を用意する | Spec Kit のテンプレートには、`## Assumptions` の章がある[^1] |
+| 内容のない章に「なし」と書く | アジアクエストは、見出しを残して「なし」と書く[^7]。Spec Kit は、反対に、章ごと消す[^6] |
+
+</div>
+
+[^1]: [spec-template.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/spec-template.md)。2026年12月の v1.5.1
+[^2]: [kirodotdev/Kiro の .kiro/specs/github-issue-automation/design.md（GitHub）](https://github.com/kirodotdev/Kiro/blob/main/.kiro/specs/github-issue-automation/design.md)
 [^3]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.4「チェックリスト」の D の「ADR テンプレート」
 [^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.3「成果物が AI-Ready（AI 可読）であること」の表20
 [^5]: [Claude Code ぶん回して仕様駆動開発を実践してみた 〜 設計書3.6万行と6つの落とし穴 〜（every Tech Blog）](https://tech.every.tv/entry/2026/10/14/120000)。2026年10月

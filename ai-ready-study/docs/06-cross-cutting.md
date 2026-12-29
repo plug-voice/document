@@ -1,109 +1,70 @@
 # 6. 機能横断の文書
 
-機能をまたぐ共通の仕様は、機能のフォルダの外に1か所だけ置き、読む条件を付けて参照する。
+タスク間通信仕様やコーディング規約のように、複数の機能に共通する文書がある。こうした文書は、機能のフォルダの外に1か所だけ置き、機能の文書からは参照する。
 
 ## 6.1 置き場所
 
-どの機能にも共通する決まりは、機能のフォルダの外に置く。
+機能ごとの文書に共通の内容を書くと、同じ内容が機能の数だけ重複する。例では、共通の文書を `docs/` にまとめている。
 
-<div class="wrap-first fit-narrow wrap-code" markdown>
+<div class="fit-narrow wrap-code" markdown>
 
-| 出典 | 置き場所 |
+| 文書 | 内容 |
 | --- | --- |
-| Spec Kit[^1] | `.specify/memory/constitution.md` |
-| Kiro[^2] | `.kiro/steering/` のファイル |
-| OpenAI[^3] | `docs/` の `DESIGN.md`、`RELIABILITY.md`、`SECURITY.md` など |
-| DS-930[^4] | 設計標準などは、組織が管理するリポジトリで正本として管理し、指示ファイルから参照させる |
+| `docs/task-messaging.md` | タスク間通信仕様。タスクの間で受け渡すメッセージの一覧と項目 |
+| `docs/coding-rules.md` | コーディング規約。ツールで判定できない決まりと、その理由 |
+| `docs/test-policy.md` | 試験方針。試験の種類ごとに、確認することと合格の基準 |
+| `docs/glossary.md` | 用語集 |
+| `docs/decisions/` | 決定記録 |
 
 </div>
 
-## 6.2 読む条件
+## 6.2 読み込む条件
 
-共通の文書は、毎回読み込ませるものと条件に合うときだけ読み込ませるものに分ける。
+共通の文書をすべて毎回読み込ませると、1つの大きなファイルと同じ問題が起こる。そこで、文書ごとに、いつ読むのかの条件を付ける。例の `AGENTS.md` は、作業の内容と、そのときに読む文書を並べている。
 
-Kiro は、共通の決まりを書いたファイルの先頭に `inclusion` で読み込む条件を指定する[^2]。
+```markdown
+## 読む文書
 
-| `inclusion` | 読み込まれるとき |
-| --- | --- |
-| `always` | 毎回 |
-| `fileMatch` | `fileMatchPattern` に一致するファイルを扱うとき |
-| `auto` | 依頼の内容が `description` に合うとき |
-| `manual` | 人がチャットで指定したとき |
-
-```yaml
----
-inclusion: fileMatch
-fileMatchPattern: "components/**/*.tsx"
----
+- タスクの間で送受信するメッセージを追加、変更するとき：`docs/task-messaging.md`
+- 試験の種類とカバレッジの基準を確認するとき：`docs/test-policy.md`
+- C のコードを書くとき：`docs/coding-rules.md`
+- 用語の意味を確認するとき：`docs/glossary.md`
 ```
-
-GitHub Copilot は、`*.instructions.md` の先頭の `applyTo` に対象のファイルのパターンを書く[^10]。
-
-<picture>
-  <source media="(max-width: 600px)" srcset="img/load-conditions-narrow.png 2x">
-  <img src="img/load-conditions.png" alt="共通の文書の例と読み込む条件。AI が components/Button.tsx を編集するとき、always の product.md と、fileMatch で components/**/*.tsx を指定した ui-components.md は読み込まれる。manual の troubleshooting.md は、人が指定していないので読み込まれない">
-</picture>
 
 ## 6.3 参照
 
-機能の文書は、共通の文書の内容を写さずに参照する。
+機能の文書からは共通の文書を参照し、内容を書き写さない。書き写すと、片方だけが変更されて食い違う。例の `spec.md` は、メッセージを名前で参照している。メッセージの項目の型や範囲は、`spec.md` には書いていない。
 
-<div class="wrap-first" markdown>
+```markdown
+## 前提
 
-| 出典 | 参照のしかた |
-| --- | --- |
-| Spec Kit[^5] | `plan.md` に `## Constitution Check` の章があり、設計が共通の決まりに合っているかを確認する |
-| Kiro[^2] | `#[[file:api/openapi.yaml]]` と書いて、ほかのファイルを参照する |
-| フューチャー[^6] | API は `openapi.yaml` に定義し、設計書には、重複する項目を書かない |
-
-</div>
-
-DS-930 は、同じ内容を複数の文書に手作業で重ねて書かないとしている[^7]。
+- 水位は、水位監視タスクが 100 ms 周期で通知する（`docs/task-messaging.md` の MSG_LEVEL_UPDATE）。水位下限値以下の通知が 30 回続いたことを、3 秒続いたとみなす。
+```
 
 ## 6.4 データ構造の正本
 
-データ構造の定義は、正本を1つに決める。
-
-<div class="wrap-first" markdown>
-
-| 正本 | 実例 |
-| --- | --- |
-| 専用の定義ファイル | ROS 2 は、`.msg` ファイルにメッセージの項目を書き、各言語のコードを生成する[^8] |
-| C のコード | Zephyr の zbus は、チャネルの名前やメッセージの型を C のマクロで定義する[^9] |
-| API の定義ファイル | フューチャーの規約は、API を `openapi.yaml` に定義する[^6] |
-| Markdown の表 | フューチャーの規約は、ファイル連携の項目を、名前や型の列を持つ表で定義する[^6] |
-
-</div>
-
-<div class="supplement" markdown>
-
-どれを正本にするのがよいかを述べた公式の記述は、見つかっていない。
-
-</div>
-
-## 6.5 本資料の整理
-
-例では、タスク間通信仕様を `docs/task-messaging.md` に置き、メッセージの一覧と項目の表を正本にしている。
+タスクの間で受け渡すメッセージの定義は、仕様書とヘッダーファイルの両方に必要になる。両方を手で書くと食い違うので、どちらか1つを正本に決め、もう一方は正本から生成する。例では、タスク間通信仕様の表を正本にし、`src/ipc/msg.h` を `make msg` で表から生成している。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/msg-source-narrow.png 2x">
-  <img src="img/msg-source.png" alt="docs/task-messaging.md が正本で、メッセージ一覧の表と項目の表を持つ。src/ipc/msg.h は、この表から make msg で生成し、手では編集しない。機能の spec.md と plan.md は、メッセージを MSG_LEVEL_UPDATE のように名前で参照し、項目を書き写さない。AGENTS.md は、「タスクの間で送受信するメッセージを追加、変更するとき：docs/task-messaging.md」と、読む条件を付けて参照する">
+  <img src="img/msg-source.png" alt="docs/task-messaging.md が正本で、メッセージ一覧の表と項目の表を持つ。src/ipc/msg.h は、この表から make msg で生成し、手では編集しない。機能の spec.md と plan.md は、メッセージを MSG_LEVEL_UPDATE のように名前で参照し、項目を書き写さない。AGENTS.md は、「タスクの間で送受信するメッセージを追加、変更するとき：docs/task-messaging.md」と、読み込む条件を付けて参照する">
 </picture>
+
+表には、メッセージの一覧と、メッセージごとの項目を書く。
 
 ```markdown
 ## メッセージ一覧
-
 | ID | 名前 | 送信 | 受信 | 契機 | 項目 |
 | --- | --- | --- | --- | --- | --- |
 | 0x01 | MSG_LEVEL_UPDATE | level_task | pump_task | 100 ms 周期 | level_update_t |
-
 ### level_update_t
-
 | 項目 | 型 | 単位 | 範囲 | 意味 |
 | --- | --- | --- | --- | --- |
 | level_mm | uint16_t | mm | 0〜2000 | 水位 |
 | sensor_ok | bool | なし | true、false | 水位センサーの値が有効かどうか |
 ```
+
+この表から、次の定義が `msg.h` に生成される。
 
 ```c
 typedef struct {
@@ -112,11 +73,32 @@ typedef struct {
 } level_update_t;
 ```
 
-メッセージの変更が仕様のレビューを通るように、表を正本にした。この理由は、決定記録に残している。
+表を正本にしたのは、メッセージの変更が必ず仕様のレビューを通るようにするためである。この理由は、3.3 の決定記録に残している。
 
 <div class="key-message" markdown>
 
-共通の仕様は、機能の外に**1か所だけ**置き、**読む条件**を付けて参照する。データ構造の定義は**正本を1つ**に決め、ほかは正本から生成するか参照する。
+共通の仕様は、機能の外に**1か所だけ**置き、**読み込む条件**を付けて参照する。データ構造の定義は**正本を1つ**に決め、ほかは正本から生成するか参照する。
+
+</div>
+
+## 6.5 各社の実例
+
+この章で決めたことは、次の実例をもとにしている。
+
+<div class="wrap-first wrap-code" markdown>
+
+| 決めたこと | もとにした実例 |
+| --- | --- |
+| 共通の文書を、機能のフォルダの外に置く | Spec Kit は `.specify/memory/constitution.md` に[^1]、Kiro は `.kiro/steering/` に[^2]、OpenAI は `docs/` に[^3]、共通の決まりを置く。DS-930 は、設計標準などを正本として管理し、指示ファイルから参照させるとしている[^4] |
+| 読み込む条件を付ける | Kiro は、ファイルの先頭の `inclusion` で、毎回読み込むのか、特定のファイルを扱うときだけ読み込むのかを指定する[^2]。GitHub Copilot は、`*.instructions.md` の `applyTo` に、対象のファイルのパターンを書く[^10] |
+| 内容を書き写さずに参照する | Kiro は、`#[[file:api/openapi.yaml]]` と書いてほかのファイルを参照する[^2]。Spec Kit は、設計が共通の決まりに合っているかどうかを確認する章を `plan.md` に用意している[^5]。DS-930 は、同じ内容を複数の文書に手作業で書かないよう求めている[^7] |
+| データ構造の正本を1つに決める | 正本にするものは、実例によって違う。ROS 2 は専用の `.msg` ファイルを[^8]、Zephyr の zbus は C のマクロを[^9]、フューチャーの規約は API の定義ファイルと Markdown の表を[^6]、正本にしている |
+
+</div>
+
+<div class="supplement" markdown>
+
+データ構造の正本を何にするのがよいかを述べた公式の記述は、見つかっていない。例では、仕様のレビューを通すことを優先して、Markdown の表を選んだ。
 
 </div>
 

@@ -1,60 +1,69 @@
 # 2. 文書の種類と置き場所
 
-文書は種類ごとに分け、機能ごとの文書は機能のフォルダに置く。
+1つの大きなファイルにまとめると、AI は必要な記述を見落とす。そこで、文書を種類ごとのファイルに分け、機能ごとのフォルダに置く。
 
 ## 2.1 文書の種類
 
-文書は、種類ごとに別のファイルに分ける。GitHub Spec Kit と Kiro は、先に仕様を文書にして AI に実装させるツールで、どちらも次の4種類に分けている[^1][^2]。
+機能を1つ追加するときの文書は、要件、設計、実装タスク、決定記録の4種類に分ける。要件、設計、実装タスクは、機能ごとに1ファイルずつ作成する。
 
 <div class="fit-narrow" markdown>
 
-| 種類 | Spec Kit | Kiro |
+| ファイル | 種類 | 書くこと |
 | --- | --- | --- |
-| 要件 | `spec.md` | `requirements.md` |
-| 設計 | `plan.md` | `design.md` |
-| 実装タスク | `tasks.md` | `tasks.md` |
-| 共通の決まり | `constitution.md` | `.kiro/steering/` のファイル |
+| `spec.md` | 要件 | 何を実現するのか、どうなれば完成なのか |
+| `plan.md` | 設計 | どのファイルをどう変えて実現するのか |
+| `tasks.md` | 実装タスク | 実装の作業を、進める順に並べた一覧 |
+| `docs/decisions/` のファイル | 決定記録 | 設計で何を選び、なぜ選んだのか |
 
 </div>
 
-実装タスクは、実装の作業を進める順に並べたものである。表の4種類のほかに、設計で何をなぜ選んだかを書く決定記録がある。決定記録は ADR とも呼び、決定1件を1ファイルにする[^3][^4]。
+決定記録は ADR とも呼ばれ、決定1件を1ファイルに書く[^3][^4]。
 
 ## 2.2 機能ごとのフォルダ
 
-要件から実装タスクまでの文書は、機能ごとのフォルダにまとめる。
-
-<picture>
-  <source media="(max-width: 600px)" srcset="img/feature-folders-narrow.png 2x">
-  <img src="img/feature-folders.png" alt="Spec Kit は、specs フォルダの下に、003-user-auth のように番号と名前を付けた機能ごとのフォルダを作成し、spec.md、plan.md、tasks.md を置く。Kiro は、.kiro/specs フォルダの下に、github-issue-automation のように機能ごとのフォルダを作成し、requirements.md、design.md、tasks.md を置く">
-</picture>
-
-Kiro は、コードベース全体を1つの仕様にまとめず、機能ごとに分けることを勧めている[^5]。
-
-## 2.3 目次と正本
-
-指示ファイルは目次にし、詳しい内容は別の文書に書く。指示ファイルは、AI ツールが作業の最初に読み込む、プロジェクトの決まりを書いたファイルである。
-
-OpenAI は、指示ファイルの `AGENTS.md` を約100行の目次にし、詳しい内容を `docs/` の文書に分けた[^6]。
-
-<picture>
-  <source media="(max-width: 600px)" srcset="img/openai-docs-narrow.png 2x">
-  <img src="img/openai-docs.png" alt="OpenAI の例。AGENTS.md は約100行の目次で、AI が毎回読み込む。詳しい内容は docs フォルダに分け、AI は必要な文書だけを読む。docs フォルダには、design-docs（設計の文書）、exec-plans（実行計画）、generated（生成した文書）、product-specs（製品の仕様）、references（参考資料）のフォルダと、DESIGN.md、FRONTEND.md、PLANS.md、PRODUCT_SENSE.md、QUALITY_SCORE.md、RELIABILITY.md、SECURITY.md がある">
-</picture>
-
-内容を変更するときに直すただ1つの文書を、正本と呼ぶ。OpenAI の例では、`docs/` の文書が正本である。
-
-## 2.4 本資料の整理
-
-例のプロジェクトは、機能ごとの文書を `specs/` に、機能をまたぐ文書を `docs/` に置いている。例のプロジェクト `pump-controller` は、給水ポンプ制御装置のファームウェアである[^7]。この資料では、機能「空運転防止」を例にする。空運転防止は、水位が下がったままポンプが運転を続けないように、ポンプを自動で停止する機能である。
+`spec.md`、`plan.md`、`tasks.md` は、機能ごとのフォルダにまとめる。例のプロジェクトでは[^7]、空運転防止の文書を `specs/001-dry-run-protection/` に置いている。複数の機能に共通する文書は、`docs/` に置く。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/example-tree-narrow.png 2x">
   <img src="img/example-tree.png" alt="pump-controller のフォルダ構成。AGENTS.md は指示ファイルで、目次の役割を持つ。specs フォルダの 001-dry-run-protection フォルダに、空運転防止の機能の spec.md（要件）、plan.md（設計）、tasks.md（実装タスク）を置く。docs フォルダに、機能をまたぐ文書として、task-messaging.md（タスク間通信仕様）、coding-rules.md（コーディング規約）、test-policy.md（試験方針）、glossary.md（用語集）と、decisions フォルダ（決定記録）を置く。src と tests は、コードとテストである">
 </picture>
 
+AI が空運転防止の作業をするときに読むのは、このフォルダの3つのファイルと、`docs/` のうち必要な文書だけである。
+
+## 2.3 目次と正本
+
+プロジェクト全体の決まりも、1つのファイルに書き切らない。AI ツールは、プロジェクトの決まりを書いた `AGENTS.md` などのファイルを、作業の最初に必ず読み込む。この資料では、このファイルを指示ファイルと呼ぶ。指示ファイルは毎回読み込まれるので、短く保つ。書くのは、どの作業でも守る短い決まりと、詳しい文書への目次だけにし、詳しい内容は `docs/` の文書に分ける。
+
+例の `AGENTS.md` は36行で、フォルダの構成、コマンド、どの文書をいつ読むのかを書いている。次は、そのうちの構成の章である。
+
+```markdown
+## 構成
+
+- `specs/`：機能ごとの仕様（`spec.md`、`plan.md`、`tasks.md`）
+- `docs/`：機能をまたぐ文書
+- `src/`：ファームウェア。`src/ipc/msg.h` は生成物
+- `tests/unit/`：単体試験
+```
+
+同じ内容を、指示ファイルと `docs/` の文書の両方には書かない。内容を変更するときに直すただ1つの文書を、正本と呼ぶ。
+
 <div class="key-message" markdown>
 
 文書は種類ごとに分け、機能ごとの文書は**機能のフォルダ**に置く。指示ファイルは**目次**にし、詳しい内容は正本の文書に書く。
+
+</div>
+
+## 2.4 各社の実例
+
+この章で決めたことは、次の実例をもとにしている。
+
+<div class="wrap-first wrap-code" markdown>
+
+| 決めたこと | もとにした実例 |
+| --- | --- |
+| 要件、設計、実装タスクを別のファイルに分ける | GitHub Spec Kit は `spec.md`、`plan.md`、`tasks.md` に、Kiro は `requirements.md`、`design.md`、`tasks.md` に分ける[^1][^2]。どちらも、先に仕様を文書にしてから AI に実装させるツールである |
+| 機能ごとのフォルダに置く | Spec Kit は `specs/` の下に、Kiro は `.kiro/specs/` の下に、機能ごとのフォルダを作成する。Kiro は、コードベース全体を1つの仕様にまとめないよう勧めている[^5] |
+| 指示ファイルを目次にする | OpenAI は、`AGENTS.md` を約100行の目次にし、詳しい内容を `docs/` の文書に分けた[^6] |
 
 </div>
 
