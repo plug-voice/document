@@ -1,38 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 1844" width="360" height="1844" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
-  <rect width="360" height="1844" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 1604" width="360" height="1604" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <rect width="360" height="1604" fill="#ffffff"/>
 
-  <path d="M24 42 V649" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 42 V529" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M24 84 H44" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M24 137 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M54 190 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 250 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 149 V310 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 363 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 149 V190 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 243 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 296 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 356 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
   <path d="M54 416 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 476 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 536 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 375 V596 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 649 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 702 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 762 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 661 V822 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 908.0 V1289" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 950 H44" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 1003 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 1056 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 1116 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 1176 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 1015 V1236 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 1289 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 1342 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 1402 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 1301 V1462 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 1548.0 V1749" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 1590 H44" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 1643 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 1655 V1696 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M24 1749 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
-  <path d="M54 1761 V1802 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 255 V476 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 529 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 582 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 642 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 541 V702 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 788 V1049" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 830 H44" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 883 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 936 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 996 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 895 V996 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 1049 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 1102 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 1162 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 1061 V1222 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 1308 V1509" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 1350 H44" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 1403 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 1415 V1456 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M24 1509 H38" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
+  <path d="M54 1521 V1562 H74" stroke="#9aa6b2" stroke-width="1.5" fill="none"/>
 
   <text x="14" y="36" font-size="17" font-weight="700" fill="#0b5f5b">study-material/</text>
   <rect x="44" y="58" width="302" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
@@ -42,72 +40,60 @@
   <rect x="74" y="164" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="88" y="186" font-size="15" font-weight="700" fill="#1c2733">new_material.py</text>
   <text x="88" y="206" font-size="13" fill="#4a5766">資料のフォルダを作成するスクリプト</text>
-  <rect x="74" y="224" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="246" font-size="15" font-weight="700" fill="#1c2733">check_structure.py</text>
-  <text x="88" y="266" font-size="13" fill="#4a5766">構成と図の不備を探すスクリプト</text>
-  <rect x="74" y="284" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="306" font-size="15" font-weight="700" fill="#1c2733">check_japanese.py</text>
-  <text x="88" y="326" font-size="13" fill="#4a5766">不自然な文と無駄な文を探すスクリプト</text>
-  <text x="44" y="368" font-size="15" font-weight="700" fill="#0b5f5b">references/</text>
+  <text x="44" y="248" font-size="15" font-weight="700" fill="#0b5f5b">references/</text>
+  <rect x="74" y="270" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="292" font-size="15" font-weight="700" fill="#1c2733">research.md</text>
+  <text x="88" y="312" font-size="13" fill="#4a5766">調査の進め方</text>
+  <rect x="74" y="330" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="352" font-size="15" font-weight="700" fill="#1c2733">writing-rules.md</text>
+  <text x="88" y="372" font-size="13" fill="#4a5766">資料の書き方</text>
   <rect x="74" y="390" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="412" font-size="15" font-weight="700" fill="#1c2733">research.md</text>
-  <text x="88" y="432" font-size="13" fill="#4a5766">調査の進め方</text>
+  <text x="88" y="412" font-size="15" font-weight="700" fill="#1c2733">structure-patterns.md</text>
+  <text x="88" y="432" font-size="13" fill="#4a5766">構成と図の型</text>
   <rect x="74" y="450" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="472" font-size="15" font-weight="700" fill="#1c2733">writing-rules.md</text>
-  <text x="88" y="492" font-size="13" fill="#4a5766">資料の書き方</text>
-  <rect x="74" y="510" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="532" font-size="15" font-weight="700" fill="#1c2733">structure-patterns.md</text>
-  <text x="88" y="552" font-size="13" fill="#4a5766">構成と図の型</text>
-  <rect x="74" y="570" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="592" font-size="15" font-weight="700" fill="#1c2733">japanese-patterns.md</text>
-  <text x="88" y="612" font-size="13" fill="#4a5766">日本語の型</text>
-  <text x="44" y="654" font-size="15" font-weight="700" fill="#0b5f5b">assets/</text>
+  <text x="88" y="472" font-size="15" font-weight="700" fill="#1c2733">japanese-patterns.md</text>
+  <text x="88" y="492" font-size="13" fill="#4a5766">日本語の型</text>
+  <text x="44" y="534" font-size="15" font-weight="700" fill="#0b5f5b">assets/</text>
+  <rect x="74" y="556" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="578" font-size="15" font-weight="700" fill="#1c2733">template/</text>
+  <text x="88" y="598" font-size="13" fill="#4a5766">資料のひな形</text>
+  <rect x="74" y="616" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="638" font-size="15" font-weight="700" fill="#1c2733">example/</text>
+  <text x="88" y="658" font-size="13" fill="#4a5766">手本の資料</text>
   <rect x="74" y="676" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="698" font-size="15" font-weight="700" fill="#1c2733">template/</text>
-  <text x="88" y="718" font-size="13" fill="#4a5766">資料のひな形</text>
-  <rect x="74" y="736" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="758" font-size="15" font-weight="700" fill="#1c2733">example/</text>
-  <text x="88" y="778" font-size="13" fill="#4a5766">手本の資料</text>
-  <rect x="74" y="796" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="818" font-size="15" font-weight="700" fill="#1c2733">researcher.agent.md</text>
-  <text x="88" y="838" font-size="13" fill="#4a5766">調査エージェントのひな形</text>
-  <text x="14" y="902.0" font-size="17" font-weight="700" fill="#0b5f5b">study-material-review/</text>
-  <rect x="44" y="924" width="302" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="58" y="946" font-size="15" font-weight="700" fill="#1c2733">SKILL.md</text>
-  <text x="58" y="966" font-size="13" fill="#4a5766">手順</text>
-  <text x="44" y="1008" font-size="15" font-weight="700" fill="#0b5f5b">scripts/</text>
-  <rect x="74" y="1030" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="1052" font-size="15" font-weight="700" fill="#1c2733">check_links.py</text>
-  <text x="88" y="1072" font-size="13" fill="#4a5766">リンクを検証するスクリプト</text>
-  <rect x="74" y="1090" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="1112" font-size="15" font-weight="700" fill="#1c2733">count_ratio.py</text>
-  <text x="88" y="1132" font-size="13" fill="#4a5766">図と文章の比率を数えるスクリプト</text>
-  <rect x="74" y="1150" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="1172" font-size="15" font-weight="700" fill="#1c2733">check_structure.py</text>
-  <text x="88" y="1192" font-size="13" fill="#4a5766">構成と図の不備を探すスクリプト</text>
-  <rect x="74" y="1210" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="1232" font-size="15" font-weight="700" fill="#1c2733">check_japanese.py</text>
-  <text x="88" y="1252" font-size="13" fill="#4a5766">不自然な文と無駄な文を探すスクリプト</text>
-  <text x="44" y="1294" font-size="15" font-weight="700" fill="#0b5f5b">references/</text>
-  <rect x="74" y="1316" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="1338" font-size="15" font-weight="700" fill="#1c2733">review-points.md</text>
-  <text x="88" y="1358" font-size="13" fill="#4a5766">レビューの観点</text>
-  <rect x="74" y="1376" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="1398" font-size="15" font-weight="700" fill="#1c2733">structure-patterns.md</text>
-  <text x="88" y="1418" font-size="13" fill="#4a5766">構成と図の型</text>
-  <rect x="74" y="1436" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="1458" font-size="15" font-weight="700" fill="#1c2733">japanese-patterns.md</text>
-  <text x="88" y="1478" font-size="13" fill="#4a5766">日本語の型</text>
-  <text x="14" y="1542.0" font-size="17" font-weight="700" fill="#0b5f5b">study-material-update/</text>
-  <rect x="44" y="1564" width="302" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="58" y="1586" font-size="15" font-weight="700" fill="#1c2733">SKILL.md</text>
-  <text x="58" y="1606" font-size="13" fill="#4a5766">手順</text>
-  <text x="44" y="1648" font-size="15" font-weight="700" fill="#0b5f5b">scripts/</text>
-  <rect x="74" y="1670" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="1692" font-size="15" font-weight="700" fill="#1c2733">list_claims.py</text>
-  <text x="88" y="1712" font-size="13" fill="#4a5766">出典と本文の行を一覧にするスクリプト</text>
-  <text x="44" y="1754" font-size="15" font-weight="700" fill="#0b5f5b">references/</text>
-  <rect x="74" y="1776" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
-  <text x="88" y="1798" font-size="15" font-weight="700" fill="#1c2733">research.md</text>
-  <text x="88" y="1818" font-size="13" fill="#4a5766">調査の進め方</text>
+  <text x="88" y="698" font-size="15" font-weight="700" fill="#1c2733">researcher.agent.md</text>
+  <text x="88" y="718" font-size="13" fill="#4a5766">調査エージェントのひな形</text>
+  <text x="14" y="782" font-size="17" font-weight="700" fill="#0b5f5b">study-material-review/</text>
+  <rect x="44" y="804" width="302" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="58" y="826" font-size="15" font-weight="700" fill="#1c2733">SKILL.md</text>
+  <text x="58" y="846" font-size="13" fill="#4a5766">手順</text>
+  <text x="44" y="888" font-size="15" font-weight="700" fill="#0b5f5b">scripts/</text>
+  <rect x="74" y="910" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="932" font-size="15" font-weight="700" fill="#1c2733">check_links.py</text>
+  <text x="88" y="952" font-size="13" fill="#4a5766">リンクを検証するスクリプト</text>
+  <rect x="74" y="970" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="992" font-size="15" font-weight="700" fill="#1c2733">count_ratio.py</text>
+  <text x="88" y="1012" font-size="13" fill="#4a5766">図と文章の比率を数えるスクリプト</text>
+  <text x="44" y="1054" font-size="15" font-weight="700" fill="#0b5f5b">references/</text>
+  <rect x="74" y="1076" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="1098" font-size="15" font-weight="700" fill="#1c2733">review-points.md</text>
+  <text x="88" y="1118" font-size="13" fill="#4a5766">レビューの観点</text>
+  <rect x="74" y="1136" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="1158" font-size="15" font-weight="700" fill="#1c2733">structure-patterns.md</text>
+  <text x="88" y="1178" font-size="13" fill="#4a5766">構成と図の型</text>
+  <rect x="74" y="1196" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="1218" font-size="15" font-weight="700" fill="#1c2733">japanese-patterns.md</text>
+  <text x="88" y="1238" font-size="13" fill="#4a5766">日本語の型</text>
+  <text x="14" y="1302" font-size="17" font-weight="700" fill="#0b5f5b">study-material-update/</text>
+  <rect x="44" y="1324" width="302" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="58" y="1346" font-size="15" font-weight="700" fill="#1c2733">SKILL.md</text>
+  <text x="58" y="1366" font-size="13" fill="#4a5766">手順</text>
+  <text x="44" y="1408" font-size="15" font-weight="700" fill="#0b5f5b">scripts/</text>
+  <rect x="74" y="1430" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="1452" font-size="15" font-weight="700" fill="#1c2733">list_claims.py</text>
+  <text x="88" y="1472" font-size="13" fill="#4a5766">出典と本文の行を一覧にするスクリプト</text>
+  <text x="44" y="1514" font-size="15" font-weight="700" fill="#0b5f5b">references/</text>
+  <rect x="74" y="1536" width="272" height="52" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.2"/>
+  <text x="88" y="1558" font-size="15" font-weight="700" fill="#1c2733">research.md</text>
+  <text x="88" y="1578" font-size="13" fill="#4a5766">調査の進め方</text>
 </svg>
