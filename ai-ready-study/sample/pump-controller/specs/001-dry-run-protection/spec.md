@@ -31,7 +31,7 @@
 
 ## 前提
 
-- 水位は、水位監視タスクが 100 ms 周期で通知する（`docs/task-messaging.md` の MSG_LEVEL_UPDATE）。
+- 水位は、水位監視タスクが 100 ms 周期で通知する（`docs/task-messaging.md` の MSG_LEVEL_UPDATE）。30 回の通知が、3 秒に当たる。
 
 ## 未確定箇所
 

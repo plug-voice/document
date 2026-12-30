@@ -4,7 +4,7 @@
 
 ## 10.1 対応
 
-原則ごとに見ると、次のように対応する。
+次の図は、2章から6章で決めた書き方を、原則ごとに並べたものである。7章から9章は、その書き方を守らせ、確かめる仕組みに当たる。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/principles-map-narrow.png 2x">

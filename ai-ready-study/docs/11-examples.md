@@ -23,8 +23,6 @@
 
 ## 11.2 文書の種類と置き場所
 
-2章で決めたことと、もとにした実例である。
-
 <div class="wrap-first wrap-code" markdown>
 
 | 決めたこと | もとにした実例 |
@@ -36,8 +34,6 @@
 </div>
 
 ## 11.3 文書の型
-
-3章で決めたことと、もとにした実例である。
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -54,23 +50,19 @@
 
 ## 11.4 識別情報
 
-4章で決めたことと、もとにした実例である。
-
 <div class="wrap-first wrap-code" markdown>
 
 | 決めたこと | もとにした実例 |
 | --- | --- |
 | 記号と連番の番号を付ける | Spec Kit は、機能要件に `FR-001`、実装タスクに `T001` のような番号を付ける[^speckit-tasks]。Kiro の公式リポジトリの文書は、要件に `Requirement 1`、受け入れ基準に `1.1` と付けている[^kiro-repo] |
 | 番号を変えない | Spec Kit は、実装タスクの番号を振り直さず、使い回しもしない[^speckit-converge] |
-| 実装タスクに要件の番号を書く | Kiro の公式リポジトリの実装タスクは、`_Requirements: 6.1, 6.2` のように、対応する受け入れ基準の番号を書いている[^kiro-repo] |
+| 実装タスクに要件の番号を書く | Kiro の公式リポジトリの実装タスクは、`_Requirements: 6.1, 6.2` のように、もとになった要件と受け入れ基準の番号を書いている[^kiro-repo] |
 | テストの名前に番号を入れる | DS-930 の `AGENTS.md` の例は、テストの名前かコミットに要件の番号を書くよう、AI に指示している[^ds-agents]。サンプルでは、受け入れ基準の番号をテストの名前に入れている |
 | 文書 ID と版は、規定で求められるときだけ書く | Spec Kit の要件のテンプレートには、文書 ID も版もない[^speckit-tasks]。IPA は、文書 ID や版を書くと決めた社内規則の例を示している[^ipa-14] |
 
 </div>
 
 ## 11.5 記法
-
-5章で決めたことと、もとにした実例である。
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -86,8 +78,6 @@
 </div>
 
 ## 11.6 機能横断の文書
-
-6章で決めたことと、もとにした実例である。
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -108,8 +98,6 @@
 
 ## 11.7 開発プロセスの文書
 
-7章で決めたことと、もとにした実例である。
-
 <div class="wrap-first wrap-code" markdown>
 
 | 決めたこと | もとにした実例 |
@@ -123,8 +111,6 @@
 
 ## 11.8 検査
 
-8章で決めたことと、もとにした実例である。
-
 <div class="wrap-first wrap-code" markdown>
 
 | 決めたこと | もとにした実例 |
@@ -135,8 +121,6 @@
 </div>
 
 ## 11.9 人による閲覧
-
-9章で決めたことと、もとにした実例である。
 
 <div class="wrap-first wrap-code" markdown>
 
