@@ -32,9 +32,9 @@ class DryRun : public ::testing::Test {
 };
 
 TEST_F(DryRun, AC001_StopsAfter30LowLevels) {
-    Notify(150, 29);
+    Notify(150, 29); // 水位 150 mm の通知を 29 回
     EXPECT_TRUE(dry.pump_running);
-    Notify(150, 1);
+    Notify(150, 1); // 30 回目
     EXPECT_FALSE(dry.pump_running);
 }
 
@@ -59,9 +59,21 @@ TEST_F(DryRun, AC004_RejectsRunCommandDuringFault) {
     EXPECT_FALSE(dry.pump_running);
 }
 
-// spec.md の「前提」：sensor_ok が false の通知は、水位の判定に使わない
-TEST_F(DryRun, IgnoresLevelWhenSensorIsNotOk) {
-    Notify(150, 40, false);
+TEST_F(DryRun, AC005_IgnoresLevelWhenSensorIsNotOk) {
+    Notify(150, 29);
+    Notify(150, 1, false);
+    EXPECT_TRUE(dry.pump_running);
+    Notify(150, 1);
+    EXPECT_FALSE(dry.pump_running);
+}
+
+TEST_F(DryRun, AC006_RestartsCountAfterPumpStops) {
+    Notify(150, 29);
+    pump_cmd_t stop = {false};
+    dry_run_on_cmd(&dry, &stop);
+    pump_cmd_t run = {true};
+    dry_run_on_cmd(&dry, &run);
+    Notify(150, 29);
     EXPECT_TRUE(dry.pump_running);
 }
 
