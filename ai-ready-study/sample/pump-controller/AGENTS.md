@@ -29,6 +29,7 @@
 - 試験の種類とカバレッジの基準を確認するとき：`docs/test-policy.md`
 - C のコードを書くとき：`docs/coding-rules.md`
 - 用語の意味を確認するとき：`docs/glossary.md`
+- 設計で選んだことの理由を確認するとき：`docs/decisions/`
 
 ## してはならないこと
 

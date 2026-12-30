@@ -5,6 +5,7 @@
 | 置き場所 | 内容 |
 | --- | --- |
 | `AGENTS.md` | AI への指示。コマンド、試験の決まり、読む文書 |
+| `.github/skills/add-message/` | メッセージを追加、変更する手順のスキル |
 | `docs/` | 機能をまたぐ文書（タスク間通信仕様、コーディング規約、試験方針、用語集、決定記録） |
 | `specs/001-dry-run-protection/` | 機能ごとの仕様（`spec.md`、`plan.md`、`tasks.md`） |
 | `src/`、`tests/unit/` | C のコードと、GoogleTest の単体試験 |

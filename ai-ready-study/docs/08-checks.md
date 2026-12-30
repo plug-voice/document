@@ -8,31 +8,31 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/stale-narrow.png 2x">
-  <img src="img/stale.png" alt="指示ファイルには「出力には print を使う」と書かれているが、記述が古く、既存のコードは logging を使っている。この状態で機能の追加を依頼すると、AI の選択の 90.1% は、指示ファイルの古い記述に従った">
+  <img src="img/stale.png" alt="指示ファイルには「出力には print を使う」と書かれているが、記述が古く、既存のコードは logging を使っている。この状態で機能の追加を依頼すると、AI は、90.1% の割合で、指示ファイルの古い記述に従った">
 </picture>
 
 <div class="supplement" markdown>
 
-決まりとコードが食い違う40のプロジェクトで、Claude Code と Codex CLI に機能を追加させた研究の結果である[^7]。
+指示ファイルの決まりと既存のコードが食い違う40のプロジェクトで、Claude Code と Codex CLI に機能を追加させ、どちらに従ったかを数えた研究の結果である[^7]。
 
 </div>
 
-例では、メッセージの定義について、文書とコードの食い違いを検査で見つけている。
+古くなる記述を減らすには、指示ファイルを短く保ち、同じ内容を2か所に書かない。それでも残る食い違いのうち、番号とメッセージの定義は、検査で見つける（8.4）。
 
 ## 8.2 形式の検査
 
-例では、文書の形式も、7章のコードの決まりと同じように、`make` のコマンドで検査する。`make docs-check` は、次の4つを検査する。見出しの並びは markdownlint で、残りの3つは例のプロジェクトのスクリプトで検査する。
+`pump-controller` では、文書の形式も、7章のコードの決まりと同じように、`make` のコマンドで検査する。`make docs-check` は、次の4つを検査する。見出しの並びは markdownlint で、残りの3つは `pump-controller` のスクリプトで検査する。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/check-flow-narrow.png 2x">
   <img src="img/check-flow.png" alt="make docs-check が実行する4つの検査。1：見出しの並び。spec.md の見出しが、決めた並びと一致するか。2：データ構造の一致。msg.h が、タスク間通信仕様の表と一致するか。3：番号のつながり。plan.md と tasks.md が参照する番号が spec.md にあるか、要件ごとに実装タスクがあるか、受け入れ基準ごとにテストがあるか。4：未確定の印。[要確認：] の残っている要件を一覧にする">
 </picture>
 
-実行すると、4つの検査の結果が、この順に1行ずつ出力される。未確定の印が残っている要件は、エラーにせず、最後の行に一覧で出力する。未確定の要件には、実装タスクがなくてもエラーにしない。
+実行すると、4つの検査の結果が、この順に1行ずつ出力される。1行目は、markdownlint の結果である。未確定の印が残っている要件は、実装タスクがなくてもエラーにせず、最後の行に一覧で出力する。
 
 ```text
 $ make docs-check
-Summary: 0 issues
+Summary: 0 issues in 0 files
 msg.h：docs/task-messaging.md の表と一致
 001-dry-run-protection：要件 4 件、受け入れ基準 4 件
 未確定： 001-dry-run-protection/spec.md：FR-004
@@ -40,7 +40,7 @@ msg.h：docs/task-messaging.md の表と一致
 
 ## 8.3 見出しの検査
 
-見出しの並びは、markdownlint の規則 MD043 で検査する。MD043 は、文書の見出しが、設定に書いた並びと一致するかどうかを検査する[^1]。例では、3章で決めた `spec.md` の7つの見出しを設定している。
+見出しの並びは、markdownlint の規則 MD043 で検査する。MD043 は、文書の見出しが、設定に書いた並びと一致するかどうかを検査する[^1]。`pump-controller` では、3章で決めた `spec.md` の7つの見出しを設定している。`headings` の最初の項目は、`%` に続けて正規表現を書き、機能の名前が入る見出しに一致させている。
 
 ```json
 "MD043": {
@@ -57,16 +57,16 @@ msg.h：docs/task-messaging.md の表と一致
 }
 ```
 
-`## 対象外` の章のない `spec.md` を検査すると、次のエラーが出力される。
+`pump-controller` の `spec.md` から `## 対象外` の見出しを消して検査すると、次のエラーが出力される。
 
 ```text
-specs/002-x/spec.md:11 error MD043/required-headings Required heading structure
+specs/001-dry-run-protection/spec.md:7 error MD043/required-headings Required heading structure
 [Expected: ## 対象外; Actual: ## 要件]
 ```
 
 ## 8.4 番号と正本の検査
 
-番号のつながりと、正本と生成物の一致も、機械で検査できる。例の文書とコードをわざと食い違わせると、次のエラーが出力される。
+番号のつながりと、正本と生成物の一致も、機械で検査できる。`pump-controller` の文書とコードをわざと食い違わせると、次のエラーが出力される。
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -80,15 +80,32 @@ specs/002-x/spec.md:11 error MD043/required-headings Required heading structure
 
 ## 8.5 内容の検査
 
-要件どうしの矛盾や、書くべきことの不足は、形式の検査では見つからない。内容は、AI に文書を読ませて報告させ、人が確認する。例では、AI に報告させた後に、`spec.md` と決定記録を、人が全文を読んで承認する。
+要件どうしの矛盾や、書くべきことの不足は、形式の検査では見つからない。内容は、AI に文書を読ませて報告させ、人が確認する。`pump-controller` の `spec.md` について、AI に次の依頼をした[^8]。
 
-<div class="key-message" markdown>
+```text
+specs/001-dry-run-protection/spec.md を読み、要件の矛盾、曖昧な記述、不足を報告してください。
+```
 
-文書の**形式は機械で検査**し、内容の矛盾と不足は **AI と人**がレビューする。コードと食い違った古い記述は、見つけて直す。
+`spec.md` は形式の検査に合格していたが、AI は、矛盾を2件、曖昧な記述を4件、不足を7件報告した。次は、そのうちの2件である。
+
+<div class="wrap-first" markdown>
+
+| 種類 | 報告 |
+| --- | --- |
+| 矛盾 | 「前提」の「ポンプが停止しているときは、数えた回数を 0 に戻す」と「sensor_ok が false の通知では、数えた回数を変えない」が食い違う。停止中に sensor_ok が false の通知を受けたときの扱いが決まらない |
+| 不足 | 電源を入れ直したときに、空運転異常を保持するのかどうかが書かれていない |
 
 </div>
 
-## 8.6 各社の実例
+報告を仕様に反映するかどうかは、人が決める。矛盾の報告を受けて、2つ目の文を「sensor_ok が false の通知は、受信しなかったものとして扱う」に直した。不足の報告は、復帰の方法と合わせて決めることにし、未確定箇所の FR-004 に足した。残りの報告は、`spec.md` に反映していない。
+
+<div class="key-message" markdown>
+
+文書の**形式は機械で検査**し、内容の矛盾と不足は **AI と人**がレビューする。コードと食い違いやすい番号と定義は、**検査できる形**にしておく。
+
+</div>
+
+## 8.6 もとにした実例
 
 この章で決めたことは、次の実例をもとにしている。
 
@@ -102,16 +119,10 @@ specs/002-x/spec.md:11 error MD043/required-headings Required heading structure
 
 </div>
 
-<div class="supplement" markdown>
-
-例で使っていない検査のツールには、用語の表記を検査する textlint-rule-prh[^2]と、リンク切れをエラーにする `mkdocs build --strict`[^3]がある。
-
-</div>
 
 [^1]: [MD043 - Required heading structure（DavidAnson/markdownlint）](https://github.com/DavidAnson/markdownlint/blob/main/doc/md043.md)。`%` で始まる項目は、見出しの文字を正規表現で指定する
-[^2]: [textlint-rule-prh（GitHub）](https://github.com/textlint-rule/textlint-rule-prh)。`prh.yml` に書いた表記と違う語を指摘する
-[^3]: [Configuration（MkDocs）](https://www.mkdocs.org/user-guide/configuration/#strict)。リンク先のファイルがないなどの警告を、エラーにする
 [^4]: [Harness engineering: leveraging Codex in an agent-first world（OpenAI）](https://openai.com/index/harness-engineering/)。2026年2月
 [^5]: [analyze.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/commands/analyze.md)。2026年12月の v1.5.1
 [^6]: [Analyze Requirements（Kiro Docs）](https://kiro.dev/docs/specs/analyze-requirements/)
 [^7]: [Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix（arXiv 2610.30571）](https://arxiv.org/abs/2610.30571)。2026年10月。Python のプロジェクトで、320回実行した
+[^8]: 2026年12月に、Claude Code（Sonnet）で1回実行した結果
