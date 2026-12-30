@@ -31,4 +31,7 @@ void dry_run_on_cmd(dry_run_t *self, const pump_cmd_t *cmd) {
         return;
     }
     self->pump_running = cmd->run;
+    if (!cmd->run) {
+        self->low_count = 0;
+    }
 }

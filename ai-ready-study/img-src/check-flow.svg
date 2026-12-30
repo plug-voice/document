@@ -10,7 +10,7 @@
   <rect x="602" y="77.0" width="96" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
   <text x="650.2008000000001" y="91.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">markdownlint</text>
   <rect x="10" y="116" width="700" height="46" rx="6" fill="#ffffff" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="24" y="143.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">データ構造の一致</text>
+  <text x="24" y="143.7" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b5f5b">メッセージの定義の一致</text>
   <text x="176" y="143.6" text-anchor="start" font-size="13" fill="#1c2733">msg.h が、タスク間通信仕様の表と一致するか</text>
   <rect x="602" y="129.0" width="96" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
   <text x="650.2008000000001" y="143.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">gen_msg_h.py</text>
