@@ -1,0 +1,114 @@
+# 6. 機能横断の文書
+
+タスク間通信仕様やコーディング規約のように、複数の機能に共通する文書がある。こうした文書は、機能のフォルダの外に1か所だけ置き、機能の文書からは参照する。
+
+## 6.1 置き場所
+
+機能ごとの文書に共通の内容を書くと、同じ内容が機能の数だけ重複する。例では、共通の文書を `docs/` にまとめている。
+
+<div class="fit-narrow wrap-code" markdown>
+
+| 文書 | 内容 |
+| --- | --- |
+| `docs/task-messaging.md` | タスク間通信仕様。タスクの間で受け渡すメッセージの一覧と項目 |
+| `docs/coding-rules.md` | コーディング規約。ツールで判定できない決まりと、その理由 |
+| `docs/test-policy.md` | 試験方針。試験の種類ごとに、確認することと合格の基準 |
+| `docs/glossary.md` | 用語集 |
+| `docs/decisions/` | 決定記録 |
+
+</div>
+
+## 6.2 読み込む条件
+
+共通の文書をすべて毎回読み込ませると、1つの大きなファイルと同じ問題が起こる。そこで、文書ごとに、いつ読むのかの条件を付ける。例の `AGENTS.md` は、作業の内容と、そのときに読む文書を並べている。
+
+```markdown
+## 読む文書
+
+- タスクの間で送受信するメッセージを追加、変更するとき：`docs/task-messaging.md`
+- 試験の種類とカバレッジの基準を確認するとき：`docs/test-policy.md`
+- C のコードを書くとき：`docs/coding-rules.md`
+- 用語の意味を確認するとき：`docs/glossary.md`
+```
+
+## 6.3 参照
+
+機能の文書からは共通の文書を参照し、内容を書き写さない。書き写すと、片方だけが変更されて食い違う。例の `spec.md` は、メッセージを名前で参照している。メッセージの項目の型や範囲は、`spec.md` には書いていない。
+
+```markdown
+## 前提
+
+- 水位は、水位監視タスクが 100 ms 周期で通知する（`docs/task-messaging.md` の MSG_LEVEL_UPDATE）。水位下限値以下の通知が 30 回続いたことを、3 秒続いたとみなす。
+```
+
+## 6.4 データ構造の正本
+
+タスクの間で受け渡すメッセージの定義は、仕様書とヘッダーファイルの両方に必要になる。両方を手で書くと食い違うので、どちらか1つを正本に決め、もう一方は正本から生成する。例では、タスク間通信仕様の表を正本にし、`src/ipc/msg.h` を `make msg` で表から生成している。
+
+<picture>
+  <source media="(max-width: 600px)" srcset="img/msg-source-narrow.png 2x">
+  <img src="img/msg-source.png" alt="docs/task-messaging.md が正本で、メッセージ一覧の表と項目の表を持つ。src/ipc/msg.h は、この表から make msg で生成し、手では編集しない。機能の spec.md と plan.md は、メッセージを MSG_LEVEL_UPDATE のように名前で参照し、項目を書き写さない。AGENTS.md は、「タスクの間で送受信するメッセージを追加、変更するとき：docs/task-messaging.md」と、読み込む条件を付けて参照する">
+</picture>
+
+表には、メッセージの一覧と、メッセージごとの項目を書く。
+
+```markdown
+## メッセージ一覧
+| ID | 名前 | 送信 | 受信 | 契機 | 項目 |
+| --- | --- | --- | --- | --- | --- |
+| 0x01 | MSG_LEVEL_UPDATE | level_task | pump_task | 100 ms 周期 | level_update_t |
+### level_update_t
+| 項目 | 型 | 単位 | 範囲 | 意味 |
+| --- | --- | --- | --- | --- |
+| level_mm | uint16_t | mm | 0〜2000 | 水位 |
+| sensor_ok | bool | なし | true、false | 水位センサーの値が有効かどうか |
+```
+
+この表から、次の定義が `msg.h` に生成される。
+
+```c
+typedef struct {
+    uint16_t level_mm; /**< 水位。単位は mm。範囲は 0〜2000 */
+    bool sensor_ok; /**< 水位センサーの値が有効かどうか */
+} level_update_t;
+```
+
+表を正本にしたのは、メッセージの変更が必ず仕様のレビューを通るようにするためである。この理由は、3.3 の決定記録に残している。
+
+<div class="key-message" markdown>
+
+共通の仕様は、機能の外に**1か所だけ**置き、**読み込む条件**を付けて参照する。データ構造の定義は**正本を1つ**に決め、ほかは正本から生成するか参照する。
+
+</div>
+
+## 6.5 各社の実例
+
+この章で決めたことは、次の実例をもとにしている。
+
+<div class="wrap-first wrap-code" markdown>
+
+| 決めたこと | もとにした実例 |
+| --- | --- |
+| 共通の文書を、機能のフォルダの外に置く | Spec Kit は `.specify/memory/constitution.md` に[^1]、Kiro は `.kiro/steering/` に[^2]、OpenAI は `docs/` に[^3]、共通の決まりを置く。DS-930 は、設計標準などを正本として管理し、指示ファイルから参照させるとしている[^4] |
+| 読み込む条件を付ける | Kiro は、ファイルの先頭の `inclusion` で、毎回読み込むのか、特定のファイルを扱うときだけ読み込むのかを指定する[^2]。GitHub Copilot は、`*.instructions.md` の `applyTo` に、対象のファイルのパターンを書く[^10] |
+| 内容を書き写さずに参照する | Kiro は、`#[[file:api/openapi.yaml]]` と書いてほかのファイルを参照する[^2]。Spec Kit は、設計が共通の決まりに合っているかどうかを確認する章を `plan.md` に用意している[^5]。DS-930 は、同じ内容を複数の文書に手作業で書かないよう求めている[^7] |
+| データ構造の正本を1つに決める | 正本にするものは、実例によって違う。ROS 2 は専用の `.msg` ファイルを[^8]、Zephyr の zbus は C のマクロを[^9]、フューチャーの規約は API の定義ファイルと Markdown の表を[^6]、正本にしている |
+
+</div>
+
+<div class="supplement" markdown>
+
+データ構造の正本を何にするのがよいかを述べた公式の記述は、見つかっていない。例では、仕様のレビューを通すことを優先して、Markdown の表を選んだ。
+
+</div>
+
+[^1]: [Spec Kit のテンプレート（github/spec-kit）](https://github.com/github/spec-kit/tree/main/templates)。2026年12月の v1.5.1
+[^2]: [Steering（Kiro Docs）](https://kiro.dev/docs/steering/)
+[^3]: [Harness engineering: leveraging Codex in an agent-first world（OpenAI）](https://openai.com/index/harness-engineering/)。2026年2月
+[^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.6.3「品質保証の方法」。DS-930 は、指示ファイルを「AI エージェント設定ファイル」と呼んでいる
+[^5]: [plan-template.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/plan-template.md)
+[^6]: [Markdown設計ドキュメント規約（フューチャー株式会社）](https://future-architect.github.io/arch-guidelines/documents/forMarkdown/markdown_design_document.html)
+[^7]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.3「成果物が AI-Ready（AI 可読）であること」
+[^8]: [Interface specifications（ROS 2 Documentation）](https://docs.ros.org/en/lyrical/ROS-Framework/interfaces/Working-with-interfaces/Interface-specifications.html)
+[^9]: [Zephyr bus (zbus)（Zephyr Project Documentation）](https://docs.zephyrproject.org/latest/services/zbus/index.html)
+[^10]: [GitHub Copilot用のリポジトリカスタム命令の追加（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions)
