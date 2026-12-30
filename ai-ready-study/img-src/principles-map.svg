@@ -12,7 +12,7 @@
   <text x="216" y="81.7" text-anchor="start" font-size="13.5" fill="#1c2733">見出しの構成を、文書の種類ごとに固定する</text>
   <rect x="664" y="67" width="34" height="20" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="680.7609" y="81.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">3章</text>
-  <text x="216" y="107.7" text-anchor="start" font-size="13.5" fill="#1c2733">データ構造を表で定義する</text>
+  <text x="216" y="107.7" text-anchor="start" font-size="13.5" fill="#1c2733">メッセージを表で定義する</text>
   <rect x="664" y="93" width="34" height="20" rx="10" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.2"/>
   <text x="680.7609" y="107.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b5f5b">6章</text>
   <rect x="10" y="134" width="180" height="94" rx="8" fill="#14304d" stroke="#14304d" stroke-width="1.5"/>

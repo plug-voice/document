@@ -17,7 +17,7 @@
 
 ## メッセージ一覧
 
-| ID | 名前 | 送信 | 受信 | 契機 | 項目 |
+| ID | 名前 | 送信 | 受信 | 契機 | 構造体 |
 | --- | --- | --- | --- | --- | --- |
 | 0x01 | MSG_LEVEL_UPDATE | level_task | pump_task | 100 ms 周期 | level_update_t |
 | 0x02 | MSG_PUMP_CMD | ui_task | pump_task | 操作時 | pump_cmd_t |
