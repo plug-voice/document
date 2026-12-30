@@ -4,7 +4,7 @@
 
 ## 6.1 置き場所
 
-機能ごとの文書に共通の内容を書くと、同じ内容が機能の数だけ重複する。例では、共通の文書を `docs/` にまとめている。
+機能ごとの文書に共通の内容を書くと、同じ内容が機能の数だけ重複する。`pump-controller` では、共通の文書を `docs/` にまとめている。
 
 <div class="fit-narrow wrap-code" markdown>
 
@@ -20,7 +20,7 @@
 
 ## 6.2 読み込む条件
 
-共通の文書をすべて毎回読み込ませると、1つの大きなファイルと同じ問題が起こる。そこで、文書ごとに、いつ読むのかの条件を付ける。例の `AGENTS.md` は、作業の内容と、そのときに読む文書を並べている。
+共通の文書をすべて毎回読み込ませると、1つの大きなファイルと同じ問題が起こる。そこで、文書ごとに、いつ読むのかの条件を付ける。`pump-controller` の `AGENTS.md` は、作業の内容と、そのときに読む文書を並べている。
 
 ```markdown
 ## 読む文書
@@ -29,11 +29,12 @@
 - 試験の種類とカバレッジの基準を確認するとき：`docs/test-policy.md`
 - C のコードを書くとき：`docs/coding-rules.md`
 - 用語の意味を確認するとき：`docs/glossary.md`
+- 設計で選んだことの理由を確認するとき：`docs/decisions/`
 ```
 
-## 6.3 参照
+## 6.3 名前での参照
 
-機能の文書からは共通の文書を参照し、内容を書き写さない。書き写すと、片方だけが変更されて食い違う。例の `spec.md` は、メッセージを名前で参照している。メッセージの項目の型や範囲は、`spec.md` には書いていない。
+機能の文書からは共通の文書を参照し、内容を書き写さない。書き写すと、片方だけが変更されて食い違う。`pump-controller` の `spec.md` は、メッセージを名前で参照している。メッセージの項目の型や範囲は、`spec.md` には書いていない。書き写さないのは、項目の定義である。100 ms の周期のように、要件の判定に使う値は、出どころの文書を添えて書く。
 
 ```markdown
 ## 前提
@@ -43,14 +44,14 @@
 
 ## 6.4 データ構造の正本
 
-タスクの間で受け渡すメッセージの定義は、仕様書とヘッダーファイルの両方に必要になる。両方を手で書くと食い違うので、どちらか1つを正本に決め、もう一方は正本から生成する。例では、タスク間通信仕様の表を正本にし、`src/ipc/msg.h` を `make msg` で表から生成している。
+タスクの間で受け渡すメッセージの定義は、仕様書とヘッダーファイルの両方に必要になる。両方を手で書くと食い違うので、どちらか1つを正本に決め、もう一方は正本から生成する。`pump-controller` では、タスク間通信仕様の表を正本にし、`src/ipc/msg.h` を `make msg` で表から生成している。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/msg-source-narrow.png 2x">
   <img src="img/msg-source.png" alt="docs/task-messaging.md が正本で、メッセージ一覧の表と項目の表を持つ。src/ipc/msg.h は、この表から make msg で生成し、手では編集しない。機能の spec.md と plan.md は、メッセージを MSG_LEVEL_UPDATE のように名前で参照し、項目を書き写さない。AGENTS.md は、「タスクの間で送受信するメッセージを追加、変更するとき：docs/task-messaging.md」と、読み込む条件を付けて参照する">
 </picture>
 
-表には、メッセージの一覧と、メッセージごとの項目を書く。
+表には、メッセージの一覧と、メッセージごとの項目を書く。次は、表の一部である。`level_task` は水位監視タスク、`pump_task` はポンプ制御タスクである。
 
 ```markdown
 ## メッセージ一覧
@@ -81,7 +82,7 @@ typedef struct {
 
 </div>
 
-## 6.5 各社の実例
+## 6.5 もとにした実例
 
 この章で決めたことは、次の実例をもとにしている。
 
@@ -91,14 +92,14 @@ typedef struct {
 | --- | --- |
 | 共通の文書を、機能のフォルダの外に置く | Spec Kit は `.specify/memory/constitution.md` に[^1]、Kiro は `.kiro/steering/` に[^2]、OpenAI は `docs/` に[^3]、共通の決まりを置く。DS-930 は、設計標準などを正本として管理し、指示ファイルから参照させるとしている[^4] |
 | 読み込む条件を付ける | Kiro は、ファイルの先頭の `inclusion` で、毎回読み込むのか、特定のファイルを扱うときだけ読み込むのかを指定する[^2]。GitHub Copilot は、`*.instructions.md` の `applyTo` に、対象のファイルのパターンを書く[^10] |
-| 内容を書き写さずに参照する | Kiro は、`#[[file:api/openapi.yaml]]` と書いてほかのファイルを参照する[^2]。Spec Kit は、設計が共通の決まりに合っているかどうかを確認する章を `plan.md` に用意している[^5]。DS-930 は、同じ内容を複数の文書に手作業で書かないよう求めている[^7] |
-| データ構造の正本を1つに決める | 正本にするものは、実例によって違う。ROS 2 は専用の `.msg` ファイルを[^8]、Zephyr の zbus は C のマクロを[^9]、フューチャーの規約は API の定義ファイルと Markdown の表を[^6]、正本にしている |
+| 内容を書き写さずに参照する | Kiro は、`#[[file:api/openapi.yaml]]` と書いてほかのファイルを参照する[^2]。DS-930 は、同じ内容を複数の文書に手作業で書かないよう求めている[^7] |
+| データ構造の正本を1つに決める | 正本にするものは、実例によって違う。ロボット向けのソフトウェア基盤 ROS 2 は、専用の `.msg` ファイルを正本にする[^8]。RTOS の Zephyr は、C のマクロを正本にする[^9]。フューチャーの設計書の規約は、API の定義ファイルを正本にする[^6] |
 
 </div>
 
 <div class="supplement" markdown>
 
-データ構造の正本を何にするのがよいかを述べた公式の記述は、見つかっていない。例では、仕様のレビューを通すことを優先して、Markdown の表を選んだ。
+文書、コード、定義ファイルのどれを正本にするのがよいかを比べた資料は、見つかっていない。`pump-controller` では、仕様のレビューを通すことを優先して、Markdown の表を選んだ。
 
 </div>
 
@@ -106,7 +107,6 @@ typedef struct {
 [^2]: [Steering（Kiro Docs）](https://kiro.dev/docs/steering/)
 [^3]: [Harness engineering: leveraging Codex in an agent-first world（OpenAI）](https://openai.com/index/harness-engineering/)。2026年2月
 [^4]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.6.3「品質保証の方法」。DS-930 は、指示ファイルを「AI エージェント設定ファイル」と呼んでいる
-[^5]: [plan-template.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/plan-template.md)
 [^6]: [Markdown設計ドキュメント規約（フューチャー株式会社）](https://future-architect.github.io/arch-guidelines/documents/forMarkdown/markdown_design_document.html)
 [^7]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.3「成果物が AI-Ready（AI 可読）であること」
 [^8]: [Interface specifications（ROS 2 Documentation）](https://docs.ros.org/en/lyrical/ROS-Framework/interfaces/Working-with-interfaces/Interface-specifications.html)
