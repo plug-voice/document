@@ -147,5 +147,30 @@ def small():
     return True, f"変更は {lines} 行"
 
 
+def note_read(path):
+    """画面の画像を読んだことを、そのときの画像の更新時刻と一緒に控える。同時に呼ばれてもよいように、1行ずつ足す。"""
+    p = Path(path)
+    p = (p if p.is_absolute() else ROOT / p).resolve()
+    if p.suffix == ".png" and p.parent.name == ".preview" and p.is_file():
+        with open(state_dir() / "read.jsonl", "a", encoding="utf-8") as f:
+            f.write(json.dumps({"p": str(p), "m": p.stat().st_mtime_ns}, ensure_ascii=False) + "\n")
+
+
+def unread(preview):
+    """プレビューと同じフォルダにある画面の画像のうち、まだ読んでいないもの。読んだ後に作り直した画像も、含める。"""
+    d = Path(preview)
+    d = (d if d.is_absolute() else ROOT / d).resolve().parent
+    if d.name != ".preview":
+        return []
+    seen = {}
+    try:
+        for line in (state_dir() / "read.jsonl").read_text(encoding="utf-8").splitlines():
+            e = json.loads(line)
+            seen[e["p"]] = e["m"]
+    except (OSError, ValueError, KeyError):
+        pass
+    return [f for f in sorted(d.glob("*.png")) if seen.get(str(f)) != f.stat().st_mtime_ns]
+
+
 def now():
     return time.time()

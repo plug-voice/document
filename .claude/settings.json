@@ -19,6 +19,15 @@
             "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/publish_gate.py\""
           }
         ]
+      },
+      {
+        "matcher": "SendUserFile",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/screens_gate.py\""
+          }
+        ]
       }
     ],
     "PostToolUse": [
@@ -28,6 +37,15 @@
           {
             "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/record_shown.py\""
+          }
+        ]
+      },
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/record_read.py\""
           }
         ]
       }

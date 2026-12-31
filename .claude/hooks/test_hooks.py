@@ -52,6 +52,15 @@ def main():
             json.dumps({"tool_name": "SendUserFile", "tool_input": {"files": list(files)}}), env)
         time.sleep(0.02)
 
+    def read(path):
+        run([sys.executable, str(w / ".claude/hooks/record_read.py")], w,
+            json.dumps({"tool_name": "Read", "tool_input": {"file_path": str(path)}}), env)
+
+    def send(*files):
+        r = run([sys.executable, str(w / ".claude/hooks/screens_gate.py")], w,
+                json.dumps({"tool_name": "SendUserFile", "tool_input": {"files": [str(f) for f in files]}}), env)
+        return "deny" if '"permissionDecision": "deny"' in r.stdout else "allow"
+
     def check(name, got, want):
         global ok, bad
         if got == want:
@@ -132,6 +141,24 @@ def main():
     say("公開してよいです")
     check("プレビューを送った後の承認（--shown を忘れた）", okpy("--approved", "公開してよいです"), True)
     check("その後のマージ", bash(MERGE), "allow")
+
+    pv = w / "demo-study/.preview"
+    pv.mkdir(parents=True, exist_ok=True)
+    (pv / "preview.html").write_text("<p>プレビュー</p>")
+    check("画面の画像がないプレビューを送る", send(pv / "preview.html"), "allow")
+    for n in ("01-a.phone.01.png", "01-a.phone.02.png"):
+        (pv / n).write_bytes(b"png")
+    check("画面の画像を読まずに、プレビューを送る", send(pv / "preview.html"), "deny")
+    read(pv / "01-a.phone.01.png")
+    check("画面の画像を1枚だけ読んで、プレビューを送る", send(pv / "preview.html"), "deny")
+    read(pv / "01-a.phone.02.png")
+    check("画面の画像をすべて読んで、プレビューを送る", send(pv / "preview.html"), "allow")
+    time.sleep(0.02)
+    (pv / "01-a.phone.02.png").write_bytes(b"png2")
+    check("読んだ後に、画像を作り直した", send(pv / "preview.html"), "deny")
+    read(pv / "01-a.phone.02.png")
+    check("作り直した画像を読んだ", send(pv / "preview.html"), "allow")
+    check("プレビューではないファイルを送る", send(w / "notes.txt"), "allow")
 
     sh("git checkout -q main && git checkout -q -b skill")
     (w / ".claude/skills/x.md").write_text("決まりを変えた\n")
