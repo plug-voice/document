@@ -73,7 +73,7 @@ Spec Kit の開発でも、テスト、lint、コードスキャンは GitHub Ac
 
 </div>
 
-implement の直後にコードレビューを実行したいときは、拡張機能のフックを使う（10章）[^8]。
+implement の直後にコードレビューを実行したいときは、拡張機能のフックを使う（11章）[^8]。
 
 <div class="key-message" markdown>
 

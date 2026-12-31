@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 282" width="720" height="282" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="282" fill="#ffffff"/>
+  <text x="135" y="24.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">.specify/templates/ のテンプレート</text>
+  <text x="370" y="24.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">コマンド</text>
+  <text x="595" y="24.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4a5766">作成される文書</text>
+  <path d="M20 38 H238 L250 50 V76 H20 Z" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M238 38 V50 H250" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="135.0" y="61.9" text-anchor="middle" font-size="14" fill="#1c2733">constitution-template.md</text>
+  <line x1="256" y1="57" x2="296" y2="57" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="300" y="38" width="140" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="370.0" y="62.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">constitution</text>
+  <line x1="446" y1="57" x2="486" y2="57" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M490 38 H688 L700 50 V76 H490 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M688 38 V50 H700" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="595.0" y="61.7" text-anchor="middle" font-size="13.5" fill="#1c2733">constitution.md</text>
+  <path d="M20 86 H238 L250 98 V124 H20 Z" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M238 86 V98 H250" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="135.0" y="109.9" text-anchor="middle" font-size="14" fill="#1c2733">spec-template.md</text>
+  <line x1="256" y1="105" x2="296" y2="105" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="300" y="86" width="140" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="370.0" y="110.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">specify</text>
+  <line x1="446" y1="105" x2="486" y2="105" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M490 86 H688 L700 98 V124 H490 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M688 86 V98 H700" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="595.0" y="109.7" text-anchor="middle" font-size="13.5" fill="#1c2733">spec.md</text>
+  <path d="M20 134 H238 L250 146 V172 H20 Z" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M238 134 V146 H250" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="135.0" y="157.9" text-anchor="middle" font-size="14" fill="#1c2733">plan-template.md</text>
+  <line x1="256" y1="153" x2="296" y2="153" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="300" y="134" width="140" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="370.0" y="158.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">plan</text>
+  <line x1="446" y1="153" x2="486" y2="153" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M490 134 H688 L700 146 V172 H490 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M688 134 V146 H700" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="595.0" y="157.7" text-anchor="middle" font-size="13.5" fill="#1c2733">plan.md</text>
+  <path d="M20 182 H238 L250 194 V220 H20 Z" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M238 182 V194 H250" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="135.0" y="205.9" text-anchor="middle" font-size="14" fill="#1c2733">tasks-template.md</text>
+  <line x1="256" y1="201" x2="296" y2="201" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="300" y="182" width="140" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="370.0" y="206.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">tasks</text>
+  <line x1="446" y1="201" x2="486" y2="201" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M490 182 H688 L700 194 V220 H490 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M688 182 V194 H700" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="595.0" y="205.7" text-anchor="middle" font-size="13.5" fill="#1c2733">tasks.md</text>
+  <path d="M20 230 H238 L250 242 V268 H20 Z" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M238 230 V242 H250" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="135.0" y="253.9" text-anchor="middle" font-size="14" fill="#1c2733">checklist-template.md</text>
+  <line x1="256" y1="249" x2="296" y2="249" stroke="#4a5766" stroke-width="2.2" marker-end="url(#arrow-gray)"/>
+  <rect x="300" y="230" width="140" height="38" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
+  <text x="370.0" y="254.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">checklist</text>
+  <line x1="446" y1="249" x2="486" y2="249" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M490 230 H688 L700 242 V268 H490 Z" fill="#ffffff" stroke="#a3b1bf" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M688 230 V242 H700" fill="none" stroke="#a3b1bf" stroke-width="1.5"/>
+  <text x="595.0" y="253.7" text-anchor="middle" font-size="13.5" fill="#1c2733">checklists/ のチェックリスト</text>
+</svg>

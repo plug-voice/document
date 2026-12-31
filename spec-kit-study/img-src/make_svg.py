@@ -1603,7 +1603,117 @@ def gate_pr(n):
     done(s)
 
 
-# ---------- 10章 ----------
+# ---------- 10章（テンプレート） ----------
+
+TEMPLATE_ROWS = [("constitution-template.md", "constitution", "constitution.md"),
+                 ("spec-template.md", "specify", "spec.md"),
+                 ("plan-template.md", "plan", "plan.md"),
+                 ("tasks-template.md", "tasks", "tasks.md"),
+                 ("checklist-template.md", "checklist", "checklists/ のチェックリスト")]
+
+
+def templates_map(n):
+    # 5つのテンプレートと、それをひな形にするコマンド、作成される文書
+    if not n:
+        s = new("templates-map", n, (720, 282), None)
+        s.text(135, 20, ".specify/templates/ のテンプレート", 12.5, True, MUTED)
+        s.text(370, 20, "コマンド", 12.5, True, MUTED)
+        s.text(595, 20, "作成される文書", 12.5, True, MUTED)
+        for i, (tpl, cmd, doc) in enumerate(TEMPLATE_ROWS):
+            y = 38 + i * 48
+            s.file(20, y, 230, 38, tpl, 14, "gray")
+            s.arrow(256, y + 19, 296, y + 19)
+            s.label(300, y, 140, 38, cmd, "ai", 14.5)
+            s.arrow(446, y + 19, 486, y + 19, TEAL)
+            s.file(490, y, 210, 38, doc, 13.5)
+    else:
+        s = new("templates-map", n, None, (400, 318))
+        for i, (tpl, cmd, doc) in enumerate(TEMPLATE_ROWS):
+            y = 10 + i * 61
+            s.file(10, y, 380, 30, tpl, 13.5, "gray")
+            s.arrow(40, y + 31, 40, y + 53, TEAL, 2)
+            chip(s, 56, y + 42, cmd, "ai", 12)
+            s.text(66 + tw(cmd, 12, True) + 16, y + 42, "が " + doc + " を作成", 12.5, False, INK, "start", maxw=250)
+        s.h = 10 + 5 * 61
+    done(s)
+
+
+TEMPLATE_PAGES = {
+    "tpl-constitution": ("constitution-template.md", [
+        ("Core Principles", "原則の名前と説明（5つ分）", False),
+        ("名前を自由に付ける節（2つ分）", "追加の制約、開発の進め方など", False),
+        ("Governance", "改訂の手順など、constitution の扱い", False),
+        ("Version の行", "バージョン、制定日、最終改訂日", False)]),
+    "tpl-spec": ("spec-template.md", [
+        ("User Scenarios & Testing", "ユーザーストーリー、Edge Cases", True),
+        ("Requirements", "Functional Requirements、Key Entities", True),
+        ("Success Criteria", "Measurable Outcomes", True),
+        ("Assumptions", "AI エージェントが置いた前提", False)]),
+    "tpl-plan": ("plan-template.md", [
+        ("Summary", "主な要件と実現方法の要約", False),
+        ("Technical Context", "言語、依存ライブラリ、テストなどの技術的な前提", False),
+        ("Constitution Check", "constitution の原則ごとの確認結果", False),
+        ("Project Structure", "機能の文書の一覧と、ソースコードのフォルダ構成", False),
+        ("Complexity Tracking", "原則に違反する点とその理由（違反があるときだけ）", False)]),
+    "tpl-tasks": ("tasks-template.md", [
+        ("Format", "タスクの書式", False),
+        ("Path Conventions", "フォルダ構成ごとのパスの書き方", False),
+        ("Phase 1: Setup", "下準備のタスク", False),
+        ("Phase 2: Foundational", "すべてのユーザーストーリーの前提になるタスク", False),
+        ("Phase 3 以降: User Story", "ユーザーストーリーごとの、テストのタスクと実装のタスク", False),
+        ("最後の Phase: Polish", "複数のユーザーストーリーにまたがる仕上げのタスク", False),
+        ("Dependencies & Execution Order", "フェーズとタスクの依存関係", False),
+        ("Parallel Example", "並行して実行できるタスクの例", False),
+        ("Implementation Strategy", "ユーザーストーリーを実装する順序", False),
+        ("Notes", "書式の補足", False)]),
+    "tpl-checklist": ("checklist-template.md", [
+        ("冒頭", "チェックリストの目的、作成日、対象の機能", False),
+        ("Review Ownership、Marker Semantics", "チェックを付ける人と、印の意味", False),
+        ("分類ごとの節", "CHK001 から番号を付けたチェック項目", False),
+        ("Notes", "チェックの付け方の補足", False)]),
+}
+
+
+def template_page(key, n):
+    # テンプレートの節と、書かれる内容
+    title, rows = TEMPLATE_PAGES[key]
+    if not n:
+        rh = 38
+        s = new(key, n, (720, 62 + len(rows) * rh), None)
+        page(s, 10, 8, 700, 46 + len(rows) * rh)
+        s.text(28, 30, title, 16, True, NAVY, "start")
+        for i, (sec, desc, must) in enumerate(rows):
+            y = 48 + i * rh
+            s.label(24, y, 264, 31, sec, "gray", 13)
+            s.text(304, y + 15.5, desc, 13.5, False, INK, "start", maxw=330 if must else 390)
+            if must:
+                chip(s, 648, y + 15.5, "必須", "ai", 12)
+    else:
+        rh = 56
+        s = new(key, n, None, (400, 58 + len(rows) * rh))
+        page(s, 10, 8, 380, 42 + len(rows) * rh)
+        s.text(26, 30, title, 15.5, True, NAVY, "start")
+        for i, (sec, desc, must) in enumerate(rows):
+            y = 46 + i * rh
+            s.box(22, y, 356, 49, "gray", rx=6)
+            s.text(34, y + 16, sec, 13, True, INK, "start", maxw=290 if must else 336)
+            s.text(34, y + 35, desc, 12, False, INK, "start", maxw=338)
+            if must:
+                chip(s, 328, y + 16, "必須", "ai", 11.5)
+    done(s)
+
+
+def _tpl(key):
+    def f(n):
+        template_page(key, n)
+    f.__name__ = key.replace("-", "_")
+    return f
+
+
+TPL_FIGS = [_tpl(k) for k in TEMPLATE_PAGES]
+
+
+# ---------- 11章、12章 ----------
 
 COMMITS = [("Spec Kit を導入", ".github/skills/、.specify/", "d"),
            ("constitution を作成", "constitution.md", "d"),
@@ -1856,7 +1966,7 @@ def spec_change(n):
     done(s)
 
 
-# ---------- 11章 ----------
+# ---------- 13章 ----------
 
 BARS = [("文書（Markdown、9ファイル）", 840, True), ("ソースコード（src/）", 496, False), ("テストコード（tests/）", 926, False)]
 
@@ -1922,6 +2032,7 @@ FIGS = [sdd_compare, speckit_parts, artifacts, existing_docs,
         tasks_phases, implement_result, converge_loop, rework,
         gates, clarify_qa, checklist_target, analyze_scope,
         gate_support, test_kinds, test_first, gate_constitution, gate_pr,
+        templates_map, *TPL_FIGS,
         ext_install, ext_catalogs, ext_own,
         commits, pr_review, spec_change,
         volume, fit]

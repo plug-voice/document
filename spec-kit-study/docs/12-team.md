@@ -1,8 +1,8 @@
-# 11. チームでの運用
+# 12. チームでの運用
 
 Spec Kit で作成した文書は、コードと合わせてレビューし、完了後の扱いをチームで決めて、仕様の変更もその決まりに従って進める。
 
-## 11.1 リポジトリでの管理
+## 12.1 リポジトリでの管理
 
 文書はプロジェクトのフォルダに作成されるので、コードと同じブランチにコミットして共有する。例では、文書やコードが変わるたびにコミットし、文書とコードがどの順に変更されたかを、履歴でたどれるようにした。
 
@@ -11,7 +11,7 @@ Spec Kit で作成した文書は、コードと合わせてレビューし、�
   <img src="img/commits.png" alt="例のコミットの履歴と、変更されたファイル。Spec Kit を導入（.github/skills/、.specify/）、constitution を作成（constitution.md）、spec を作成（spec.md、checklists/requirements.md）、clarify の回答を spec に反映（spec.md）、plan を作成（plan.md、research.md など5ファイル）、checklist を作成（checklists/communication-errors.md）、checklist の指摘を spec と plan に反映（spec.md、plan.md など7ファイル）、tasks を作成（tasks.md）、analyze の指摘を反映（tasks.md、plan.md など5ファイル）、Modbus TCP クライアントを実装（src/、tests/、Makefile、tasks.md）、converge が T028 を追記（tasks.md）、T028 を実装（src/、tests/、tasks.md）。コードの変更は「Modbus TCP クライアントを実装」と「T028 を実装」の2件で、ほかの10件は文書の変更である">
 </picture>
 
-## 11.2 プルリクエストでのレビュー
+## 12.2 プルリクエストでのレビュー
 
 プルリクエストに文書とコードの両方を含めると、レビュアーは、文書で意図と設計を、コードで実装を確認できる[^1]。
 
@@ -20,7 +20,7 @@ Spec Kit で作成した文書は、コードと合わせてレビューし、�
   <img src="img/pr-review.png" alt="レビュアーは、プルリクエストに含まれる文書（spec.md、plan.md、tasks.md など）で意図と設計を確認し、コード（src/、tests/、Makefile）で実装を確認する">
 </picture>
 
-## 11.3 完了後の扱い
+## 12.3 完了後の扱い
 
 機能の完了後に文書をどう扱うかは、Spec Kit では決められておらず、チームで決める[^2]。公式ドキュメントは、4つの運用モデルを挙げている。
 
@@ -33,7 +33,7 @@ Spec Kit で作成した文書は、コードと合わせてレビューし、�
 
 決めた運用モデルは、constitution かチームの手引きに書いておく[^2]。
 
-## 11.4 仕様の変更
+## 12.4 仕様の変更
 
 リリース後に仕様を変更するときは、決めた運用モデルに従って、変更を新しい機能のフォルダか既存の spec.md に書き、その後は機能の追加と同じ順にコマンドを実行する[^3]。例では、応答がないと判断するまでの待ち時間を、固定値から、アプリケーションが指定できる値に変更した。
 

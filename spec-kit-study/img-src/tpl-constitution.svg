@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 214" width="720" height="214" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="214" fill="#ffffff"/>
+  <path d="M10 8 H694 L710 24 V206 H10 Z" fill="#ffffff" stroke="#14304d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M694 8 V24 H710" fill="none" stroke="#14304d" stroke-width="2"/>
+  <text x="28" y="35.6" text-anchor="start" font-size="16" font-weight="700" fill="#14304d">constitution-template.md</text>
+  <rect x="24" y="48" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="68.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Core Principles</text>
+  <text x="304" y="68.2" text-anchor="start" font-size="13.5" fill="#1c2733">原則の名前と説明（5つ分）</text>
+  <rect x="24" y="86" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="106.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">名前を自由に付ける節（2つ分）</text>
+  <text x="304" y="106.2" text-anchor="start" font-size="13.5" fill="#1c2733">追加の制約、開発の進め方など</text>
+  <rect x="24" y="124" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="144.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Governance</text>
+  <text x="304" y="144.2" text-anchor="start" font-size="13.5" fill="#1c2733">改訂の手順など、constitution の扱い</text>
+  <rect x="24" y="162" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="182.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Version の行</text>
+  <text x="304" y="182.2" text-anchor="start" font-size="13.5" fill="#1c2733">バージョン、制定日、最終改訂日</text>
+</svg>
