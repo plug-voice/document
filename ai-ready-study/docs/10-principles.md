@@ -4,7 +4,7 @@
 
 ## 10.1 対応
 
-2章から6章の書き方は、どれも4つの原則のどれかに当たる。7章と8章はその書き方を守らせて検査する仕組みで、9章は人の読み方である。
+2章から6章の書き方は、どれも4つの原則のどれかに当たる。7章と8章はその書き方を守らせて検査する仕組みで、9章は人が文書を読むときの決まりである。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/principles-map-narrow.png 2x">
@@ -19,7 +19,7 @@
 
 ## 10.2 始め方
 
-決める順は、次のとおりである。検査には、サンプルの `make docs-check` が実行するスクリプト `tools/check_docs.py` を流用できる。
+決める順は、次のとおりである。
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -33,6 +33,8 @@
 | 6 | 人が読む範囲（9章） | 文書ごとの読み方の表 |
 
 </div>
+
+検査には、サンプルの `make docs-check` が実行するスクリプト `tools/check_docs.py` を流用できる。
 
 <div class="key-message" markdown>
 
