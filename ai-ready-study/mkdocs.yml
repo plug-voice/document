@@ -50,13 +50,13 @@ nav:
   - 概要: index.md
   - 1. AI-Ready: 01-ai-ready.md
   - 2. 文書の種類と置き場所: 02-documents.md
-  - 3. 文書の型: 03-headings.md
-  - 4. 識別情報: 04-ids.md
-  - 5. 記法: 05-notation.md
-  - 6. 機能横断の文書: 06-cross-cutting.md
-  - 7. 開発プロセスの文書: 07-process.md
+  - 3. 見出し: 03-headings.md
+  - 4. 番号: 04-ids.md
+  - 5. 文と図の書き方: 05-notation.md
+  - 6. 共通の文書: 06-cross-cutting.md
+  - 7. 開発の決まり: 07-process.md
   - 8. 検査: 08-checks.md
-  - 9. 人による閲覧: 09-reading.md
-  - 10. 4つの原則との対応: 10-principles.md
+  - 9. 人による確認: 09-reading.md
+  - 10. まとめ: 10-principles.md
   - 付録 A もとにした実例: 11-examples.md
   - 付録 B サンプルの全文: 12-sample.md

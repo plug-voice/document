@@ -22,7 +22,7 @@
   <line x1="264" y1="193.5" x2="274" y2="193.5" stroke="#a3b1bf" stroke-width="1.3"/>
   <text x="280" y="198.4" text-anchor="start" font-size="14" fill="#1c2733">要件ごとに確認する条件</text>
   <line x1="264" y1="228.5" x2="274" y2="228.5" stroke="#a3b1bf" stroke-width="1.3"/>
-  <text x="280" y="233.4" text-anchor="start" font-size="14" fill="#1c2733">ほかの文書で決まっていて、要件の判定に使うこと</text>
+  <text x="280" y="233.4" text-anchor="start" font-size="14" fill="#1c2733">ほかの文書で決まっていて、要件が前提にしていること</text>
   <line x1="264" y1="263.5" x2="274" y2="263.5" stroke="#a3b1bf" stroke-width="1.3"/>
   <text x="280" y="268.4" text-anchor="start" font-size="14" fill="#1c2733">決まっていないこと、決める人、期限</text>
   <line x1="264" y1="298.5" x2="274" y2="298.5" stroke="#a3b1bf" stroke-width="1.3"/>
