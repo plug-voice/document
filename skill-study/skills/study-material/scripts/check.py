@@ -76,6 +76,8 @@ def main():
                     notes.append(f"横に切れるコード {p['code_scroll']}個")
                 if p["small_text"]:
                     notes.append("小さい字：" + " ".join(p["small_text"][:5]))
+                if p.get("narrow"):
+                    notes.append(f"PC の幅で、文が細切れに折り返す表の列 {len(p['narrow'])}個：" + " ".join(p["narrow"][:3]) + "（列を減らすか、ほかの列の文を短くする）")
                 small_img = [i["src"] for i in p["images"] if i["scale"] < 0.5]
                 if small_img:
                     notes.append("半分以下に縮む画像（字が小さくなる）：" + "、".join(small_img))

@@ -85,9 +85,33 @@ const server = http.createServer((req, res) => {
     }
     await ctx.close();
   }
+  if (!PLAIN) {
+    // PC の幅（1280px）で、文が細切れに折り返す表の列を探す。狭い画面では表を縦に並べ直すので、広い画面でだけ起きる
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, locale: 'ja-JP' });
+    for (const pg of pages) {
+      const page = await ctx.newPage();
+      await page.goto(base + pg, { waitUntil: 'load' });
+      await page.waitForTimeout(600);
+      const narrow = await page.evaluate(() => {
+        const found = [];
+        for (const td of (document.querySelector('.md-content') || document.body).querySelectorAll('table td')) {
+          const t = (td.textContent || '').replace(/\s/g, '');
+          if (t.length < 16) continue;
+          const cs = getComputedStyle(td);
+          const per = (td.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) / parseFloat(cs.fontSize);
+          if (per < 9) found.push(`「${t.slice(0, 14)}」（1行に約${Math.floor(per)}字）`);
+        }
+        return found;
+      });
+      const r = report.find(x => x.page === pg && x.width === WIDTH);
+      if (r) r.narrow = narrow;
+      await page.close();
+    }
+    await ctx.close();
+  }
   await browser.close(); server.close();
   fs.writeFileSync(path.join(out, 'report.json'), JSON.stringify(report, null, 1));
   for (const r of report) {
-    console.log(`${r.page} (${r.width}px): 画像 ${r.tiles.length}枚、本文 約${r.chars}字（約${r.minutes}分）` + (r.overflow.length ? `、はみ出し: ${[...new Set(r.overflow)].join(' / ')}` : '') + (r.code_scroll ? `、横に切れるコード ${r.code_scroll}個` : '') + (r.small_text.length ? `、小さい字: ${r.small_text.join(' ')}` : ''));
+    console.log(`${r.page} (${r.width}px): 画像 ${r.tiles.length}枚、本文 約${r.chars}字（約${r.minutes}分）` + (r.overflow.length ? `、はみ出し: ${[...new Set(r.overflow)].join(' / ')}` : '') + (r.code_scroll ? `、横に切れるコード ${r.code_scroll}個` : '') + (r.small_text.length ? `、小さい字: ${r.small_text.join(' ')}` : '') + ((r.narrow || []).length ? `、PC の幅で細切れに折り返す表の列 ${r.narrow.length}個` : ''));
   }
 })().catch(e => { console.error(e); process.exit(1); });

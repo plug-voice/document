@@ -1020,3 +1020,18 @@
     content: attr(data-label) "：";
   }
 }
+
+/* ------------------------------------------------------------------
+ * 11. 普通の表：広い画面で、3列の表の列が数字分の幅につぶれないようにする
+ *    1列目に英語の見出しと日本語の意味を並べると、1列目が長くなり、残りの列の文が細切れに折り返す。
+ *    1列目も折り返せるようにし、どの列にも幅の下限を決める
+ * ---------------------------------------------------------------- */
+@media screen and (min-width: 45em) {
+  .md-typeset table:not([class]) tbody td:first-child:nth-last-child(3) {
+    min-width: 9em;
+    white-space: normal;
+  }
+  .md-typeset table:not([class]) tbody td:first-child:nth-last-child(3) ~ td {
+    min-width: 11em;
+  }
+}
