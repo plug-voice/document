@@ -1,8 +1,8 @@
-# 11. もとにした実例
+# 付録 A　もとにした実例
 
 2章から9章の書き方は、公開されているツール、ガイドライン、各社の事例をもとにしている。章ごとに、決めたことと、もとにした実例を示す。
 
-## 11.1 実例の一覧
+## A.1 実例の一覧
 
 もとにしたのは、次のツール、ガイドライン、事例である。
 
@@ -21,7 +21,7 @@
 
 </div>
 
-## 11.2 文書の種類と置き場所
+## A.2 文書の種類と置き場所
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -33,7 +33,7 @@
 
 </div>
 
-## 11.3 文書の型
+## A.3 文書の型
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -48,7 +48,7 @@
 
 </div>
 
-## 11.4 識別情報
+## A.4 識別情報
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -62,7 +62,7 @@
 
 </div>
 
-## 11.5 記法
+## A.5 記法
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -77,7 +77,7 @@
 
 </div>
 
-## 11.6 機能横断の文書
+## A.6 機能横断の文書
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -96,7 +96,7 @@
 
 </div>
 
-## 11.7 開発プロセスの文書
+## A.7 開発プロセスの文書
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -109,7 +109,7 @@
 
 </div>
 
-## 11.8 検査
+## A.8 検査
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -120,7 +120,7 @@
 
 </div>
 
-## 11.9 人による閲覧
+## A.9 人による閲覧
 
 <div class="wrap-first wrap-code" markdown>
 

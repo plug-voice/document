@@ -24,24 +24,7 @@ msg.h：docs/task-messaging.md の表と一致
 
 ## 8.2 見出しの検査
 
-見出しの並びは、markdownlint の規則 MD043 で検査する。MD043 は、文書の見出しが、設定に書いた並びと一致するかどうかを検査する[^1]。サンプルでは、3.1 の `spec.md` の7つの見出しを、markdownlint の設定ファイルに書いている。`%` で始まる最初の項目は、機能の名前が入る見出しを、正規表現で書いたものである。`plan.md` と決定記録の見出しも、同じ方法で検査できる。
-
-```json
-"MD043": {
-  "headings": [
-    "% ^機能仕様：.+$",
-    "## 目的",
-    "## 対象外",
-    "## 要件",
-    "## 受け入れ基準",
-    "## 前提",
-    "## 未確定箇所",
-    "## 関連文書"
-  ]
-}
-```
-
-サンプルの `spec.md` から `## 対象外` の見出しを消して検査すると、次のエラーが出力される。
+見出しの並びは、markdownlint の規則 MD043 で検査できる。MD043 は、文書の見出しが、設定ファイルに書いた並びと一致するかどうかを検査する[^1]。サンプルの `spec.md` から `## 対象外` の見出しを消して検査すると、次のエラーが出力される。
 
 ```text
 specs/001-dry-run-protection/spec.md:7 error MD043/required-headings Required heading structure
@@ -90,7 +73,7 @@ AI は、矛盾を2件、曖昧な記述を4件、不足を7件報告した。�
 
 </div>
 
-報告を仕様に反映するかどうかは、人が決める。矛盾の報告を受けて、「前提」の2つの文を要件に書き直した。sensor_ok の扱いは FR-005 に、ポンプが停止したときの扱いは FR-006 にした。電源を入れ直したときの扱いは、復帰の方法と合わせて決めることにし、未確定箇所の FR-004 に足した。残りの報告は、この機能で扱わないと決めたものだけを「対象外」に書いた。3.1 の `spec.md` は、これらを反映した後の版である。
+報告を仕様に反映するかどうかは、人が決める。矛盾の報告を受けて、「前提」の2つの文は、要件に1つずつ書き直し、受け入れ基準を付けた。電源を入れ直したときの扱いは、まだ決まっていないので、未確定箇所に足した。ほかの報告のうち、この機能で扱わないと決めたものは、「対象外」に書いた。付録 B の `spec.md` は、これらを反映した後の版である。
 
 <div class="key-message" markdown>
 
@@ -98,5 +81,5 @@ AI は、矛盾を2件、曖昧な記述を4件、不足を7件報告した。�
 
 </div>
 
-[^1]: [MD043 - Required heading structure（DavidAnson/markdownlint）](https://github.com/DavidAnson/markdownlint/blob/main/doc/md043.md)。`%` で始まる項目は、見出しの文字を正規表現で指定する
+[^1]: [MD043 - Required heading structure（DavidAnson/markdownlint）](https://github.com/DavidAnson/markdownlint/blob/main/doc/md043.md)
 [^8]: 2026年12月に、Claude Code（Sonnet）で1回実行した結果

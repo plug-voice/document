@@ -52,6 +52,4 @@
 
 ## 変更の手順
 
-1. この文書の表を直す
-2. `make msg` で `src/ipc/msg.h` を生成し直す
-3. 送信するタスクと受信するタスクの `plan.md` を直す
+手順は、スキル `add-message`（`.github/skills/add-message/SKILL.md`）に従う。
