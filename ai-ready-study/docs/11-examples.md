@@ -4,8 +4,6 @@
 
 ## A.1 実例の一覧
 
-もとにしたのは、次のツール、ガイドライン、事例である。
-
 <div class="wrap-first" markdown>
 
 | 名前 | 内容 |
@@ -17,11 +15,11 @@
 | IPA のハンドブック | 情報処理推進機構の「AI 時代の要求管理ハンドブック」 |
 | エブリー、アジアクエスト、JCB、シンプレクス | 設計書を Markdown で書き、AI に読ませたり作成させたりした事例を、技術ブログで公開している |
 | フューチャー | Markdown の設計書の規約を公開している |
-| ROS 2、Zephyr | ロボット向けのソフトウェア基盤と、RTOS。メッセージの定義の正本の例として挙げる |
+| ROS 2、Zephyr | ロボット向けのソフトウェア基盤と、RTOS。どちらも、メッセージの定義の正本を1つに決めている |
 
 </div>
 
-## A.2 文書の種類と置き場所
+## A.2 文書の種類と置き場所（2章）
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -33,7 +31,7 @@
 
 </div>
 
-## A.3 文書の型
+## A.3 見出し（3章）
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -48,7 +46,7 @@
 
 </div>
 
-## A.4 識別情報
+## A.4 番号（4章）
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -62,7 +60,7 @@
 
 </div>
 
-## A.5 記法
+## A.5 文と図の書き方（5章）
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -77,7 +75,7 @@
 
 </div>
 
-## A.6 機能横断の文書
+## A.6 共通の文書（6章）
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -96,7 +94,7 @@
 
 </div>
 
-## A.7 開発プロセスの文書
+## A.7 開発の決まり（7章）
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -109,7 +107,7 @@
 
 </div>
 
-## A.8 検査
+## A.8 検査（8章）
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -120,7 +118,7 @@
 
 </div>
 
-## A.9 人による閲覧
+## A.9 人による確認（9章）
 
 <div class="wrap-first wrap-code" markdown>
 
@@ -132,32 +130,32 @@
 </div>
 
 [^speckit]: [Spec Kit のテンプレート（github/spec-kit）](https://github.com/github/spec-kit/tree/main/templates)。2026年12月の v1.5.1
-[^speckit-spec]: [spec-template.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/spec-template.md)。2026年12月の v1.5.1
-[^speckit-tasks]: [spec-template.md](https://github.com/github/spec-kit/blob/main/templates/spec-template.md)、[tasks-template.md](https://github.com/github/spec-kit/blob/main/templates/tasks-template.md)（github/spec-kit）。2026年12月の v1.5.1
-[^speckit-converge]: [converge.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/commands/converge.md)。実装タスクを追加する手順に「Never reuse or renumber existing IDs.」とある
-[^speckit-analyze]: [analyze.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/commands/analyze.md)。2026年12月の v1.5.1
 [^kiro-specs]: [Specs（Kiro Docs）](https://kiro.dev/docs/specs/)
 [^kiro-best]: [Best practices（Kiro Docs）](https://kiro.dev/docs/specs/best-practices/)
-[^kiro-steering]: [Steering（Kiro Docs）](https://kiro.dev/docs/steering/)
-[^kiro-feature]: [Feature Specs（Kiro Docs）](https://kiro.dev/docs/specs/feature-specs/)。この記法は EARS（Easy Approach to Requirements Syntax）と呼ばれる
-[^kiro-analyze]: [Analyze Requirements（Kiro Docs）](https://kiro.dev/docs/specs/analyze-requirements/)
-[^kiro-repo]: [kirodotdev/Kiro の .kiro/specs/github-issue-automation（GitHub）](https://github.com/kirodotdev/Kiro/tree/main/.kiro/specs/github-issue-automation)。Kiro の公式ドキュメントが、この書き方を定めているわけではない
-[^kiro-req]: [kirodotdev/Kiro の .kiro/specs/github-issue-automation/requirements.md（GitHub）](https://github.com/kirodotdev/Kiro/blob/main/.kiro/specs/github-issue-automation/requirements.md)
 [^openai]: [Harness engineering: leveraging Codex in an agent-first world（OpenAI）](https://openai.com/index/harness-engineering/)。2026年2月。1つの製品の開発での報告
+[^speckit-spec]: [spec-template.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/spec-template.md)。2026年12月の v1.5.1
 [^ds-adr]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.4「チェックリスト」の D の「ADR テンプレート」
 [^ds-173]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.3「成果物が AI-Ready（AI 可読）であること」
-[^ds-agents]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.3「ツール別の設定ファイル」の AGENTS.md の例
-[^ds-ac]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.2.3「要件定義フェーズ」の「受入基準の作成」のプロンプト例
-[^ds-163]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.6.3「品質保証の方法」。DS-930 は、指示ファイルを「AI エージェント設定ファイル」と呼んでいる
-[^ds-212]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.2「運用上の原則」
-[^ipa-14]: [AI 時代の要求管理ハンドブック（IPA）](https://www.ipa.go.jp/digital/kaihatsu/rqr7mi000000f5up-att/req-mgmt-hb.pdf) 14.2「Markdown による軽量な構造化」
-[^ipa-46]: [AI 時代の要求管理ハンドブック（IPA）](https://www.ipa.go.jp/digital/kaihatsu/rqr7mi000000f5up-att/req-mgmt-hb.pdf) 4.6「言語の違いを吸収する要求定義」。2026年12月の Version 1.0.1
 [^every]: [Claude Code ぶん回して仕様駆動開発を実践してみた 〜 設計書3.6万行と6つの落とし穴 〜（every Tech Blog）](https://tech.every.tv/entry/2026/10/14/120000)。2026年10月
 [^aq]: [脱Excel！生成AI(Github Copilot)を活用した詳細設計の効率化術（アジアクエスト Tech Blog）](https://techblog.asia-quest.jp/202605/excel-to-markdown-detailed-design-with-githubcopilot)。2026年6月。AI に詳細設計書を作成させるフォーマットの「作成ルール」
+[^speckit-tasks]: [spec-template.md](https://github.com/github/spec-kit/blob/main/templates/spec-template.md)、[tasks-template.md](https://github.com/github/spec-kit/blob/main/templates/tasks-template.md)（github/spec-kit）。2026年12月の v1.5.1
+[^kiro-repo]: [kirodotdev/Kiro の .kiro/specs/github-issue-automation（GitHub）](https://github.com/kirodotdev/Kiro/tree/main/.kiro/specs/github-issue-automation)。Kiro の公式ドキュメントが、この書き方を定めているわけではない
+[^speckit-converge]: [converge.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/commands/converge.md)。実装タスクを追加する手順に「Never reuse or renumber existing IDs.」とある
+[^ds-agents]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.3「ツール別の設定ファイル」の AGENTS.md の例
+[^ipa-14]: [AI 時代の要求管理ハンドブック（IPA）](https://www.ipa.go.jp/digital/kaihatsu/rqr7mi000000f5up-att/req-mgmt-hb.pdf) 14.2「Markdown による軽量な構造化」
+[^kiro-feature]: [Feature Specs（Kiro Docs）](https://kiro.dev/docs/specs/feature-specs/)。この記法は EARS（Easy Approach to Requirements Syntax）と呼ばれる
+[^kiro-req]: [kirodotdev/Kiro の .kiro/specs/github-issue-automation/requirements.md（GitHub）](https://github.com/kirodotdev/Kiro/blob/main/.kiro/specs/github-issue-automation/requirements.md)
+[^ds-ac]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.2.3「要件定義フェーズ」の「受入基準の作成」のプロンプト例
+[^ipa-46]: [AI 時代の要求管理ハンドブック（IPA）](https://www.ipa.go.jp/digital/kaihatsu/rqr7mi000000f5up-att/req-mgmt-hb.pdf) 4.6「言語の違いを吸収する要求定義」。2026年12月の Version 1.0.1
 [^jcb]: [AI駆動開発に向けた作図ツールの見直し〜draw.ioからMermaidへの移行検証と実践〜（JCB Tech Blog）](https://tech.jcblab.jp/entry/2026/12/11/090000)。2026年12月。全体のアーキテクチャ図だけは、人が draw.io で管理している
-[^simplex]: [AIエージェントでExcel仕様書をMarkdown化するために工夫したこと（シンプレクス）](https://note.com/simplex_engineer/n/n83b3801a7ece)。2026年6月
-[^future]: [Markdown設計ドキュメント規約（フューチャー株式会社）](https://future-architect.github.io/arch-guidelines/documents/forMarkdown/markdown_design_document.html)
+[^kiro-steering]: [Steering（Kiro Docs）](https://kiro.dev/docs/steering/)
+[^ds-163]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.6.3「品質保証の方法」。DS-930 は、指示ファイルを「AI エージェント設定ファイル」と呼んでいる
+[^copilot]: [GitHub Copilot用のリポジトリカスタム命令の追加（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions)
 [^ros2]: [Interface specifications（ROS 2 Documentation）](https://docs.ros.org/en/lyrical/ROS-Framework/interfaces/Working-with-interfaces/Interface-specifications.html)
 [^zephyr]: [Zephyr bus (zbus)（Zephyr Project Documentation）](https://docs.zephyrproject.org/latest/services/zbus/index.html)
-[^copilot]: [GitHub Copilot用のリポジトリカスタム命令の追加（GitHub Docs）](https://docs.github.com/ja/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions)
+[^future]: [Markdown設計ドキュメント規約（フューチャー株式会社）](https://future-architect.github.io/arch-guidelines/documents/forMarkdown/markdown_design_document.html)
+[^ds-212]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.2「運用上の原則」
 [^vscode-tdd]: [Practice test-driven development with AI（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agents/guides/test-driven-development-guide)
+[^speckit-analyze]: [analyze.md（github/spec-kit）](https://github.com/github/spec-kit/blob/main/templates/commands/analyze.md)。2026年12月の v1.5.1
+[^kiro-analyze]: [Analyze Requirements（Kiro Docs）](https://kiro.dev/docs/specs/analyze-requirements/)
+[^simplex]: [AIエージェントでExcel仕様書をMarkdown化するために工夫したこと（シンプレクス）](https://note.com/simplex_engineer/n/n83b3801a7ece)。2026年6月
