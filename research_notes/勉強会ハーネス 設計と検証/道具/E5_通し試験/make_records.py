@@ -23,7 +23,7 @@ SCRATCH = '/tmp/claude-0/s/479490131189/scratchpad/'
 NAMES = {'x_final': 'e2e_x_final', 'y_final': 'e2e_y_final', 'fix_opus': 'e2e_fix_opus', 'fix_fable': 'e2e_fix_fable',
          'b_fable': 'e2e_b_fable_final', 'b_opus': 'e2e_b_opus_final', 'c_fable': 'e2e_c_fable_final', 'c_opus': 'e2e_c_opus_final',
          't2_fable': 'e2e_t2_fable', 't2b_fable': 'e2e_t2b_fable', 't2b_opus': 'e2e_t2b_opus',
-         't2b_fable_nocaveat': 'e2e_t2b_fable_注記を戻した版'}
+         't2b_fable_nocaveat': 'e2e_t2b_fable_注記を戻した版', 't2c_fable_a': 'e2e_t2c_fable_a', 't2c_fable_b': 'e2e_t2c_fable_b'}
 
 
 def name(path):
@@ -74,8 +74,10 @@ def answers():
             rows += more
     dump(t1, rows)
     t2groups = []
-    for title, d in (('直す前の手引きでの結果（e2e_t2_fable）', 'cmp_t2'), ('例の選び方を直した手引きでの結果（e2e_t2b）', 'cmp_t2b')):
-        more = rows_of(d)
+    for title, d, pre in (('直す前の手引きでの結果（e2e_t2_fable）', 'cmp_t2', 'e2e_t2_'),
+                          ('例の選び方を直した手引きでの結果（e2e_t2b）', 'cmp_t2b', 'e2e_t2b_'),
+                          ('但し書きを足さないことも入れた、最後のハーネスでの結果（e2e_t2c）', 'cmp_t2b', 'e2e_t2c_')):
+        more = [r for r in rows_of(d) if r['A'].startswith(pre)]
         if more:
             t2groups.append((title, more))
     dump(RES / 'E5_通し試験_新しい資料_審査役の答え.jsonl', [r for _, g in t2groups for r in g])
@@ -115,7 +117,8 @@ def drafts():
     for v in ('old', 'new'):
         for c in ('y_c1', 'bf_c1', 'bo_c3'):
             n += copy_md(S / f'edtest/{v}/{c}/spec-kit-study/docs/13-templates.md', t1 / f'ed_{v}_{c}' / '13-templates.md')
-    for nm, repo in (('e2e_fable', 't2_fable'), ('e2e_b_fable', 't2b_fable'), ('e2e_b_opus', 't2b_opus')):
+    for nm, repo in (('e2e_fable', 't2_fable'), ('e2e_b_fable', 't2b_fable'), ('e2e_b_opus', 't2b_opus'),
+                     ('e2e_c_fable_a', 't2c_fable_a'), ('e2e_c_fable_b', 't2c_fable_b')):
         src = S / repo / 'repo/llm-study'
         if not (src / 'docs').is_dir() or not list((src / 'docs').glob('0*.md')):
             continue

@@ -93,3 +93,15 @@
   e2e_t2b_opus 4 - 0 w5_opus_a
   e2e_t2b_opus 4 - 0 w5_opus_b
   e2e_t2b_opus 4 - 0 w5_opus_c
+
+但し書きを足さないことも入れた、最後のハーネスでの結果（e2e_t2c）
+  e2e_t2c_fable_a 4 - 0 after_feedback
+  e2e_t2c_fable_a 4 - 0 baseline
+  e2e_t2c_fable_a 4 - 0 w5_opus_a
+  e2e_t2c_fable_a 4 - 0 w5_opus_b
+  e2e_t2c_fable_a 4 - 0 w5_opus_c
+  e2e_t2c_fable_b 4 - 0 after_feedback
+  e2e_t2c_fable_b 4 - 0 baseline
+  e2e_t2c_fable_b 4 - 0 w5_opus_a
+  e2e_t2c_fable_b 4 - 0 w5_opus_b
+  e2e_t2c_fable_b 4 - 0 w5_opus_c
