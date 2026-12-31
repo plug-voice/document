@@ -11,7 +11,7 @@
 | 文書 | 内容 |
 | --- | --- |
 | `docs/task-messaging.md` | タスク間通信仕様。タスクの間で受け渡すメッセージの一覧と項目 |
-| `docs/coding-rules.md` | コーディング規約。ツールで判定できない決まりと、その理由 |
+| `docs/coding-rules.md` | コーディング規約。動的メモリ確保を使わないなどの決まりと、その理由 |
 | `docs/test-policy.md` | 試験方針。試験の種類ごとに、確認することと合格の基準 |
 | `docs/glossary.md` | 用語集 |
 | `docs/decisions/` | 決定記録 |
@@ -54,7 +54,7 @@
   <img src="img/msg-source.png" alt="docs/task-messaging.md が正本で、メッセージ一覧の表と項目の表を持つ。src/ipc/msg.h は、この表から make msg で生成し、手では編集しない。機能の spec.md と plan.md は、メッセージを MSG_LEVEL_UPDATE のように名前で参照し、項目を書き写さない。AGENTS.md は、「タスクの間で送受信するメッセージを追加、変更するとき：docs/task-messaging.md」と、読み込む条件を付けて参照する">
 </picture>
 
-次は、タスク間通信仕様の表のうち、水位の通知の部分である。`level_task` は水位監視タスク、`pump_task` はポンプ制御タスクの、コードでの名前である。この表を直して `make msg` を実行すると、`msg.h` の構造体の定義が生成される。
+次は、タスク間通信仕様の表のうち、水位の通知の部分である。`level_task` は水位監視タスク、`pump_task` はポンプ制御タスクの、コードでの名前である。この表を直して `make msg` を実行すると、サンプルのスクリプト `tools/gen_msg_h.py` が、`msg.h` の構造体の定義を生成する。
 
 ```markdown
 ## メッセージ一覧
