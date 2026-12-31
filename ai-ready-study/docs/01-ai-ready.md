@@ -1,14 +1,14 @@
 # 1. AI-Ready
 
-デジタル庁の「DS-930 AI 駆動開発実践ガイドブック」は、仕様書と設計書を AI が正確に読み取れる状態を、AI-Ready と呼んでいる[^1]。AI に実装を任せるときは、文書をこの状態にしておく。
+デジタル庁の「DS-930 AI 駆動開発実践ガイドブック」は、AI が仕様書と設計書を正確に読み取れる状態を、AI-Ready と呼んでいる[^1]。AI に実装を任せるときは、文書をこの状態にしておく。
 
 ## 1.1 仕様の抜け
 
-仕様に抜けや曖昧な記述があると、AI は人に確認せず、推測で補って実装する。次の図は、給水ポンプの制御の仕様を1文だけ渡した場合の例である。仕様に書かれていない3つのことを、AI が推測で決めている。
+仕様に抜けや曖昧な記述があると、AI は人に確認せず、推測で補って実装する。次の図は、給水ポンプの制御の仕様を1文だけ渡して、AI に実装を依頼した結果である[^6]。仕様に書かれていない3つのことを、AI が推測で決めた。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/guess-narrow.png 2x">
-  <img src="img/guess.png" alt="仕様「水位が低いときは、ポンプを停止する。」には、何 mm 以下で停止するか、どれだけ続いたら停止するか、どうなれば運転に戻すかが書かれていない。AI は、100 mm 以下で、すぐに停止し、水位が戻ったら自動で運転する、と推測して実装する">
+  <img src="img/guess.png" alt="仕様「水位が低い状態がしばらく続いたら、ポンプを停止する。」には、何 mm より下を低いとするか、何秒続いたら停止するか、どうなれば運転に戻すかが書かれていない。AI は、100 mm 未満が 5 秒続いたら停止し、運転の指令を受けたら運転に戻す、と決めて実装した">
 </picture>
 
 <div class="supplement" markdown>
@@ -21,7 +21,7 @@ AI エージェントに、作業の対象や範囲を書いていない指示�
 
 抜けをなくそうとして、必要なことをすべて1つのファイルに書くと、今度は AI が必要な記述を見落とす。OpenAI は、プロジェクトの決まりを1つの大きなファイルにまとめたが、うまくいかなかったと報告している[^4]。報告は、次の4つの問題を挙げている。
 
-- 大きなファイルを読み込むと、AI が一度に読み込める量が残り少なくなり、コードや関連する文書を読み込めなくなる
+- 大きなファイルを読むと、AI が一度に扱える量の残りが減り、コードや関連する文書が入らなくなる
 - すべてが重要と書かれていると、AI はどれを優先すればよいのかを判断できない
 - 内容がすぐに古くなり、どの決まりが今も正しいかを AI が判断できない
 - 1つのかたまりになった文書は、機械で検査しにくい
@@ -43,7 +43,7 @@ DS-930 は、AI-Ready にするための原則を4つ挙げている[^1]。
 
 ## 1.4 文書の構造
 
-4つの原則は、仕様書の見出しや番号をどう決めるのかまでは示していない。この資料では、Markdown で書く仕様書と設計書の構造を、見出しや番号や置き場所まで具体的に決めていく。構造を決めると、次の3つのことができる。
+この資料では、Markdown で書く仕様書と設計書の構造を、見出しや番号や置き場所まで具体的に決める。4つの原則は、そこまでは示していない。構造を決めると、次の3つのことができる。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/structure-roles-narrow.png 2x">
@@ -52,7 +52,7 @@ DS-930 は、AI-Ready にするための原則を4つ挙げている[^1]。
 
 <div class="supplement" markdown>
 
-この資料で決める構造は、各社の実例をもとにした案である（11章）。文書の構造を変えると AI の結果がどれだけ変わるのかを、直接比べた研究は見つかっていない。
+この資料で決める構造は、各社の実例をもとにした案である。実例は、11章にまとめた。文書の構造を変えると AI の結果がどれだけ変わるのかを、直接比べた研究は見つかっていない。
 
 </div>
 
@@ -79,7 +79,8 @@ AI は、書かれていないことを**推測**で補い、大きなファイ�
 </div>
 
 [^1]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.7.3「成果物が AI-Ready（AI 可読）であること」の表20。2026年12月17日に、初版が公開された
+[^6]: 2026年12月に、Claude Code（Sonnet）で1回実行した結果。7.5 で、文書を渡した場合の結果と比べる
 [^2]: [Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions（arXiv 2607.02294）](https://arxiv.org/abs/2607.02294)。2026年7月。69の作業の指示から、対象や範囲の記述を省いた2,208通りの指示で、Claude Code、Codex、OpenCode を評価した
 [^3]: [Clarity Is Not Assumed: Understanding LLM-Based Code Generation under Ambiguous Requirements（arXiv 2604.21505）](https://arxiv.org/abs/2604.21505)。2026年9月の第3版。1,304の関数の要件に、曖昧な記述を入れて評価した
 [^4]: [Harness engineering: leveraging Codex in an agent-first world（OpenAI）](https://openai.com/index/harness-engineering/)。2026年2月。1つの製品の開発での報告
-[^5]: [ai-ready-study/sample/pump-controller（GitHub）](https://github.com/plug-voice/document/tree/main/ai-ready-study/sample/pump-controller)。この資料のために作成した架空のプロジェクト。文書の検査、単体試験、カバレッジの判定は、実際に実行して確認した
+[^5]: [ai-ready-study/sample/pump-controller（GitHub）](https://github.com/plug-voice/document/tree/main/ai-ready-study/sample/pump-controller)。この資料のために作成した架空のプロジェクト。文書の検査、単体テスト、カバレッジの判定は、実際に実行して確認した
