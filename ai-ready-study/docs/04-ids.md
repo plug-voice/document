@@ -70,12 +70,25 @@ TEST_F(DryRun, AC001_StopsAfter30LowLevels) {
 #define DRY_RUN_LIMIT_COUNT 30 /* 3 秒に当たる通知の回数（FR-001） */
 ```
 
-## 4.3 文書の識別情報
+## 4.3 変更
+
+要件を変えるときは、先に `spec.md` を直し、その番号で検索して、直す箇所を見つける。次は、サンプルで FR-003 と、その受け入れ基準 AC-004 を検索した結果である。設計書、実装タスク、コード、テストのうち、この5つのファイルを確認すればよいとわかる。
+
+```text
+$ grep -rlE "FR-003|AC-?004" specs src tests | sort
+specs/001-dry-run-protection/plan.md
+specs/001-dry-run-protection/spec.md
+specs/001-dry-run-protection/tasks.md
+src/pump/dry_run.h
+tests/unit/test_dry_run.cpp
+```
+
+## 4.4 文書の識別情報
 
 要件には番号を付けるが、文書そのものには、文書 ID や版を書かなくてよい。文書は、ファイルのパスと Git の履歴で特定できる。社内の規定で文書 ID や版が必要なときは、その項目だけを文書の先頭に書く。
 
 <div class="key-message" markdown>
 
-要件と受け入れ基準に**番号**を付け、後の工程の文書とテストからその番号で**参照**する。一度付けた番号は変えない。文書そのものは、ファイルのパスと Git の履歴で特定する。
+要件と受け入れ基準に**番号**を付け、後の工程の文書とテストからその番号で**参照**する。要件を変えるときは、番号で検索して直す箇所を見つける。文書そのものは、ファイルのパスと Git の履歴で特定する。
 
 </div>
