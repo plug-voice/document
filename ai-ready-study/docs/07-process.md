@@ -1,15 +1,17 @@
 # 7. 開発の決まり
 
-仕様書と設計書をそろえても、テストの進め方やコーディング規約は、そこには書かれていない。AI は、書かれていない決まりを推測で決める。開発の決まりも文書に書き、機械で判定できる決まりは機械で判定する。
+AI は、テストの進め方やコーディング規約も、書かれていなければ推測で決める。こうした開発の決まりは、機能ごとの仕様書や設計書ではなく、指示ファイル、スキル、`docs/` の文書に書く。機械で判定できる決まりは、機械で判定する。
 
 ## 7.1 毎回守る決まり
 
-どの作業でも守る決まりは、指示ファイルに直接書く。指示ファイルは毎回読み込まれるので、短い決まりだけを書き、詳しい基準は `docs/coding-rules.md` と `docs/test-policy.md` に分ける。サンプルの `AGENTS.md` は、テスト駆動開発で進めることなどの試験の決まりと、AI にさせないことを書いている。
+どの作業でも守る決まりは、指示ファイルに直接書く。指示ファイルは毎回読み込まれるので、短い決まりだけを書き、詳しい基準は `docs/coding-rules.md` と `docs/test-policy.md` に分ける。
+
+サンプルの `AGENTS.md` は、テスト駆動開発で進めることなどのテストの決まりと、AI にさせないことを書いている。
 
 ```markdown
-## 試験
+## テスト
 
-- 単体試験は GoogleTest で書く
+- 単体テストは GoogleTest で書く
 - 先にテストを追加し、失敗することを確認してから実装する
 - テストの名前に、受け入れ基準の番号を入れる（例：`AC001_StopsAfter30LowLevels`）
 - テストを通すために、期待値の変更やテストの無効化をしない
@@ -29,13 +31,15 @@
 
 <div class="supplement" markdown>
 
-40のプロジェクトで、Claude Code と Codex CLI に機能を追加させ、指示ファイルの古い記述に従った割合を調べた[^7]。
+40のプロジェクトで、Claude Code と Codex CLI に機能を追加させ、古い記述に従った実行の割合を数えた研究である[^1]。
 
 </div>
 
 ## 7.2 スキル
 
-特定の作業でしか使わない手順は、指示ファイルに書かず、スキルに分ける。スキルは、作業の手順をまとめたフォルダで、AI はその作業をするときだけ読み込む[^4]。サンプルでは、メッセージを追加、変更する手順を、スキル `add-message` にしている。スキルは、AI ツールが決めたフォルダに置く。次は、GitHub Copilot が読み込む `.github/skills/` に置いた `SKILL.md` である。AI は、先頭の `description` を見て、このスキルを使うかどうかを決める。
+特定の作業でしか使わない手順は、指示ファイルに書かず、スキルに分ける。スキルは、作業の手順をまとめたフォルダで、AI はその作業をするときだけ読み込む[^2]。
+
+サンプルでは、メッセージを追加、変更する手順を、スキル `add-message` にしている。スキルを置くフォルダは、AI ツールごとに決まっている。次は、サンプルの `SKILL.md` で、GitHub Copilot が読み込む `.github/skills/add-message/` に置いている。AI は、先頭の `description` を見て、このスキルを使うかどうかを決める。
 
 ```markdown
 ---
@@ -53,7 +57,7 @@ description: タスクの間で受け渡すメッセージを追加、変更す�
 
 ## 7.3 機械による判定
 
-指示ファイルやスキルに書いた決まりを、AI が必ず守るとは限らない[^5]。例外なく守らせたい決まりは、lint や CI で機械的に判定し、違反した変更はマージしない。
+指示ファイルやスキルに書いた決まりを、AI が必ず守るとは限らない[^3]。例外なく守らせたい決まりは、lint や CI で機械的に判定し、違反した変更はマージしない。
 
 <picture>
   <source media="(max-width: 600px)" srcset="img/enforce-narrow.png 2x">
@@ -68,7 +72,7 @@ description: タスクの間で受け渡すメッセージを追加、変更す�
 | --- | --- | --- |
 | `msg.h` を直接編集せず、表から生成する | `AGENTS.md` | `make docs-check` |
 | テストの名前に、受け入れ基準の番号を入れる | `AGENTS.md` | `make docs-check` |
-| 単体試験の分岐カバレッジは 80% 以上[^8] | `docs/test-policy.md` | `make coverage` |
+| 単体テストの分岐カバレッジは 80% 以上[^4] | `docs/test-policy.md` | `make coverage` |
 | インデント、括弧の位置、1行の長さ | `.clang-format` | `make format-check` |
 | C の規格、コンパイラの警告 | `CMakeLists.txt` | ビルド |
 | 先にテストを追加し、失敗を確認してから実装する | `AGENTS.md` | 人のレビュー |
@@ -84,7 +88,7 @@ description: タスクの間で受け渡すメッセージを追加、変更す�
 
 </div>
 
-[^7]: [Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix（arXiv 2610.30571）](https://arxiv.org/abs/2610.30571)。2026年10月。Python のプロジェクトで、320回実行した
-[^4]: [Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)
-[^5]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.1「なぜ設定ファイルが重要か」
-[^8]: 80% は、[DS-930](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.6.5「品質目標の設定」の表12の設定例の値である。DS-930 は、この値を基準として定めてはいない
+[^1]: [Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix（arXiv 2610.30571）](https://arxiv.org/abs/2610.30571)。2026年10月。Python のプロジェクトで、320回実行した
+[^2]: [Use Agent Skills in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/agent-skills)
+[^3]: [DS-930 AI 駆動開発実践ガイドブック（デジタル庁）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 2.1.1「なぜ設定ファイルが重要か」
+[^4]: 80% は、[DS-930](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf) 1.6.5「品質目標の設定」の表12の設定例の値である。DS-930 は、この値を基準として定めてはいない

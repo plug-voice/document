@@ -1,6 +1,6 @@
 .PHONY: test coverage msg format-check docs-check
 
-# 単体試験（TP-001）
+# 単体テスト（TP-001）
 test:
 	cmake -B build -DCOVERAGE=OFF > /dev/null
 	cmake --build build > /dev/null
