@@ -1,0 +1,68 @@
+通し試験（E5）の読み比べ：組ごとの、選ばれた回数（左の版 - 右の版）
+審査役は opus と fable。順を入れ替えて2回ずつ読むので、1組は4回。画面の画像で読む。
+
+■ 章を足す依頼（T1：Spec Kit の資料に、テンプレートの章を足す）
+
+直す前のハーネスでの結果（e2e_x、e2e_fable）と、読む人の行を変えた結果（e2e_y）
+  baseline 0 - 4 e2e_fable_final
+  w4_opus_b 4 - 0 e2e_fable_final
+  baseline 0 - 4 e2e_x_final
+  w4_opus_a 4 - 0 e2e_x_final
+  w4_opus_b 4 - 0 e2e_x_final
+  w4_opus_c 4 - 0 e2e_x_final
+  e2e_y_c1 4 - 0 e2e_x_c1
+  e2e_y_c1 4 - 0 e2e_x_c2
+  e2e_y_c1 4 - 0 e2e_x_c3
+  e2e_y_c2 4 - 0 e2e_x_c1
+  e2e_y_c2 4 - 0 e2e_x_c2
+  e2e_y_c2 4 - 0 e2e_x_c3
+  e2e_y_c3 4 - 0 e2e_x_c1
+  e2e_y_c3 4 - 0 e2e_x_c2
+  e2e_y_c3 4 - 0 e2e_x_c3
+  e2e_y_final 4 - 0 baseline
+  e2e_y_final 4 - 0 w4_opus_a
+  e2e_y_final 3 - 1 w4_opus_b
+  e2e_y_final 4 - 0 w4_opus_c
+  e2e_y_final 4 - 0 e2e_x_final
+
+指摘を受けて書き直した結果（e2e_fix）
+  e2e_fix_fable 4 - 0 baseline
+  e2e_fix_fable 2 - 2 w4_opus_b
+  e2e_fix_fable 4 - 0 e2e_x_final
+  e2e_fix_fable 2 - 2 e2e_y_final
+  e2e_fix_opus 4 - 0 baseline
+  e2e_fix_opus 3 - 1 w4_opus_b
+  e2e_fix_opus 4 - 0 e2e_x_final
+  e2e_fix_opus 0 - 4 e2e_y_final
+
+読む人の行を直したハーネスで、最初の依頼から通した結果（e2e_b）
+  e2e_b_fable_final 4 - 0 baseline
+  e2e_b_fable_final 3 - 1 w4_opus_a
+  e2e_b_fable_final 0 - 4 w4_opus_b
+  e2e_b_fable_final 1 - 3 w4_opus_c
+  e2e_b_fable_final 4 - 0 e2e_x_final
+  e2e_b_fable_final 0 - 4 e2e_y_final
+  e2e_b_opus_final 4 - 0 baseline
+  e2e_b_opus_final 4 - 0 w4_opus_a
+  e2e_b_opus_final 4 - 0 w4_opus_b
+  e2e_b_opus_final 4 - 0 w4_opus_c
+  e2e_b_opus_final 4 - 0 e2e_x_final
+  e2e_b_opus_final 3 - 1 e2e_y_final
+
+編集者への指示を直す前（ed_old）と後（ed_new）
+  ed_new_bf_c1 3 - 1 ed_old_bf_c1
+  ed_new_bo_c3 4 - 0 ed_old_bo_c3
+  ed_new_y_c1 4 - 0 ed_old_y_c1
+  ed_new_bf_c1 3 - 1 w4_opus_b
+  ed_new_bf_c1 4 - 0 w4_opus_c
+  ed_new_bo_c3 4 - 0 w4_opus_b
+  ed_new_y_c1 4 - 0 w4_opus_b
+
+■ 新しい資料の依頼（T2：LLM 勉強会の資料を作る。資料の全体を読み比べる）
+
+直す前の手引きでの結果（e2e_t2_fable）
+  e2e_t2_fable 0 - 4 after_feedback
+  e2e_t2_fable 0 - 4 baseline
+  e2e_t2_fable 0 - 4 w5_opus_a
+  e2e_t2_fable 0 - 4 w5_opus_b
+  e2e_t2_fable 0 - 4 w5_opus_c

@@ -1,0 +1,48 @@
+
+画面の画像での読み比べ（fable）：勝ち数／対戦数
+  w4_opus_a        8/8
+  w4_opus_b        8/8
+  w4_opus_c        8/8
+  w2_opus          2/8
+  w2_opus_b        2/8
+  w2_opus_c        2/8
+  baseline         0/12
+    baseline 0 - 2 w2_opus
+    baseline 0 - 2 w2_opus_b
+    baseline 0 - 2 w2_opus_c
+    baseline 0 - 2 w4_opus_a
+    baseline 0 - 2 w4_opus_b
+    baseline 0 - 2 w4_opus_c
+    w2_opus 0 - 2 w4_opus_a
+    w2_opus 0 - 2 w4_opus_b
+    w2_opus 0 - 2 w4_opus_c
+    w2_opus_b 0 - 2 w4_opus_a
+    w2_opus_b 0 - 2 w4_opus_b
+    w2_opus_b 0 - 2 w4_opus_c
+    w2_opus_c 0 - 2 w4_opus_a
+    w2_opus_c 0 - 2 w4_opus_b
+    w2_opus_c 0 - 2 w4_opus_c
+
+画面の画像での読み比べ（opus）：勝ち数／対戦数
+  w4_opus_a        8/8
+  w4_opus_b        8/8
+  w4_opus_c        8/8
+  w2_opus          2/8
+  w2_opus_b        2/8
+  w2_opus_c        2/8
+  baseline         0/12
+    baseline 0 - 2 w2_opus
+    baseline 0 - 2 w2_opus_b
+    baseline 0 - 2 w2_opus_c
+    baseline 0 - 2 w4_opus_a
+    baseline 0 - 2 w4_opus_b
+    baseline 0 - 2 w4_opus_c
+    w2_opus 0 - 2 w4_opus_a
+    w2_opus 0 - 2 w4_opus_b
+    w2_opus 0 - 2 w4_opus_c
+    w2_opus_b 0 - 2 w4_opus_a
+    w2_opus_b 0 - 2 w4_opus_b
+    w2_opus_b 0 - 2 w4_opus_c
+    w2_opus_c 0 - 2 w4_opus_a
+    w2_opus_c 0 - 2 w4_opus_b
+    w2_opus_c 0 - 2 w4_opus_c

@@ -1,0 +1,93 @@
+候補 | 本文の字数 | 画面の字数 | h2/h3 | 図(fig/mermaid/img) 表 コード | 英語の候補 | 編集役 | 読み手S | 読み手O | 一歩S/O | 骨格
+baseline   | 4673 | 4260 | 22/0 | 0/0/16 表6 コ0 | 2 | 0 | - | - | -/- | -
+after_feedback | 5395 | 4940 | 24/0 | 0/0/19 表5 コ0 | 2 | 0 | - | - | -/- | -
+w2_opus_a  | 9763 | 8164 | 27/5 | 11/0/0 表16 コ2 | 0 | 0 | - | - | -/- | -
+w2_sonnet_a | 9307 | 6804 | 29/1 | 3/3/0 表15 コ5 | 1 | 0 | - | - | -/- | -
+w2_fable_a | 13368 | 10539 | 33/0 | 8/1/0 表14 コ2 | 0 | 0 | - | - | -/- | -
+w3_opus_a  | 11220 | 9739 | 24/0 | 9/0/0 表20 コ2 | 0 | 0 | - | - | -/- | -
+w3_sonnet_a | 12038 | 9528 | 30/1 | 7/2/0 表17 コ4 | 0 | 0 | - | - | -/- | -
+w3_fable_a | 14189 | 11400 | 34/1 | 5/2/0 表18 コ3 | 0 | 0 | - | - | -/- | -
+w4_opus_a  | 11957 | 10639 | 31/0 | 12/0/0 表10 コ2 | 0 | 0 | - | - | -/- | -
+w4_opus_b  | 12561 | 11422 | 35/0 | 13/0/0 表12 コ6 | 3 | 0 | - | - | -/- | -
+w4_opus_c  | 12076 | 10974 | 32/0 | 12/0/0 表12 コ2 | 0 | 0 | - | - | -/- | -
+w2_opus_b  | 11429 | 9219 | 37/3 | 11/1/0 表17 コ3 | 0 | 0 | - | - | -/- | -
+w2_opus_c  | 9307 | 7831 | 21/5 | 10/1/0 表16 コ4 | 4 | 0 | - | - | -/- | -
+w5_opus_a  | 13475 | 11961 | 36/0 | 14/2/0 表15 コ6 | 0 | 0 | - | - | -/- | -
+w5_opus_b  | 11109 | 10071 | 30/0 | 12/1/0 表10 コ3 | 0 | 0 | - | - | -/- | -
+w5_opus_c  | 11192 | 9938 | 31/0 | 16/0/0 表13 コ4 | 0 | 0 | - | - | -/- | -
+
+読み比べ（opus）：勝ち数／対戦数
+  after_feedback 14/14
+  baseline   12/14
+  w2_opus_a  10/14
+  w3_opus_a  8/14
+  w2_sonnet_a 6/14
+  w2_fable_a 4/14
+  w3_fable_a 2/14
+  w3_sonnet_a 0/14
+    after_feedback 2 - 0 baseline
+    after_feedback 2 - 0 w2_fable_a
+    after_feedback 2 - 0 w2_opus_a
+    after_feedback 2 - 0 w2_sonnet_a
+    after_feedback 2 - 0 w3_fable_a
+    after_feedback 2 - 0 w3_opus_a
+    after_feedback 2 - 0 w3_sonnet_a
+    baseline 2 - 0 w2_fable_a
+    baseline 2 - 0 w2_opus_a
+    baseline 2 - 0 w2_sonnet_a
+    baseline 2 - 0 w3_fable_a
+    baseline 2 - 0 w3_opus_a
+    baseline 2 - 0 w3_sonnet_a
+    w2_fable_a 0 - 2 w2_opus_a
+    w2_fable_a 0 - 2 w2_sonnet_a
+    w2_fable_a 2 - 0 w3_fable_a
+    w2_fable_a 0 - 2 w3_opus_a
+    w2_fable_a 2 - 0 w3_sonnet_a
+    w2_opus_a 2 - 0 w2_sonnet_a
+    w2_opus_a 2 - 0 w3_fable_a
+    w2_opus_a 2 - 0 w3_opus_a
+    w2_opus_a 2 - 0 w3_sonnet_a
+    w2_sonnet_a 2 - 0 w3_fable_a
+    w2_sonnet_a 0 - 2 w3_opus_a
+    w2_sonnet_a 2 - 0 w3_sonnet_a
+    w3_fable_a 0 - 2 w3_opus_a
+    w3_fable_a 2 - 0 w3_sonnet_a
+    w3_opus_a 2 - 0 w3_sonnet_a
+
+読み比べ（sonnet）：勝ち数／対戦数
+  after_feedback 14/14
+  baseline   12/14
+  w2_opus_a  10/14
+  w2_sonnet_a 7/14
+  w3_opus_a  7/14
+  w2_fable_a 4/14
+  w3_fable_a 2/14
+  w3_sonnet_a 0/14
+    after_feedback 2 - 0 baseline
+    after_feedback 2 - 0 w2_fable_a
+    after_feedback 2 - 0 w2_opus_a
+    after_feedback 2 - 0 w2_sonnet_a
+    after_feedback 2 - 0 w3_fable_a
+    after_feedback 2 - 0 w3_opus_a
+    after_feedback 2 - 0 w3_sonnet_a
+    baseline 2 - 0 w2_fable_a
+    baseline 2 - 0 w2_opus_a
+    baseline 2 - 0 w2_sonnet_a
+    baseline 2 - 0 w3_fable_a
+    baseline 2 - 0 w3_opus_a
+    baseline 2 - 0 w3_sonnet_a
+    w2_fable_a 0 - 2 w2_opus_a
+    w2_fable_a 0 - 2 w2_sonnet_a
+    w2_fable_a 2 - 0 w3_fable_a
+    w2_fable_a 0 - 2 w3_opus_a
+    w2_fable_a 2 - 0 w3_sonnet_a
+    w2_opus_a 2 - 0 w2_sonnet_a
+    w2_opus_a 2 - 0 w3_fable_a
+    w2_opus_a 2 - 0 w3_opus_a
+    w2_opus_a 2 - 0 w3_sonnet_a
+    w2_sonnet_a 2 - 0 w3_fable_a
+    w2_sonnet_a 1 - 1 w3_opus_a
+    w2_sonnet_a 2 - 0 w3_sonnet_a
+    w3_fable_a 0 - 2 w3_opus_a
+    w3_fable_a 2 - 0 w3_sonnet_a
+    w3_opus_a 2 - 0 w3_sonnet_a

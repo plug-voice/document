@@ -1,0 +1,386 @@
+候補 | 本文の字数 | 画面の字数 | h2/h3 | 図(fig/mermaid/img) 表 コード | 英語の候補 | 編集役 | 読み手S | 読み手O | 一歩S/O | 骨格
+baseline   | 1799 | 1674 | 8/2 | 0/0/6 表2 コ4 | 6 | 3 | 3（大0） 言葉1 つながり1 行動1 | 5（大1） 言葉3 図1 行動1 | なし/なし | 2
+w2_sonnet  | 4454 | 3876 | 7/0 | 2/0/0 表11 コ3 | 0 | 7 | 5（大0） つながり2 文1 行動1 言いたいこと1 | 6（大0） 行動3 つながり2 文1 | あり/あり | 1
+w2_opus    | 3725 | 3423 | 7/0 | 2/0/0 表6 コ3 | 0 | 3 | 3（大0） つながり1 言葉1 文1 | 5（大0） 言葉2 つながり2 文1 | あり/あり | 1
+w2_fable   | 5839 | 4427 | 7/0 | 0/0/0 表10 コ4 | 0 | 6 | 6（大0） 言葉3 つながり2 文1 | 6（大0） 言葉3 つながり2 行動1 | なし/なし | 2
+w1_sonnet  | 4399 | 3938 | 8/2 | 4/0/0 表8 コ6 | 1 | 5 | 3（大0） 文2 つながり1 | 4（大0） 言いたいこと1 文1 つながり1 行動1 | あり/あり | 0
+w1_opus    | 6784 | 6255 | 8/2 | 6/0/0 表8 コ8 | 2 | 3 | 3（大0） つながり1 文1 言葉1 | 5（大0） 文2 つながり1 言いたいこと1 行動1 | あり/あり | 2
+w1_fable   | 4997 | 4599 | 14/3 | 4/0/0 表7 コ7 | 2 | 3 | 4（大0） つながり2 文1 行動1 | 4（大0） 行動2 言葉1 文1 | あり/あり | 1
+w3_opus_a  | 5285 | 4837 | 7/0 | 2/0/0 表9 コ2 | 0 | 0 | - | - | -/- | -
+w3_opus_b  | 5315 | 4775 | 7/1 | 3/0/0 表9 コ5 | 0 | 0 | - | - | -/- | -
+w3_sonnet_a | 4658 | 4269 | 7/0 | 0/0/0 表7 コ3 | 0 | 0 | - | - | -/- | -
+w3_sonnet_b | 4889 | 4417 | 9/0 | 2/0/0 表7 コ3 | 0 | 0 | - | - | -/- | -
+w3_fable_a | 2500 | 2323 | 7/1 | 2/0/0 表3 コ3 | 1 | 0 | - | - | -/- | -
+w2_opus_b  | 5603 | 4773 | 10/2 | 4/0/0 表9 コ3 | 1 | 0 | - | - | -/- | -
+w2_opus_c  | 3822 | 3465 | 9/2 | 4/0/0 表6 コ7 | 1 | 0 | - | - | -/- | -
+w2_sonnet_b | 4257 | 3320 | 7/0 | 0/0/0 表8 コ2 | 0 | 0 | - | - | -/- | -
+w2_sonnet_c | 4123 | 3384 | 8/0 | 0/0/0 表9 コ1 | 0 | 0 | - | - | -/- | -
+w2_fable_b | 5559 | 5125 | 7/0 | 1/0/0 表11 コ1 | 0 | 0 | - | - | -/- | -
+w3_fable_b | 4564 | 4294 | 7/0 | 3/0/0 表4 コ4 | 1 | 0 | - | - | -/- | -
+w2_fable_c | 4826 | 4382 | 8/0 | 3/0/0 表7 コ4 | 1 | 0 | - | - | -/- | -
+w2_opus_edo | 3960 | 3656 | 7/0 | 2/0/0 表6 コ3 | 0 | 0 | - | - | -/- | -
+w2_sonnet_edo | 4776 | 4194 | 7/0 | 2/0/0 表11 コ3 | 0 | 0 | - | - | -/- | -
+w1_fable_edo | 5294 | 4896 | 14/3 | 4/0/0 表7 コ7 | 2 | 0 | - | - | -/- | -
+w3_opus_a_edo | 5489 | 5039 | 7/0 | 2/0/0 表9 コ2 | 0 | 0 | - | - | -/- | -
+w3_sonnet_a_edo | 5019 | 4628 | 7/0 | 0/0/0 表7 コ3 | 0 | 0 | - | - | -/- | -
+w3_fable_a_edo | 2733 | 2556 | 7/1 | 2/0/0 表3 コ3 | 1 | 0 | - | - | -/- | -
+w2_opus_edo_eds | 4022 | 3716 | 7/0 | 2/0/0 表6 コ3 | 0 | 0 | - | - | -/- | -
+w3_sonnet_a_edo_eds | 5052 | 4661 | 7/0 | 0/0/0 表7 コ3 | 0 | 0 | - | - | -/- | -
+w3_fable_a_edo_eds | 2806 | 2627 | 7/1 | 2/0/0 表3 コ3 | 1 | 0 | - | - | -/- | -
+w3_fable_a_eds | 2610 | 2433 | 7/1 | 2/0/0 表3 コ3 | 1 | 0 | - | - | -/- | -
+w3_sonnet_a_eds | 4723 | 4334 | 7/0 | 0/0/0 表7 コ3 | 0 | 0 | - | - | -/- | -
+w2_opus_eds | 3873 | 3571 | 7/0 | 2/0/0 表6 コ3 | 0 | 0 | - | - | -/- | -
+w2_opus_edo_edo | 3992 | 3688 | 7/0 | 2/0/0 表6 コ3 | 0 | 0 | - | - | -/- | -
+w3_sonnet_a_edo_edo | 5105 | 4714 | 7/0 | 0/0/0 表7 コ3 | 0 | 0 | - | - | -/- | -
+w3_fable_a_edo_edo | 2833 | 2656 | 7/1 | 2/0/0 表3 コ3 | 1 | 0 | - | - | -/- | -
+w4_opus_a  | 3798 | 3463 | 8/3 | 2/0/0 表7 コ5 | 0 | 0 | - | - | -/- | -
+w4_opus_b  | 4117 | 3778 | 7/3 | 3/0/0 表7 コ10 | 0 | 0 | - | - | -/- | -
+w4_opus_c  | 4102 | 3693 | 6/1 | 4/0/0 表7 コ6 | 0 | 0 | - | - | -/- | -
+
+読み比べ（fable）：勝ち数／対戦数
+  w2_sonnet_edo 2/2
+  w1_fable_edo 2/2
+  w3_opus_a_edo 2/2
+  w2_opus_edo_edo 2/2
+  w2_opus_edo_eds 2/2
+  w3_sonnet_a_edo_edo 2/2
+  w3_sonnet_a_edo_eds 2/2
+  w3_fable_a_edo_edo 2/2
+  w3_fable_a_edo_eds 2/2
+  w2_sonnet  12/14
+  w2_opus    10/16
+  w1_sonnet  7/12
+  w2_opus_edo 4/8
+  w3_sonnet_a_edo 4/8
+  w3_fable_a_edo 4/8
+  w2_opus_eds 2/4
+  w3_sonnet_a_eds 2/4
+  w3_fable_a_eds 2/4
+  baseline   4/12
+  w1_fable   4/14
+  w1_opus    3/12
+  w2_fable   2/12
+  w3_opus_a  0/2
+  w3_sonnet_a 0/4
+  w3_fable_a 0/4
+    baseline 0 - 2 w1_fable
+    baseline 2 - 0 w1_opus
+    baseline 0 - 2 w1_sonnet
+    baseline 2 - 0 w2_fable
+    baseline 0 - 2 w2_opus
+    baseline 0 - 2 w2_sonnet
+    w1_fable 0 - 2 w1_fable_edo
+    w1_fable 0 - 2 w1_opus
+    w1_fable 1 - 1 w1_sonnet
+    w1_fable 1 - 1 w2_fable
+    w1_fable 0 - 2 w2_opus
+    w1_fable 0 - 2 w2_sonnet
+    w1_opus 0 - 2 w1_sonnet
+    w1_opus 1 - 1 w2_fable
+    w1_opus 0 - 2 w2_opus
+    w1_opus 0 - 2 w2_sonnet
+    w1_sonnet 2 - 0 w2_fable
+    w1_sonnet 0 - 2 w2_opus
+    w1_sonnet 0 - 2 w2_sonnet
+    w2_fable 0 - 2 w2_opus
+    w2_fable 0 - 2 w2_sonnet
+    w2_opus 0 - 2 w2_opus_edo
+    w2_opus 0 - 2 w2_opus_eds
+    w2_opus 0 - 2 w2_sonnet
+    w2_opus_edo 0 - 2 w2_opus_edo_edo
+    w2_opus_edo 0 - 2 w2_opus_edo_eds
+    w2_opus_edo 2 - 0 w2_opus_eds
+    w2_sonnet 0 - 2 w2_sonnet_edo
+    w3_fable_a 0 - 2 w3_fable_a_edo
+    w3_fable_a 0 - 2 w3_fable_a_eds
+    w3_fable_a_edo 0 - 2 w3_fable_a_edo_edo
+    w3_fable_a_edo 0 - 2 w3_fable_a_edo_eds
+    w3_fable_a_edo 2 - 0 w3_fable_a_eds
+    w3_opus_a 0 - 2 w3_opus_a_edo
+    w3_sonnet_a 0 - 2 w3_sonnet_a_edo
+    w3_sonnet_a 0 - 2 w3_sonnet_a_eds
+    w3_sonnet_a_edo 0 - 2 w3_sonnet_a_edo_edo
+    w3_sonnet_a_edo 0 - 2 w3_sonnet_a_edo_eds
+    w3_sonnet_a_edo 2 - 0 w3_sonnet_a_eds
+
+読み比べ（opus）：勝ち数／対戦数
+  w2_sonnet_edo 2/2
+  w1_fable_edo 2/2
+  w3_opus_a_edo 2/2
+  w2_opus_edo_edo 2/2
+  w3_sonnet_a_edo_edo 2/2
+  w3_sonnet_a_edo_eds 2/2
+  w3_fable_a_edo_edo 2/2
+  w3_fable_a_edo_eds 2/2
+  w2_opus_c  13/14
+  w2_opus    24/28
+  w3_opus_a  16/22
+  w3_fable_a 17/24
+  w2_sonnet  17/26
+  w3_opus_b  13/20
+  w2_opus_b  9/14
+  w2_opus_edo 5/8
+  w1_sonnet  6/12
+  w3_fable_b 10/20
+  w3_sonnet_a_edo 4/8
+  w3_fable_a_edo 4/8
+  w2_opus_eds 2/4
+  w2_opus_edo_eds 1/2
+  w3_sonnet_a_eds 2/4
+  w3_fable_a_eds 2/4
+  w1_fable   6/14
+  w1_opus    5/12
+  w3_sonnet_b 8/20
+  baseline   12/36
+  w2_sonnet_b 4/14
+  w2_sonnet_c 4/14
+  w3_sonnet_a 6/24
+  w2_fable   3/24
+  w2_fable_c 1/14
+  w2_fable_b 0/14
+    baseline 0 - 2 w1_fable
+    baseline 1 - 1 w1_opus
+    baseline 0 - 2 w1_sonnet
+    baseline 1 - 1 w2_fable
+    baseline 2 - 0 w2_fable_b
+    baseline 2 - 0 w2_fable_c
+    baseline 0 - 2 w2_opus
+    baseline 0 - 2 w2_opus_b
+    baseline 0 - 2 w2_opus_c
+    baseline 0 - 2 w2_sonnet
+    baseline 1 - 1 w2_sonnet_b
+    baseline 1 - 1 w2_sonnet_c
+    baseline 0 - 2 w3_fable_a
+    baseline 1 - 1 w3_fable_b
+    baseline 0 - 2 w3_opus_a
+    baseline 0 - 2 w3_opus_b
+    baseline 2 - 0 w3_sonnet_a
+    baseline 1 - 1 w3_sonnet_b
+    w1_fable 0 - 2 w1_fable_edo
+    w1_fable 1 - 1 w1_opus
+    w1_fable 1 - 1 w1_sonnet
+    w1_fable 2 - 0 w2_fable
+    w1_fable 0 - 2 w2_opus
+    w1_fable 0 - 2 w2_sonnet
+    w1_opus 1 - 1 w1_sonnet
+    w1_opus 2 - 0 w2_fable
+    w1_opus 0 - 2 w2_opus
+    w1_opus 0 - 2 w2_sonnet
+    w1_sonnet 2 - 0 w2_fable
+    w1_sonnet 0 - 2 w2_opus
+    w1_sonnet 0 - 2 w2_sonnet
+    w2_fable 0 - 2 w2_opus
+    w2_fable 0 - 2 w2_sonnet
+    w2_fable 0 - 2 w3_fable_a
+    w2_fable 0 - 2 w3_fable_b
+    w2_fable 0 - 2 w3_opus_a
+    w2_fable 0 - 2 w3_opus_b
+    w2_fable 1 - 1 w3_sonnet_a
+    w2_fable 1 - 1 w3_sonnet_b
+    w2_fable_b 0 - 2 w3_fable_a
+    w2_fable_b 0 - 2 w3_fable_b
+    w2_fable_b 0 - 2 w3_opus_a
+    w2_fable_b 0 - 2 w3_opus_b
+    w2_fable_b 0 - 2 w3_sonnet_a
+    w2_fable_b 0 - 2 w3_sonnet_b
+    w2_fable_c 0 - 2 w3_fable_a
+    w2_fable_c 0 - 2 w3_fable_b
+    w2_fable_c 0 - 2 w3_opus_a
+    w2_fable_c 0 - 2 w3_opus_b
+    w2_fable_c 1 - 1 w3_sonnet_a
+    w2_fable_c 0 - 2 w3_sonnet_b
+    w2_opus 0 - 2 w2_opus_edo
+    w2_opus 0 - 2 w2_opus_eds
+    w2_opus 2 - 0 w2_sonnet
+    w2_opus 2 - 0 w3_fable_a
+    w2_opus 2 - 0 w3_fable_b
+    w2_opus 2 - 0 w3_opus_a
+    w2_opus 2 - 0 w3_opus_b
+    w2_opus 2 - 0 w3_sonnet_a
+    w2_opus 2 - 0 w3_sonnet_b
+    w2_opus_b 0 - 2 w3_fable_a
+    w2_opus_b 2 - 0 w3_fable_b
+    w2_opus_b 0 - 2 w3_opus_a
+    w2_opus_b 1 - 1 w3_opus_b
+    w2_opus_b 2 - 0 w3_sonnet_a
+    w2_opus_b 2 - 0 w3_sonnet_b
+    w2_opus_c 1 - 1 w3_fable_a
+    w2_opus_c 2 - 0 w3_fable_b
+    w2_opus_c 2 - 0 w3_opus_a
+    w2_opus_c 2 - 0 w3_opus_b
+    w2_opus_c 2 - 0 w3_sonnet_a
+    w2_opus_c 2 - 0 w3_sonnet_b
+    w2_opus_edo 0 - 2 w2_opus_edo_edo
+    w2_opus_edo 1 - 1 w2_opus_edo_eds
+    w2_opus_edo 2 - 0 w2_opus_eds
+    w2_sonnet 0 - 2 w2_sonnet_edo
+    w2_sonnet 0 - 2 w3_fable_a
+    w2_sonnet 1 - 1 w3_fable_b
+    w2_sonnet 0 - 2 w3_opus_a
+    w2_sonnet 2 - 0 w3_opus_b
+    w2_sonnet 2 - 0 w3_sonnet_a
+    w2_sonnet 2 - 0 w3_sonnet_b
+    w2_sonnet_b 0 - 2 w3_fable_a
+    w2_sonnet_b 1 - 1 w3_fable_b
+    w2_sonnet_b 0 - 2 w3_opus_a
+    w2_sonnet_b 0 - 2 w3_opus_b
+    w2_sonnet_b 1 - 1 w3_sonnet_a
+    w2_sonnet_b 1 - 1 w3_sonnet_b
+    w2_sonnet_c 0 - 2 w3_fable_a
+    w2_sonnet_c 1 - 1 w3_fable_b
+    w2_sonnet_c 0 - 2 w3_opus_a
+    w2_sonnet_c 0 - 2 w3_opus_b
+    w2_sonnet_c 1 - 1 w3_sonnet_a
+    w2_sonnet_c 1 - 1 w3_sonnet_b
+    w3_fable_a 0 - 2 w3_fable_a_edo
+    w3_fable_a 0 - 2 w3_fable_a_eds
+    w3_fable_a_edo 0 - 2 w3_fable_a_edo_edo
+    w3_fable_a_edo 0 - 2 w3_fable_a_edo_eds
+    w3_fable_a_edo 2 - 0 w3_fable_a_eds
+    w3_opus_a 0 - 2 w3_opus_a_edo
+    w3_sonnet_a 0 - 2 w3_sonnet_a_edo
+    w3_sonnet_a 0 - 2 w3_sonnet_a_eds
+    w3_sonnet_a_edo 0 - 2 w3_sonnet_a_edo_edo
+    w3_sonnet_a_edo 0 - 2 w3_sonnet_a_edo_eds
+    w3_sonnet_a_edo 2 - 0 w3_sonnet_a_eds
+
+読み比べ（sonnet）：勝ち数／対戦数
+  w2_sonnet_edo 2/2
+  w1_fable_edo 2/2
+  w3_opus_a_edo 2/2
+  w2_opus_edo_edo 2/2
+  w2_opus_edo_eds 2/2
+  w3_sonnet_a_edo_edo 2/2
+  w3_sonnet_a_edo_eds 2/2
+  w3_fable_a_edo_edo 2/2
+  w3_fable_a_edo_eds 2/2
+  w2_opus    22/28
+  w2_opus_c  11/14
+  w3_opus_a  16/22
+  w3_fable_a 17/24
+  w2_sonnet  18/26
+  baseline   21/36
+  w2_opus_b  8/14
+  w2_sonnet_b 8/14
+  w2_sonnet_c 8/14
+  w1_sonnet  6/12
+  w3_opus_b  10/20
+  w2_opus_edo 4/8
+  w3_sonnet_a_edo 4/8
+  w3_fable_a_edo 4/8
+  w2_opus_eds 2/4
+  w3_sonnet_a_eds 2/4
+  w3_fable_a_eds 2/4
+  w3_sonnet_b 7/20
+  w3_fable_b 6/20
+  w1_fable   4/14
+  w2_fable   5/24
+  w3_sonnet_a 4/24
+  w2_fable_c 2/14
+  w1_opus    1/12
+  w2_fable_b 0/14
+    baseline 1 - 1 w1_fable
+    baseline 2 - 0 w1_opus
+    baseline 1 - 1 w1_sonnet
+    baseline 2 - 0 w2_fable
+    baseline 2 - 0 w2_fable_b
+    baseline 2 - 0 w2_fable_c
+    baseline 0 - 2 w2_opus
+    baseline 1 - 1 w2_opus_b
+    baseline 1 - 1 w2_opus_c
+    baseline 1 - 1 w2_sonnet
+    baseline 1 - 1 w2_sonnet_b
+    baseline 1 - 1 w2_sonnet_c
+    baseline 0 - 2 w3_fable_a
+    baseline 1 - 1 w3_fable_b
+    baseline 1 - 1 w3_opus_a
+    baseline 1 - 1 w3_opus_b
+    baseline 2 - 0 w3_sonnet_a
+    baseline 1 - 1 w3_sonnet_b
+    w1_fable 0 - 2 w1_fable_edo
+    w1_fable 2 - 0 w1_opus
+    w1_fable 0 - 2 w1_sonnet
+    w1_fable 1 - 1 w2_fable
+    w1_fable 0 - 2 w2_opus
+    w1_fable 0 - 2 w2_sonnet
+    w1_opus 0 - 2 w1_sonnet
+    w1_opus 1 - 1 w2_fable
+    w1_opus 0 - 2 w2_opus
+    w1_opus 0 - 2 w2_sonnet
+    w1_sonnet 1 - 1 w2_fable
+    w1_sonnet 0 - 2 w2_opus
+    w1_sonnet 0 - 2 w2_sonnet
+    w2_fable 0 - 2 w2_opus
+    w2_fable 0 - 2 w2_sonnet
+    w2_fable 0 - 2 w3_fable_a
+    w2_fable 1 - 1 w3_fable_b
+    w2_fable 0 - 2 w3_opus_a
+    w2_fable 0 - 2 w3_opus_b
+    w2_fable 1 - 1 w3_sonnet_a
+    w2_fable 0 - 2 w3_sonnet_b
+    w2_fable_b 0 - 2 w3_fable_a
+    w2_fable_b 0 - 2 w3_fable_b
+    w2_fable_b 0 - 2 w3_opus_a
+    w2_fable_b 0 - 2 w3_opus_b
+    w2_fable_b 0 - 2 w3_sonnet_a
+    w2_fable_b 0 - 2 w3_sonnet_b
+    w2_fable_c 0 - 2 w3_fable_a
+    w2_fable_c 1 - 1 w3_fable_b
+    w2_fable_c 0 - 2 w3_opus_a
+    w2_fable_c 0 - 2 w3_opus_b
+    w2_fable_c 1 - 1 w3_sonnet_a
+    w2_fable_c 0 - 2 w3_sonnet_b
+    w2_opus 0 - 2 w2_opus_edo
+    w2_opus 0 - 2 w2_opus_eds
+    w2_opus 2 - 0 w2_sonnet
+    w2_opus 1 - 1 w3_fable_a
+    w2_opus 2 - 0 w3_fable_b
+    w2_opus 1 - 1 w3_opus_a
+    w2_opus 2 - 0 w3_opus_b
+    w2_opus 2 - 0 w3_sonnet_a
+    w2_opus 2 - 0 w3_sonnet_b
+    w2_opus_b 0 - 2 w3_fable_a
+    w2_opus_b 2 - 0 w3_fable_b
+    w2_opus_b 0 - 2 w3_opus_a
+    w2_opus_b 1 - 1 w3_opus_b
+    w2_opus_b 2 - 0 w3_sonnet_a
+    w2_opus_b 2 - 0 w3_sonnet_b
+    w2_opus_c 1 - 1 w3_fable_a
+    w2_opus_c 2 - 0 w3_fable_b
+    w2_opus_c 1 - 1 w3_opus_a
+    w2_opus_c 2 - 0 w3_opus_b
+    w2_opus_c 2 - 0 w3_sonnet_a
+    w2_opus_c 2 - 0 w3_sonnet_b
+    w2_opus_edo 0 - 2 w2_opus_edo_edo
+    w2_opus_edo 0 - 2 w2_opus_edo_eds
+    w2_opus_edo 2 - 0 w2_opus_eds
+    w2_sonnet 0 - 2 w2_sonnet_edo
+    w2_sonnet 0 - 2 w3_fable_a
+    w2_sonnet 2 - 0 w3_fable_b
+    w2_sonnet 1 - 1 w3_opus_a
+    w2_sonnet 2 - 0 w3_opus_b
+    w2_sonnet 2 - 0 w3_sonnet_a
+    w2_sonnet 2 - 0 w3_sonnet_b
+    w2_sonnet_b 1 - 1 w3_fable_a
+    w2_sonnet_b 1 - 1 w3_fable_b
+    w2_sonnet_b 0 - 2 w3_opus_a
+    w2_sonnet_b 1 - 1 w3_opus_b
+    w2_sonnet_b 2 - 0 w3_sonnet_a
+    w2_sonnet_b 2 - 0 w3_sonnet_b
+    w2_sonnet_c 0 - 2 w3_fable_a
+    w2_sonnet_c 2 - 0 w3_fable_b
+    w2_sonnet_c 0 - 2 w3_opus_a
+    w2_sonnet_c 1 - 1 w3_opus_b
+    w2_sonnet_c 2 - 0 w3_sonnet_a
+    w2_sonnet_c 2 - 0 w3_sonnet_b
+    w3_fable_a 0 - 2 w3_fable_a_edo
+    w3_fable_a 0 - 2 w3_fable_a_eds
+    w3_fable_a_edo 0 - 2 w3_fable_a_edo_edo
+    w3_fable_a_edo 0 - 2 w3_fable_a_edo_eds
+    w3_fable_a_edo 2 - 0 w3_fable_a_eds
+    w3_opus_a 0 - 2 w3_opus_a_edo
+    w3_sonnet_a 0 - 2 w3_sonnet_a_edo
+    w3_sonnet_a 0 - 2 w3_sonnet_a_eds
+    w3_sonnet_a_edo 0 - 2 w3_sonnet_a_edo_edo
+    w3_sonnet_a_edo 0 - 2 w3_sonnet_a_edo_eds
+    w3_sonnet_a_edo 2 - 0 w3_sonnet_a_eds

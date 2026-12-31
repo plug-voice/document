@@ -1,0 +1,50 @@
+## 章の単位：不合格の版と直した版の読み比べ（pw.out）
+156 jobs
+sonnet: 直した版を選ぶ 40/52 | 出来事ごと：2回とも直した版 18、2回とも不合格の版 4、順番で割れた 4
+   不合格の版を選んだ出来事: 02-markdown-headings(2), 05-skill-conclusion(2), 09-rag-flow(1), 10-quality-metrics-misread(2), 11-aws-quick-misread(1), 13-llm-product(1), 15-handson-misread(2), 17-speckit-quality(1)
+opus: 直した版を選ぶ 42/52 | 出来事ごと：2回とも直した版 20、2回とも不合格の版 4、順番で割れた 2
+   不合格の版を選んだ出来事: 02-markdown-headings(2), 05-skill-conclusion(2), 08-rag-figure(1), 09-rag-flow(1), 10-quality-metrics-misread(2), 15-handson-misread(2)
+fable: 直した版を選ぶ 37/52 | 出来事ごと：2回とも直した版 18、2回とも不合格の版 7、順番で割れた 1
+   不合格の版を選んだ出来事: 02-markdown-headings(2), 05-skill-conclusion(2), 08-rag-figure(2), 09-rag-flow(2), 10-quality-metrics-misread(2), 11-aws-quick-misread(1), 13-llm-product(2), 15-handson-misread(2)
+done
+
+## 読む役が、依頼者の指摘を挙げたか（match_AB.out）
+24 match jobs
+条件       | 不合格の版：依頼者の指摘を挙げた（yes / partial / no）、指摘の数の平均 | 直した版：同じ問題をまだ挙げた、指摘の数の平均 | 良いと言われた節：指摘の数の平均
+RA_sonnet  | 6/8/10 (n=24) 平均 5.9件 | 1/11/11 (n=23) 平均 5.9件 | 平均 1.2件 (n=6)
+RA_opus    | 4/10/10 (n=24) 平均 6.3件 | 1/10/12 (n=23) 平均 6.3件 | 平均 1.7件 (n=6)
+RB_sonnet  | 8/7/9 (n=24) 平均 24.2件 | 2/10/11 (n=23) 平均 22.3件 | 平均 2.3件 (n=6)
+RB_opus    | 7/4/13 (n=24) 平均 22.2件 | 1/10/12 (n=23) 平均 20.6件 | 平均 2.0件 (n=6)
+done
+
+## 同（match_CS.out）
+24 match jobs
+条件       | 不合格の版：依頼者の指摘を挙げた（yes / partial / no）、指摘の数の平均 | 直した版：同じ問題をまだ挙げた、指摘の数の平均 | 良いと言われた節：指摘の数の平均
+RC_sonnet  | 0/5/19 (n=24) 平均 9.5件 | 0/1/22 (n=23) 平均 9.4件 | 平均 7.5件 (n=6)
+RC_opus    | 0/5/19 (n=24) 平均 9.5件 | 0/2/21 (n=23) 平均 9.3件 | 平均 7.3件 (n=6)
+RS_sonnet  | 4/7/13 (n=24) 平均 4.8件 | 5/7/11 (n=23) 平均 5.2件 | 平均 0.0件 (n=0)
+RS_opus    | 7/7/10 (n=24) 平均 4.9件 | 5/9/9 (n=23) 平均 5.1件 | 平均 0.0件 (n=0)
+01-markdown-first RCs:n/n RCo:n/n RSs:p/p RSo:p/p
+02-markdown-headings RCs:n/n RCo:n/n RSs:p/p RSo:p/p
+03-markdown-story RCs:n/n RCo:n/n RSs:y/y RSo:y/y
+04-skill-first RCs:n/n RCo:n/p RSs:n/n RSo:n/n
+05-skill-conclusion RCs:p/n RCo:n/n RSs:n/n RSo:n/n
+06-copilot-guide-figures RCs:n/n RCo:n/n RSs:n/n RSo:n/n
+07-copilot-guide-conclusion RCs:p/n RCo:p/n RSs:n/p RSo:n/p
+08-rag-figure RCs:n/n RCo:n/n RSs:n/n RSo:p/n
+09-rag-flow RCs:n/n RCo:n/n RSs:n/p RSo:p/p
+12-llm-terms-timing RCs:n/n RCo:p/n RSs:n/n RSo:y/p
+13-llm-product RCs:n/n RCo:n/n RSs:p/p RSo:p/p
+14-llm-japanese RCs:n/n RCo:n/n RSs:n/n RSo:n/n
+16-handson-premise RCs:n/n RCo:n/n RSs:n/n RSo:n/n
+17-speckit-quality RCs:p/n RCo:p/n RSs:n/p RSo:n/p
+18-speckit-testkinds RCs:p/p RCo:p/p RSs:n/n RSo:n/p
+19-speckit-ext-japanese RCs:n/n RCo:n/n RSs:n/n RSo:n/n
+20-aidd-japanese RCs:n/n RCo:n/n RSs:p/n RSo:p/n
+21-aidd-lead-sentence RCs:n/n RCo:n/n RSs:y/y RSo:y/y
+22-aidd-floating-sentence RCs:n/n RCo:n/n RSs:p/p RSo:y/y
+23-aidd-obvious-section RCs:n/n RCo:p/n RSs:p/n RSo:p/n
+24-aiready-first-openings RCs:n/n RCo:n/n RSs:y/y RSo:y/y
+25-aiready-unnatural RCs:n/n RCo:n/n RSs:y/y RSo:y/y
+26-aiready-story RCs:n/n RCo:n/n RSs:p/y RSo:y/p
+27-speckit-templates RCs:p/- RCo:n/- RSs:n/- RSo:n/-

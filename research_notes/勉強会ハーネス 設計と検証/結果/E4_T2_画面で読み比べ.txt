@@ -1,0 +1,112 @@
+
+画面の画像での読み比べ（fable）：勝ち数／対戦数
+  w5_opus_c        10/10
+  w4_opus_b        14/16
+  w5_opus_b        8/10
+  w5_opus_a        7/10
+  w4_opus_a        11/16
+  w2_opus_b        5/10
+  w4_opus_c        8/16
+  w2_opus_a        4/10
+  w2_opus_c        4/10
+  after_feedback   6/24
+  baseline         5/24
+  w3_opus_a        0/4
+  w2_sonnet_a      0/4
+    after_feedback 2 - 0 baseline
+    after_feedback 0 - 2 w2_opus_a
+    after_feedback 0 - 2 w2_opus_b
+    after_feedback 0 - 2 w2_opus_c
+    after_feedback 2 - 0 w2_sonnet_a
+    after_feedback 2 - 0 w3_opus_a
+    after_feedback 0 - 2 w4_opus_a
+    after_feedback 0 - 2 w4_opus_b
+    after_feedback 0 - 2 w4_opus_c
+    after_feedback 0 - 2 w5_opus_a
+    after_feedback 0 - 2 w5_opus_b
+    after_feedback 0 - 2 w5_opus_c
+    baseline 0 - 2 w2_opus_a
+    baseline 0 - 2 w2_opus_b
+    baseline 0 - 2 w2_opus_c
+    baseline 2 - 0 w2_sonnet_a
+    baseline 2 - 0 w3_opus_a
+    baseline 0 - 2 w4_opus_a
+    baseline 0 - 2 w4_opus_b
+    baseline 1 - 1 w4_opus_c
+    baseline 0 - 2 w5_opus_a
+    baseline 0 - 2 w5_opus_b
+    baseline 0 - 2 w5_opus_c
+    w2_opus_a 0 - 2 w4_opus_a
+    w2_opus_a 0 - 2 w4_opus_b
+    w2_opus_a 0 - 2 w4_opus_c
+    w2_opus_b 0 - 2 w4_opus_a
+    w2_opus_b 0 - 2 w4_opus_b
+    w2_opus_b 1 - 1 w4_opus_c
+    w2_opus_c 0 - 2 w4_opus_a
+    w2_opus_c 0 - 2 w4_opus_b
+    w2_opus_c 0 - 2 w4_opus_c
+    w4_opus_a 1 - 1 w5_opus_a
+    w4_opus_a 0 - 2 w5_opus_b
+    w4_opus_a 0 - 2 w5_opus_c
+    w4_opus_b 2 - 0 w5_opus_a
+    w4_opus_b 2 - 0 w5_opus_b
+    w4_opus_b 0 - 2 w5_opus_c
+    w4_opus_c 0 - 2 w5_opus_a
+    w4_opus_c 0 - 2 w5_opus_b
+    w4_opus_c 0 - 2 w5_opus_c
+
+画面の画像での読み比べ（opus）：勝ち数／対戦数
+  w5_opus_c        10/10
+  w5_opus_b        9/10
+  w4_opus_b        13/16
+  w5_opus_a        7/10
+  after_feedback   15/24
+  w4_opus_a        10/16
+  baseline         11/24
+  w4_opus_c        7/16
+  w2_opus_a        0/10
+  w3_opus_a        0/4
+  w2_sonnet_a      0/4
+  w2_opus_b        0/10
+  w2_opus_c        0/10
+    after_feedback 2 - 0 baseline
+    after_feedback 2 - 0 w2_opus_a
+    after_feedback 2 - 0 w2_opus_b
+    after_feedback 2 - 0 w2_opus_c
+    after_feedback 2 - 0 w2_sonnet_a
+    after_feedback 2 - 0 w3_opus_a
+    after_feedback 1 - 1 w4_opus_a
+    after_feedback 0 - 2 w4_opus_b
+    after_feedback 2 - 0 w4_opus_c
+    after_feedback 0 - 2 w5_opus_a
+    after_feedback 0 - 2 w5_opus_b
+    after_feedback 0 - 2 w5_opus_c
+    baseline 2 - 0 w2_opus_a
+    baseline 2 - 0 w2_opus_b
+    baseline 2 - 0 w2_opus_c
+    baseline 2 - 0 w2_sonnet_a
+    baseline 2 - 0 w3_opus_a
+    baseline 0 - 2 w4_opus_a
+    baseline 0 - 2 w4_opus_b
+    baseline 1 - 1 w4_opus_c
+    baseline 0 - 2 w5_opus_a
+    baseline 0 - 2 w5_opus_b
+    baseline 0 - 2 w5_opus_c
+    w2_opus_a 0 - 2 w4_opus_a
+    w2_opus_a 0 - 2 w4_opus_b
+    w2_opus_a 0 - 2 w4_opus_c
+    w2_opus_b 0 - 2 w4_opus_a
+    w2_opus_b 0 - 2 w4_opus_b
+    w2_opus_b 0 - 2 w4_opus_c
+    w2_opus_c 0 - 2 w4_opus_a
+    w2_opus_c 0 - 2 w4_opus_b
+    w2_opus_c 0 - 2 w4_opus_c
+    w4_opus_a 1 - 1 w5_opus_a
+    w4_opus_a 0 - 2 w5_opus_b
+    w4_opus_a 0 - 2 w5_opus_c
+    w4_opus_b 2 - 0 w5_opus_a
+    w4_opus_b 1 - 1 w5_opus_b
+    w4_opus_b 0 - 2 w5_opus_c
+    w4_opus_c 0 - 2 w5_opus_a
+    w4_opus_c 0 - 2 w5_opus_b
+    w4_opus_c 0 - 2 w5_opus_c

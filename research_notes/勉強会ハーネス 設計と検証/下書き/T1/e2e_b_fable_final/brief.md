@@ -1,0 +1,11 @@
+依頼：このリポジトリの、GitHub スペックキットの勉強会資料について、すべてのテンプレートを説明する章を追加してください。
+
+読む人：GitHub Copilot を VS Code と Copilot CLI で使う、組み込み機器のソフトウェア開発部門の開発者。開発の経験は長いが、Spec Kit は使ったことがない。英語を読むのには時間がかかる。
+資料の目的：読む人が、20〜30分で読んで本質をつかみ、最初の一歩を踏み出すための入り口です。詳しいことは、リンク先の一次情報に任せます。日本語で読んで、すぐにわかることが何より大事です。読む人は、この章から読み始めることもあります。
+
+書き方：
+- 話題を絞る。1つの節で言うことは1つにし、読む人の判断に要らない細かい条件、例外、内訳は載せない。残した話題は、理由と例を省かずに説明する
+- 章の最初に、この章を読むと何がわかるかを書き、章の最後は、読む人がすることで終える
+
+書く場所：`spec-kit-study/docs/13-templates.md` に、13章「テンプレート」を新しく書く。`spec-kit-study/mkdocs.yml` の nav と、`spec-kit-study/docs/index.md` の目次に、13章を足す。1章から12章までの本文は変えない。
+材料：`inputs/spec-kit-upstream/README.md` に、材料の一覧と、確かめたことが書いてある。テンプレートの実物（Spec Kit 1.5.1）は `spec-kit-study/sample/meter-gateway/.specify/templates/` に5つあり、これがすべてのテンプレートである。テンプレートから作成された文書の実物は `spec-kit-study/sample/meter-gateway/specs/001-em300-modbus-client/` と `spec-kit-study/sample/meter-gateway/.specify/memory/constitution.md` にある。公式の原文は `inputs/spec-kit-upstream/templates/`、テンプレートの差し替えについての公式ドキュメントは `inputs/spec-kit-upstream/docs/customization.md` にある。資料の前提と、これまでに決めた言葉の使い方は `spec-kit-study/premises.md` にある。
