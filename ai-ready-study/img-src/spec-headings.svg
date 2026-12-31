@@ -13,31 +13,18 @@
   <text x="22" y="268.4" text-anchor="start" font-size="14" font-weight="700" fill="#1c2733">## 未確定箇所</text>
   <text x="22" y="303.4" text-anchor="start" font-size="14" font-weight="700" fill="#1c2733">## 関連文書</text>
   <text x="280" y="57.9" text-anchor="start" font-size="12.5" font-weight="700" fill="#4a5766">書くこと</text>
-  <text x="700" y="57.9" text-anchor="end" font-size="12.5" font-weight="700" fill="#4a5766">参考にした実例</text>
   <line x1="264" y1="88.5" x2="274" y2="88.5" stroke="#a3b1bf" stroke-width="1.3"/>
   <text x="280" y="93.4" text-anchor="start" font-size="14" fill="#1c2733">なぜ必要か、何を実現するか</text>
-  <rect x="644" y="78.5" width="56" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
-  <text x="672.1003999999999" y="92.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">DS-930</text>
   <line x1="264" y1="123.5" x2="274" y2="123.5" stroke="#a3b1bf" stroke-width="1.3"/>
   <text x="280" y="128.4" text-anchor="start" font-size="14" fill="#1c2733">この機能で扱わないこと</text>
-  <rect x="637" y="113.5" width="63" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
-  <text x="668.3100000000001" y="127.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">エブリー</text>
   <line x1="264" y1="158.5" x2="274" y2="158.5" stroke="#a3b1bf" stroke-width="1.3"/>
   <text x="280" y="163.4" text-anchor="start" font-size="14" fill="#1c2733">番号を付けた要件</text>
-  <rect x="631" y="148.5" width="69" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
-  <text x="665.4671999999999" y="162.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">Spec Kit</text>
   <line x1="264" y1="193.5" x2="274" y2="193.5" stroke="#a3b1bf" stroke-width="1.3"/>
   <text x="280" y="198.4" text-anchor="start" font-size="14" fill="#1c2733">要件ごとに確認する条件</text>
-  <rect x="644" y="183.5" width="56" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
-  <text x="672.1003999999999" y="197.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">DS-930</text>
   <line x1="264" y1="228.5" x2="274" y2="228.5" stroke="#a3b1bf" stroke-width="1.3"/>
-  <text x="280" y="233.4" text-anchor="start" font-size="14" fill="#1c2733">ほかの文書や機能で決まっていること</text>
-  <rect x="631" y="218.5" width="69" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
-  <text x="665.4671999999999" y="232.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">Spec Kit</text>
+  <text x="280" y="233.4" text-anchor="start" font-size="14" fill="#1c2733">ほかの文書で決まっていて、要件が前提にしていること</text>
   <line x1="264" y1="263.5" x2="274" y2="263.5" stroke="#a3b1bf" stroke-width="1.3"/>
   <text x="280" y="268.4" text-anchor="start" font-size="14" fill="#1c2733">決まっていないこと、決める人、期限</text>
-  <rect x="637" y="253.5" width="63" height="20" rx="10" fill="#f4f7fa" stroke="#a3b1bf" stroke-width="1.2"/>
-  <text x="668.3100000000001" y="267.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4a5766">エブリー</text>
   <line x1="264" y1="298.5" x2="274" y2="298.5" stroke="#a3b1bf" stroke-width="1.3"/>
   <text x="280" y="303.4" text-anchor="start" font-size="14" fill="#1c2733">用語集、共通の仕様、設計の場所</text>
 </svg>

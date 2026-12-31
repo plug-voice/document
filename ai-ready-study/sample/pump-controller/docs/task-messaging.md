@@ -17,7 +17,7 @@
 
 ## メッセージ一覧
 
-| ID | 名前 | 送信 | 受信 | 契機 | 項目 |
+| ID | 名前 | 送信 | 受信 | 契機 | 構造体 |
 | --- | --- | --- | --- | --- | --- |
 | 0x01 | MSG_LEVEL_UPDATE | level_task | pump_task | 100 ms 周期 | level_update_t |
 | 0x02 | MSG_PUMP_CMD | ui_task | pump_task | 操作時 | pump_cmd_t |
@@ -52,6 +52,4 @@
 
 ## 変更の手順
 
-1. この文書の表を直す
-2. `make msg` で `src/ipc/msg.h` を生成し直す
-3. 送信するタスクと受信するタスクの `plan.md` を直す
+手順は、スキル `add-message`（`.github/skills/add-message/SKILL.md`）に従う。

@@ -23,5 +23,7 @@ format-check:
 # 文書の検査（見出し、番号、未確定の印、生成物との一致）
 docs-check:
 	npx markdownlint-cli2 --config tools/lint/spec.markdownlint-cli2.jsonc "specs/*/spec.md"
+	npx markdownlint-cli2 --config tools/lint/plan.markdownlint-cli2.jsonc "specs/*/plan.md"
+	npx markdownlint-cli2 --config tools/lint/adr.markdownlint-cli2.jsonc "docs/decisions/*.md"
 	python3 tools/gen_msg_h.py --check
 	python3 tools/check_docs.py
