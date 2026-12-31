@@ -55,6 +55,6 @@ constitution には、**すでに守っている原則**か、採用を決めた
 
 [^1]: [Spec-Driven Development Quickstart（Spec Kit Documentation）](https://github.github.io/spec-kit/quickstart.html) ／ [コマンドの定義（github/spec-kit）](https://github.com/github/spec-kit/tree/main/templates/commands)
 [^2]: [Use custom instructions in VS Code（Visual Studio Code Docs）](https://code.visualstudio.com/docs/agent-customization/custom-instructions)
-[^3]: カスタム指示のファイルを更新するのは、追加で導入する拡張機能 agent-context だけである（10.2）。[Coding Agent Context Extension（github/spec-kit）](https://github.com/github/spec-kit/blob/main/extensions/agent-context/README.md)
+[^3]: カスタム指示のファイルを更新するのは、追加で導入する拡張機能 agent-context だけである（11.2）。[Coding Agent Context Extension（github/spec-kit）](https://github.com/github/spec-kit/blob/main/extensions/agent-context/README.md)
 [^4]: [How to adopt Spec Kit in an existing project（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/existing-projects.html)
 [^5]: この原則でも、見出しはテンプレートのとおり英語のままである。見出しも日本語にするには、テンプレートを差し替える。1つのプロジェクトだけなら `.specify/templates/overrides/` に置き、複数のプロジェクトで使うならプリセットにする。[How to adapt Spec Kit to your way of working（Spec Kit Documentation）](https://github.github.io/spec-kit/how-to/customization.html)

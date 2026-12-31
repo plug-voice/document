@@ -9,25 +9,25 @@
 
 ## 作成のスキル
 
-```markdown title="study-material/SKILL.md"
+````markdown title="study-material/SKILL.md"
 --8<-- "skills/study-material/SKILL.md"
-```
+````
 
 ## レビューのスキル
 
 作成のスキルは、手順の最後でレビューのスキルを使う。レビューのスキルは資料を修正せず、指摘だけを報告する。
 
-```markdown title="study-material-review/SKILL.md"
+````markdown title="study-material-review/SKILL.md"
 --8<-- "skills/study-material-review/SKILL.md"
-```
+````
 
 ## 更新のスキル
 
 更新のスキルは、作成済みの資料の記述が今も成り立つかどうかを調査し、古くなった記述を修正する。
 
-```markdown title="study-material-update/SKILL.md"
+````markdown title="study-material-update/SKILL.md"
 --8<-- "skills/study-material-update/SKILL.md"
-```
+````
 
 ## 使い方
 

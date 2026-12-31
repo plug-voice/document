@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-report.md に、章ごとの「伝えたいこと」を示した構成の表がある
+report.md に、章ごとの伝えたいことを1行ずつ示した構成がある

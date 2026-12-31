@@ -17,6 +17,7 @@ shutil.copytree(template, folder)
 for name, value in [
     ("mkdocs.yml", json.dumps(title, ensure_ascii=False)),
     ("docs/index.md", title),
+    ("premises.md", title),
 ]:
     path = folder / name
     text = path.read_text(encoding="utf-8")
