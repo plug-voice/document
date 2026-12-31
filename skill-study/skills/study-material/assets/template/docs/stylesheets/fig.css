@@ -1,0 +1,1022 @@
+/*
+ * 図の部品（fig.css）
+ *
+ * Markdown の箇条書き、表、定義リストを <div class="fig fig-〜" markdown> で囲むと、
+ * 箱と矢印の図として表示される。書き手は、座標、色、大きさを書かない。
+ *
+ * 部品の一覧
+ *   fig-flow          順に進む流れ            番号付きの箇条書き  1. **見出し**：説明
+ *   fig-flow vertical 同じ流れを、いつも縦に並べる（6個以上は、書かなくても縦になる）
+ *   fig-talk          だれが、だれに、何を    番号付きの箇条書き  1. **だれ** → **だれ**：すること
+ *                     （登場するものは2〜4。広い場所では、縦の線と矢印のシーケンス図になる。
+ *                     自分の中の処理は、**LLM** → **LLM**：考える）
+ *   fig-compare       並べて比べる            2列か3列の表。最後の列を強調する
+ *   fig-compare plain 同じ形で、強調しない
+ *   fig-nest          含む、層になっている    入れ子の箇条書き    - **名前**：説明（内側は4字下げ）
+ *   fig-map           これが、これになる      2列か3列の表。1行が、矢印でつながる1組になる
+ *   fig-band          全体の中の割合と変化    入れ子の箇条書き    - **帯の名前**（内側は4字下げで - 名前：数）
+ *   fig-anno          実物に説明を付ける      コードブロックと、定義リスト（`語` の次の行に「:   説明」）
+ *
+ * 書き方の例
+ *   <div class="fig fig-flow" markdown data-title="図の題（なくてもよい）">
+ *   1. **specify**：仕様書ができる
+ *   2. **plan**：計画ができる
+ *   </div>
+ *
+ *   <div class="fig fig-band" markdown data-title="会話が続くと、空きが減る">
+ *   - **1回目**
+ *       - 指示：10
+ *       - **会話**：5
+ *       - 空き：85
+ *   - **10回目**
+ *       - 指示：10
+ *       - **会話**：60
+ *       - 空き：30
+ *   </div>
+ *   fig-band の決まり：数は大きさの比。`60` は幅だけに使い、`60%` のように単位を付けると図にも出る。
+ *   太字の名前は強調（1つだけ）。「空き」で始まる名前は、破線の枠になる。
+ *
+ * fig-talk のシーケンス図と fig-band の帯は、fig.js も読み込むと表示される
+ * 必要な Markdown の拡張：attr_list、md_in_html、tables、def_list、pymdownx.superfences
+ *
+ * 書き方の方針
+ * - .md-typeset .fig の中だけに効かせる。!important は使わない
+ * - 色は、資料の変数（--doc-*）とテーマの変数（--md-*）から作る。色の値を直接書かない
+ * - 横に並べるか縦に並べるかは、画面ではなく、図が置かれた場所の幅で決める（@container）。
+ *   幅を調べられない古いブラウザーでは、縦に並ぶ
+ * - 箱と矢印は枠線と文字で描く（印刷では背景色が消えるため）
+ */
+
+/* ------------------------------------------------------------------
+ * 0. 区切りの「：」を隠す小さなフォント（tools/make_font.py で作る）
+ *    Fig Head：「：」の幅を0にする。説明の先頭だけに使う
+ *    Fig Talk：「：」を狭い空きにし、「→」を図の矢印の形にする。fig-talk で使う
+ *    読み込めないときは「：」と「→」が、そのまま文字で見える
+ * ---------------------------------------------------------------- */
+@font-face {
+  font-family: "Fig Head";
+  src: url("data:font/woff2;base64,d09GMgABAAAAAAEgAAoAAAAAAmgAAADXAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAANAoYNgE2AiQDCAsGAAQgBWMHIBvOAUCuBuyGeIdUn5oO43S+WD5944s58fzXnjv37TO+AEGnJFUzSmpMX+rq5gbSDdWWpFtNgjKEp8PhzfMF964HZCDppUbaeJohyurkOLxRmFPibQeJA+FIA00okUA3Boej8TCMhqIbGZnJTmtcyDNYnEYraHwA3EHVgash1dHuaC0sayE/iLyDAo2gsQM0CJ1xLPMJBOHvVH4b4wuffDUyM4YCYQNmQh1gYmUCgtICCgAA7SEgNgSUvc2QPoiL81TKye0VvzX7zaj74RaZt1FaGPQc5RIBAAAA") format("woff2");
+  font-weight: 100 900;
+  unicode-range: U+FF1A;
+}
+@font-face {
+  font-family: "Fig Talk";
+  src: url("data:font/woff2;base64,d09GMgABAAAAAAFAAAoAAAAAApgAAAD4AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAPAo8SwE2AiQDDAsIAAQgBWMHIBvvASCeh7ExremleHQxidPK8Fs8fI2193fvHLHojZBI1m46QxKVkmmBRCmEQoWmmpDJ4DlVKlsaiG5w4BRYgAnlNvg0+TgNOsnOw44zikTHs42X01VQVIBBP9pgDGsMXPzL+//J+87jdRIyumSBLgWDKCkIqUT//8iPbvbdCgBkUEJCHW2AAghEoRy5OU1FeyzMh5eXFz3dk5e5dh0QCFY+e651+LWS8x3cTt2PRHEwdSNLINjHYiPQRgAAcrzgi2JDr0BWFiABAKBgSIBQQYCkrCKLQlVo02otadHX2Fj7Mo2rUvdr2LCm34QF27aMW7HmxLYFhzICAAA=") format("woff2");
+  font-weight: 100 900;
+  unicode-range: U+FF1A, U+2192;
+}
+
+/* ------------------------------------------------------------------
+ * 1. 共通
+ * ---------------------------------------------------------------- */
+.md-typeset .fig {
+  --fig-line: var(--doc-bar-muted, var(--md-default-fg-color--lighter));
+  --fig-rule: var(--doc-border, var(--md-default-fg-color--lightest));
+  --fig-surface: var(--doc-surface, var(--md-code-bg-color));
+  --fig-focus: var(--doc-focus-bg, var(--md-accent-fg-color--transparent));
+  --fig-accent: var(--md-accent-fg-color);
+  --fig-arrow: var(--md-default-fg-color--light);
+  --fig-radius: var(--doc-radius, .4rem);
+  --fig-gap: 1.3rem; /* 矢印を置くすき間 */
+
+  container-type: inline-size;
+  margin: 1.6em 0;
+  font-size: .8rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  word-break: auto-phrase;
+}
+
+.md-typeset .fig[data-title]::before {
+  display: block;
+  margin-bottom: .6em;
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
+  content: attr(data-title);
+}
+
+.md-typeset .fig code {
+  padding: .05em .35em;
+  font-size: .9em;
+  overflow-wrap: anywhere;
+}
+.md-typeset .fig :not(pre) > code {
+  background: var(--md-code-bg-color);
+  border: .05rem solid var(--fig-rule);
+}
+
+.md-typeset .fig :is(ol, ul) {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+/* 項目の間に空行を入れて書いても、同じ表示にする */
+.md-typeset .fig li > p {
+  display: contents;
+}
+
+/* 表は、箱を並べる枠（grid）に作り替える。テーマが表の外側に付ける余白は消す。
+   :nth-child(n) の繰り返しは、資料の CSS の表の指定より優先させるため */
+.md-typeset .fig .md-typeset__scrollwrap {
+  margin: 0;
+  overflow: visible;
+}
+.md-typeset .fig .md-typeset__table {
+  display: block;
+  padding: 0;
+  margin: 0;
+}
+.md-typeset .fig table:not([class]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  margin: 0;
+  overflow: visible;
+  font-size: inherit;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+.md-typeset .fig table:not([class]):has(th:nth-child(3)) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.md-typeset .fig table:not([class]) :is(thead, tbody, tr) {
+  display: contents;
+}
+.md-typeset .fig table:not([class]) :is(th, td):nth-child(n):nth-child(n) {
+  display: block;
+  min-width: 0;
+  padding: .55em .8em;
+  font-size: inherit;
+  text-align: left;
+  text-wrap: wrap;
+  white-space: normal;
+  word-break: auto-phrase;
+  background: none;
+  border: 0 solid var(--fig-line);
+}
+.md-typeset .fig table:not([class]) td:nth-child(n):nth-child(n) {
+  font-weight: 400;
+}
+.md-typeset .fig table:not([class]) td code {
+  font-size: .9em;
+  white-space: normal;
+}
+
+/* 丸い番号 */
+.md-typeset .fig:is(.fig-flow, .fig-talk) > ol {
+  counter-reset: fig-step;
+}
+.md-typeset .fig:is(.fig-flow, .fig-talk) > ol > li {
+  counter-increment: fig-step;
+}
+.md-typeset .fig-flow > ol > li > strong:first-child::before,
+.md-typeset .fig-flow > ol > li > p:first-child > strong:first-child::before,
+.md-typeset .fig-talk > ol > li::before {
+  box-sizing: border-box;
+  display: inline-block;
+  width: 1.65em;
+  height: 1.65em;
+  margin-right: .5em;
+  font-size: .9em;
+  font-weight: 700;
+  line-height: 1.5em;
+  color: var(--fig-accent);
+  text-align: center;
+  text-indent: 0;
+  letter-spacing: 0;
+  content: counter(fig-step);
+  border: .075rem solid var(--fig-accent);
+  border-radius: 50%;
+}
+
+/* 見出しを1行に置き、説明の先頭の「：」を隠す。
+   見出しを float にするのは、::first-letter が説明の先頭を指すようにするため */
+.md-typeset .fig:is(.fig-flow, .fig-nest) li > strong:first-child,
+.md-typeset .fig:is(.fig-flow, .fig-nest) li > p:first-child > strong:first-child {
+  float: left;
+  width: 100%;
+  line-height: 1.5;
+}
+.md-typeset .fig:is(.fig-flow, .fig-nest) li::first-letter {
+  font-family: "Fig Head", var(--md-text-font-family);
+}
+
+/* 説明が長いコードで始まるとき、先頭に空の行ができないようにする */
+.md-typeset .fig:is(.fig-flow, .fig-nest) li > strong:first-child + code {
+  word-break: break-all;
+}
+
+/* ------------------------------------------------------------------
+ * 2. fig-flow：順に進む流れ
+ * ---------------------------------------------------------------- */
+.md-typeset .fig.fig-flow > ol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fig-gap);
+}
+.md-typeset .fig.fig-flow > ol > li {
+  position: relative;
+  box-sizing: border-box;
+  display: flow-root;
+  min-width: 0;
+  padding: .65em .9em;
+  margin: 0;
+  background: var(--fig-surface);
+  border: .075rem solid var(--fig-line);
+  border-radius: var(--fig-radius);
+}
+/* 矢印：::before が軸、::after が矢じり */
+.md-typeset .fig.fig-flow > ol > li:not(:last-child)::before {
+  position: absolute;
+  top: calc(100% + .2rem);
+  left: calc(50% - .05rem);
+  height: calc(var(--fig-gap) - .65rem);
+  content: "";
+  border-left: .1rem solid var(--fig-arrow);
+}
+.md-typeset .fig.fig-flow > ol > li:not(:last-child)::after {
+  position: absolute;
+  top: calc(100% + var(--fig-gap) - .55rem);
+  left: calc(50% - .3rem);
+  content: "";
+  border: solid transparent;
+  border-width: .4rem .3rem 0;
+  border-top-color: var(--fig-arrow);
+}
+
+/* 広い場所で縦に並べるとき：見出しを左、説明を右に置く */
+@container (min-width: 35.5em) {
+  .md-typeset .fig.fig-flow > ol > li {
+    padding-left: 13em;
+  }
+  .md-typeset .fig.fig-flow > ol > li > strong:first-child,
+  .md-typeset .fig.fig-flow > ol > li > p:first-child > strong:first-child {
+    box-sizing: border-box;
+    width: 12.1em;
+    padding-right: 1em;
+    padding-left: 2em;
+    margin-left: -12.1em;
+    line-height: inherit;
+    text-indent: -2em;
+  }
+}
+
+/* 広い場所で横に並べるとき：4個まで */
+@container (min-width: 35.5em) {
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:not(:has(> li:nth-child(5))) {
+    flex-direction: row;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:not(:has(> li:nth-child(5))) > li {
+    flex: 1 1 0;
+    padding: .75em .8em;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:not(:has(> li:nth-child(5))) > li > strong:first-child,
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:not(:has(> li:nth-child(5))) > li > p:first-child > strong:first-child {
+    width: 100%;
+    padding: 0;
+    margin: 0 0 .25em;
+    line-height: 1.5;
+    text-indent: 0;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:not(:has(> li:nth-child(5))) > li > strong:first-child::before,
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:not(:has(> li:nth-child(5))) > li > p:first-child > strong:first-child::before {
+    display: block;
+    margin: 0 0 .35em;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:not(:has(> li:nth-child(5))) > li:not(:last-child)::before {
+    top: calc(50% - .05rem);
+    left: calc(100% + .2rem);
+    width: calc(var(--fig-gap) - .65rem);
+    height: 0;
+    border-top: .1rem solid var(--fig-arrow);
+    border-left: 0;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:not(:has(> li:nth-child(5))) > li:not(:last-child)::after {
+    top: calc(50% - .3rem);
+    left: calc(100% + var(--fig-gap) - .55rem);
+    border-color: transparent;
+    border-width: .3rem 0 .3rem .4rem;
+    border-left-color: var(--fig-arrow);
+  }
+}
+/* 5個は、もう少し広い場所でだけ横に並べる。6個以上は、いつも縦 */
+@container (min-width: 41em) {
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:has(> li:nth-child(5):last-child) {
+    flex-direction: row;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:has(> li:nth-child(5):last-child) > li {
+    flex: 1 1 0;
+    padding: .75em .6em;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:has(> li:nth-child(5):last-child) > li > strong:first-child,
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:has(> li:nth-child(5):last-child) > li > p:first-child > strong:first-child {
+    width: 100%;
+    padding: 0;
+    margin: 0 0 .25em;
+    line-height: 1.5;
+    text-indent: 0;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:has(> li:nth-child(5):last-child) > li > strong:first-child::before,
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:has(> li:nth-child(5):last-child) > li > p:first-child > strong:first-child::before {
+    display: block;
+    margin: 0 0 .35em;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:has(> li:nth-child(5):last-child) > li:not(:last-child)::before {
+    top: calc(50% - .05rem);
+    left: calc(100% + .2rem);
+    width: calc(var(--fig-gap) - .65rem);
+    height: 0;
+    border-top: .1rem solid var(--fig-arrow);
+    border-left: 0;
+  }
+  .md-typeset .fig.fig-flow:not(.vertical) > ol:has(> li:nth-child(5):last-child) > li:not(:last-child)::after {
+    top: calc(50% - .3rem);
+    left: calc(100% + var(--fig-gap) - .55rem);
+    border-color: transparent;
+    border-width: .3rem 0 .3rem .4rem;
+    border-left-color: var(--fig-arrow);
+  }
+}
+
+/* ------------------------------------------------------------------
+ * 3. fig-talk：だれが、だれに、何を渡すか
+ * ---------------------------------------------------------------- */
+.md-typeset .fig.fig-talk {
+  --fig-num: 2.1em; /* 番号の欄の幅 */
+  --fig-to: 2.35em; /* 「 → 」の欄の幅 */
+
+  font-family: "Fig Talk", var(--md-text-font-family);
+}
+.md-typeset .fig.fig-talk > ol {
+  border: .075rem solid var(--fig-line);
+  border-radius: var(--fig-radius);
+}
+/* 1行目（番号、名札、矢印、名札）だけを左に出し、説明の折り返しをそろえる */
+.md-typeset .fig.fig-talk > ol > li {
+  /* 狭い場所：2つの名札で1行を使い切り、説明を次の行に送る */
+  --fig-name: calc((100% - var(--fig-to)) / 2);
+
+  padding: .7em .8em .7em calc(.8em + var(--fig-num));
+  margin: 0;
+  text-indent: calc(-1 * var(--fig-num));
+  word-break: normal; /* 「：」だけを名札の行に残し、説明を行の先頭から始める */
+}
+.md-typeset .fig.fig-talk > ol > li + li {
+  border-top: .05rem solid var(--fig-rule);
+}
+.md-typeset .fig.fig-talk > ol > li::before {
+  margin-right: calc(var(--fig-num) / .9 - 1.65em);
+  vertical-align: middle;
+}
+.md-typeset .fig.fig-talk > ol > li > strong:nth-of-type(-n+2),
+.md-typeset .fig.fig-talk > ol > li > p:first-child > strong:nth-of-type(-n+2) {
+  box-sizing: border-box;
+  display: inline-block;
+  width: var(--fig-name);
+  padding: .15em .4em;
+  line-height: 1.5;
+  text-align: center;
+  text-indent: 0;
+  vertical-align: middle;
+  word-break: auto-phrase;
+  background: var(--fig-surface);
+  border: .075rem solid var(--fig-line);
+  border-radius: var(--fig-radius);
+}
+@container (min-width: 35.5em) {
+  .md-typeset .fig.fig-talk > ol > li {
+    --fig-name: 7.5em;
+    --fig-lead: calc(var(--fig-num) + 2 * var(--fig-name) + 2.6em);
+
+    padding-left: calc(.8em + var(--fig-lead));
+    text-indent: calc(-1 * var(--fig-lead));
+    word-break: auto-phrase;
+  }
+  .md-typeset .fig.fig-talk > ol > li > strong:nth-of-type(2),
+  .md-typeset .fig.fig-talk > ol > li > p:first-child > strong:nth-of-type(2) {
+    margin-right: .5em;
+  }
+}
+@container (min-width: 41em) {
+  .md-typeset .fig.fig-talk > ol > li {
+    --fig-name: 9.4em;
+  }
+}
+
+/* 狭い場所でも、することを文節の位置で折り返す（fig.js が囲んだとき） */
+.md-typeset .fig.fig-talk .fig-say {
+  word-break: auto-phrase;
+}
+
+/* 広い場所のシーケンス図。fig.js が目印（data-lanes、--from など）を付けたときだけ働く。
+   1レーンは2列で、縦の線は列の境目（2, 4, 6, 8）に来る */
+.md-typeset .fig.fig-talk :is(.fig-lanes, .fig-line) {
+  display: none;
+}
+@container (min-width: 34em) {
+  .md-typeset .fig.fig-talk > .fig-lanes {
+    display: grid;
+    grid-template-columns: repeat(var(--lanes), minmax(0, 1fr));
+  }
+  .md-typeset .fig.fig-talk .fig-lane {
+    box-sizing: border-box;
+    display: block;
+    align-content: center;
+    justify-self: center;
+    min-width: min(7em, 100% - .8rem);
+    max-width: calc(100% - .8rem);
+    padding: .4em .7em;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    text-wrap: balance;
+    background: var(--fig-surface);
+    border: .075rem solid var(--fig-line);
+    border-radius: var(--fig-radius);
+  }
+  .md-typeset .fig.fig-talk[data-lanes] > ol {
+    border: 0;
+  }
+  .md-typeset .fig.fig-talk[data-lanes] > ol > li {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-rows: auto .6rem;
+    grid-template-columns: repeat(calc(var(--lanes) * 2), minmax(0, 1fr));
+    padding: .7rem 0 0;
+    text-indent: 0;
+    word-break: auto-phrase;
+    border: 0;
+  }
+  .md-typeset .fig.fig-talk[data-lanes] > ol > li[data-dir="self"] {
+    grid-template-rows: auto;
+  }
+  .md-typeset .fig.fig-talk[data-lanes] > ol > li:last-child {
+    padding-bottom: .8rem;
+  }
+  /* 縦の線 */
+  .md-typeset .fig.fig-talk .fig-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: calc((var(--lane) - .5) * 100% / var(--lanes) - .0375rem);
+    z-index: -1;
+    display: block;
+    border-left: .075rem solid var(--fig-line);
+  }
+  /* 名前、「→」、「：」は、上の箱と矢印で見せる。読み上げのために、見えない形で残す */
+  .md-typeset .fig.fig-talk[data-lanes] > ol > li {
+    font-size: 0;
+  }
+  .md-typeset .fig.fig-talk[data-lanes] > ol .fig-who:nth-of-type(n) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    border: 0;
+  }
+  .md-typeset .fig.fig-talk[data-lanes] > ol .fig-who a {
+    visibility: hidden;
+  }
+  /* すること。線と重なる所は、背景色で線を隠す */
+  .md-typeset .fig.fig-talk .fig-say {
+    box-sizing: border-box;
+    grid-row: 1;
+    grid-column: var(--start) / var(--end);
+    align-self: end;
+    justify-self: center;
+    max-width: calc(100% - .5rem);
+    padding: .1em .4em .1em 2.1em;
+    font-size: .75rem;
+    line-height: 1.5;
+    text-wrap: pretty;
+    background: var(--md-default-bg-color);
+    print-color-adjust: exact;
+  }
+  .md-typeset .fig.fig-talk .fig-say::before {
+    box-sizing: border-box;
+    display: inline-block;
+    width: 1.65em;
+    height: 1.65em;
+    margin: 0 .4em 0 -2.05em;
+    font-size: .9333em;
+    font-weight: 700;
+    line-height: 1.5em;
+    color: var(--fig-accent);
+    text-align: center;
+    letter-spacing: 0;
+    content: counter(fig-step);
+    border: .075rem solid var(--fig-accent);
+    border-radius: 50%;
+  }
+  /* 自分の中の処理は、線の上の箱にする */
+  .md-typeset .fig.fig-talk [data-dir="self"] .fig-say {
+    padding: .4em .7em .4em 2.4em;
+    background: var(--fig-surface);
+    border: .075rem solid var(--fig-line);
+    border-radius: var(--fig-radius);
+  }
+  /* 矢印：::before が軸、::after が矢じり */
+  .md-typeset .fig.fig-talk[data-lanes] > ol > li::before {
+    content: none;
+  }
+  .md-typeset .fig.fig-talk[data-lanes] > ol > li:not([data-dir="self"])::before {
+    display: block;
+    grid-row: 2;
+    grid-column: calc(var(--from) * 2) / calc(var(--to) * 2);
+    align-self: center;
+    width: auto;
+    height: 0;
+    margin: 0 .1rem;
+    content: "";
+    border: 0;
+    border-top: .1rem solid var(--fig-arrow);
+    border-radius: 0;
+  }
+  .md-typeset .fig.fig-talk[data-lanes] > ol > li:not([data-dir="self"])::after {
+    grid-row: 2;
+    grid-column: calc(var(--from) * 2) / calc(var(--to) * 2);
+    align-self: center;
+    justify-self: end;
+    margin: 0 .05rem;
+    content: "";
+    border: solid transparent;
+    border-width: .3rem 0 .3rem .45rem;
+    border-left-color: var(--fig-arrow);
+  }
+  .md-typeset .fig.fig-talk[data-lanes] > ol > li[data-dir="left"]::after {
+    justify-self: start;
+    border-color: transparent;
+    border-width: .3rem .45rem .3rem 0;
+    border-right-color: var(--fig-arrow);
+  }
+}
+
+/* ------------------------------------------------------------------
+ * 4. fig-compare：並べて比べる
+ * ---------------------------------------------------------------- */
+.md-typeset .fig.fig-compare table:not([class]) {
+  column-gap: .8rem;
+}
+.md-typeset .fig.fig-compare table:not([class]) :is(th, td):nth-child(n):nth-child(n) {
+  border-width: 0 .075rem;
+}
+.md-typeset .fig.fig-compare table:not([class]) th:nth-child(n):nth-child(n) {
+  align-content: center;
+  font-weight: 700;
+  text-align: center;
+  background: var(--fig-surface);
+  border-width: .075rem;
+  border-radius: var(--fig-radius) var(--fig-radius) 0 0;
+}
+.md-typeset .fig.fig-compare table:not([class]) tbody tr + tr td:nth-child(n):nth-child(n) {
+  border-top: .05rem solid var(--fig-rule);
+}
+.md-typeset .fig.fig-compare table:not([class]) tbody tr:last-child td:nth-child(n):nth-child(n) {
+  border-bottom: .075rem solid var(--fig-line);
+  border-radius: 0 0 var(--fig-radius) var(--fig-radius);
+}
+/* 最後の列の強調 */
+.md-typeset .fig.fig-compare:not(.plain) table:not([class]) :is(th, td):last-child:nth-child(n) {
+  border-right-color: var(--fig-accent);
+  border-left-color: var(--fig-accent);
+}
+.md-typeset .fig.fig-compare:not(.plain) table:not([class]) th:last-child:nth-child(n) {
+  color: var(--fig-accent);
+  background: var(--fig-focus);
+  border-color: var(--fig-accent);
+}
+.md-typeset .fig.fig-compare:not(.plain) table:not([class]) tbody tr:last-child td:last-child:nth-child(n) {
+  border-bottom-color: var(--fig-accent);
+}
+
+/* 狭い場所の3列：余白を詰めて、文字の幅を確保する */
+@container (max-width: 35.49em) {
+  .md-typeset .fig.fig-compare table:not([class]):has(th:nth-child(3)) {
+    column-gap: .4rem;
+    font-size: .75rem;
+  }
+  .md-typeset .fig.fig-compare table:not([class]) :is(th, td):is(:nth-child(3), :nth-last-child(3), :nth-child(2):not(:last-child)) {
+    padding-inline: .5em;
+  }
+  .md-typeset .fig.fig-compare table:not([class]):has(th:nth-child(3)) td code {
+    font-size: .92em;
+  }
+}
+
+/* ------------------------------------------------------------------
+ * 5. fig-nest：含む、層になっている
+ * ---------------------------------------------------------------- */
+.md-typeset .fig.fig-nest li {
+  box-sizing: border-box;
+  display: flow-root;
+  min-width: 0;
+  padding: .65em .9em;
+  margin: 0;
+  background: var(--md-default-bg-color);
+  border: .075rem solid var(--fig-line);
+  border-radius: var(--fig-radius);
+}
+.md-typeset .fig.fig-nest > ul > li + li {
+  margin-top: .6rem;
+}
+/* いちばん外側の箱 */
+.md-typeset .fig.fig-nest > ul > li {
+  padding: .8em .9em .9em;
+  background: var(--fig-surface);
+  border-color: var(--fig-accent);
+}
+.md-typeset .fig.fig-nest > ul > li > strong:first-child,
+.md-typeset .fig.fig-nest > ul > li > p:first-child > strong:first-child {
+  color: var(--fig-accent);
+}
+/* 内側の箱は、入るだけ横に並べ、残りの幅を分け合う */
+.md-typeset .fig.fig-nest li > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding-top: .6em;
+  margin: 0;
+  clear: both;
+}
+.md-typeset .fig.fig-nest li > ul > li {
+  flex: 1 1 11em;
+}
+
+/* ------------------------------------------------------------------
+ * 6. fig-map：これが、これになる
+ * ---------------------------------------------------------------- */
+.md-typeset .fig.fig-map table:not([class]) {
+  gap: .5rem var(--fig-gap);
+}
+.md-typeset .fig.fig-map table:not([class]) th:nth-child(n):nth-child(n) {
+  align-content: end;
+  padding: 0 .2em;
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .fig.fig-map table:not([class]) td:nth-child(n):nth-child(n) {
+  position: relative;
+  align-content: center;
+  background: var(--fig-surface);
+  border-width: .075rem;
+  border-radius: var(--fig-radius);
+}
+/* 最後の列（できるもの）は、強調の色の枠にする */
+.md-typeset .fig.fig-map table:not([class]) td:last-child:nth-child(n) {
+  background: var(--md-default-bg-color);
+  border-color: var(--fig-accent);
+}
+.md-typeset .fig.fig-map td:not(:first-child)::before {
+  position: absolute;
+  top: calc(50% - .05rem);
+  right: calc(100% + .55rem);
+  width: calc(var(--fig-gap) - .75rem);
+  content: "";
+  border-top: .1rem solid var(--fig-arrow);
+}
+.md-typeset .fig.fig-map td:not(:first-child)::after {
+  position: absolute;
+  top: calc(50% - .3rem);
+  right: calc(100% + .2rem);
+  content: "";
+  border: solid transparent;
+  border-width: .3rem 0 .3rem .4rem;
+  border-left-color: var(--fig-arrow);
+}
+/* 狭い場所：余白と矢印を詰めて、文字の幅を確保する */
+@container (max-width: 35.49em) {
+  .md-typeset .fig.fig-map table:not([class]) {
+    column-gap: 1rem;
+  }
+  .md-typeset .fig.fig-map table:not([class]) td:nth-child(n):nth-child(n) {
+    padding: .5em .4em;
+  }
+  .md-typeset .fig.fig-map td:not(:first-child)::before {
+    right: calc(100% + .45rem);
+    width: .45rem;
+  }
+  .md-typeset .fig.fig-map td:not(:first-child)::after {
+    right: calc(100% + .1rem);
+  }
+  .md-typeset .fig.fig-map table:not([class]) td code {
+    padding: 0;
+    font-size: .86em;
+    background: none;
+    border: 0;
+  }
+}
+
+/* 狭い場所の3列：列をそろえず、1組を「箱 → 箱 → 箱」と続けて書き、入らない箱は次の行へ送る。
+   長いファイル名が、語の途中で折り返されないようにするため */
+@container (max-width: 35.49em) {
+  .md-typeset .fig.fig-map table:not([class]):has(th:nth-child(3)),
+  .md-typeset .fig.fig-map table:not([class]):has(th:nth-child(3)) :is(thead, tbody) {
+    display: block;
+  }
+  .md-typeset .fig.fig-map table:not([class]):has(th:nth-child(3)) tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem 0;
+    align-items: center;
+  }
+  .md-typeset .fig.fig-map table:not([class]):has(th:nth-child(3)) tbody tr {
+    padding: .6rem 0;
+    border-top: .05rem solid var(--fig-rule);
+  }
+  .md-typeset .fig.fig-map table:not([class]):has(th:nth-child(3)) th:nth-child(n):nth-child(n) {
+    padding: 0 0 .4rem;
+  }
+  .md-typeset .fig.fig-map table:not([class]):has(th:nth-child(3)) th:not(:first-child)::before {
+    padding: 0 .4em;
+    content: "→";
+  }
+  .md-typeset .fig.fig-map table:not([class]):has(th:nth-child(3)) td:nth-child(n):nth-child(n) {
+    flex: 0 1 auto;
+    padding: .3em .6em;
+  }
+  .md-typeset .fig.fig-map table:not([class]):has(th:nth-child(3)) td:not(:first-child) {
+    margin-left: 1.15rem;
+  }
+}
+
+/* ------------------------------------------------------------------
+ * 7. fig-anno：実物に説明を付ける
+ * ---------------------------------------------------------------- */
+.md-typeset .fig.fig-anno > .highlight,
+.md-typeset .fig.fig-anno > .highlight pre {
+  margin: 0;
+}
+.md-typeset .fig.fig-anno > .highlight span.filename {
+  margin: 0;
+  border: .075rem solid var(--fig-line);
+  border-bottom: 0;
+}
+/* コードは、右にはみ出さず、枠の中で折り返す */
+.md-typeset .fig.fig-anno > .highlight pre > code {
+  padding: .8rem var(--doc-pad, .9rem);
+  white-space: pre-wrap;
+  border: .075rem solid var(--fig-line);
+  border-radius: var(--fig-radius) var(--fig-radius) 0 0;
+}
+.md-typeset .fig.fig-anno > .highlight span.filename + pre > code {
+  border-radius: 0;
+}
+.md-typeset .fig.fig-anno > dl {
+  padding: .9rem var(--doc-pad, .9rem);
+  margin: 0;
+  border: .075rem solid var(--fig-line);
+  border-top: 0;
+  border-radius: 0 0 var(--fig-radius) var(--fig-radius);
+}
+.md-typeset .fig.fig-anno > dl > :is(dt, dd) {
+  padding-left: .8em;
+  margin: 0;
+  border-left: .15rem solid var(--fig-accent);
+}
+.md-typeset .fig.fig-anno > dl > dt {
+  font-weight: 700;
+}
+.md-typeset .fig.fig-anno > dl > dd {
+  padding-top: .15em;
+}
+.md-typeset .fig.fig-anno > dl > dd + dt {
+  margin-top: .9em;
+}
+.md-typeset .fig.fig-anno > dl > dd > p {
+  margin: 0;
+}
+
+/* ------------------------------------------------------------------
+ * 8. fig-band：全体の中の割合と、その変化
+ * ---------------------------------------------------------------- */
+/* fig.js が動かないとき：入れ子の箱 */
+.md-typeset .fig.fig-band li {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: .5em .8em;
+  margin: 0;
+  border: .075rem solid var(--fig-line);
+  border-radius: var(--fig-radius);
+}
+.md-typeset .fig.fig-band > ul > li + li {
+  margin-top: .6rem;
+}
+.md-typeset .fig.fig-band li > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: .4em 0 0;
+}
+
+/* 帯。狭い場所では、名前を帯の上に置く */
+.md-typeset .fig.fig-band[data-ready] > ul {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.md-typeset .fig.fig-band[data-ready] > ul > li {
+  display: contents;
+}
+.md-typeset .fig.fig-band .fig-name {
+  line-height: 1.5;
+}
+.md-typeset .fig.fig-band[data-ready] > ul > li + li > .fig-name {
+  margin-top: .9rem;
+}
+.md-typeset .fig.fig-band[data-ready] > ul > li > ul {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: .1rem;
+  width: calc(var(--total) * 100%);
+  margin: .25rem 0 0;
+}
+.md-typeset .fig.fig-band[data-ready] > ul > li > ul > li {
+  position: relative;
+  display: flex;
+  flex: var(--size) 1 0;
+  align-items: center;
+  justify-content: center;
+  min-width: .3rem;
+  height: 2.2rem;
+  padding: 0;
+  overflow: hidden;
+  border-radius: .15rem;
+}
+.md-typeset .fig.fig-band[data-ready] > ul > li > ul > li[data-zero] {
+  position: absolute;
+  visibility: hidden;
+}
+.md-typeset .fig.fig-band[data-ready] > ul > li > ul > li:first-child {
+  border-radius: var(--fig-radius) .15rem .15rem var(--fig-radius);
+}
+.md-typeset .fig.fig-band[data-ready] > ul > li > ul > li:last-child {
+  border-radius: .15rem var(--fig-radius) var(--fig-radius) .15rem;
+}
+.md-typeset .fig.fig-band[data-ready] > ul > li > ul > li:only-child {
+  border-radius: var(--fig-radius);
+}
+.md-typeset .fig.fig-band .fig-label {
+  flex: none;
+  padding: 0 .15em;
+  font-size: .7rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+/* 入らない名前：帯の中では見えなくし（読み上げには残す）、帯の下に出す */
+.md-typeset .fig.fig-band [data-out] > .fig-label {
+  position: absolute;
+  clip-path: inset(50%);
+}
+.md-typeset .fig.fig-band .fig-keys:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .1rem .9rem;
+  margin-top: .3rem;
+  font-size: .7rem;
+  line-height: 1.6;
+}
+.md-typeset .fig.fig-band .fig-key:not([hidden]) {
+  display: block;
+  padding-left: 1.3em;
+  text-indent: -1.3em;
+}
+.md-typeset .fig.fig-band .fig-key::before {
+  box-sizing: border-box;
+  display: inline-block;
+  width: .95em;
+  height: .95em;
+  margin-right: .35em;
+  vertical-align: -.1em;
+  content: "";
+  border-radius: .1rem;
+}
+/* 区切りの種類。下に出す名前の印も、同じ見た目にする */
+.md-typeset .fig.fig-band [data-kind] {
+  --fig-tone: var(--fig-surface);
+  --fig-edge: .075rem solid var(--fig-line);
+}
+.md-typeset .fig.fig-band [data-tone="2"] {
+  --fig-tone: color-mix(in srgb, var(--md-default-fg-color) 12%, var(--md-default-bg-color));
+}
+.md-typeset .fig.fig-band [data-tone="3"] {
+  --fig-tone: color-mix(in srgb, var(--md-default-fg-color) 20%, var(--md-default-bg-color));
+}
+.md-typeset .fig.fig-band [data-tone="4"] {
+  --fig-tone: color-mix(in srgb, var(--md-default-fg-color) 28%, var(--md-default-bg-color));
+}
+.md-typeset .fig.fig-band [data-kind="focus"] {
+  --fig-tone: var(--fig-focus);
+  --fig-edge: .1rem solid var(--fig-accent);
+
+  font-weight: 700;
+  color: var(--fig-accent);
+}
+.md-typeset .fig.fig-band [data-kind="free"] {
+  --fig-tone: none;
+  --fig-edge: .075rem dashed var(--fig-arrow);
+
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .fig.fig-band[data-ready] > ul > li > ul > li[data-kind],
+.md-typeset .fig.fig-band .fig-key::before {
+  background: var(--fig-tone);
+  border: var(--fig-edge);
+  print-color-adjust: exact;
+}
+/* 広い場所では、名前を帯の左に置く */
+@container (min-width: 34em) {
+  .md-typeset .fig.fig-band[data-ready] > ul {
+    grid-template-columns: fit-content(9em) minmax(0, 1fr);
+    column-gap: 1em;
+  }
+  .md-typeset .fig.fig-band[data-ready] > ul > li > .fig-name {
+    grid-column: 1;
+    align-self: center;
+    margin: 0;
+  }
+  .md-typeset .fig.fig-band[data-ready] > ul > li > :is(ul, .fig-keys) {
+    grid-column: 2;
+  }
+  .md-typeset .fig.fig-band[data-ready] > ul > li > ul {
+    margin: 0;
+  }
+  .md-typeset .fig.fig-band[data-ready] > ul > li + li > :is(.fig-name, ul) {
+    margin-top: .7rem;
+  }
+}
+
+/* ------------------------------------------------------------------
+ * 9. 印刷
+ * ---------------------------------------------------------------- */
+@media print {
+  .md-typeset .fig {
+    font-size: 1em;
+    break-inside: avoid;
+  }
+  .md-typeset .fig :is(li, td, dd) {
+    break-inside: avoid;
+  }
+}
+
+/* ------------------------------------------------------------------
+ * 10. 普通の表：狭い画面で、列が1〜2字の幅につぶれないようにする
+ *    - 3列以上の表は、1行を1つのまとまりにして、縦に並べる。1列目が見出しになり、
+ *      2列目からは「列の名前：内容」の形で出る（列の名前は fig.js がセルに持たせる）
+ *    - fig.js が動かないときと、2列の表は、列の幅の下限を決め、入りきらない分は表の中で横に送る
+ * ---------------------------------------------------------------- */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset__scrollwrap {
+    overflow-x: auto;
+  }
+  .md-typeset :not(.fig) > .md-typeset__scrollwrap table:not([class], [data-stack]) :is(th, td) {
+    min-width: 6.5em;
+    padding: .6em .7em;
+  }
+  .md-typeset :not(.fig) > .md-typeset__scrollwrap table:not([class], [data-stack]) :is(th, td):first-child {
+    min-width: 5em;
+  }
+
+  .md-typeset table[data-stack]:not([class]),
+  .md-typeset table[data-stack]:not([class]) :is(tbody, tr, td) {
+    display: block;
+  }
+  .md-typeset table[data-stack]:not([class]) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .md-typeset table[data-stack]:not([class]) tr {
+    padding: .7em .9em .75em;
+  }
+  .md-typeset table[data-stack]:not([class]) tr + tr {
+    border-top: .05rem solid var(--doc-border, var(--md-default-fg-color--lightest));
+  }
+  .md-typeset table[data-stack]:not([class]) td:nth-child(n) {
+    min-width: 0;
+    padding: 0;
+    white-space: normal;
+    border: 0;
+  }
+  .md-typeset table[data-stack]:not([class]) td:empty {
+    display: none;
+  }
+  .md-typeset table[data-stack]:not([class]) td:not(:first-child) {
+    margin-top: .25em;
+  }
+  .md-typeset table[data-stack]:not([class]) td[data-label]::before {
+    font-size: .92em;
+    font-weight: 700;
+    color: var(--md-default-fg-color--light);
+    content: attr(data-label) "：";
+  }
+}

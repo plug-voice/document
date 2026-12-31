@@ -1,1 +1,4 @@
+.preview/
+.draft/
 site/
+__pycache__/
