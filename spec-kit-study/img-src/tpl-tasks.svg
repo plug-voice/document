@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 442" width="720" height="442" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
+  <rect width="720" height="442" fill="#ffffff"/>
+  <path d="M10 8 H694 L710 24 V434 H10 Z" fill="#ffffff" stroke="#14304d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M694 8 V24 H710" fill="none" stroke="#14304d" stroke-width="2"/>
+  <text x="28" y="35.6" text-anchor="start" font-size="16" font-weight="700" fill="#14304d">tasks-template.md</text>
+  <rect x="24" y="48" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="68.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Format</text>
+  <text x="304" y="68.2" text-anchor="start" font-size="13.5" fill="#1c2733">タスクの書式</text>
+  <rect x="24" y="86" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="106.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Path Conventions</text>
+  <text x="304" y="106.2" text-anchor="start" font-size="13.5" fill="#1c2733">フォルダ構成ごとのパスの書き方</text>
+  <rect x="24" y="124" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="144.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Phase 1: Setup</text>
+  <text x="304" y="144.2" text-anchor="start" font-size="13.5" fill="#1c2733">下準備のタスク</text>
+  <rect x="24" y="162" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="182.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Phase 2: Foundational</text>
+  <text x="304" y="182.2" text-anchor="start" font-size="13.5" fill="#1c2733">すべてのユーザーストーリーの前提になるタスク</text>
+  <rect x="24" y="200" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="220.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Phase 3 以降: User Story</text>
+  <text x="304" y="220.2" text-anchor="start" font-size="13.5" fill="#1c2733">ユーザーストーリーごとの、テストのタスクと実装のタスク</text>
+  <rect x="24" y="238" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="258.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">最後の Phase: Polish</text>
+  <text x="304" y="258.2" text-anchor="start" font-size="13.5" fill="#1c2733">複数のユーザーストーリーにまたがる仕上げのタスク</text>
+  <rect x="24" y="276" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="296.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Dependencies & Execution Order</text>
+  <text x="304" y="296.2" text-anchor="start" font-size="13.5" fill="#1c2733">フェーズとタスクの依存関係</text>
+  <rect x="24" y="314" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="334.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Parallel Example</text>
+  <text x="304" y="334.2" text-anchor="start" font-size="13.5" fill="#1c2733">並行して実行できるタスクの例</text>
+  <rect x="24" y="352" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="372.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Implementation Strategy</text>
+  <text x="304" y="372.2" text-anchor="start" font-size="13.5" fill="#1c2733">ユーザーストーリーを実装する順序</text>
+  <rect x="24" y="390" width="264" height="31" rx="8" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="156.0" y="410.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1c2733">Notes</text>
+  <text x="304" y="410.2" text-anchor="start" font-size="13.5" fill="#1c2733">書式の補足</text>
+</svg>

@@ -24,8 +24,9 @@ hide:
 | [7. tasks、implement、converge](07-implement.md) | tasks、implement、converge、意図と違う結果 |
 | [8. clarify、checklist、analyze](08-quality.md) | 実行する位置、clarify、checklist、analyze |
 | [9. 品質ゲート](09-quality-gates.md) | 標準の確認、テストのタスク、テストの順序、constitution の原則、CI とコードレビュー |
-| [10. 拡張機能](10-extensions.md) | 仕組み、公式の拡張機能、コミュニティの拡張機能、自作 |
-| [11. チームでの運用](11-team.md) | リポジトリでの管理、プルリクエストでのレビュー、完了後の扱い、仕様の変更 |
-| [12. 使いどころ](12-usage.md) | 文書の量、向く変更 |
+| [10. テンプレート](10-templates.md) | 役割、構成要素、constitution、spec.md、plan.md、tasks.md、checklist のテンプレート |
+| [11. 拡張機能](11-extensions.md) | 仕組み、公式の拡張機能、コミュニティの拡張機能、自作 |
+| [12. チームでの運用](12-team.md) | リポジトリでの管理、プルリクエストでのレビュー、完了後の扱い、仕様の変更 |
+| [13. 使いどころ](13-usage.md) | 文書の量、向く変更 |
 
 </div>

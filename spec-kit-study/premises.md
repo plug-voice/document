@@ -72,3 +72,11 @@
     - 脚注：4.1 にコマンドの定義、1.4 に evolving-specs を出典に足した。10.3 のコミュニティのカタログの件数（219件）に確認した日を書いた
     - 直していないもの：Thoughtworks Technology Radar（2026年4月）は、2026年11月の版に Spec Kit の項目がなく、今も最新の評価なので残した
 - 事前調査は `reports/GitHub Spec Kit 勉強会 事前調査.md` と `research_notes/GitHub Spec Kit 勉強会 事前調査/`。公開の後の質問の調査は、同じフォルダの `06_followup_tdd_language_rework.md`、`07_followup_existing_docs_and_large_features.md`、`08_followup_incremental_features_and_quality_gates.md`、`09_followup_spec_change_and_test_kinds.md`、`10_followup_extensions_and_sharing.md`
+- 公開の後に、依頼者の依頼（すべてのテンプレートを説明する章を追加する。2026年12月31日）で、10章「テンプレート」を追加し、拡張機能を11章、チームでの運用を12章、使いどころを13章に繰り下げた。上の項目に書かれた章と節の番号は、追加する前のもの
+    - 10章の役割：9章までに見た文書の見出しと項目は、`.specify/templates/` の5つのテンプレート（constitution、spec、plan、tasks、checklist）で決まっている。節は、役割、構成要素、テンプレートごとの5節。テンプレートの順は、コマンドを説明した章の順
+    - 置き場所：文書を作成するコマンド（4〜8章）と、テンプレートを根拠にした9章の後で、Spec Kit に手を加える拡張機能の章の前
+    - 確かめた原文：例のプロジェクトの `.specify/templates/`（v1.5.1）と、github/spec-kit の main（2026年12月22日、1.5.2.dev0）の `templates/`。5つのテンプレートの見出しと項目は同じで、違いは、コマンド名の書き方と、tasks のテンプレートの Input の1行だけ。`templates/vscode-settings.json` は文書のひな形ではないので、数えていない
+    - research.md、data-model.md、quickstart.md、contracts/ にはテンプレートがなく、構成は plan のコマンドの定義で決まる。specify の checklists/requirements.md は、checklist のテンプレートの構成で作成される（specify のコマンドの定義）
+    - 10.2 の「コメントは残っていない」は、例の文書で確かめた結果（constitution.md の冒頭の Sync Impact Report は、コマンドが追加するコメントで、テンプレートのコメントではない）
+    - 書いていないこと：テンプレートの差し替え（`.specify/templates/overrides/` とプリセット。4.3 の脚注にだけある）、文書の冒頭の項目（Feature Branch、Status など）、plan.md の Project Structure の3つの選択肢
+    - 10章の図は `templates-map`、`tpl-constitution`、`tpl-spec`、`tpl-plan`、`tpl-tasks`、`tpl-checklist`。`tpl-` の5枚は、`make_svg.py` の `TEMPLATE_PAGES` から同じ関数で作成する。11章は `ext-install`、`ext-catalogs`、`ext-own`、12章は `commits`、`pr-review`、`spec-change`、13章は `volume`、`fit`
