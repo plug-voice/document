@@ -58,6 +58,20 @@
   ed_new_bo_c3 4 - 0 w4_opus_b
   ed_new_y_c1 4 - 0 w4_opus_b
 
+編集者への指示も直したハーネスで、最初の依頼から通した結果（e2e_c）
+  e2e_c_fable_final 4 - 0 baseline
+  e2e_c_fable_final 1 - 3 e2e_b_opus_final
+  e2e_c_fable_final 4 - 0 w4_opus_a
+  e2e_c_fable_final 3 - 1 w4_opus_b
+  e2e_c_fable_final 4 - 0 w4_opus_c
+  e2e_c_fable_final 4 - 0 e2e_y_final
+  e2e_c_opus_final 4 - 0 baseline
+  e2e_c_opus_final 2 - 2 e2e_b_opus_final
+  e2e_c_opus_final 4 - 0 w4_opus_a
+  e2e_c_opus_final 3 - 1 w4_opus_b
+  e2e_c_opus_final 3 - 1 w4_opus_c
+  e2e_c_opus_final 1 - 3 e2e_y_final
+
 ■ 新しい資料の依頼（T2：LLM 勉強会の資料を作る。資料の全体を読み比べる）
 
 直す前の手引きでの結果（e2e_t2_fable）
@@ -66,3 +80,16 @@
   e2e_t2_fable 0 - 4 w5_opus_a
   e2e_t2_fable 0 - 4 w5_opus_b
   e2e_t2_fable 0 - 4 w5_opus_c
+
+例の選び方を直した手引きでの結果（e2e_t2b）
+  e2e_t2b_fable_注記を戻した版 2 - 2 e2e_t2b_fable
+  e2e_t2b_fable 3 - 1 after_feedback
+  e2e_t2b_fable 3 - 1 baseline
+  e2e_t2b_fable 3 - 1 w5_opus_a
+  e2e_t2b_fable 0 - 4 w5_opus_b
+  e2e_t2b_fable 0 - 4 w5_opus_c
+  e2e_t2b_opus 4 - 0 after_feedback
+  e2e_t2b_opus 4 - 0 baseline
+  e2e_t2b_opus 4 - 0 w5_opus_a
+  e2e_t2b_opus 4 - 0 w5_opus_b
+  e2e_t2b_opus 4 - 0 w5_opus_c
