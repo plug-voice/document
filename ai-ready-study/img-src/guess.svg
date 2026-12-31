@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" width="720" height="292" font-family="'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif">
   <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0b7a75"/></marker><marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a5766"/></marker><marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#14304d"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b83232"/></marker></defs>
   <rect width="720" height="292" fill="#ffffff"/>
-  <rect x="110" y="10" width="500" height="62" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
-  <path d="M110 36 V16 a6 6 0 0 1 6 -6 H604 a6 6 0 0 1 6 6 V36 Z" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.2"/>
-  <text x="122" y="27.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">仕様</text>
-  <text x="122" y="59.2" text-anchor="start" font-size="15" fill="#1c2733">水位が低い状態がしばらく続いたら、ポンプを停止する。</text>
+  <rect x="60" y="10" width="600" height="62" rx="6" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <path d="M60 36 V16 a6 6 0 0 1 6 -6 H654 a6 6 0 0 1 6 6 V36 Z" fill="#f4f7fa" stroke="#d5dde6" stroke-width="1.2"/>
+  <text x="72" y="27.2" text-anchor="start" font-size="12" font-weight="700" fill="#4a5766">仕様</text>
+  <text x="72" y="59.2" text-anchor="start" font-size="15" fill="#1c2733">水位が低い状態がしばらく続いたら、ポンプを停止する。</text>
   <text x="180" y="100.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7a4d0f">書かれていないこと</text>
-  <text x="540" y="100.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">AI が決めたこと</text>
+  <text x="540" y="100.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b5f5b">AI が決めた内容</text>
   <rect x="20" y="112" width="320" height="48" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
-  <text x="180.0" y="141.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7a4d0f">何 mm より下を「低い」とするか</text>
+  <text x="180.0" y="141.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7a4d0f">何 mm で「低い」とするか</text>
   <line x1="346" y1="136" x2="374" y2="136" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <rect x="380" y="112" width="320" height="48" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="540.0" y="141.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">100 mm 未満で停止する</text>
+  <text x="540.0" y="141.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">100 mm 未満</text>
   <rect x="20" y="170" width="320" height="48" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
-  <text x="180.0" y="199.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7a4d0f">何秒続いたら停止するか</text>
+  <text x="180.0" y="199.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7a4d0f">どれだけ続いたら停止するか</text>
   <line x1="346" y1="194" x2="374" y2="194" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <rect x="380" y="170" width="320" height="48" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="540.0" y="199.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">5 秒続いたら停止する</text>
+  <text x="540.0" y="199.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">5 秒</text>
   <rect x="20" y="228" width="320" height="48" rx="8" fill="#fdf6e3" stroke="#b7791f" stroke-width="1.5"/>
   <text x="180.0" y="257.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7a4d0f">どうなれば運転に戻すか</text>
   <line x1="346" y1="252" x2="374" y2="252" stroke="#0b7a75" stroke-width="2.2" marker-end="url(#arrow)"/>
   <rect x="380" y="228" width="320" height="48" rx="8" fill="#e6f3f2" stroke="#0b7a75" stroke-width="1.5"/>
-  <text x="540.0" y="257.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">運転の指令を受けたら、運転に戻す</text>
+  <text x="540.0" y="257.1" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b5f5b">運転の指令を受けたら、運転する</text>
 </svg>
