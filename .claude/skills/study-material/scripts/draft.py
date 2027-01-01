@@ -6,16 +6,21 @@
     python draft.py <資料のフォルダ> --edit <章のファイル名> [...] [--with <材料のパス> ...]
     python draft.py <資料のフォルダ> --wait
 
-時間がかかるため（章を1つ追加する場合は約10分、新しい資料の全体では約20分）、バックグラウンドで実行する。
+時間がかかるため（章を1つ追加する場合は約15分、新しい資料の全体では約25分）、バックグラウンドで実行する。
 開始のコマンドはすぐに戻る。終了するまで、--wait を繰り返して待つ。--wait は進行状況を表示し、1回で最大100秒待つ。
 
 1. 書き手（Opus）を n 人、資料のコピーの中で別々に実行する。書き手が読めるのは、資料のコピー、
    --with で渡した材料、文体の手本（assets/example/）、依頼書だけである。作業中の会話とスキルは読まない
 2. n 本の文体を、依頼者の評価を基準にして判定し（gate.py）、合格した中で最も点の高い1本を残す
 3. 残した1本から、伝わらない可能性のある箇所を挙げる（gate.py）
-4. 編集者（Opus。書き手とは別）が、挙がった箇所を修正する。文は増やさない。修正後に文体の判定が下がった場合は、修正を取り消す
-5. 照合役が、下書きの事実を材料と照合し、材料にない記述と食い違う記述を挙げる
-6. 結果を資料のフォルダに書き戻す。ほかの候補と記録は、<資料のフォルダ>/.draft/ に残る（Git には入れない）
+4. 編集者（Opus。書き手とは別）が、挙がった箇所を修正する。削除を先に検討し、削除で解決できない場合だけ言い換える
+5. 編集者が書き換えた行を、判定役と指摘役が読み直す。再び挙がった行は、編集者が、削除するか、書き換える前の文に戻す。
+   この2回目の修正では、言い換えを道具が取り消す。編集者が書き換えた文は、読み直しを通ってから資料に入る
+6. 修正後に文体の判定が不合格になった場合と、10点以上下がった場合は、4 と 5 を取り消す
+7. 照合役が、下書きの事実を材料と照合し、材料にない記述と食い違う記述を挙げる
+8. 結果を資料のフォルダに書き戻す。ほかの候補と記録は、<資料のフォルダ>/.draft/ に残る（Git には入れない）
+
+5 は、編集者が書き換えて作った文を、依頼者が不自然だと評価したために追加した（見本3の最初の文）。
 
 --edit を付けると、3 以降だけを既存の章に対して行う。--fg を付けると、バックグラウンドにせず、終了まで待つ。
 
@@ -23,6 +28,7 @@
 モデルは --writer、--editor、--judges で変更できる。
 """
 import argparse
+import difflib
 import itertools
 import json
 import os
@@ -66,10 +72,10 @@ EDITOR = """{target} は、勉強会資料の下書きである。あなたは�
 
 `inputs/指摘.md` は、別の読み手が下書きを読んで挙げた、読む人に伝わらない可能性のある箇所である。1件ずつ本文で確認し、指摘が当たっている箇所を修正する。当たっていない指摘は修正しない。
 
-修正の方法は、次の4つから選ぶ。
-- 言い換える：指す対象が1つに決まる具体的な名前に置き換える。読む人が実物を見て思い浮かべる名前（コメント、角括弧の欄、ファイル名など）を使う
+修正の方法は、次の順に検討する。
+- 削除する：なくても読む人が困らない文、語句、表の行、補足は削除する。指摘された語句を削除しても、読む人に必要な内容が残る場合は、言い換えずに削除する
 - 日本語の意味を添える：英語の見出しや用語には、「Requirements（要件）」のように、その場に日本語の意味を添える。この修正では、語句を追加してよい
-- 削除する：なくても読む人が困らない文、表の行、補足は削除する
+- 言い換える：削除すると必要な内容が失われる場合だけ、指す対象が1つに決まる具体的な名前に置き換える。読む人が実物を見て思い浮かべる名前（コメント、角括弧の欄、ファイル名など）を使う。「その下に書く内容」「そこに書く項目」のように、指示語と意味の広い名詞を組み合わせた語句は使用しない
 - 例を差し替える：前提の知識がないと理解できない例は、材料にある、より単純な例に差し替える
 
 修正の条件：
@@ -80,7 +86,21 @@ EDITOR = """{target} は、勉強会資料の下書きである。あなたは�
 - 指摘されていない箇所は変更しない
 - 質問や確認はできない。Web は使用できない
 
+言い換えた文は、別の読み手がもう一度読む。そこで再び挙がった文は、削除するか、元の文に戻すことになる。
+
 修正後、`mkdocs build --strict -f {folder}/mkdocs.yml -d /tmp/site_check` が通ることを確認する。最後に、修正した箇所を「修正前 → 修正後」の形ですべて報告し、修正しなかった指摘には理由を1行で添える。"""
+
+EDITOR2 = """{target} は、勉強会資料の下書きである。編集者が一部の文を書き換えた後、別の読み手が読み直し、書き換えた文のいくつかを、伝わらない、または不自然だと挙げた。
+
+読む人：{reader}
+
+`inputs/指摘.md` に、挙げられた文、その理由、書き換える前の文がある。1件ずつ本文で確認し、指摘が当たっている文を、次のどちらかで修正する。当たっていない指摘は修正しない。
+- 削除する：指摘された語句、文、表の行を削除する。削除に合わせて、文末だけを整える
+- 戻す：書き換える前の文に、一字一句そのまま戻す
+
+言い換えは行わない。言い換えて作成した文が、再び不自然になったためである。言い換えた修正は、自動で取り消される。ほかの箇所は変更しない。質問や確認はできない。Web は使用できない。
+
+修正後、`mkdocs build --strict -f {folder}/mkdocs.yml -d /tmp/site_check` が通ることを確認する。最後に、修正した箇所を「修正前 → 修正後」の形で報告する。"""
 
 FACTS = """material フォルダには、勉強会の資料のフォルダ `{folder}/` と、その資料を書くのに使った材料 `inputs/` があります。
 
@@ -181,8 +201,109 @@ def choose(works, cands, folder, models, say, log):
     return winner
 
 
+def _pairs(xs, ys):
+    """修正前の行 xs と修正後の行 ys を、順序を保って、似ている行どうしで対応させる。[(xs の番号か None, ys の番号か None)]"""
+    sim = [[difflib.SequenceMatcher(None, x, y, autojunk=False).ratio() for y in ys] for x in xs]
+    best = [[0.0] * (len(ys) + 1) for _ in range(len(xs) + 1)]
+    for i in range(len(xs) - 1, -1, -1):
+        for j in range(len(ys) - 1, -1, -1):
+            take = sim[i][j] + best[i + 1][j + 1] if sim[i][j] >= 0.4 else 0.0
+            best[i][j] = max(take, best[i + 1][j], best[i][j + 1])
+    out, i, j = [], 0, 0
+    while i < len(xs) and j < len(ys):
+        if sim[i][j] >= 0.4 and best[i][j] == sim[i][j] + best[i + 1][j + 1]:
+            out.append((i, j))
+            i, j = i + 1, j + 1
+        elif best[i][j] == best[i + 1][j]:
+            out.append((i, None))
+            i += 1
+        else:
+            out.append((None, j))
+            j += 1
+    return out + [(k, None) for k in range(i, len(xs))] + [(None, k) for k in range(j, len(ys))]
+
+
+def keep_deletions(before, after, allow=()):
+    """編集者の修正のうち、削除と、日本語の意味の追加と、allow にある行（書き換える前の行）へ戻す修正だけを残す。
+    言い換えた行と、追加された行は、修正前に戻す。
+    戻り値：（残した結果の文章、取り消した修正 [(修正前, 修正後)]）"""
+    a, b = before.splitlines(), after.splitlines()
+    out, undone = [], []
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if tag == "equal":
+            out += b[j1:j2]
+            continue
+        for i, j in _pairs(a[i1:i2], b[j1:j2]):
+            x, y = (a[i1 + i] if i is not None else None), (b[j1 + j] if j is not None else None)
+            if y is None:
+                continue  # 行の削除は残す
+            if y in allow:
+                out.append(y)
+            elif x is None:
+                if y.strip():
+                    undone.append(("", y))  # 追加された行は取り消す
+                else:
+                    out.append(y)
+            elif gate.deletion_only(x, y, gloss=True):
+                out.append(y)
+            else:
+                out.append(x)
+                undone.append((x, y))
+    return "\n".join(out) + "\n", undone
+
+
+def recheck(w, folder, target_files, base, reader, model, judges, say):
+    """編集者が書き換えた行を、判定役と指摘役に読み直させる。再び挙がった行は、削除するか、書き換える前の文に戻させる。
+    base は、書き換える前の章の文章。戻り値：（記録、修正後の文体の判定）"""
+    old = {f: base[f].splitlines() for f in target_files}
+    new = {f: [l for l in p.read_text(encoding="utf-8").splitlines() if l.strip() and not l.lstrip().startswith("#") and l not in set(old[f])]
+           for f, p in target_files.items()}
+    after = gate.natural(target_files, judges)
+    if not any(new.values()):
+        return "", after
+    found = gate.spots(target_files, judges)
+    again = {}
+    for f in target_files:
+        why = {it["quote"]: it["why"] for it in found[f]}
+        why.update({x["quote"]: x["why"] for r in after[f] for x in r.get("worst") or []})
+        for line in new[f]:
+            q = gate.hits(line, why)
+            if q:
+                was = difflib.get_close_matches(line, old[f], n=1, cutoff=0.4)
+                again.setdefault(f, []).append((line, why[q], was[0] if was else ""))
+    k = sum(len(v) for v in again.values())
+    say(f"編集者が書き換えた {sum(len(v) for v in new.values())} 行を、判定役と指摘役が読み直した。再び挙がった行：{k} 件")
+    if not k:
+        return "\n\n# 書き換えた行の読み直し\n\n再び挙がった行はない。\n", after
+    text = "# 書き換えた後に、再び挙がった文\n\n" + "".join(
+        f"## {f}\n\n" + "".join(f"- 挙げられた文：{line}\n    - 理由：{y}\n    - 書き換える前の文：{was or '（なし。編集者が追加した文）'}\n" for line, y, was in v) + "\n"
+        for f, v in again.items())
+    keep = {f: p.read_text(encoding="utf-8") for f, p in target_files.items()}
+    (w / "inputs" / "指摘.md").write_text(text, encoding="utf-8")
+    target = "、".join(f"`{folder}/{f}`" for f in target_files)
+    res = roles.work(EDITOR2.format(target=target, reader=reader, folder=folder), w, model, timeout=1800)
+    (w / "inputs" / "指摘.md").unlink(missing_ok=True)
+    undone = []
+    if res["ok"]:
+        for f, p in target_files.items():
+            fixed, u = keep_deletions(keep[f], p.read_text(encoding="utf-8"), allow=set(old[f]))
+            p.write_text(fixed, encoding="utf-8")
+            undone += u
+    if not res["ok"] or any(y.lstrip().startswith("#") for _, y in undone) or not build(w, folder):
+        for f, p in target_files.items():
+            p.write_text(keep[f], encoding="utf-8")
+        say("2回目の修正：取り消した（完了しなかったか、修正後にビルドが通らない）。再び挙がった行は、edit_report.md にある")
+        return "\n\n" + text + "\n（2回目の修正は取り消した。上の文は、修正されていない）\n", after
+    say(f"2回目の修正（削除するか、元の文に戻す）：{res['minutes']}分。言い換えの {len(undone)} か所は取り消した")
+    text += "\n# 2回目の修正の報告\n\n" + res["report"] + "\n"
+    if undone:
+        text += "\n# 道具が取り消した言い換え\n\n" + "\n".join(f"- {x or '（なし）'}\n    - 取り消した修正：{y}" for x, y in undone) + "\n"
+    return "\n\n" + text, gate.natural(target_files, judges)
+
+
 def edit(w, folder, files, reader, model, judges, say, log, brief=""):
-    """伝わらない可能性のある箇所を挙げ、編集者に修正させる。文体の判定が下がった場合と、ビルドが通らない場合は、修正を取り消す。"""
+    """伝わらない可能性のある箇所を挙げ、編集者に修正させる。編集者が書き換えた行は、読み直してから残す。
+    文体の判定が下がった場合と、ビルドが通らない場合は、修正を取り消す。戻り値：（記録、差分、指摘）"""
     commit(w, "before-edit")
     sh("git tag -f before-edit", w)
     target_files = chapters(w, folder, files)
@@ -198,32 +319,37 @@ def edit(w, folder, files, reader, model, judges, say, log, brief=""):
         say("文章量が上限を超えている章：" + "、".join(f"{f}（{c} 字）" for f, c in long.items()))
     if not n and not long:
         return "指摘がなかったため、修正していない。\n", "", flags
+    base = {f: p.read_text(encoding="utf-8") for f, p in target_files.items()}
     (w / "inputs" / "指摘.md").write_text("# 読む人に伝わらない可能性のある箇所\n\n" + flags, encoding="utf-8")
     (w / "inputs" / "依頼書.md").write_text(brief or "（依頼書はない）\n", encoding="utf-8")
     before = gate.natural(target_files, judges)
     target = "、".join(f"`{folder}/{f}`" for f in target_files)
     res = roles.work(EDITOR.format(target=target, reader=reader, folder=folder), w, model, timeout=3000)
     (w / "inputs" / "指摘.md").unlink(missing_ok=True)
-    (w / "inputs" / "依頼書.md").unlink(missing_ok=True)
     if not res["ok"] or not build(w, folder):
+        (w / "inputs" / "依頼書.md").unlink(missing_ok=True)
         sh("git checkout -q . && git clean -fdq", w)
         say(f"編集者（{model}）：取り消した（完了しなかったか、修正後にビルドが通らない）")
         return "（取り消した：編集者が完了しなかったか、修正後にビルドが通らない）\n\n" + res["report"], "", flags
-    after = gate.natural(target_files, judges)
-    worse = [f for f in target_files
-             if gate.passed(before[f])[0] and (not gate.passed(after[f])[0] or gate.passed(after[f])[1] < gate.passed(before[f])[1] - 5)]
-    log.append("修正後の文体の判定\n\n" + gate.natural_md(after))
-    if worse:
-        sh("git checkout -q . && git clean -fdq", w)
-        say(f"編集者（{model}）：取り消した（修正後に文体の判定が下がった：{'、'.join(worse)}）")
-        return "（取り消した：修正後に文体の判定が下がった）\n\n" + res["report"], "", flags
     lines = len([l for l in sh(f"git diff -U0 HEAD -- {folder}", w).stdout.splitlines() if l.startswith("+") and not l.startswith("+++")])
     say(f"編集者（{model}）：{res['minutes']}分、{lines}行を修正した")
+    second, after = recheck(w, folder, target_files, base, reader, model, judges, say)
+    (w / "inputs" / "依頼書.md").unlink(missing_ok=True)
+    # 判定の点は、同じ章でも実行のたびに5点ほど変わる。取り消すのは、不合格になった場合と、10点以上下がった場合とする
+    worse = [f for f in target_files
+             if gate.passed(before[f])[0] and (not gate.passed(after[f])[0] or gate.passed(after[f])[1] <= gate.passed(before[f])[1] - 10)]
+    log.append("修正前の文体の判定\n\n" + gate.natural_md(before) + "\n修正後の文体の判定\n\n" + gate.natural_md(after))
+    if worse:
+        diff = sh(f"git -c core.quotepath=false diff HEAD -- {folder}", w).stdout
+        sh("git checkout -q . && git clean -fdq", w)
+        say("修正を取り消した（修正後に文体の判定が下がった：" + "、".join(
+            f"{f} {gate.passed(before[f])[1]} 点 → {gate.passed(after[f])[1]} 点" for f in worse) + "）。取り消した修正は edit.diff にある")
+        return "（取り消した：修正後に文体の判定が下がった）\n\n" + res["report"] + second, "（取り消した修正）\n" + diff, flags
     for f, p in target_files.items():
         ok, mean = gate.passed(after[f])
         say(f"- {f}　文体：{'合格' if ok else '不合格'}（平均 {mean} 点）　本文 {gate.chars(p)} 字")
     commit(w, "edit")
-    return res["report"], sh(f"git -c core.quotepath=false diff before-edit HEAD -- {folder}", w).stdout, flags
+    return res["report"] + second, sh(f"git -c core.quotepath=false diff before-edit HEAD -- {folder}", w).stdout, flags
 
 
 def facts(root, w, folder, files, say):
@@ -274,7 +400,7 @@ def start(a, src):
         p = subprocess.Popen([sys.executable, str(Path(__file__).resolve()), *sys.argv[1:], "--run", str(out)],
                              stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, start_new_session=True)
     (src / ".draft" / "current.json").write_text(json.dumps({"run": str(out), "pid": p.pid, "t": time.time()}), encoding="utf-8")
-    print(f"下書きの作成を、バックグラウンドで開始した（章を1つ追加する場合は約10分、新しい資料の全体では約20分かかる）。\n"
+    print(f"下書きの作成を、バックグラウンドで開始した（章を1つ追加する場合は約15分、新しい資料の全体では約25分かかる）。\n"
           f"終わるまで、次のコマンドを繰り返して待つ。待つ間に、資料のフォルダを変えない。\n"
           f"    python {Path(__file__).resolve()} {a.folder} --wait")
 
@@ -409,7 +535,7 @@ def work(a, src, brief, out):
     print(f"""
 下書きができた。記録：{out}/
 - report.md：文体の判定の理由と、不自然だと判定された文
-- flags.md：伝わらない可能性のある箇所。edit_report.md：編集者が修正した箇所（修正前 → 修正後）
+- flags.md：編集者に渡した指摘。edit_report.md：編集者が修正した箇所（修正前 → 修正後）と、書き換えた行の読み直しの結果
 - facts.md：材料と合わない可能性のある記述。1件ずつ確認する""" + ("" if a.edit else """
 - candidates/：選ばれなかった下書き""") + f"""
 次に、python {HERE / 'check.py'} {a.folder} [章のファイル名 ...] --links を実行し、画面の画像を自分で読む""", flush=True)

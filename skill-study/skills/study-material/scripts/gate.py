@@ -14,8 +14,11 @@
 
 基準を渡さない AI は、依頼者が30点と評価した章に70〜88点を付けた。基準を渡すと、30〜48点を付けた。
 判定は不合格の候補を見つけるためのもので、合格は「依頼者が良いと言う」ことを意味しない。
+文体の判定が合格の章にも、不自然な文は残る。判定役が挙げた文は、依頼者が認めた章でも同じ程度に挙がるため、
+挙がった数は合否に使用しない。編集者が書き換えた文が挙がった場合だけ、その文を修正の対象にする（draft.py）。
 結果は <資料のフォルダ>/.draft/gate.md に保存する。
 """
+import difflib
 import re
 import shutil
 import sys
@@ -117,6 +120,42 @@ def spots(files, models=MODELS):
     for d in mats.values():
         shutil.rmtree(d, ignore_errors=True)
     return out
+
+
+GLOSS = re.compile(r"(?:<br>)?（[^（）\n]{1,40}）")
+_FUNC = re.compile(r"[ぁ-ゖー、。\s\d|.\-*`#:：<>/brBR]*")
+
+
+def deletion_only(before, after, gloss=False):
+    """after が、before から語句を削除しただけの文章であることを確かめる。
+    追加を認めるのは、文末を整えるひらがなと句読点、番号の数字、記号だけである。漢字やカタカナの語句が追加されていれば、言い換えと見なす。
+    gloss を True にすると、「Requirements（要件）」のように括弧で添えた日本語の意味の追加も認める。"""
+    if gloss:
+        had = set(GLOSS.findall(before))
+        after = GLOSS.sub(lambda m: m.group(0) if m.group(0) in had else "", after)
+    added = "".join(after[j1:j2] for tag, _, _, j1, j2 in difflib.SequenceMatcher(None, before, after, autojunk=False).get_opcodes()
+                    if tag in ("insert", "replace"))
+    return bool(_FUNC.fullmatch(added)) and len(re.sub(r"[\s\d|.\-*`#:：<>/]", "", added)) <= 8 * (1 + before.count("\n"))
+
+
+def _norm(s):
+    return re.sub(r"[\s*`「」|]|<br>|\[\^[^\]]+\]", "", s)
+
+
+def hits(line, quotes):
+    """章の1行（line）が、挙げられた箇所（quotes）のどれかに当たるか。当たった箇所を返す。
+    判定役は文を少し変えて写すことがあるため、記号を除いて、12字以上の同じ並びがあれば当たりとする。"""
+    a = _norm(line)
+    for q in quotes:
+        b = _norm(q)
+        if len(b) < 6 or len(a) < 6:
+            continue
+        if b in a or a in b:
+            return q
+        m = difflib.SequenceMatcher(None, a, b, autojunk=False).find_longest_match(0, len(a), 0, len(b))
+        if m.size >= 12 and m.size >= 0.5 * min(len(a), len(b)):
+            return q
+    return None
 
 
 def chars(path):
