@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""書き手、編集者、読み比べの役を、作業中の会話から切り離した別の Claude Code として動かす部品。
+"""書き手、編集者、判定などの役を、作業中の会話から独立した別の Claude Code として実行するモジュール。
 
-- 役は、リポジトリの外の一時フォルダで動く。作業中の会話、CLAUDE.md、スキル、フックは読み込まれない
+- 役は、リポジトリの外の一時フォルダで実行する。作業中の会話、CLAUDE.md、スキル、フックは読み込まれない
 - 役が読めるのは、渡した資料だけである
-- 読み比べの役には、読む人が画面で見るものに近い形で資料を渡す（図は画像で見せ、図の説明文は渡さない）
+- 資料を読む役には、読む人が画面で見る表示に近い形で資料を渡す（図は画像で見せ、図の説明文は渡さない）
 """
 import json
 import os
@@ -15,7 +15,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-READER = "GitHub Copilot を使う、組み込み機器のソフトウェア開発部門の開発者。開発の経験は長いが、題材は名前を聞いたことがある程度。日本人で、英語を読むのには時間がかかる。"
+READER = "GitHub Copilot を使用する、組み込み機器のソフトウェア開発部門の開発者。開発経験は長いが、題材は名前を聞いたことがある程度である。日本人で、英語を読むには時間がかかる。"
 
 
 _spent = [0.0]
@@ -28,13 +28,13 @@ def _add_cost(out):
 
 
 def spent():
-    """このプロセスで動かした役の費用の合計（米ドル）。"""
+    """このプロセスで実行した役の費用の合計（米ドル）。"""
     return _spent[0]
 
 
 def need_claude():
     if shutil.which("claude") is None:
-        raise SystemExit("claude コマンドがない。SKILL.md の「claude コマンドが使えないとき」の手順で進める")
+        raise SystemExit("claude コマンドがない。SKILL.md の「claude コマンドが使用できない場合」の手順で進める")
 
 
 def _env():
@@ -44,7 +44,7 @@ def _env():
 
 
 def clean(text):
-    """Markdown を、読む人が画面で見るものに近づける。"""
+    """Markdown を、読む人が画面で見る表示に近い形に変換する。"""
     def pic(m):
         src = re.search(r'<img[^>]*src="([^"]+)"', m.group(0))
         return f"［図：{src.group(1)}］" if src else ""
@@ -57,7 +57,7 @@ def clean(text):
 
 
 def package(docs, dest):
-    """docs フォルダから、読ませる資料（Markdown と、本文が使う画像）を dest に作る。"""
+    """docs フォルダから、役に渡す資料（Markdown と、本文で使用する画像）を dest に作成する。"""
     docs, dest = Path(docs), Path(dest)
     dest.mkdir(parents=True, exist_ok=True)
     names = sorted(p.name for p in docs.glob("*.md"))
@@ -75,7 +75,7 @@ def package(docs, dest):
 
 
 def ask(prompt, schema, material=None, model="opus", timeout=1500, tries=2):
-    """読むだけの役。prompt を渡し、schema の形の答えを返す。失敗したら None。"""
+    """読み取りだけを行う役。prompt を渡し、schema の形式の回答を返す。失敗した場合は None を返す。"""
     for _ in range(tries):
         work = tempfile.mkdtemp(prefix="role_")
         try:
@@ -99,13 +99,13 @@ def ask(prompt, schema, material=None, model="opus", timeout=1500, tries=2):
 
 
 def ask_many(jobs, workers=8):
-    """jobs: [(prompt, schema, material, model)]。同じ順で答えのリストを返す。"""
+    """jobs: [(prompt, schema, material, model)]。同じ順序で回答のリストを返す。"""
     with ThreadPoolExecutor(workers) as ex:
         return list(ex.map(lambda j: ask(*j), jobs))
 
 
 def work(prompt, cwd, model="opus", timeout=4200):
-    """ファイルを読み書きする役（書き手、編集者）。cwd の中で作業させ、最後の報告、分、費用を返す。"""
+    """ファイルを読み書きする役（書き手、編集者）。cwd の中で作業させ、最後の報告、所要時間（分）、費用を返す。"""
     cmd = ["claude", "-p", prompt, "--model", model, "--permission-mode", "acceptEdits",
            "--allowedTools", "Bash", "Read", "Write", "Edit", "Glob", "Grep",
            "--disallowedTools", "WebSearch", "WebFetch",
@@ -122,7 +122,7 @@ def work(prompt, cwd, model="opus", timeout=4200):
 
 
 def relabel(text, a, b):
-    """審査役の文の中の「A」「B」を、実際の版の名前に置き換える。"""
+    """判定役の文に含まれる「A」「B」を、実際の版の名前に置き換える。"""
     return re.sub(r"(?<![A-Za-z])[AB](?![A-Za-z])", lambda m: a if m.group(0) == "A" else b, text or "")
 
 

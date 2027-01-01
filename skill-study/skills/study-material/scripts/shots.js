@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// ビルドした資料のページを、画像にする。あわせて、横のはみ出しと、小さい字を調べる。
-// 画像は、見出し（h2）の切れ目で、縦に分ける。
+// ビルドした資料のページを画像として保存する。あわせて、横のはみ出しと小さい字を調べる。
+// 画像は、見出し（h2）の位置で縦に分割する。
 //
 // 使い方: node shots.js <site フォルダ> <出力フォルダ> [ページ.html ...] [--width 390] [--wide] [--plain]
-//   ページを省くと、site フォルダ直下の全ページ（404.html を除く）。
-//   既定は、スマートフォンの幅（390px）。--wide を付けると、PC の幅（1280px）でも撮る。
-//   --plain は、読み比べの役に見せる画像を作る：本文だけを、幅 820px で撮る（ヘッダー、目次、脚注は消す）。
+//   ページを省略した場合は、site フォルダ直下の全ページ（404.html を除く）を対象にする。
+//   既定の幅は、スマートフォンの幅（390px）である。--wide を付けると、PC の幅（1280px）の画像も保存する。
+//   --plain を付けると、読み比べの役に見せる画像を作成する。本文だけを幅 820px で保存する（ヘッダー、目次、脚注は非表示にする）。
 const fs = require('fs'), path = require('path'), http = require('http');
 const { chromium } = require('playwright');
 
@@ -86,7 +86,7 @@ const server = http.createServer((req, res) => {
     await ctx.close();
   }
   if (!PLAIN) {
-    // PC の幅（1280px）で、文が細切れに折り返す表の列を探す。狭い画面では表を縦に並べ直すので、広い画面でだけ起きる
+    // PC の幅（1280px）で、文が細かく折り返す表の列を探す。狭い画面では表を縦に並べ替えるため、この問題は広い画面だけで発生する
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, locale: 'ja-JP' });
     for (const pg of pages) {
       const page = await ctx.newPage();
@@ -112,6 +112,6 @@ const server = http.createServer((req, res) => {
   await browser.close(); server.close();
   fs.writeFileSync(path.join(out, 'report.json'), JSON.stringify(report, null, 1));
   for (const r of report) {
-    console.log(`${r.page} (${r.width}px): 画像 ${r.tiles.length}枚、本文 約${r.chars}字（約${r.minutes}分）` + (r.overflow.length ? `、はみ出し: ${[...new Set(r.overflow)].join(' / ')}` : '') + (r.code_scroll ? `、横に切れるコード ${r.code_scroll}個` : '') + (r.small_text.length ? `、小さい字: ${r.small_text.join(' ')}` : '') + ((r.narrow || []).length ? `、PC の幅で細切れに折り返す表の列 ${r.narrow.length}個` : ''));
+    console.log(`${r.page} (${r.width}px): 画像 ${r.tiles.length}枚、本文 約${r.chars}字（約${r.minutes}分）` + (r.overflow.length ? `、はみ出し: ${[...new Set(r.overflow)].join(' / ')}` : '') + (r.code_scroll ? `、横に切れるコード ${r.code_scroll}個` : '') + (r.small_text.length ? `、小さい字: ${r.small_text.join(' ')}` : '') + ((r.narrow || []).length ? `、PC の幅で細かく折り返す表の列 ${r.narrow.length}個` : ''));
   }
 })().catch(e => { console.error(e); process.exit(1); });

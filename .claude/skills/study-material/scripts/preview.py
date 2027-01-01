@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""公開する前に依頼者に見せる、1枚のプレビューのページを作る。
+"""公開前に依頼者に見せる、1ページのプレビューを作成する。
 
 使い方:
     python preview.py <資料のフォルダ> [章のファイル名 ...]
 
-- 章を指定すると、その章だけを載せる。指定しないと、目次の順に全部の章を載せる
-- できるのは `<資料のフォルダ>/.preview/preview.html` の1ファイル。公開されるページと同じ見た目で、
-  スタイルと画像を中に含むので、このファイルだけで表示できる
-- 依頼者に見せる方法：ページを非公開で置ける道具（claude-artifacts の publish_files など）があれば、
-  このファイルを index.html として置き、できたリンクを伝える。なければ、.preview/ の画面の画像を送る
+- 章を指定した場合は、その章だけを掲載する。指定しない場合は、すべての章を目次の順に掲載する
+- 作成されるのは `<資料のフォルダ>/.preview/preview.html` の1ファイルである。公開されるページと同じ見た目で、
+  スタイルと画像を含むため、このファイルだけで表示できる
+- 依頼者に見せる方法：非公開のページを配置する手段（claude-artifacts の publish_files など）があれば、
+  このファイルを index.html として配置し、リンクを伝える。なければ、.preview/ の画面の画像を送信する
 """
 import base64
 import html
@@ -22,7 +22,7 @@ from pathlib import Path
 
 
 def nav_pages(folder):
-    """mkdocs.yml の nav に書かれた順の、Markdown のファイル名。"""
+    """mkdocs.yml の nav に書かれた順に並べた、Markdown のファイル名。"""
     text = (folder / "mkdocs.yml").read_text(encoding="utf-8")
     m = re.search(r"^nav:\n((?:[ \t]+.*\n?|\n)+)", text, flags=re.M)
     names = re.findall(r"([\w./-]+\.md)\s*$", m.group(1), flags=re.M) if m else []
@@ -35,7 +35,7 @@ def data_uri(path):
 
 
 def article(site, page, n, included):
-    """1ページの本文を取り出し、ほかのページの本文と1枚に並べられるように、id とリンクを直す。"""
+    """1ページの本文を取り出し、ほかのページの本文と1ページに並べられるように、id とリンクを変更する。"""
     text = (site / page).read_text(encoding="utf-8")
     m = re.search(r'<article class="md-content__inner md-typeset">(.*?)</article>', text, flags=re.S)
     body = m.group(1)
@@ -81,7 +81,7 @@ def main():
     names = args[1:] or nav_pages(folder)
     pages = [n[:-3] + ".html" for n in names if (site / (n[:-3] + ".html")).is_file()]
     if not pages:
-        sys.exit("載せるページがない")
+        sys.exit("掲載するページがない")
     parts, first = [], None
     for i, page in enumerate(pages, 1):
         body, full = article(site, page, i, pages)
@@ -116,7 +116,7 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(site_name)}（公開前の下書き）</title>
-<meta name="claude:search" content="勉強会の資料「{html.escape(site_name)}」の、公開前の下書き。公開されるページと同じ見た目で、本文を1枚に並べてある。読んで、公開してよいかを確かめるためのページ。">
+<meta name="claude:search" content="勉強会の資料「{html.escape(site_name)}」の、公開前の下書き。公開されるページと同じ見た目で、本文を1ページに並べている。公開してよいかを確認するためのページである。">
 {''.join(css)}
 <style>
 .md-main__inner {{ margin-top: 0; }}
@@ -130,7 +130,7 @@ a.not-in-preview {{ color: inherit; text-decoration: underline dotted; cursor: d
 </style>
 </head>
 {body_tag}
-<div class="preview-bar">公開前の下書き（{html.escape(scope)}）。点線の下線のリンクは、この下書きには入っていないページへのリンク</div>
+<div class="preview-bar">公開前の下書き（{html.escape(scope)}）。点線の下線が付いたリンクは、この下書きに含まれていないページへのリンク</div>
 {toc}
 <div class="md-container"><main class="md-main"><div class="md-main__inner md-grid"><div class="md-content">
 {''.join(parts)}
@@ -145,7 +145,7 @@ a.not-in-preview {{ color: inherit; text-decoration: underline dotted; cursor: d
     size = len(out.encode()) / 1e6
     print(f"{dest / 'preview.html'}（{size:.1f} MB、{len(pages)} ページ）")
     if size > 14:
-        print("16 MB を超えると、ページとして置けない。章を分けて作る")
+        print("16 MB を超えると、ページとして配置できない。章を分けて作成する")
 
 
 if __name__ == "__main__":

@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""資料の中の「日本語の説明が付いていないかもしれない英語」を一覧にする。
+"""資料の中にある、日本語の説明が付いていない可能性のある英語を一覧で表示する。
 
 使い方:
     python find_english.py <資料のフォルダ> [章のファイル名 ...]
 
-合否は出さない。1件ずつ見て、日本語の説明を足すか、意図して英語のままにするかを決める。
-出すもの：
+合否は判定しない。1件ずつ確認し、日本語の説明を追加するか、意図して英語のままにするかを決める。
+表示する項目：
 - 日本語が1字もないコードブロック（英単語が15語以上。コマンドの例は除く）と、直後に説明があるか
-- 英単語だけの表のセルが並ぶ行、英単語が続く見出しと地の文
-- 図の部品（class="fig"）、Mermaid、SVG の中の、英語だけの言葉
+- 英単語だけの表のセルが並ぶ行、英単語が続く見出しと本文
+- 図の部品（class="fig"）、Mermaid、SVG の中の、英語だけの語句
 """
 import re
 import sys
@@ -88,7 +88,7 @@ def scan_svg(path):
 
 
 def scan(folder, only=None):
-    """only に章のファイル名を渡すと、その章だけを調べる（画像の元の SVG は調べない）。"""
+    """only に章のファイル名を渡した場合は、その章だけを調べる（画像の元の SVG は調べない）。"""
     folder = Path(folder)
     rows = []
     for f in sorted((folder / "docs").rglob("*.md")):
@@ -110,4 +110,4 @@ if __name__ == "__main__":
     found = scan(sys.argv[1], [Path(a).name for a in sys.argv[2:]] or None)
     for f, n, kind, text in found:
         print(f"{f}:{n}\t{kind}\t{text}")
-    print(f"\n{len(found)} 件。1件ずつ、日本語の説明を足すか、英語のままでよい理由があるかを確かめる。")
+    print(f"\n{len(found)} 件。1件ずつ、日本語の説明を追加するか、英語のままでよい理由があるかを確認する。")

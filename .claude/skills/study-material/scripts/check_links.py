@@ -13,7 +13,7 @@ from pathlib import Path
 if len(sys.argv) != 2:
     sys.exit("使い方: python scripts/check_links.py <フォルダ名>")
 
-# コードブロックの中の URL は、例として書かれたものなので対象外にする
+# コードブロックの中の URL は、例として書かれたものであるため、対象外にする
 urls = {}
 for path in sorted(Path(sys.argv[1], "docs").rglob("*.md")):
     text = re.sub(r"```.*?```", "", path.read_text(encoding="utf-8"), flags=re.S)
@@ -39,7 +39,7 @@ def check(item):
         return False, f"NG        {name}  {url}\n          {error}"
 
 
-# NG か REDIRECT が1つでもあれば、終了コードを 1 にする
+# NG か REDIRECT が1つでもある場合は、終了コードを 1 にする
 with ThreadPoolExecutor(8) as ex:
     results = list(ex.map(check, urls.items()))
 for _, line in results:

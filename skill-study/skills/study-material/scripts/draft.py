@@ -1,25 +1,26 @@
 #!/usr/bin/env python3
-"""下書きを作る。新しい文脈の書き手に書かせ、読み比べで1本を選び、別の編集者が直す。
+"""下書きを作る。新しい文脈の書き手に書かせ、依頼者の評価を基準にして1本を選び、伝わらない箇所を別の編集者が修正する。
 
 使い方:
     python draft.py <資料のフォルダ> <依頼書.md> [--with <材料のパス> ...] [--n 3]
     python draft.py <資料のフォルダ> --edit <章のファイル名> [...] [--with <材料のパス> ...]
     python draft.py <資料のフォルダ> --wait
 
-時間がかかるので（章を1つ足すなら10分、新しい資料の全体なら30分ほど）、裏で進める。始めるコマンドは、すぐに戻る。
-終わるまで、--wait を繰り返して待つ。--wait は、進み具合を表示し、1回で最大100秒待つ。
+時間がかかるため（章を1つ追加する場合は約10分、新しい資料の全体では約20分）、バックグラウンドで実行する。
+開始のコマンドはすぐに戻る。終了するまで、--wait を繰り返して待つ。--wait は進行状況を表示し、1回で最大100秒待つ。
 
-1. 書き手（Opus）を n 人、資料の写しの中で、別々に走らせる。書き手が読めるのは、資料の写し、
-   --with で渡した材料、依頼書だけ。作業中の会話も、スキルも読まない
-2. n 本を、審査役（Opus と Fable）が、画面の画像で2本ずつ読み比べ、最も選ばれた1本を残す
-3. 残した1本を、編集者（Opus。書き手とは別）が、読む人のつもりで読み、止まる所を直す。これを2回行う
-4. 照合役が、下書きの事実を材料と突き合わせ、材料にない記述と、食い違う記述を挙げる
-5. 結果を資料のフォルダに書き戻す。ほかの候補と記録は、<資料のフォルダ>/.draft/ に残る（Git には入れない）
+1. 書き手（Opus）を n 人、資料のコピーの中で別々に実行する。書き手が読めるのは、資料のコピー、
+   --with で渡した材料、文体の手本（assets/example/）、依頼書だけである。作業中の会話とスキルは読まない
+2. n 本の文体を、依頼者の評価を基準にして判定し（gate.py）、合格した中で最も点の高い1本を残す
+3. 残した1本から、伝わらない可能性のある箇所を挙げる（gate.py）
+4. 編集者（Opus。書き手とは別）が、挙がった箇所を修正する。文は増やさない。修正後に文体の判定が下がった場合は、修正を取り消す
+5. 照合役が、下書きの事実を材料と照合し、材料にない記述と食い違う記述を挙げる
+6. 結果を資料のフォルダに書き戻す。ほかの候補と記録は、<資料のフォルダ>/.draft/ に残る（Git には入れない）
 
---edit を付けると、3 から後だけを、今ある章に対して行う。--fg を付けると、裏に回さず、終わるまで待つ。
+--edit を付けると、3 以降だけを既存の章に対して行う。--fg を付けると、バックグラウンドにせず、終了まで待つ。
 
-この組み合わせは、同じ依頼で書き比べた結果で決めた（reports/勉強会ハーネス 設計と検証.md）。
-モデルと回数は、--writer、--editor、--judges、--passes で変えられる。
+この手順は、同じ依頼で書き比べた結果と、依頼者の評価で決めた（reports/勉強会ハーネス 設計と検証.md）。
+モデルは --writer、--editor、--judges で変更できる。
 """
 import argparse
 import itertools
@@ -36,58 +37,47 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import gate  # noqa: E402
 import roles  # noqa: E402
 
 SKIP = shutil.ignore_patterns(".preview", ".draft", "site", "__pycache__", ".git")
 
 WRITER_TAIL = """
-この依頼は、依頼者が不在のまま進めます。次のことを守ってください。
-- 質問や確認はできません。迷ったことは自分で決め、最後まで作ってください
-- 公開（コミット、プルリクエスト、マージ）はしません
-- Web は使えません。調べるのは、このフォルダの中だけにしてください。材料は `inputs/` にあります
-- 事実（数値、名前、仕様、手順、画面の表示）は、材料と資料に書かれているものだけを使います。確かめられないことは、書きません
+この依頼は、依頼者が不在の状態で進める。次の条件で作業する。
+- 質問や確認はできない。判断に迷う点は自分で決め、最後まで作成する
+- 公開（コミット、プルリクエスト、マージ）は行わない
+- Web は使用できない。調査はこのフォルダの中だけで行う。材料は `inputs/` にある
+- 事実（数値、名前、仕様、手順、画面の表示）は、材料と資料に書かれている内容だけを使用する。確認できない内容は書かない
+- `inputs/手本/` にある章は、依頼者が「日本語として自然で読みやすい」と認めた資料である。題材は異なるが、文体をこの手本に合わせる。合わせるのは、語彙、文の長さ、読点の打ち方、章と節の書き出し、文と図表の割合である。書き始める前に、手本をすべて読む
 {figures}
-- 最後に `mkdocs build --strict -f {folder}/mkdocs.yml -d /tmp/site_check` が通ることを確かめてください"""
+- 最後に `mkdocs build --strict -f {folder}/mkdocs.yml -d /tmp/site_check` が通ることを確認する"""
 
-FIG_PARTS = "- 図は、Markdown の表か、図の部品（`{folder}/docs/stylesheets/fig.css` の先頭に、種類と書き方がある）で書きます。画像ファイルは作りません"
-FIG_PLAIN = "- 図は、Markdown の表、Mermaid、HTML で書きます。画像ファイルは作りません"
+FIG_PARTS = "- 図は、Markdown の表か、図の部品（`{folder}/docs/stylesheets/fig.css` の先頭に種類と書き方の説明がある）で作成する。画像ファイルは作成しない"
+FIG_PLAIN = "- 図は、Markdown の表、Mermaid、HTML で作成する。画像ファイルは作成しない"
 
-EDITOR = """{target} は、勉強会の資料の、書き上がったばかりの下書きです。あなたは、この下書きを公開の前に読む編集者です。書いた人とは別の人です。
+EDITOR = """{target} は、勉強会資料の下書きである。あなたは、公開前にこの下書きを修正する編集者で、書いた人とは別の人である。
 
 読む人：{reader}
-資料の目的：読む人が、20〜30分で読んで本質をつかみ、最初の一歩を踏み出すための入り口です。
+資料の目的：読む人が20〜30分で読み終え、要点を理解するための入門資料である。
 
-読む人のつもりで、先頭から最後まで読んでください。読んでいて止まる所を、直してください。止まる所とは、次のような所です。
-- 意味を取り直さないと読めない文。だれが、何を、どうするのかがわからない文
-- その場で説明されていない言葉。日本語の意味が付いていない英語
-- 日本語として不自然な言い回し。開発の現場でふだん使わない言葉
-- 前の文や、前の節と、話がつながらない所
+`inputs/手本/` にある章は、依頼者が「日本語として自然で読みやすい」と認めた資料である。先に手本を読む。
 
-直すときは、次のことを守ってください。
-- 内容（事実、理由、条件、数値、例）は変えない。足さない。減らさない
-- 章と節の構成、表の行と列、図の形、コードは、そのままにする。直すのは、文と言葉だけ。表と図の中の言葉も、直してよい
-- 言葉の説明は、その言葉が出てくる所に、短く添える（表や図の中の英語には、その場に日本語の意味を添える）。表や図の前に、説明だけの文を並べない
-- 言葉の説明を足すときは、資料とこのフォルダの材料に書かれていることだけを使う
-- 止まらない文は、直さない。好みで言い換えない
-- 質問や確認はできません。Web は使えません
+`inputs/指摘.md` は、別の読み手が下書きを読んで挙げた、読む人に伝わらない可能性のある箇所である。1件ずつ本文で確認し、指摘が当たっている箇所を修正する。当たっていない指摘は修正しない。
 
-直したら、`mkdocs build --strict -f {folder}/mkdocs.yml -d /tmp/site_check` が通ることを確かめ、直した所を「直す前 → 直した後」の形で、すべて報告してください。"""
+修正の方法は、次の3つから選ぶ。
+- 言い換える：指す対象が1つに決まる具体的な名前に置き換える。読む人が実物を見て思い浮かべる名前（コメント、角括弧の欄、ファイル名など）を使う
+- 削除する：なくても読む人が困らない文、表の行、補足は削除する
+- 例を差し替える：前提の知識がないと理解できない例は、材料にある、より単純な例に差し替える
 
-JUDGE_HEAD = "あなたは、次の読む人です：{reader}\n\n"
-JUDGE_IMAGES = """material フォルダの A と B には、同じ勉強会の資料の2つの版を、画面に表示したときの画像が入っています。A と B のそれぞれについて、ファイル名の順（index があれば最初。次に 01、02、…。同じページは .01、.02 の順）に、すべての画像を開いて、先頭から最後まで読んでください。画像は飛ばさないでください。{scope}"""
-JUDGE_TEXT = """material フォルダの A と B は、同じ勉強会の資料の、2つの版です。どちらも、ファイル名の番号の順に、先頭から最後まで読んでください（index.md があれば、最初に読みます）。本文の「［図：img/〜.png］」は、そこに図が表示されるという印です。その画像ファイルを開いて、図として見てください。`<div class="fig …">` で囲まれた箇条書きや表は、画面では、箱と矢印の図として表示されます。{scope}"""
-JUDGE_TAIL = """
+修正の条件：
+- 文を増やさない。修正後の文章量は、修正前以下にする
+- 事実（数値、名前、仕様、手順）は変更しない。材料と資料に書かれていない内容は追加しない
+- 章と節の構成、図の形、コードは変更しない
+- 文体は手本に合わせる
+- 指摘されていない箇所は変更しない
+- 質問や確認はできない。Web は使用できない
 
-初めて学ぶあなたにとって、どちらの版が、短い時間で要点がつかめて、読んでいて止まらないかを選んでください。次の点を見ます。
-- 何が言いたいのかが、すぐにわかるか
-- 話がつながっているか。なぜ今この話をしているのかがわかるか
-- 日本語が自然か。言葉の意味がわかるか
-- 図が、文より早く伝わるか
-- 当たり前のことや、余計な補足が少ないか
-長いほうが良い、短いほうが良い、という決め方はしないでください。あなたがこの題材をすでに知っていても、ページに書かれていることだけを手がかりにしてください。
-
-choice には、良いほうを A か B で答えます。reason には、決め手を2文以内で書きます。worst_A と worst_B には、それぞれの版でいちばん悪い所を1つ、引用して書きます。"""
-JUDGE_SCHEMA = roles.obj({"choice": {"type": "string", "enum": ["A", "B"]}, "reason": roles.STR, "worst_A": roles.STR, "worst_B": roles.STR})
+修正後、`mkdocs build --strict -f {folder}/mkdocs.yml -d /tmp/site_check` が通ることを確認する。最後に、修正した箇所を「修正前 → 修正後」の形ですべて報告し、修正しなかった指摘には理由を1行で添える。"""
 
 FACTS = """material フォルダには、勉強会の資料のフォルダ `{folder}/` と、その資料を書くのに使った材料 `inputs/` があります。
 
@@ -151,82 +141,71 @@ def setup(root, name, src, extra):
             shutil.copy(p, w / "inputs" / p.name)
         else:
             sys.exit(f"材料がない：{p}")
+    (w / "inputs" / "手本").mkdir(exist_ok=True)
+    for p in sorted((HERE.parent / "assets" / "example").glob("[0-9]*.md")):
+        shutil.copy(p, w / "inputs" / "手本" / p.name)
     sh("git init -q .", w)
     commit(w, "base")
     sh("git tag base", w)
     return w
 
 
-def tiles(w, folder, pages, dest):
-    """読み比べの役に見せる、画面の画像を作る。作れなければ False。"""
-    if shutil.which("node") is None:
-        return False
-    site = Path(tempfile.mkdtemp(prefix="site_"))
-    try:
-        if not build(w, folder, site, strict=False):
-            return False
-        r = subprocess.run(["node", str(HERE / "shots.js"), str(site), str(dest), "--plain"] + pages, capture_output=True, text=True)
-        (Path(dest) / "report.json").unlink(missing_ok=True)
-        return r.returncode == 0 and any(Path(dest).glob("*.png"))
-    finally:
-        shutil.rmtree(site, ignore_errors=True)
+def chapters(w, folder, files):
+    """判定する章（目次のページは除く）。{資料のフォルダからの相対パス: 章のパス}"""
+    return {f: w / folder / f for f in files if Path(f).name != "index.md"}
 
 
-def choose(root, works, cands, src, folder, reader, judges, say, log):
-    """候補を2本ずつ読み比べさせ、最も選ばれた候補の名前を返す。"""
-    targets = sorted({Path(f).name for fs in cands.values() for f in fs if Path(f).name != "index.md"})
-    existing = sorted(p.name for p in (src / "docs").glob("*.md") if p.name != "index.md")
-    partial = [e for e in existing if e not in targets]
-    pages = [t[:-3] + ".html" for t in targets] if partial else []
-    images = all(tiles(works[n], folder, pages, root / "pk" / n) for n in cands)
-    if images:
-        scope = f"入っているのは、資料のうち「{'」「'.join(t[:-3] for t in targets)}」のページです。" if partial else ""
-        prompt = JUDGE_HEAD.format(reader=reader) + JUDGE_IMAGES.format(scope=scope) + JUDGE_TAIL
-    else:
-        say("（画面の画像を作れなかったので、Markdown で読み比べる）")
-        scope = f"\n\n読み比べるのは、A と B のそれぞれの「{'」「'.join(targets)}」です。ほかの章は、A と B で同じ内容で、前に読んだ章として必要なときだけ参照します。" if partial else ""
-        prompt = JUDGE_HEAD.format(reader=reader) + JUDGE_TEXT.format(scope=scope) + JUDGE_TAIL
-        for n in cands:
-            shutil.rmtree(root / "pk" / n, ignore_errors=True)
-            roles.package(works[n] / folder / "docs", root / "pk" / n)
-    jobs, meta = [], []
-    for x, y in itertools.permutations(cands, 2):
-        mdir = root / "pair" / f"{x}_{y}"
-        shutil.copytree(root / "pk" / x, mdir / "A")
-        shutil.copytree(root / "pk" / y, mdir / "B")
-        for model in judges:
-            jobs.append((prompt, JUDGE_SCHEMA, mdir, model))
-            meta.append((x, y, model))
-    say(f"読み比べ：{len(jobs)} 回（審査役 {'、'.join(judges)}。{'画面の画像' if images else 'Markdown'}で読む）")
-    wins = dict.fromkeys(cands, 0)
-    for (x, y, model), ans in zip(meta, roles.ask_many(jobs)):
-        if ans:
-            w_ = x if ans["choice"] == "A" else y
-            wins[w_] += 1
-            log.append(f"  - {model}：{x} と {y} では {w_}。{roles.relabel(ans['reason'], x, y)}")
-    winner = max(cands, key=lambda n: (wins[n], -chars(works[n], folder, cands[n])))
-    say("選ばれた回数：" + "、".join(f"{n} {wins[n]}" for n in cands) + f"　→ {winner} を残す")
+def choose(works, cands, folder, models, say, log):
+    """候補の文体を、依頼者の評価を基準にして判定し、残す候補の名前を返す。"""
+    res = gate.natural({f"{n}/{f}": p for n in cands for f, p in chapters(works[n], folder, cands[n]).items()}, models)
+    score = {}
+    for n in cands:
+        rows = [r for k, rs in res.items() if k.startswith(n + "/") for r in rs]
+        score[n] = gate.passed(rows)
+        say(f"- {n} の文体：{'合格' if score[n][0] else '不合格'}（平均 {score[n][1]} 点）")
+    log.append(gate.natural_md(res))
+    winner = max(cands, key=lambda n: (score[n][0], score[n][1], -chars(works[n], folder, cands[n])))
+    if not score[winner][0]:
+        say("文体が合格した下書きがない。最も点の高い下書きを残すが、依頼者に見せる前に、依頼書を見直して書き直す")
+    say(f"→ {winner} を残す")
     return winner
 
 
-def edit(w, folder, files, reader, model, passes, say):
-    """編集者に直させる。1回ごとに、新しい文脈で行う。ビルドが通らなくなった回は、取り消す。"""
+def edit(w, folder, files, reader, model, judges, say, log):
+    """伝わらない可能性のある箇所を挙げ、編集者に修正させる。文体の判定が下がった場合と、ビルドが通らない場合は、修正を取り消す。"""
     commit(w, "before-edit")
     sh("git tag -f before-edit", w)
-    target = "、".join(f"`{folder}/{f}`" for f in files)
-    reports = []
-    for i in range(1, passes + 1):
-        res = roles.work(EDITOR.format(target=target, reader=reader, folder=folder), w, model, timeout=3000)
-        if not res["ok"] or not build(w, folder):
-            sh("git checkout -q . && git clean -fdq", w)
-            reports.append(f"## {i}回目\n\n（取り消した：編集者が終えられなかったか、編集の後にビルドが通らなくなった）\n\n{res['report']}")
-            say(f"編集者（{model}）{i}回目：取り消した")
-        else:
-            n = len([l for l in sh(f"git diff -U0 HEAD -- {folder}", w).stdout.splitlines() if l.startswith("+") and not l.startswith("+++")])
-            reports.append(f"## {i}回目\n\n{res['report']}")
-            say(f"編集者（{model}）{i}回目：{res['minutes']}分、{n}行を直した")
-        commit(w, f"edit-{i}")
-    return "\n\n".join(reports), sh(f"git -c core.quotepath=false diff before-edit HEAD -- {folder}", w).stdout
+    target_files = chapters(w, folder, files)
+    found = gate.spots(target_files, judges)
+    n = sum(len(v) for v in found.values())
+    flags = gate.spots_md(found)
+    say(f"伝わらない可能性のある箇所：{n} 件")
+    if not n:
+        return "指摘がなかったため、修正していない。\n", "", flags
+    (w / "inputs" / "指摘.md").write_text("# 読む人に伝わらない可能性のある箇所\n\n" + flags, encoding="utf-8")
+    before = gate.natural(target_files, judges)
+    target = "、".join(f"`{folder}/{f}`" for f in target_files)
+    res = roles.work(EDITOR.format(target=target, reader=reader, folder=folder), w, model, timeout=3000)
+    (w / "inputs" / "指摘.md").unlink(missing_ok=True)
+    if not res["ok"] or not build(w, folder):
+        sh("git checkout -q . && git clean -fdq", w)
+        say(f"編集者（{model}）：取り消した（完了しなかったか、修正後にビルドが通らない）")
+        return "（取り消した：編集者が完了しなかったか、修正後にビルドが通らない）\n\n" + res["report"], "", flags
+    after = gate.natural(target_files, judges)
+    worse = [f for f in target_files
+             if gate.passed(before[f])[0] and (not gate.passed(after[f])[0] or gate.passed(after[f])[1] < gate.passed(before[f])[1] - 5)]
+    log.append("修正後の文体の判定\n\n" + gate.natural_md(after))
+    if worse:
+        sh("git checkout -q . && git clean -fdq", w)
+        say(f"編集者（{model}）：取り消した（修正後に文体の判定が下がった：{'、'.join(worse)}）")
+        return "（取り消した：修正後に文体の判定が下がった）\n\n" + res["report"], "", flags
+    lines = len([l for l in sh(f"git diff -U0 HEAD -- {folder}", w).stdout.splitlines() if l.startswith("+") and not l.startswith("+++")])
+    say(f"編集者（{model}）：{res['minutes']}分、{lines}行を修正した")
+    for f, p in target_files.items():
+        ok, mean = gate.passed(after[f])
+        say(f"- {f}　文体：{'合格' if ok else '不合格'}（平均 {mean} 点）　本文 {gate.chars(p)} 字")
+    commit(w, "edit")
+    return res["report"], sh(f"git -c core.quotepath=false diff before-edit HEAD -- {folder}", w).stdout, flags
 
 
 def facts(root, w, folder, files, say):
@@ -268,7 +247,7 @@ def running(cur):
 
 
 def start(a, src):
-    """裏で始めて、すぐに戻る。"""
+    """バックグラウンドで開始し、すぐに戻る。"""
     if running(current(src)):
         sys.exit(f"前の下書きが、まだ動いている。`python {Path(__file__).resolve()} {a.folder} --wait` で待つ")
     out = src / ".draft" / time.strftime("run-%Y%m%d-%H%M%S")
@@ -277,7 +256,7 @@ def start(a, src):
         p = subprocess.Popen([sys.executable, str(Path(__file__).resolve()), *sys.argv[1:], "--run", str(out)],
                              stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, start_new_session=True)
     (src / ".draft" / "current.json").write_text(json.dumps({"run": str(out), "pid": p.pid, "t": time.time()}), encoding="utf-8")
-    print(f"下書きを、裏で作り始めた（章を1つ足すなら10分、新しい資料の全体なら30分ほどかかる）。\n"
+    print(f"下書きの作成を、バックグラウンドで開始した（章を1つ追加する場合は約10分、新しい資料の全体では約20分かかる）。\n"
           f"終わるまで、次のコマンドを繰り返して待つ。待つ間に、資料のフォルダを変えない。\n"
           f"    python {Path(__file__).resolve()} {a.folder} --wait")
 
@@ -311,7 +290,6 @@ def main():
     ap.add_argument("--fg", action="store_true")
     ap.add_argument("--run", help=argparse.SUPPRESS)
     ap.add_argument("--n", type=int, default=3)
-    ap.add_argument("--passes", type=int, default=2)
     ap.add_argument("--writer", default="opus")
     ap.add_argument("--editor", default="opus")
     ap.add_argument("--judges", default="opus,fable")
@@ -389,14 +367,13 @@ def work(a, src, brief, out):
                     shutil.copy(works[n] / folder / f, out / "candidates" / n / f)
         if not cands:
             sys.exit("使える下書きが1本もない。依頼書と材料を見直す")
-        winner = next(iter(cands))
-        if len(cands) > 1:
-            winner = choose(root, works, cands, src, folder, reader, a.judges.split(","), say, log)
+        winner = choose(works, cands, folder, a.judges.split(","), say, log)
         win, files = works[winner], [f for f in cands[winner] if Path(f).name != "index.md"] or cands[winner]
 
-    report, diff = edit(win, folder, files, reader, a.editor, a.passes, say)
+    report, diff, flags = edit(win, folder, files, reader, a.editor, a.judges.split(","), say, log)
     (out / "edit.diff").write_text(diff, encoding="utf-8")
     (out / "edit_report.md").write_text(report, encoding="utf-8")
+    (out / "flags.md").write_text(flags, encoding="utf-8")
     (out / "facts.md").write_text(facts(root, win, folder, files, say), encoding="utf-8")
 
     copied = []
@@ -413,9 +390,10 @@ def work(a, src, brief, out):
     shutil.rmtree(root, ignore_errors=True)
     print(f"""
 下書きができた。記録：{out}/
-- edit_report.md：編集者が直した所（直す前 → 直した後）。足された説明が、材料と合っているかを見る
-- facts.md：材料と合わないかもしれない記述。1件ずつ確かめる""" + ("" if a.edit else """
-- candidates/：選ばれなかった下書き。良い節や図があれば、取り入れる""") + f"""
+- report.md：文体の判定の理由と、不自然だと判定された文
+- flags.md：伝わらない可能性のある箇所。edit_report.md：編集者が修正した箇所（修正前 → 修正後）
+- facts.md：材料と合わない可能性のある記述。1件ずつ確認する""" + ("" if a.edit else """
+- candidates/：選ばれなかった下書き""") + f"""
 次に、python {HERE / 'check.py'} {a.folder} [章のファイル名 ...] --links を実行し、画面の画像を自分で読む""", flush=True)
 
 

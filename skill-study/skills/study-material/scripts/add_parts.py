@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""資料に、図の部品（fig.css）と、狭い画面で表を読みやすくする仕組み（fig.js）を足す。
+"""資料に、図の部品（fig.css）と、狭い画面で表を読みやすくするスクリプト（fig.js）を追加する。
 
 使い方:
     python add_parts.py <資料のフォルダ>
 
-すでに入っている資料では、ファイルを新しいものに置き換えるだけで、mkdocs.yml は変えない。
+すでに追加されている資料では、ファイルを新しいものに置き換えるだけで、mkdocs.yml は変更しない。
 """
 import shutil
 import sys
@@ -39,7 +39,7 @@ def main():
         if "- " + ext not in text:
             text = add(text, "markdown_extensions", ext)
     yml.write_text(text, encoding="utf-8")
-    print("図の部品を足した：docs/stylesheets/fig.css、docs/javascripts/fig.js、mkdocs.yml")
+    print("図の部品を追加した：docs/stylesheets/fig.css、docs/javascripts/fig.js、mkdocs.yml")
 
 
 if __name__ == "__main__":

@@ -17,15 +17,16 @@ TREE = [
         ("SKILL.md", "手順"),
         ("scripts", [
             ("new_material.py", "資料のフォルダを作成する"),
-            ("draft.py", "別の AI に下書きを作らせる"),
-            ("roles.py", "別の AI を役として動かす部品"),
-            ("check.py", "ビルド、英語、表示を調べる"),
+            ("draft.py", "別の AI に下書きを作成させる"),
+            ("gate.py", "依頼者の評価を基準に文体を判定する"),
+            ("roles.py", "別の AI を役として実行する部品"),
+            ("check.py", "ビルド、英語、表示、文章量を確認する"),
             ("find_english.py", "説明のない英語を探す"),
             ("check_links.py", "リンクを検証する"),
-            ("shots.js", "画面の画像を撮る"),
-            ("preview.py", "依頼者に見せるページを作る"),
-            ("compare.py", "直す前と後を比べさせる"),
-            ("add_parts.py", "資料に図の部品を足す"),
+            ("shots.js", "画面の画像を保存する"),
+            ("preview.py", "依頼者に見せるページを作成する"),
+            ("compare.py", "修正前と修正後を比較させる"),
+            ("add_parts.py", "資料に図の部品を追加する"),
         ]),
         ("references", [
             ("brief.md", "書き手への依頼書"),
@@ -33,9 +34,11 @@ TREE = [
             ("research.md", "調査と材料"),
             ("figures.md", "図の部品"),
             ("feedback.md", "指摘の受け方"),
-            ("writing.md", "文の直し方"),
+            ("writing.md", "文の修正例"),
         ]),
         ("assets", [
+            ("example/", "文体の手本"),
+            ("judge/", "依頼者の評価（判定の基準）"),
             ("template/", "資料のひな形"),
             ("researcher.agent.md", "調査エージェントのひな形"),
         ]),
@@ -43,7 +46,7 @@ TREE = [
     ("study-material-review", [
         ("SKILL.md", "手順"),
         ("scripts", [
-            ("review.py", "別の AI に読ませ、候補を出す"),
+            ("review.py", "別の AI に読ませ、候補を表示する"),
         ]),
     ]),
     ("study-material-update", [

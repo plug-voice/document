@@ -1,0 +1,22 @@
+J2：依頼者が自然だと認めた章（手本 markdown-study の2章）と、依頼者が30点とした章（見本2の1章。依頼者の言葉つき）を基準として渡し、別の章を採点させた（2027-01-01）。
+点の後の ○ は「良いほうに近い」、× は「悪いほうに近い」。各モデル2回。
+
+tehon_1           opus: 72○ 74○  fable: 76○ 80○  sonnet: 70○ 70○
+tehon_3           opus: 77○ 76○  fable: 78○ 80○  sonnet: 68○ 72○
+aidd_1            opus: 76○ 72○  fable: 80○ 78○  sonnet: 82○ 82○
+skill_1           opus: 77○ 78○  fable: 76○ 70○  sonnet: 82○ 72○
+llm_pub_1         opus: 74○ 74○  fable: 76○ 76○  sonnet: 72○ 72○
+llm_pub_3         opus: 72○ 74○  fable: 80○ 75○  sonnet: 68○ 74○
+speckit_pub_10    opus: 64○ 66○  fable: 70○ 70○  sonnet: 55○ 68○
+speckit_pub_4     opus: 72○ 72○  fable: 72○ 70○  sonnet: 55○ 58○
+mihon1_13         opus: 52× 62○  fable: 38× 40×  sonnet: 40× 45×
+mihon2_2          opus: 38× 42×  fable: 32× 32×  sonnet: 35× 45×
+mihon2_3          opus: 35× 35×  fable: 32× 30×  sonnet: 35× 35×
+t2b_opus_1        opus: 45× 48×  fable: 42× 38×  sonnet: 68○ 58○
+llm_base_1        opus: 70○ 72○  fable: 80○ 62○  sonnet: 68○ 72○
+mihon2_4          opus: 32× 32×  fable: 30× 32×  sonnet: 35× 32×
+t2c_a_1           opus: 42× 38×  fable: 30× 30×  sonnet: 42× 48×
+tehon_5           opus: 84○ 85○  fable: 88○ 86○  sonnet: 85○ 83○
+
+結果：見本2のほかの章（mihon2_2〜4）と、同じ作り方の別の版（t2c_a_1、t2b_opus_1）は、ほぼすべて × で30〜48点。手本のほかの章（tehon_*）と公開中の章は、すべて ○。
+見本1（mihon1_13）は、6回のうち5回が ×。基準を渡せば、AI は見分けられた。sonnet は t2b_opus_1 を ○ としたので、審査役には使わない。
