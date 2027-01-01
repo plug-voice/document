@@ -6,7 +6,7 @@
     python draft.py <資料のフォルダ> --edit <章のファイル名> [...] [--with <材料のパス> ...]
     python draft.py <資料のフォルダ> --wait
 
-時間がかかるため（章を1つ追加する場合は約15分、新しい資料の全体では約25分）、バックグラウンドで実行する。
+時間がかかるため（章を1つ追加する場合は約10分、新しい資料の全体では約25分）、バックグラウンドで実行する。
 開始のコマンドはすぐに戻る。終了するまで、--wait を繰り返して待つ。--wait は進行状況を表示し、1回で最大100秒待つ。
 
 1. 書き手（Opus）を n 人、資料のコピーの中で別々に実行する。書き手が読めるのは、資料のコピー、
@@ -400,7 +400,7 @@ def start(a, src):
         p = subprocess.Popen([sys.executable, str(Path(__file__).resolve()), *sys.argv[1:], "--run", str(out)],
                              stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, start_new_session=True)
     (src / ".draft" / "current.json").write_text(json.dumps({"run": str(out), "pid": p.pid, "t": time.time()}), encoding="utf-8")
-    print(f"下書きの作成を、バックグラウンドで開始した（章を1つ追加する場合は約15分、新しい資料の全体では約25分かかる）。\n"
+    print(f"下書きの作成を、バックグラウンドで開始した（章を1つ追加する場合は約10分、新しい資料の全体では約25分かかる）。\n"
           f"終わるまで、次のコマンドを繰り返して待つ。待つ間に、資料のフォルダを変えない。\n"
           f"    python {Path(__file__).resolve()} {a.folder} --wait")
 
