@@ -1,0 +1,21 @@
+J1：章を1つずつ、ほかと比べずに、日本語の自然さを100点満点で採点させた（2027-01-01）。
+審査役は、どの版かを知らない。各モデル2回。依頼者の評価は、見本2（mihon2_*）が100点中30点、見本1（mihon1_13）は不自然な所が多い。
+tehon=手本（markdown-study）、aidd=ai-driven-dev-study、llm_pub/speckit_pub=公開中の版、t2b_opus=通し試験の別の版、llm_base=依頼者の指摘の前の版。
+
+tehon_1           opus: [80, 80]  fable: [86, 86]  sonnet: [78, 78]
+tehon_3           opus: [77, 77]  fable: [80, 80]  sonnet: [76, 76]
+aidd_1            opus: [80, 80]  fable: [88, 88]  sonnet: [83, 83]
+skill_1           opus: [77, 80]  fable: [86, 80]  sonnet: [86, 86]
+llm_pub_1         opus: [80, 80]  fable: [86, 84]  sonnet: [81, 79]
+llm_pub_3         opus: [77, 80]  fable: [86, 86]  sonnet: [80, 80]
+speckit_pub_10    opus: [74, 74]  fable: [78, 78]  sonnet: [74, 72]
+speckit_pub_4     opus: [72, 71]  fable: [80, 80]  sonnet: [73, 76]
+mihon1_13         opus: [80, 80]  fable: [80, 80]  sonnet: [78, 80]
+mihon2_1          opus: [77, 77]  fable: [86, 84]  sonnet: [83, 80]
+mihon2_2          opus: [76, 77]  fable: [78, 78]  sonnet: [78, 76]
+mihon2_3          opus: [73, 72]  fable: [76, 70]  sonnet: [76, 76]
+t2b_opus_1        opus: [80, 80]  fable: [86, 85]  sonnet: [78, 80]
+llm_base_1        opus: [77, 77]  fable: [82, 84]  sonnet: [78, 80]
+
+結果：どの審査役も、すべての章に70〜88点を付けた。依頼者が30点とした見本2と、手本を、点で見分けられなかった。
+審査役は「読点が多くて細切れ」「やさしく言い換えすぎて幼い」「短い断定文が続いて単調」と書いているが、軽い傷として扱った。
