@@ -1,0 +1,24 @@
+書き手（opus）を 3 人、走らせる
+- c1：2.6分、7304字（docs/01-llm.md、docs/02-models.md、docs/03-context-window.md、docs/04-harness.md、docs/index.md）
+- c2：2.7分、8232字（docs/01-llm.md、docs/02-models.md、docs/03-context-window.md、docs/04-harness.md、docs/index.md）
+- c3：2.6分、7823字（docs/01-llm.md、docs/02-models.md、docs/03-context-window.md、docs/04-harness.md、docs/index.md）
+- c1 の文体：合格（平均 73 点）
+- c2 の文体：合格（平均 76 点）
+- c3 の文体：合格（平均 74 点）
+→ c2 を残す
+伝わらない可能性のある箇所：55 件
+編集者（opus）：2.8分、52行を修正した
+- docs/01-llm.md　文体：合格（平均 80 点）　本文 1152 字
+- docs/02-models.md　文体：合格（平均 73 点）　本文 1752 字
+- docs/03-context-window.md　文体：合格（平均 76 点）　本文 2419 字
+- docs/04-harness.md　文体：合格（平均 70 点）　本文 1884 字
+照合役：材料と合わないかもしれない記述 2 件
+書き戻したファイル：docs/01-llm.md、docs/02-models.md、docs/03-context-window.md、docs/04-harness.md、docs/index.md、mkdocs.yml
+かかった費用：約 14 ドル
+
+下書きができた。記録：<作業用>/e2e/t2v3_opus/repo/llm-study/.draft/run-20270101-104157/
+- report.md：文体の判定の理由と、不自然だと判定された文
+- flags.md：伝わらない可能性のある箇所。edit_report.md：編集者が修正した箇所（修正前 → 修正後）
+- facts.md：材料と合わない可能性のある記述。1件ずつ確認する
+- candidates/：選ばれなかった下書き
+次に、python <作業用>/e2e/t2v3_opus/repo/.claude/skills/study-material/scripts/check.py llm-study [章のファイル名 ...] --links を実行し、画面の画像を自分で読む

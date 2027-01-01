@@ -62,17 +62,20 @@ EDITOR = """{target} は、勉強会資料の下書きである。あなたは�
 
 `inputs/手本/` にある章は、依頼者が「日本語として自然で読みやすい」と認めた資料である。先に手本を読む。
 
+`inputs/依頼書.md` は、書き手に渡した依頼書である。依頼と章の目的を確認する。
+
 `inputs/指摘.md` は、別の読み手が下書きを読んで挙げた、読む人に伝わらない可能性のある箇所である。1件ずつ本文で確認し、指摘が当たっている箇所を修正する。当たっていない指摘は修正しない。
 
-修正の方法は、次の3つから選ぶ。
+修正の方法は、次の4つから選ぶ。
 - 言い換える：指す対象が1つに決まる具体的な名前に置き換える。読む人が実物を見て思い浮かべる名前（コメント、角括弧の欄、ファイル名など）を使う
+- 日本語の意味を添える：英語の見出しや用語には、「Requirements（要件）」のように、その場に日本語の意味を添える。この修正では、語句を追加してよい
 - 削除する：なくても読む人が困らない文、表の行、補足は削除する
 - 例を差し替える：前提の知識がないと理解できない例は、材料にある、より単純な例に差し替える
 
 修正の条件：
 - 文を増やさない。修正後の文章量は、修正前以下にする
 - 事実（数値、名前、仕様、手順）は変更しない。材料と資料に書かれていない内容は追加しない
-- 章と節の構成、図の形、コードは変更しない
+- 図の形とコードは変更しない。章と節の構成は、`inputs/指摘.md` に「文章量」の指摘がある場合に、節の削除だけを行える
 - 文体は手本に合わせる
 - 指摘されていない箇所は変更しない
 - 質問や確認はできない。Web は使用できない
@@ -125,7 +128,13 @@ def build(cwd, folder, site=None, strict=True):
 
 
 def chars(cwd, folder, files):
-    return sum(len(re.sub(r"\s", "", roles.clean((Path(cwd) / folder / f).read_text(encoding="utf-8")))) for f in files)
+    """本文の字数（目次のページを除く。数え方は gate.chars と同じ）。"""
+    return sum(gate.chars(Path(cwd) / folder / f) for f in files if Path(f).name != "index.md")
+
+
+def over(cwd, folder, files):
+    """本文が上限を超えている章の数。"""
+    return sum(gate.chars(Path(cwd) / folder / f) > gate.LIMIT for f in files if Path(f).name != "index.md")
 
 
 def setup(root, name, src, extra):
@@ -164,14 +173,15 @@ def choose(works, cands, folder, models, say, log):
         score[n] = gate.passed(rows)
         say(f"- {n} の文体：{'合格' if score[n][0] else '不合格'}（平均 {score[n][1]} 点）")
     log.append(gate.natural_md(res))
-    winner = max(cands, key=lambda n: (score[n][0], score[n][1], -chars(works[n], folder, cands[n])))
+    # 文体が合格した中で、文章量が上限に収まる候補を優先し、その中で最も点の高い候補を残す
+    winner = max(cands, key=lambda n: (score[n][0], -over(works[n], folder, cands[n]), score[n][1]))
     if not score[winner][0]:
         say("文体が合格した下書きがない。最も点の高い下書きを残すが、依頼者に見せる前に、依頼書を見直して書き直す")
     say(f"→ {winner} を残す")
     return winner
 
 
-def edit(w, folder, files, reader, model, judges, say, log):
+def edit(w, folder, files, reader, model, judges, say, log, brief=""):
     """伝わらない可能性のある箇所を挙げ、編集者に修正させる。文体の判定が下がった場合と、ビルドが通らない場合は、修正を取り消す。"""
     commit(w, "before-edit")
     sh("git tag -f before-edit", w)
@@ -180,13 +190,21 @@ def edit(w, folder, files, reader, model, judges, say, log):
     n = sum(len(v) for v in found.values())
     flags = gate.spots_md(found)
     say(f"伝わらない可能性のある箇所：{n} 件")
-    if not n:
+    long = {f: gate.chars(p) for f, p in target_files.items() if gate.chars(p) > gate.LIMIT}
+    if long:
+        flags += "\n## 文章量\n\n" + "".join(
+            f"- `{f}` の本文は {c} 字で、上限の {gate.LIMIT} 字を超えている。章の目的に必要でない節、表の行、補足を削除し、{gate.LIMIT} 字以内にする\n"
+            for f, c in long.items())
+        say("文章量が上限を超えている章：" + "、".join(f"{f}（{c} 字）" for f, c in long.items()))
+    if not n and not long:
         return "指摘がなかったため、修正していない。\n", "", flags
     (w / "inputs" / "指摘.md").write_text("# 読む人に伝わらない可能性のある箇所\n\n" + flags, encoding="utf-8")
+    (w / "inputs" / "依頼書.md").write_text(brief or "（依頼書はない）\n", encoding="utf-8")
     before = gate.natural(target_files, judges)
     target = "、".join(f"`{folder}/{f}`" for f in target_files)
     res = roles.work(EDITOR.format(target=target, reader=reader, folder=folder), w, model, timeout=3000)
     (w / "inputs" / "指摘.md").unlink(missing_ok=True)
+    (w / "inputs" / "依頼書.md").unlink(missing_ok=True)
     if not res["ok"] or not build(w, folder):
         sh("git checkout -q . && git clean -fdq", w)
         say(f"編集者（{model}）：取り消した（完了しなかったか、修正後にビルドが通らない）")
@@ -217,7 +235,7 @@ def facts(root, w, folder, files, say):
     if ans is None:
         say("照合役：答えを得られなかった。事実は、自分で材料と突き合わせる")
         return "照合役の答えを得られなかった。下書きの事実は、自分で材料と突き合わせる。\n"
-    say(f"照合役：材料と合わないかもしれない記述 {len(ans['items'])} 件")
+    say(f"照合役：材料と合わない可能性のある記述 {len(ans['items'])} 件")
     lines = ["# 材料と合わないかもしれない記述", "",
              "照合役（下書きと材料だけを読んだ別の AI）が挙げた候補である。1件ずつ、材料か一次情報で確かめ、直すか、そのままにする理由を決める。", ""]
     for i, it in enumerate(ans["items"], 1):
@@ -302,13 +320,13 @@ def main():
     roles.need_claude()
     brief = Path(a.brief).read_text(encoding="utf-8") if a.brief else ""
     if not a.edit and not brief.strip():
-        sys.exit("依頼書がない。references/brief.md のひな形から書く")
+        sys.exit("依頼書がない。references/brief.md のひな形から作成する")
     who = re.search(r"^読む人[：:]\s*(.+)$", brief, flags=re.M)
     if brief.strip() and not who:
-        sys.exit("依頼書に「読む人：」の行がない。references/brief.md のひな形から書く")
+        sys.exit("依頼書に「読む人：」の行がない。references/brief.md のひな形から作成する")
     if who and re.search(r"(\d+\s*章|(前|ほか|他|先|これまで)の章)(まで)?を?、?(すでに|順に)?読[んみ]", who.group(1)):
         # 前の章を読んだ人と書くと、書き手は言葉の説明を省き、審査役と編集者もそれを通す。依頼者は、足した章だけを読む
-        sys.exit("依頼書の「読む人」に、前の章を読んだことが書いてある。その部分を消して、やり直す（references/brief.md の「埋め方」）")
+        sys.exit("依頼書の「読む人」に、前の章を読んだことが書かれている。その部分を削除して、もう一度実行する（references/brief.md の「記入する内容」）")
     for p in a.extra:
         if not Path(p).exists():
             sys.exit(f"材料がない：{p}")
@@ -351,7 +369,7 @@ def work(a, src, brief, out):
         prompt = brief.rstrip() + "\n" + WRITER_TAIL.format(folder=folder, figures=figures)
         names = [f"c{i + 1}" for i in range(a.n)]
         works = {n: setup(root, n, src, a.extra) for n in names}
-        say(f"書き手（{a.writer}）を {a.n} 人、走らせる")
+        say(f"書き手（{a.writer}）{a.n} 人が書き始めた")
         with ThreadPoolExecutor(a.n) as ex:
             results = dict(zip(names, ex.map(lambda n: roles.work(prompt, works[n], a.writer), names)))
         cands = {}
@@ -370,7 +388,7 @@ def work(a, src, brief, out):
         winner = choose(works, cands, folder, a.judges.split(","), say, log)
         win, files = works[winner], [f for f in cands[winner] if Path(f).name != "index.md"] or cands[winner]
 
-    report, diff, flags = edit(win, folder, files, reader, a.editor, a.judges.split(","), say, log)
+    report, diff, flags = edit(win, folder, files, reader, a.editor, a.judges.split(","), say, log, brief)
     (out / "edit.diff").write_text(diff, encoding="utf-8")
     (out / "edit_report.md").write_text(report, encoding="utf-8")
     (out / "flags.md").write_text(flags, encoding="utf-8")

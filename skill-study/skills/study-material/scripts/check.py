@@ -80,8 +80,10 @@ def main():
                     notes.append("小さい字：" + " ".join(p["small_text"][:5]))
                 if p.get("narrow"):
                     notes.append(f"PC の幅で、文が細かく折り返す表の列 {len(p['narrow'])}個：" + " ".join(p["narrow"][:3]) + "（列を減らすか、ほかの列の文を短くする）")
-                if p["chars"] > 2000 and p["page"] != "index.html":
-                    notes.append("文章量が多い（1章は1,000〜1,500字が目安。削除できる節、表の行、補足を探す）")
+                md = folder / "docs" / (p["page"][:-5] + ".md")
+                body = gate.chars(md) if md.is_file() and p["page"] != "index.html" else 0
+                if body > gate.LIMIT:
+                    notes.append(f"文章量が多い（コードと脚注を除く本文が {body} 字。上限は {gate.LIMIT} 字、目安は1,000〜1,500字。章の目的に必要でない節、表の行、補足を削除する）")
                 small_img = [i["src"] for i in p["images"] if i["scale"] < 0.5]
                 if small_img:
                     notes.append("半分以下に縮む画像（字が小さくなる）：" + "、".join(small_img))
